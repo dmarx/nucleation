@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2bkj0
 title: 'Where the declared topic hierarchy and topic co-occurrence disagree, the disagreement is evidence for revising the taxonomy or the tagging'
+short_label: "Tag overlap tests topics"
 statement: >-
   If the record declares a topical hierarchy, the co-occurrence of
   topics on its entries is an independent signal to evaluate it by:

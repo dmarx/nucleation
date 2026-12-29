@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcd93h
 title: "Does prior-scored translation without parallel data keep an error bound that falls in the common ground and the size of the source language when the languages are not uniform or the translators are lossy?"
+short_label: "Lossy translation bound?"
 version: 1
 tags:
 - translation

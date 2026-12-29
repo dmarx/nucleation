@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn4mwm
 title: 'Psychedelic meaningfulness is apophany held at a reversible stage'
+short_label: "Psychedelic apophany"
 statement: >-
   The heightened meaningfulness reported under psilocybin and LSD is the
   same phenomenon as the delusional mood and apophany of beginning

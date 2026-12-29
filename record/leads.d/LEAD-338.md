@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbcwxl
 title: 'Characterize correction-safe condensation when a conclusion has alternative sufficient grounds: retention requirements stated on sets of entries, and the least safe condensation under them'
+short_label: "Condense spare grounds"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp53eli
 title: 'Representation expands autonomy while the represented keep authority to contest and revise the terms of delegation'
+short_label: "When delegation frees"
 statement: >-
   Representation lets an agent realize capabilities beyond those it can
   exercise alone, and it expands the agent's autonomy insofar as the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmk036
 title: 'Governed records are not learned coordination'
+short_label: "A record isn't teamwork"
 statement: >-
   Repeated arbitration can fall away from a collaboration by three different
   mechanisms, valuational concordance, learned practical coordination and

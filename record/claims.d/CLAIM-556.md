@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp06538
 title: 'Compatibility precedes, regeneration follows'
+short_label: "Six levels of failure"
 statement: >-
   Before the four obstructions to a transition stands a failure of
   compatibility, no configuration meeting the demands, repaired by changing

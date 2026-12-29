@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpcxbrk
 title: 'record (structured memory)'
+short_label: "Record (memory)"
 statement: >-
   record: a maintained memory structured to preserve distinctions about past
   objects, events, judgements and relationships, so that aspects of how its

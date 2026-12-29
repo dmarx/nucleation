@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9ficn
 title: 'Alignment of intelligence, of motivation, of will and of development are four problems that the optimizer picture compresses into finding a suitable objective'
+short_label: "Four alignment problems"
 statement: >-
   The alignment of an intelligent organization separates into four
   achievements, the adequacy of its intellectual functions, the

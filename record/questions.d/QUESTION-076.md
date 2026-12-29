@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpt0ou9
 title: 'Can readers judge footing and stance reliably and validly in the categories the designs use?'
+short_label: "Can footing be judged?"
 version: 1
 tags:
 - psychometrics

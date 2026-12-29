@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpp6j2b
 title: 'FID and Projected GANs'
+short_label: "FID and Projected GANs"
 statement: >-
   FID and Projected GANs: one ImageNet-trained probe family used both to
   train a generator and to evaluate it

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyp3u3
 title: 'A shared record shows standing, not belief'
+short_label: "Records show standing"
 statement: >-
   A shared record can represent who contributed a proposition and what
   standing the record gives it, but not what any collaborator believes or

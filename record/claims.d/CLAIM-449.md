@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf2p3p
 title: 'No frustration, no valence conflates two'
+short_label: "Contest vs infeasibility"
 statement: >-
   The potential account of valence's first consequence, no frustration, no
   valence, runs together two relations: perspectives' contested rankings,

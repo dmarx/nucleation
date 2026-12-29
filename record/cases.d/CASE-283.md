@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpaasso
 status: Active
 title: 'Two patient arrangements under refusal'
+short_label: "Two consent policies"
 statement: >-
   Two patient arrangements: under a right of refusal, Arrangement A treats
   on consent and refrains on refusal, Arrangement B treats either way; on

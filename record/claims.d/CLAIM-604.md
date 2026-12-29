@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw4ai2
 title: 'Flux-repaired structures have an ignition point'
+short_label: "Repair needs ignition"
 statement: >-
   Where each damaged part of a structure is repaired by drawing on a flux at
   a rate proportional to the structure's intact share, as a flame's upkeep

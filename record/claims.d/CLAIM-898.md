@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpaibxx
 title: 'Evaluative-space channels feed one evaluator'
+short_label: "Channels, one evaluator"
 statement: >-
   The evaluative space model's two channels are inputs to one evaluator, not
   perspectives: gain, offset and override parameterize a single response

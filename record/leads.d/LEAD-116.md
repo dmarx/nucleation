@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpjqhbi
 title: 'Run stochastic and factorial assembly scored by committor'
+short_label: "Score runs by committor"
 version: 2
 history:
 - version: 2

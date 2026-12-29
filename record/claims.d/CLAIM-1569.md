@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsjgyu
 title: 'In the regulation model of the exchange, rising distress is stipulated drift, and only the burden term makes the activity produce its own demand'
+short_label: "Widget distress is drift"
 version: 1
 role: thesis
 warrant: demonstrated

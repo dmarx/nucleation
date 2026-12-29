@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7rl3d
 title: 'Clarifying helps only where situations conflated'
+short_label: "When clarifying helps"
 statement: >-
   Taking each party's reading of an ambiguous expression as a demand on
   their joint outcomes, clarifying a consequential misunderstanding relieves

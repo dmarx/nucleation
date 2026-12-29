@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkhxbu
 title: 'An institution that supplies a governance capability should keep its own governance contestable and replaceable'
+short_label: "Overseers need oversight"
 statement: >-
   Institutions built to correct a pathology of governance can reproduce it
   (a certifier taking the authority it was meant to return, a dominant

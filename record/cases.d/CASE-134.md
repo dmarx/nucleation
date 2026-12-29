@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpo48af
 title: 'Northstar''s commander handoff'
+short_label: "Northstar handoff"
 statement: >-
   Northstar's commander handoff: twelve hours into an incident the commander
   goes off shift and hands command to a colleague, and the response

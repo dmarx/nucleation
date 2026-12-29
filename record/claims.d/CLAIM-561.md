@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5rh3v
 title: 'Mobilize early though cancellation is likely'
+short_label: "Early dispatch can pay"
 statement: >-
   When early activation reduces intervention delay under uncertainty,
   provisionally mobilizing a specialized resource can minimize expected loss

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpofbt1
 title: Problem-monitor silence confounds three states
+short_label: "Silence is ambiguous"
 statement: >-
   An organization that learns of its state only through reports of problems
   receives the same silence when nothing is wrong, when problems go

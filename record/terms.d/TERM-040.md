@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp7encb
 title: 'communicative kind'
+short_label: "Communicative kind"
 statement: >-
   communicative kind, as a repeatable relational organization that
   numerically distinct events realize, distinct from a token and from a

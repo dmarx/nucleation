@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgpcni
 title: 'A duty to secure an end passes to the means another must use'
+short_label: "Duties pass to the means"
 version: 2
 history:
 - version: 2

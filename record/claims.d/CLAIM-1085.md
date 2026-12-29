@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpeno57
 title: 'Seed findings reappear out of sample'
+short_label: "Seed findings replicate"
 statement: >-
   In a kinetic constraint-growth system unlike self-folding sheets, adding a
   seed already in its target state to a seed set can roughly halve the

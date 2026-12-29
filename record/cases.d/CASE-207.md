@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpez9ok
 title: 'The square twist'
+short_label: "The square twist"
 statement: >-
   The square twist: a crease pattern with no rigid folding motion folds once
   facet bending is paid for, so which configurations are connected depends

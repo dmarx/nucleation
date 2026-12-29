@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3lsgf
 title: 'Fit a weighting of the fidelity profile''s components on one set of renderings and judges and test it on another, against the best single component'
+short_label: "Fit fidelity weights"
 version: 2
 history:
 - version: 2

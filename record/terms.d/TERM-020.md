@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpllxz0
 title: 'protective lock-in'
+short_label: "Protective lock-in"
 version: 1
 tags:
 - agency

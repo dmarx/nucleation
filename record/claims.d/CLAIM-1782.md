@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmv7p1
 title: 'Where the relations governing which demands take effect are open to deliberate intervention, changing them engineers a will without changing its motivational contents'
+short_label: "Same motives, new will"
 statement: >-
   Where the maintained relations that govern the practical efficacy of
   competing regimes are accessible to deliberate intervention, changing

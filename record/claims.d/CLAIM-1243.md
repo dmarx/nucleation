@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp80ny9
 title: 'Three kinds of relational uncertainty'
+short_label: "Relational uncertainty"
 statement: >-
   When an act could invoke more than one relationship, the uncertainty is of
   three kinds needing different remedies: epistemic ambiguity, an

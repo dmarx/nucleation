@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptupsj
 title: 'Read the communicative accounts of emotion against the claim reading'
+short_label: "Read emotion-signal work"
 version: 2
 history:
 - version: 2

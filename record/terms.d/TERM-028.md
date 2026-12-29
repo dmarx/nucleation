@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpsjjot
 title: 'fidelity (inferential sufficiency)'
+short_label: "Fidelity (sufficiency)"
 statement: >-
   fidelity, as inferential sufficiency
 version: 1

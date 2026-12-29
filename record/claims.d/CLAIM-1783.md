@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn4k0a
 title: 'Developmental autonomy cannot require reversibility, since much self-formation is irreversible; what it requires is that a formative process stay interruptible, revisable and contestable, and alternatives recoverable'
+short_label: "Autonomy without undoing"
 statement: >-
   Developmental autonomy cannot require that transformations be
   reversible, since much autonomous development, such as acquiring

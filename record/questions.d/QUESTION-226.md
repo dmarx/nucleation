@@ -11,6 +11,7 @@ formerly:
 
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: "Does Pearl's Causality define intervention as surgery on autonomous equations throughout, in the chapters on identification and the do-calculus, on structural counterfactuals, and on whether do(x) is universal, and what conditions does it put on the surgery there?"
+short_label: "Pearl's do as surgery?"
 
 version: 1
 tags:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdcgjv
 title: 'Correcting a present judgment does not require being able to reconstruct the corrected history'
+short_label: "Fixes need no history"
 statement: >-
   A system can keep exactly what it needs to give the right present answer
   after any correction in a declared family while being unable to say how

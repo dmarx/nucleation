@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpifi9m
 title: 'A film joke seen as a child and as an adult'
+short_label: "Film joke at two ages"
 statement: >-
   The same film joke, seen as a child and again as an adult
 version: 3

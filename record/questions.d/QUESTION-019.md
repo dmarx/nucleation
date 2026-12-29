@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - QUESTION-tmpniyc3
 title: 'What is it like to be Microsoft?'
+short_label: "Being Microsoft"
 version: 1
 tags:
 - agency

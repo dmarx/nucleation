@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp0tgl2
 title: 'polycentric patronage'
+short_label: "Polycentric patronage"
 version: 1
 tags:
 - society-and-governance

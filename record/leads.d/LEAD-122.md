@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpkwy7i
 title: 'Count, in the workbench reconstructions, the share of moves of comparable content filed by contributor and by kind of move'
+short_label: "Count filings by author"
 version: 1
 stage: idea
 delegation: agent

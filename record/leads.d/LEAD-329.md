@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp4rwtn
 title: "Probe whether a whole's choices between performance-equivalent acts favour a constituent's welfare, with reputation, liability and reciprocity held fixed"
+short_label: "Test for genuine concern"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1qqso
 title: 'Closing-nucleus loop is organizational closure'
+short_label: "Nucleus loop is closure"
 statement: >-
   Read by its definition, the closing-nucleus loop is organizational closure
   of two constraints: the teacher constrains, without being consumed, the

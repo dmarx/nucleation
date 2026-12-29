@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2bumj
 title: 'Paying curators in proportion to the revenue of the advertisers they approve rewards approval'
+short_label: "Commission buys approval"
 statement: >-
   Where curators of advertisers are paid in proportion to the advertising
   revenue of the businesses they approve, their pay rises with approval of

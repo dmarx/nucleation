@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyk9r5
 title: 'Capability-preserving condensation can widen the frontier'
+short_label: "Condensing frees inquiry"
 statement: >-
   Condensation that preserves relevant operational and corrective
   capabilities can expand the developmental frontier under a fixed

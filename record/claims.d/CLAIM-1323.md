@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpts8ee
 title: 'Evaluation needs decision-relevant distinctions'
+short_label: "Show what decisions need"
 statement: >-
   A record used to evaluate research should make legible the distinctions
   the evaluating decision needs and not every detail: publication count is

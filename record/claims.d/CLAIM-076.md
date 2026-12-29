@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmplwgbk
 title: 'Cross-modal chains expose reconstruction'
+short_label: "Captioners add motives"
 statement: >-
   Cross-modal chains expose reconstruction because media differ in
   expressive affordances, and each interpreter, such as a captioner, may add

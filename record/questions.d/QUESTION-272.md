@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp1wykc
 title: 'When the task''s target and the probes'' outcome laws are both linear in one unknown state, as for the pairwise comparisons of actions under partial monitoring and for the authority shares of a mixture of known response profiles, when does a family of probes separate what the task needs told apart?'
+short_label: "Probe span sufficient?"
 version: 2
 history:
 - version: 1

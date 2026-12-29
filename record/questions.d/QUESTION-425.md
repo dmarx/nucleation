@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjxttn
 title: "Does an independent study of randomly assigned lottery prizes or other unconditional wealth shocks, on the Swedish registers or on another country's administrative data, find a reduction in the recipient's labour earnings of the same order (about 1% of the windfall a year), appearing in the year of the shock and lasting at least five years, coming mostly through hours, and smaller for the spouse than for the recipient?"
+short_label: "Lottery wins cut work?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2kmbr
 title: 'What forms of continuity must a person keep to remain capable of governing changes in their own practical organization, and which of those forms can other processes, other people or the environment supply?'
+short_label: "What must a self keep?"
 version: 3
 history:
 - version: 3

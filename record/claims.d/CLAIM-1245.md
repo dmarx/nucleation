@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8l5s9
 title: 'Norms can outlast their justification'
+short_label: "Norms outlast reasons"
 statement: >-
   Norms can persist long after their original justification disappears: in
   the United States a race-based difference in power outlived the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp6gz07
 title: 'Model the query-induced capability trap: a questioner whose sampling of queries is reinforced by observed passes and a target that maintains capacities in proportion to how often they are queried, against a questioner with independently generated stress tests, measuring whether the sampled family narrows and readiness for an unasked query decays'
+short_label: "Model the query trap"
 version: 2
 history:
 - version: 2

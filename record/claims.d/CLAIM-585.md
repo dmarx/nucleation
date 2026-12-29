@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuk8gq
 title: 'Sufficient budgets form a nonconvex up-set'
+short_label: "Nonconvex budget set"
 statement: >-
   With several resources, the budgets that suffice for a transition form an
   upward-closed set whose minimal elements, when the transition paths are

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmplyx8o
 title: 'Affective selection shapes what a whole knows'
+short_label: "Affective selection"
 statement: >-
   An organization's response to what its members say both evaluates the
   contribution and changes whether they will speak again, so the affective

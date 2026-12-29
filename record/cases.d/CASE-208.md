@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjldzw
 title: 'A prestressed Kresling stack'
+short_label: "Kresling origami stack"
 statement: >-
   A prestressed Kresling stack: reordering the cells' energy barriers from
   outside opens the 8 of 56 transitions between stable states that the

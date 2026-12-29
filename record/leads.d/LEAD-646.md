@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow132
 title: Read the Radner–Stiglitz and Feldbaum originals and the alternative
   value-of-information treatments the dual-control reading left aside
+short_label: "Read Feldbaum & Radner"
 stage: specified
 delegation: agent
 method:

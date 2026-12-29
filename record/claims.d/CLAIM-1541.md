@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxhlez
 title: 'An absence of demand can be an absence of the capacity to demand'
+short_label: "Demand takes know-how"
 version: 2
 role: thesis
 warrant: interpretive

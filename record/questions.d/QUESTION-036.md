@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8n1uh
 title: 'Can the admissible symmetries of a communicative kind be reconstructed from a sufficiently rich family of its observable realizations and transformations?'
+short_label: "Recover act symmetries?"
 version: 1
 tags:
 - mathematics

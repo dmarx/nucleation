@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6ap9y
 title: 'Access, authority and action on a signal separate'
+short_label: "Access isn't authority"
 statement: >-
   An organization's access to a signal, the signal's authority over action,
   and action on it are separable, and adaptive regulation keeps the first

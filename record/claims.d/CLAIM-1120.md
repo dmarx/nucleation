@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpjz94s
 title: 'Penalty without discovery reward deters inquiry'
+short_label: "Penalties deter inquiry"
 statement: >-
   Measured against the same institution scored by an independent count of
   all its violations, a penalty on newly recognized violations without

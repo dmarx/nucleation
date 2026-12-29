@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvceet
 title: 'Recognizing more demands can only add violations'
+short_label: "New demands, more faults"
 statement: >-
   For a fixed arrangement, expanding the recognized demand set cannot
   improve conjunctive compliance and cannot decrease the count of recognized

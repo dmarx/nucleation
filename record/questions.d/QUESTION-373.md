@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp35nl7
 title: 'Who supplies the resource that carries a system across a transition''s bottleneck, the environment, a designer, or the system itself from reserves it accumulates while operating, and under what conditions does that capacity move inside the system?'
+short_label: "Who powers transitions?"
 version: 2
 history:
 - version: 2

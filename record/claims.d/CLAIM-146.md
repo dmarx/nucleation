@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpi8p0d
 title: 'Relational recovery is decades-old prior art'
+short_label: "Relation recovery is old"
 statement: >-
   Recovering latent relational structure from an interaction matrix, with no
   privileged latent coordinates, is decades-old prior art, so the

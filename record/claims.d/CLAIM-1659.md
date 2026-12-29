@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxq1nm
 title: 'Joint infeasibility does not defeat a demand''s warrant'
+short_label: "Conflict voids no demand"
 statement: >-
   That justified demands cannot all be realized together under an
   organization does not show that any of them was unjustified, as their

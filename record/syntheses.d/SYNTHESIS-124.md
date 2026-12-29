@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpfxv00
 title: 'Use-based budgets keep routes only if drilled'
+short_label: "Budgets that keep routes"
 statement: >-
   Keeping a route to reorganization under a budget rule that follows use, in
   the record: under the peak rule a capability stays funded exactly while

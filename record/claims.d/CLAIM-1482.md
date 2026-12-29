@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpfn2fg
 title: 'Forming a positive appraisal takes the capacity to impose a partial ordering'
+short_label: "Appraisal needs ordering"
 statement: >-
   One of the attributes that distinguishes the capability to form a
   positive appraisal is the capability to impose a (partial) ordering on

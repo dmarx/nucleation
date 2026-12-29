@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjcbyk
 title: 'For finite resource-graded transition systems, when do the distinctions drawn by enriched Yoneda profiles, restricted to declared probes, agree with those drawn by behavioural equivalence and bisimulation pseudometrics, and what does each remember that the other forgets?'
+short_label: "Yoneda vs bisimulation?"
 version: 2
 history:
 - version: 2

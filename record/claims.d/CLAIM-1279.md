@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphq6hp
 title: 'Norm, not prediction, when deviation is corrected'
+short_label: "Norms correct deviation"
 statement: >-
   An expectation is an operative norm rather than a prediction when a
   discrepancy is met by bringing the behaviour back into line with the

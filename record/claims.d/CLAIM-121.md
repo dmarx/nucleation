@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpze62b
 title: 'Commuting kernels preserve overlap consistency'
+short_label: "Commuting keeps overlaps"
 statement: >-
   A transport whose local kernels commute with restriction maps
   overlap-consistent source models to overlap-consistent target models

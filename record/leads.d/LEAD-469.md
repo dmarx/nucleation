@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpjabky
 title: 'Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman'
+short_label: "Compare oligarchic drift"
 version: 1
 stage: idea
 method:

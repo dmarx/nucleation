@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow036
 title: Decide whether the direction-of-fit term adds that one test can be
   world to word toward its object and word to world toward its readers
+short_label: "Is fit party-relative?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpysg95
 title: 'A heuristic can be a compiled contract'
+short_label: "Heuristics as contracts"
 statement: >-
   A heuristic can be a compiled contract, a protocol that settles a
   recurring conflict among processes without renegotiating it, and some

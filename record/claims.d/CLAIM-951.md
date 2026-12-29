@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk6abl
 title: 'A partial loop can need more outside supply'
+short_label: "Partial loops cost more"
 statement: >-
   Where a nucleus makes the constraint of its own formation from the
   material its formation also draws on, a loop that falls short of closing

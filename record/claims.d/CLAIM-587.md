@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvhj8j
 title: 'Utilization need not track response capability'
+short_label: "Use isn't readiness"
 statement: >-
   Where successful response requires several complementary capacities, the
   value of preserving one depends on whether the others remain deployable,

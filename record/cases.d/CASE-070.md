@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpt7tsv
 title: 'BLEU-tied systems differing on ты and вы'
+short_label: "BLEU-tied on ты and вы"
 statement: >-
   Voita, Sennrich and Titov's BLEU-tied translation systems that differ on
   keeping ты or вы across sentences

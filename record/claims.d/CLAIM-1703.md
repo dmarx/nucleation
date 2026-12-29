@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp193dc
 title: 'Retaining a question durably with its context separates its persisting significance from its claim on present attention, so curiosity need not capture activity to survive'
+short_label: "Saved questions can wait"
 statement: >-
   Durably retaining a newly arising question with its identity, context
   and prospective value can separate the persistence of its significance

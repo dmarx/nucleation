@@ -19,6 +19,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpd1aee
 title: 'Only held-out probes evidence preserved structure'
+short_label: "Held-out probes needed"
 statement: >-
   Two communicative realizations can agree on every probe in a restricted
   family without being structurally identical, so observational equivalence

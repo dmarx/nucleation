@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpczqyn
 title: 'Scholarly publishing over governed records'
+short_label: "Scholarly publishing"
 version: 3
 date: '2026-12-02'
 history:

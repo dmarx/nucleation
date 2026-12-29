@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpopi1b
 title: 'ε-accurate requirements can reorder near merges'
+short_label: "Small errors flip merges"
 statement: >-
   Knowing each configuration's requirement to within ε fixes every
   transition threshold to within ε but not which of a system's own reachable

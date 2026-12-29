@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow131
 title: Decide whether the account that the value-of-information nonconcavity
   is an artifact of parametrization is promoted
+short_label: "Promote info-value view?"
 stage: specified
 delegation: human
 method:

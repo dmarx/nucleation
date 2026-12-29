@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpflbi3
 title: 'Blackwell orders procedures, not renderings'
+short_label: "Blackwell ranks methods"
 statement: >-
   Blackwell comparison needs the state each rendering is about, which
   natural texts do not supply, so a decision measure is fixed by whoever

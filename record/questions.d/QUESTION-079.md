@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqebvv
 title: 'Is the coordination among an agent''s regimes better described by discrete switches between metastable states or by continuous reorganization, and does the answer change what would count as a transition in the test of the synchronization objection?'
+short_label: "Is regime change abrupt?"
 version: 1
 tags:
 - complex-systems

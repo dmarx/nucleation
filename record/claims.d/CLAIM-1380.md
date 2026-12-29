@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8gkmi
 title: 'Consolidation may make arguments units of work'
+short_label: "Arguments become units"
 statement: >-
   If collapsing distinctions that no longer matter is how classes become
   units of further organization, then consolidating a developed argument

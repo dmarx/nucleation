@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjlq36
 title: 'Generation shares vocabulary, not mechanism'
+short_label: "Diffusion is an analogue"
 statement: >-
   Conditional generation shares a mathematical vocabulary with translation,
   not a mechanism: denoising time is not telephone-game time, and a

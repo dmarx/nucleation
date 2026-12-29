@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp90cjn
 title: 'A successful intervention can conceal the evidence of its own necessity'
+short_label: "Success hides its need"
 statement: >-
   An intervention that succeeds can remove or obscure the evidence that
   warranted it, so that a later agent meets a state the intervention

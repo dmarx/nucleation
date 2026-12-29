@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmpea19q
 status: Answered
 title: 'When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why?'
+short_label: "When are reasons owed?"
 version: 4
 history:
 - version: 2

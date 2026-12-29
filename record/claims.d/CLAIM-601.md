@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpit7m9
 title: 'A savings buffer is a stock of time'
+short_label: "Savings buffers buy time"
 statement: >-
   A savings buffer is a stock of time: where shocks must be absorbed or a
   household is ruined, an investment that pays only after a delay is worth

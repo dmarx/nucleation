@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpcu27l
 title: 'Run the staging experiment: states A and B with a staging state C, measuring the bottleneck budget, the least time at budget and the readiness, to produce the four kinds of case'
+short_label: "Run staging experiment"
 version: 3
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp4hznt
 title: 'Compare equal advertising time placed at deliberate transition points against the same time distributed through a video, for comprehension, resumption and felt control'
+short_label: "Compare ad-break timing"
 version: 1
 stage: idea
 method:

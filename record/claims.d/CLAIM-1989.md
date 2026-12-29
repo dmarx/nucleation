@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwdiaf
 title: 'Being harmed is not the only source of standing to contest an activity'
+short_label: "The unharmed can contest"
 statement: >-
   Being the subject of a harm is not the only source of standing to
   contest the activity that causes it: someone the contested activity

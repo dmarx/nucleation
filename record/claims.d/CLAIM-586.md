@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuxuo4
 title: 'Unbudgeted frustration persists at every budget'
+short_label: "Structural frustration"
 statement: >-
   Indexing the compatibility complex by a resource budget gives a complex
   that grows with the budget and never exceeds the complex with no budget,

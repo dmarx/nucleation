@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp4xhdn
 title: 'Bare relata fall to Chakravartty''s dilemma'
+short_label: "Bare relata untenable"
 statement: >-
   A non-eliminative structural realism that keeps relata but denies them any
   intrinsic identity-fixing feature is the position Chakravartty's dilemma

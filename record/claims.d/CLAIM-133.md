@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp4epnc
 title: 'Identity as relational continuity'
+short_label: "Identity as continuity"
 statement: >-
   Communicative identity is relational continuity under admissible
   transformation: translation transports relationally organized

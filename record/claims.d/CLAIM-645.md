@@ -4,6 +4,7 @@ status: 'Proposed'
 formerly:
 - CLAIM-tmpsx3zh
 title: 'Structure-only fits hold only up to symmetry'
+short_label: "Matching up to symmetry"
 statement: >-
   A correspondence fitted from two structures' internal similarities alone
   is identified only up to their symmetries: Gromov–Wasserstein and

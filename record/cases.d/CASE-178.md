@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0zvle
 title: 'How the record''s grammar grows'
+short_label: "Record's grammar growth"
 statement: >-
   How the record's grammar grows: after its scaffold, this record filed
   documents on all 32 days, added vocabulary terms on 18, fields or

@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpjwomz
 title: 'Non-commutation rules out one joint distribution'
+short_label: "Nonclassical framings"
 statement: >-
   Demonstrating that interpretive framings do not commute establishes that
   the judgements cannot be described by one ordinary joint probability

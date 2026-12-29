@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpn32ez
 title: 'Campbell effect'
+short_label: "Campbell effect"
 statement: >-
   Campbell effect: the distortion of the process an indicator measures once
   the indicator is used for decisions, as those measured reorganize their

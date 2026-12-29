@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpn2q0k
 title: 'Wording, speaker and judgement order factorial'
+short_label: "Wording × speaker study"
 statement: >-
   Wording, attributed speaker and judgement order: the proposed factorial
   study

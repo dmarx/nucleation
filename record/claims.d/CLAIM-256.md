@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwvljf
 title: 'D_obs charges nothing for added relations'
+short_label: "Added relations are free"
 statement: >-
   D_obs sums over source contexts only, so a target context outside the
   image of τ appears in no term: a rendering that adds a relation pays

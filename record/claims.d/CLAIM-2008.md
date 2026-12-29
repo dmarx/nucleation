@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5mirj
 title: 'Sampling organizations conditional on survival over-represents persistence-compatible configurations, so compatibility is no evidence of self-maintenance'
+short_label: "Survival isn't upkeep"
 statement: >-
   Among organizations observed because they have persisted, configurations
   more compatible with persistence are over-represented in proportion to

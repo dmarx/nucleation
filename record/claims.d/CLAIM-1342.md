@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyxemn
 title: 'Check each parameter''s reading in toy models'
+short_label: "Check toy-model readings"
 statement: >-
   In the toy models filed from assistants' exchanges, the verbal conclusion
   drawn from a model often reads a parameter as the concept it was

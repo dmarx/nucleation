@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2k3c5
 title: 'Slow revision fails short-horizon demands'
+short_label: "Slow revision comes late"
 statement: >-
   If practice must stay within ε of a governing reference that can be
   revised at most at rate v, a demand to bring practice within δ of a target

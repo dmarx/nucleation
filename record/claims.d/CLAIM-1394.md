@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdid0k
 title: 'Accessible corpus growth can raise realization cost'
+short_label: "Bigger corpora cost more"
 statement: >-
   Beyond some workload-dependent point, increasing the readily accessible
   corpus increases the cost of realizing inquiries that the corpus already

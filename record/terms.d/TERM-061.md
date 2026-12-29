@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpnfj83
 title: 'practical synchronization'
+short_label: "Practical synchrony"
 statement: >-
   practical synchronization: an agent's action-generating regimes, relative
   to a context and a horizon, sustaining mutually compatible courses of

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpe72ii
 title: 'Does an independent or better-powered estimate of manufacturing agglomeration on comparable US county data also find no density range with a higher elasticity, and was the Tennessee Valley Authority region''s 1960–2000 manufacturing gain caused by the TVA?'
+short_label: "Did TVA lift industry?"
 version: 3
 history:
 - version: 3

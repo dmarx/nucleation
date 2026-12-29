@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow127
 title: Decide whether the SRE workbook reading meets the blameless-postmortem
   account's promotion condition
+short_label: "Blameless account ready?"
 stage: specified
 delegation: human
 method:

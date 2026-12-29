@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmus93
 title: 'When an organization reproduces a mechanism that keeps its harm non-legible, does it matter to whether the counter-normativity is the organization''s own that another installed the mechanism, or does only whose process now maintains it decide?'
+short_label: "Whose harm mechanism?"
 version: 4
 history:
 - version: 3

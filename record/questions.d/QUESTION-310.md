@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjs7gh
 title: 'Does the effect of forming implementation intentions stay reliably above zero, and of the same small order, once tests published after September 2019 are added or preregistered multi-site replications are run with correction for publication bias, and does it hold outside the lab and online?'
+short_label: "Do if-then plans work?"
 version: 1
 tags:
 - motivation

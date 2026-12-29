@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpw6nuh
 title: 'Under what conditions does structural memory improve an organization''s control over its future behavior, and when does accumulated history instead create hidden states and unexpected transition pathways?'
+short_label: "Memory: control or trap?"
 version: 1
 tags:
 - complex-systems

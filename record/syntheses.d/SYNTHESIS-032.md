@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmprhzl8
 title: 'Safe withdrawal of support: one joint claim'
+short_label: "Safe support withdrawal"
 statement: >-
   Transient support can be withdrawn safely only under conditions the record
   states jointly in one claim: supply that does the upkeep never becomes

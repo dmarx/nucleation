@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpt7u77
 title: 'When is accommodation owed across collaborators with different epistemic capacities, and how should its labour be divided?'
+short_label: "Who owes accommodation?"
 version: 1
 tags:
 - epistemology

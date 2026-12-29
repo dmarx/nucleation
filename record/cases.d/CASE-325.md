@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpokq28
 title: 'Northstar as a will-organization, simulated'
+short_label: "Northstar simulated"
 statement: >-
   Northstar modelled twice in a simulation over twenty seeds, once by
   control models that see the arrangement of authority only as an input and

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1mk38
 title: 'A formative relationship cannot establish its legitimacy by producing a person who endorses it, so sincere endorsement does not show the autonomous provenance of what is endorsed'
+short_label: "Endorsing isn't autonomy"
 statement: >-
   Because a formative relationship can shape what a person finds worth
   endorsing, the person's sincere endorsement of the resulting

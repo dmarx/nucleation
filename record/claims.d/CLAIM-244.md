@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqfgjl
 title: 'Defeat tests take holistic fidelity as truth'
+short_label: "Fidelity tests omit task"
 statement: >-
   The defeat tests take one holistic, task-free judgement of fidelity as
   ground truth, though the line's own theses say fidelity is task-relative,

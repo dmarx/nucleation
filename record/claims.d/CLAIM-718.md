@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmp613ja
 status: Active
 title: 'Verdicts as premises find organizational marks'
+short_label: "Verdicts as premises"
 statement: >-
   A normative verdict on a relationship can be taken as a premise in order
   to find what in the relationship's organization makes it true: hold

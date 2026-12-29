@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpw4lvx
 title: 'The determinacy cover is not a sheaf cover'
+short_label: "Determinacy, not a cover"
 statement: >-
   Reading the full set of askable questions as the fixed scenario, the
   operational cover is a thresholded determinacy functional of the empirical

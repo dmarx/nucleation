@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpti7cf
 title: 'Resource composition fixes the modal logic of reach'
+short_label: "Costs pick modal logic"
 statement: >-
   Reading "reachable within budget b" as a modal accessibility relation
   R_b, the logic it validates is fixed by how the resource composes and by

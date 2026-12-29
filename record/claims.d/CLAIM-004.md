@@ -29,6 +29,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp0talu
 title: 'Some translation differences change the act'
+short_label: "Translators alter acts"
 statement: >-
   Not every difference between translations is a difference of frame: some
   change the act being framed

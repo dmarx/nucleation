@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzanrt
 title: 'The emotion is the state of readiness, and its expression is the claim to precedence'
+short_label: "Emotion is readiness"
 statement: >-
   In an organization, an emotion is a perspective's concern-relative state
   of action readiness with control precedence, and the claim to precedence

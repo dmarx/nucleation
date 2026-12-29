@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp48v4a
 title: 'Conservation laws must be derived, not borrowed'
+short_label: "Pragmatic conservation"
 statement: >-
   A symmetry principle can be borrowed for reconstruction kernels but a
   conservation law has to be derived: under Markov kernels a harmonic

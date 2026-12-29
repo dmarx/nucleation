@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpywoih
 title: 'A governed record can align reward with value'
+short_label: "Records can reward value"
 statement: >-
   A governed record can bring a contributor's immediate reward in producing
   an idea closer to the longer-run value of a coherent inquiry, by making

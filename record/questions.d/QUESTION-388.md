@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqlcf4
 title: 'What distinguishes a programmable system from one that governs its own reconfiguration?'
+short_label: "Programmed or governing?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptd829
 title: "Read the work on biodiversity and ecosystem functioning, similarity-sensitive diversity measures and diverse problem-solving groups, and set what it found against the thesis that diversity generally measures an ecosystem's richness"
+short_label: "Read biodiversity work"
 version: 1
 stage: idea
 delegation: agent

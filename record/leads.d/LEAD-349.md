@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2icz8
 title: 'Give organizations the same intellectual material under different rules for exposure, retention, evaluation and adoption, and compare the curiosity, vulnerabilities and self-correction they develop'
+short_label: "Test idea-adoption rules"
 version: 2
 history:
 - version: 2

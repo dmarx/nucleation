@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4hwnm
 title: 'Is a mental disorder that outlasts its trigger a protective lock-in at the individual scale, a regime kept stable by behaviour that blocks its own disconfirmation while the capacity to leave it degrades, and does cutting the maintaining link, with the regime''s content held fixed, produce lasting change?'
+short_label: "Are disorders lock-ins?"
 version: 4
 history:
 - version: 2

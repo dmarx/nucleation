@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpno1ex
 title: 'warrant conversion'
+short_label: "Warrant conversion"
 statement: >-
   warrant conversion, of an organized agent holding authority delegated
   for a purpose justified independently of it (a contribution to make or

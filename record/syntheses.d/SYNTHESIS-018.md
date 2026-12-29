@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpa0kd0
 title: 'Corporations can bear affect without experience'
+short_label: "Corporate affect"
 statement: >-
   A corporation can bear functional affect in Frijda's sense, without its
   implying experience, and so can be read as lacking remorse when others'

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp4xp5m
 title: 'The self-reproducing compiler Trojan horse'
+short_label: "Compiler Trojan horse"
 statement: >-
   A former graduate student's self-reproducing compiler Trojan horse, which
   kept a lab's program flashing hateful messages by restoring its source on

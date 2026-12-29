@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppajqt
 title: 'Part of the record''s configuration is knowledge about the record that belongs on the record'
+short_label: "Config holds knowledge"
 statement: >-
   Some of what the record's configuration declares, the identities,
   histories and relations of its works, lines and topics, is knowledge

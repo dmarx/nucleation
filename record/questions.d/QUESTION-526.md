@@ -6,6 +6,7 @@ formerly:
 title: What standard makes the loss of a pathway to alternatives justified by the
   benefits of consolidation, so that destructive lock-in can be told from productive
   specialization?
+short_label: "What justifies lock-in?"
 version: 2
 history:
 - version: 2

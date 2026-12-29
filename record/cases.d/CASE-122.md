@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpqxab8
 title: 'Warhol''s Orange Prince and Goldsmith'
+short_label: "Warhol's Orange Prince"
 statement: >-
   Warhol's Orange Prince, licensed to Condé Nast in 2016 from a 1981
   Goldsmith photograph: the Supreme Court judged the use by its purpose and

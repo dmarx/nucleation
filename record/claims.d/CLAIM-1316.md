@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpreipd
 title: 'Morality is not cooperation'
+short_label: "Morals judge cooperation"
 statement: >-
   Morality is not cooperation, nor only the solutions to its problems:
   cooperation transforms its participants and creates new dependencies,

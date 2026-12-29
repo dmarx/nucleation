@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpmmfxt
 title: 'Use simulated service ecologies as a testbed for the SRE readings: over-reliable providers and fallback erosion, retry amplification, operational overload under a protected allocation, error-budget precedence against fixed priorities, and utilization-funded recovery capabilities, each against a queueing or control baseline'
+short_label: "Simulate service ecology"
 version: 3
 history:
 - version: 2

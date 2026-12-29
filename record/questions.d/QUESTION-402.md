@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpple9q
 title: 'Does an experiment or an independent simulation show DeLuca et al.''s folding pathway in DNA origami: in an accessible design, a collapse into a locally ordered, globally disordered precursor before global ordering, and, in a large interior-heavy design, trapped products with defective interiors whose early folding progress does not predict the final outcome?'
+short_label: "Does DNA fold by stages?"
 version: 1
 tags:
 - natural-sciences

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphigw4
 title: 'Engineering is a form of inquiry'
+short_label: "Engineering is inquiry"
 statement: >-
   Engineering is a form of inquiry: an inquiry in the record's sense whose
   answer space is the realizations of a specification, whose interventions

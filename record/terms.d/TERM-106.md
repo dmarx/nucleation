@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp2ysyt
 title: 'reconfiguration slack'
+short_label: "Reconfiguration slack"
 statement: >-
   reconfiguration slack: the temporary resources a system needs to move
   between two configurations it can each hold, beyond what holding either

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9lrtl
 title: 'When does establishing a small, internally compatible subsystem make global organization more likely, and how can its effectiveness be predicted from the constraint architecture?'
+short_label: "When do seeds organize?"
 version: 1
 tags:
 - complex-systems

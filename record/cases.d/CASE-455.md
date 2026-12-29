@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp78nrg
 title: 'A chemically fuelled transient gel'
+short_label: "Chemically fuelled gel"
 statement: >-
   Building blocks activated by a chemical fuel assemble into fibres and
   a gel and are deactivated by hydrolysis at their own rate, so the gel

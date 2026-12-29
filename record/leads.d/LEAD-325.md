@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpu96ro
 title: 'Build the minimal feed model and probe it by intervention, holding response functions fixed before letting taste develop'
+short_label: "Build a feed model"
 version: 2
 history:
 - version: 2

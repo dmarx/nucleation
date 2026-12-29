@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp1tgj2
 title: 'Abstract similarity is higher-order latents'
+short_label: "Higher-latent similarity"
 statement: >-
   The abstract similarity between renderings is similarity of higher-order
   latents, which can survive large differences in lower-order ones

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpdc0tl
 title: 'A hidden governance bit'
+short_label: "A hidden governance bit"
 statement: >-
   A hidden governance bit: an output that is fresh fair noise whatever a
   fixed hidden bit K is, until an intervention h makes the output read K, so

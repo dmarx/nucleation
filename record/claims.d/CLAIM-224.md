@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcq79k
 title: 'Translation always changes the act''s relations'
+short_label: "New audience, new norms"
 statement: >-
   Under partial relational constitution, a translation always changes the
   participants, audience and norms that the relational-constitution thesis

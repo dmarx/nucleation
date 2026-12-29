@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppfb7b
 title: 'When an organization has substantially contributed to the conditions that produced an agent''s wrongdoing, what remains of its moral standing to blame that agent, as distinct from its authority to investigate, correct or sanction the wrongdoing?'
+short_label: "May the complicit blame?"
 version: 3
 history:
 - version: 2

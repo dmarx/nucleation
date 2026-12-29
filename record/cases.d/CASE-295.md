@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpplox8
 title: 'A stipulated two-step acquisition'
+short_label: "Two-step acquisition"
 statement: >-
   A stipulated two-step acquisition: a procedure that loses money on the one
   question it serves but cuts the cost of acquiring a second competence from

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpy2t4f
 title: 'fidelity (selected observables)'
+short_label: "Fidelity (observables)"
 statement: >-
   fidelity, as preservation of selected observables and structural
   symmetries

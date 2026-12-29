@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the memory ablation for revision takes on the conventional-documentation
   and audience-summary arms and the outcomes proposed in the care-transfer
   exchange
+short_label: "Widen memory ablation?"
 stage: specified
 delegation: human
 method:

@@ -8,6 +8,7 @@ status_note: >-
   conditions, and A says so at A23 §10; it rests on [CLAIM-1502](CLAIM-1502.md), which is
   Proposed.
 title: 'Affective relations can individuate the organization that bears the affect'
+short_label: "Affect makes its bearer"
 statement: >-
   Affect need not arise only within an organization already individuated:
   where interactions among constituent perspectives establish a

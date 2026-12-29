@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpzunvm
 title: 'Self-sustaining Northstar emergency governance'
+short_label: "Northstar emergency rule"
 statement: >-
   Northstar emergency governance that sustains itself
 version: 2

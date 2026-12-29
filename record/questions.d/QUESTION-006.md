@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp7jbzx
 title: 'Which pragmatic observables are conserved, exactly or within a bounded defect, by actual reconstruction kernels, and how does that depend on frame, genre and adaptation?'
+short_label: "What do chains conserve?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvh0gc
 title: 'Says what was kept, not what ought to be'
+short_label: "Fidelity sets no norm"
 statement: >-
   The account does not say which distinctions a translation ought to keep:
   it says how to tell which ones a rendering kept for stated tasks and

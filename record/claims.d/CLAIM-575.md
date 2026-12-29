@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphme89
 title: 'Diagnosing an obstruction can be PSPACE-hard'
+short_label: "Hard to find what blocks"
 statement: >-
   Telling which obstruction blocks a transition can itself be
   computationally hard: over families of reconfiguration problems, deciding

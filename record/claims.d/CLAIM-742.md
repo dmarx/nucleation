@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpsk25g
 status: Active
 title: 'Blame and accountability are not the same'
+short_label: "Correction without blame"
 statement: >-
   Blame and accountability are not the same thing: an agent's diminished
   culpability for the reasons it acts on does not diminish the wrongfulness

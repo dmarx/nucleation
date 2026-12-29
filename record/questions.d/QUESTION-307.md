@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6rtwx
 title: 'In dialectical behaviour therapy, do skills-homework completion and phone coaching predict falling urges and less frequent target behaviour once baseline functioning and motivation are controlled and patients with missing diary data are kept, and does skill use between sessions mediate the change?'
+short_label: "Do DBT skills cut urges?"
 version: 1
 tags:
 - psychopathology-and-treatment

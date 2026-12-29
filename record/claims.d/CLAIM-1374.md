@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7oycz
 title: 'The felt quality of insight is a rise in inferred precision credited to the content'
+short_label: "Aha as precision rise"
 statement: >-
   The felt quality of insight, sudden, easy, pleasant and felt as right, is
   a rise in the inferred precision of one's own processing against

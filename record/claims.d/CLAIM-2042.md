@@ -8,6 +8,7 @@ status_note: >-
   records in practice choose the stronger stand-in, rather than a weaker
   and cheaper one, is not checked beyond it.
 title: 'Where an invariant of identity is undecidable, a stronger decidable condition stands in for it'
+short_label: "Decidable identity proxy"
 statement: >-
   When what an object must preserve across a revision of grammar to keep
   its identity cannot be decided, a record that must decide it uses a

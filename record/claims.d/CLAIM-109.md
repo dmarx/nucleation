@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpvnofr
 title: 'Pragmatic frame helps determine actual meaning'
+short_label: "Frame-fixed meaning"
 statement: >-
   In translation the pragmatic frame does not merely select a description of
   meaning but participates in determining which meaning becomes actual

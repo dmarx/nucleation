@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkcsp7
 title: 'Six verdicts from a record of conduct'
+short_label: "Six verdicts on conduct"
 statement: >-
   A record of conduct returns, for each window, one of six verdicts, no
   contest, too few contests, indeterminate, prevails, split by context or

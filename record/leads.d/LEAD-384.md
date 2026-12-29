@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphako2
 title: 'Write up justificatory stewardship as a bounded paper once its literature has been tested'
+short_label: "Write stewardship paper"
 version: 1
 stage: idea
 delegation: agent

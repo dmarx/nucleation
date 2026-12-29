@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu984q
 title: 'Nucleation threshold is persistence'
+short_label: "Persistence nucleates"
 statement: >-
   The nucleation threshold of an argument is whatever makes a structure
   persist: a persistent structure is available as an anchor, and more

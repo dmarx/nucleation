@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpb16ru
 title: 'The contested expression "anti-vax"'
+short_label: "Contested \"anti-vax\""
 statement: >-
   The contested expression "anti-vax": reported variation in its
   application, framing, identification and practical consequences, with its

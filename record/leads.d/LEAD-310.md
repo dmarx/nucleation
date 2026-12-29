@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprek0f
 title: 'Intervene on the decoded in-context training set to test mesa-optimization'
+short_label: "Test mesa-optimization"
 version: 2
 history:
 - version: 2

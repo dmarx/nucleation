@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwlw8t
 title: 'Alternative support has no least retention requirement'
+short_label: "Either-or retention"
 statement: >-
   A requirement that at least one of two alternative grounds be kept at a
   given availability has two minimal ways of being met, the one kept and

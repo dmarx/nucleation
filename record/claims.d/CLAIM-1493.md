@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy0xlu
 title: 'Positive appraisal can form wants that no prior demand specified'
+short_label: "Liking makes new wants"
 statement: >-
   Positive consummatory appraisal can form motivational priors rather than
   only revise existing ones: an encounter for which there was no prior

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgp40l
 title: 'Trope analysis is Propp and Lévi-Strauss'
+short_label: "Propp did tropes first"
 statement: >-
   Trope analysis of the kind A155 proposes is Propp's and Lévi-Strauss's
   transformational analysis, whom the manuscript should cite as precursors

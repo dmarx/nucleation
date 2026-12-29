@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0r2x7
 title: 'Global workspace access is compartmented'
+short_label: "Compartmented workspace"
 statement: >-
   A global workspace need not give every subsystem the same access: access
   is compartmented in brains as in organizations, so "global" overstates it

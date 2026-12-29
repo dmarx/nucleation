@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpupk02
 title: 'Touches, upkeep and revisions of claims with inbound edges'
+short_label: "Touches on cited claims"
 statement: >-
   Over the record's history to 2026-12-21, claims with inbound rests_on or
   grounds edges are touched (any non-mechanical change to their file) about

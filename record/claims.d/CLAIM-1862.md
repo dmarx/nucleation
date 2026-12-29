@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpupmix
 title: 'A constraint that refuses the narrow fix can force a general one'
+short_label: "Refused fixes generalize"
 statement: >-
   A constraint can be productive by refusal: when a misfit invites the
   narrowest amendment and a well-founded constraint refuses it, the

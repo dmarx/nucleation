@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzkhdr
 title: 'Score addition composes when the ratio is constant'
+short_label: "When score sums compose"
 statement: >-
   In conditional generation, adding scores composes two conditions exactly
   when the ratio p(y₁,y₂|x)/(p(y₁|x)p(y₂|x)) does not vary with the noisy

@@ -17,6 +17,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp0wmy3
 title: 'Fidelity as matched judgement distributions'
+short_label: "Fidelity as judged match"
 statement: >-
   Pragmatic fidelity is the match between distributions of context-indexed
   communicative judgements across a correspondence of source and target

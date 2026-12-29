@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmp9oq97
 status: Answered
 title: 'Under what conditions should a capability be restricted, and who may restrict it?'
+short_label: "When to restrict powers?"
 version: 3
 history:
 - version: 2

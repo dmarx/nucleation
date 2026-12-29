@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqbucw
 title: 'Handing on an intervention owes its justification to the successor and the beneficiary'
+short_label: "Handovers owe reasons"
 statement: >-
   An agent who hands on an ongoing intervention, even a common and low-risk
   one, has a duty to communicate its justification, owed both to the

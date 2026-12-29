@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpaf2e6
 title: 'Rival will accounts are drive-profile cells'
+short_label: "Wills as drive profiles"
 statement: >-
   The record's rival accounts of will are claims about drive profiles in
   different cells: Ainslie's interests are aggregate or emergent, the

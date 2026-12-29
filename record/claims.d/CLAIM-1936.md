@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp15e1o
 title: 'Under an arrangement that erodes the capability to reform it, the parts of that capability exercised only at a transition are lost first'
+short_label: "Switching is lost first"
 statement: >-
   Of the capabilities incremental reform needs (investigative capacity,
   effective contestation, available alternatives, transition resources,

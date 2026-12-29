@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqh8ru
 title: 'Do institutions with comparable immediate performance follow different long-term alignment trajectories depending on how their delegated authority feeds back into their evaluation?'
+short_label: "Do institutions diverge?"
 version: 1
 tags:
 - society-and-governance

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp675a9
 title: 'Where intervention acts beats how much'
+short_label: "Placement beats amount"
 statement: >-
   Where an intervention acts in a system's constraint structure can predict
   whether it achieves a target better than how much intervention there is,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpj5tw0
 title: '"You blow it all on sex and booze", four speakers'
+short_label: "Four speakers, one line"
 statement: >-
   "You blow it all on sex and booze", said by a friend, a parent, a judge, a
   comedian

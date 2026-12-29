@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpq653b
 title: 'What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief''s content come from, and does the belief outlast the conversations?'
+short_label: "Why do chatbots delude?"
 version: 1
 tags:
 - insight-and-delusion

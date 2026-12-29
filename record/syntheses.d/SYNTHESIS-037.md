@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpg9eit
 title: 'Divided interests can still act as one'
+short_label: "Acting as one"
 statement: >-
   An agent made of a population of interests can act as one while they stay
   divided: synchronization of its interests is desirable and not necessary,

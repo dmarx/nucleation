@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpnvqh8
 title: 'noncommutativity'
+short_label: "Noncommutativity"
 statement: >-
   noncommutativity, of events and of operations
 version: 3

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpp7mar
 title: 'Does the QQ equality of survey question-order data hold in question pairs chosen in advance by investigators other than its proposers, and does a classical model with memory, constrained to satisfy it, fit the per-pair tables as well as the projection model?'
+short_label: "QQ equality replicates?"
 version: 1
 tags:
 - cognition

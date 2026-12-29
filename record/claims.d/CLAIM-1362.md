@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4fc0k
 title: 'Reliance and revision arrive together here'
+short_label: "Used claims get revised"
 statement: >-
   On this record downstream reliance and substantive revision are not
   independent measures of an entry: at matched age, claims that acquire

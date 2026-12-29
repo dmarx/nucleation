@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpzxkyj
 title: 'The Kia Provo name'
+short_label: "Kia Provo name"
 statement: >-
   The Kia Provo: one concept-car name, a blank coinage to the motor press
   and taken as honouring the IRA in Northern Ireland

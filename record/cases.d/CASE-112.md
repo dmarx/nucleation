@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpiyvbk
 title: 'Bistable authority with a tilt'
+short_label: "Bistable authority tilt"
 statement: >-
   Bistable authority with a tilt: in ẇ = μw − w³ + h, with w the balance of
   authority between two regimes and h a higher-order volition favouring one,

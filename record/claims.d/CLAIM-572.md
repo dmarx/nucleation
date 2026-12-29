@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcyj43
 title: 'Shared budgets give disconnected splits'
+short_label: "Observe-act budget gaps"
 statement: >-
   When observing and acting draw on one budget, the cheapest readiness
   always buys a whole prefix of the probes and stops where a probe lowers

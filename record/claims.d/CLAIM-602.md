@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpoh07b
 title: 'Supplied work erodes learned capacity'
+short_label: "Supplied work cuts skill"
 statement: >-
   Where an organization's capacity is learned by doing the work it serves,
   and decays with disuse, outside supply that does the work first lowers the

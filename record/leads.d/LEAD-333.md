@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqpxl5
 title: 'Tell governance learning from action learning in addiction, by whether what is learned transfers as an allocation of control across actions'
+short_label: "Test governance learning"
 version: 2
 history:
 - version: 2

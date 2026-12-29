@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk5av7
 title: 'Viability does not settle what ought to persist'
+short_label: "Viable isn't justified"
 statement: >-
   Viability does not establish what ought to persist
 version: 6

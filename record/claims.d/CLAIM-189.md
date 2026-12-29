@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkkx3m
 title: 'Arguments need traceability, not fidelity'
+short_label: "Arguments need tracing"
 statement: >-
   Fidelity is the wrong measure of a developing argument: maturing drops and
   changes things legitimately, so what a record can secure is traceability,

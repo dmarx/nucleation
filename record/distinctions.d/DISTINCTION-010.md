@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpjofn1
 title: 'Compassionate regulation relieves the source of a distress signal; self-oriented regulation ends the signal'
+short_label: "Relieve vs mute distress"
 between:
 - TERM-203
 - TERM-205

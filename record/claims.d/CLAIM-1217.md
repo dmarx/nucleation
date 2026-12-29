@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1fj5p
 title: 'Reliance account clarifies morality'
+short_label: "Morality via reliance"
 statement: >-
   The account of implicit contracts, norm formation and stabilization
   through reliance, and exploitation as the asymmetric use of reliance

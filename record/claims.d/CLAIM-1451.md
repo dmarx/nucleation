@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxl7dc
 title: 'A grammar revision can make an inert distinction consequential'
+short_label: "Schema sets what matters"
 statement: >-
   How much a distinction matters to a governed record's machinery can be
   measured as the difference its perturbation makes to the findings the

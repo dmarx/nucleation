@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp1q23v
 title: 'equivariance'
+short_label: "Equivariance"
 version: 1
 tags:
 - mathematics

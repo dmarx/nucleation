@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbl8gp
 title: 'Find where the effort that positive affect frees goes, measured against an ordering that participants'' own conflicts reveal, reading Carver first-hand'
+short_label: "Trace freed-up effort"
 version: 1
 stage: idea
 delegation: agent

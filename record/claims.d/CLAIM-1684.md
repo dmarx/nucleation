@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8o4hl
 title: 'A later reconstruction told as the original reasoning conceals'
+short_label: "Retold reasons conceal"
 statement: >-
   A decision's historical rationale and a rational reconstruction of it
   can diverge, and both have value, one for historical accountability and

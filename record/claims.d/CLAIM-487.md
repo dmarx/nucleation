@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnvpfe
 title: 'Will-organization unifies four realizer theories'
+short_label: "Will unifies four fields"
 statement: >-
   Describing the relations that decide which regime becomes effective as one
   will-organization, across realizers, explains something that planning

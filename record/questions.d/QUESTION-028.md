@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplp4fu
 title: 'When does independently generalizable, intervention-relevant relational structure warrant treating a communicative category as a real effective kind rather than an arbitrary taxonomy?'
+short_label: "When is a category real?"
 version: 2
 history:
 - version: 2

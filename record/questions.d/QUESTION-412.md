@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4tilp
 title: "Does a re-analysis of the Social Sciences Replication Project's data for Study 1 of Shah, Mullainathan and Shafir (2012), or a further independent replication of that study, also find no poor-versus-rich difference in the original direction on the Dots-Mixed task?"
+short_label: "Scarcity null confirmed?"
 version: 2
 history:
 - version: 2

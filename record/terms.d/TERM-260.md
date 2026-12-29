@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp4fu2g
 title: 'endorsement cycle'
+short_label: "Endorsement cycle"
 version: 1
 tags:
 - society-and-governance

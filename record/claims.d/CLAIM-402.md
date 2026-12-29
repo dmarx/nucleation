@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpeftzb
 title: 'Predictive success not via own use warrants kinds'
+short_label: "Own use proves no kind"
 statement: >-
   Predictive success of a category across contexts warrants treating it as a
   real effective kind only when the evidence in those contexts does not pass

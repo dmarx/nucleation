@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp08yg5
 title: 'Textual identity is a family of relations'
+short_label: "Text identity is plural"
 statement: >-
   A text's identity across retellings is a family of relations, namely
   identity of the artifact, continuity of transmission and similarity of

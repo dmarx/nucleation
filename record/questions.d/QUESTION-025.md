@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpynu0z
 title: 'Do correlated or hierarchical attributes in co-occurrence statistics still give linear attribute directions in an embedding, and with them a concept lattice that is not Boolean?'
+short_label: "Are hierarchies linear?"
 version: 3
 history:
 - version: 3

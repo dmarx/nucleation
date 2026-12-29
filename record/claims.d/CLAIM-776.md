@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsn2rb
 title: 'Most original ideas are most fragile until coded'
+short_label: "Novel ideas fade first"
 statement: >-
   In the record's exchanges, the ideas lost soonest, re-derived as though
   new or silently redefined, are those furthest from the collaborators' own

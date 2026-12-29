@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmptogsv
 title: 'How do institutions pass between healthy and unhealthy regimes, and how can the emergence of the mechanisms that drive the passage be mitigated preventively or defensively?'
+short_label: "How institutions decay?"
 version: 1
 tags:
 - society-and-governance

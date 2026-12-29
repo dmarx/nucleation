@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpi0o8t
 title: 'Liveness is relative to roots, and partly developmental'
+short_label: "Liveness needs roots"
 statement: >-
   Which of a record's entries are live is relative to a declared set of
   roots, the activities the record has chosen to maintain, and to the

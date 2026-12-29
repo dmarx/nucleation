@@ -22,6 +22,7 @@ status_note: >-
 formerly:
 - CLAIM-tmps7uw8
 title: 'Retrieval can turn framings into premises'
+short_label: "Framings become premises"
 statement: >-
   Iterative retrieval can turn a provisional interpretation into a premise:
   a framing selects what is encountered, what is encountered reinforces the

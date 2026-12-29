@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyignp
 title: "No memory schema is right for every user: the right one follows the user's demands and evolves with them"
+short_label: "No perfect memory schema"
 statement: >-
   In steering an individual LLM, no perfect schema for memory exists: the
   structure fit for persisting information follows from the demands of the

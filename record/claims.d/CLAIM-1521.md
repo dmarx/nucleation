@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4u58c
 title: 'A perspective can curate other perspectives'' outputs, an internal attention economy within a self'
+short_label: "Curation within a self"
 version: 1
 role: thesis
 warrant: interpretive

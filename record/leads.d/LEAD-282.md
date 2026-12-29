@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxhtlf
 title: Read the accounts of what scholarly communication's functions are and of their decoupling, and the overlay journals that already run a journal over work hosted elsewhere, to test the owner's split of publisher, journal and editor against them
+short_label: "Read on overlay journals"
 version: 2
 history:
 - version: 2

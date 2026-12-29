@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpz33db
 title: 'Retained-skill models cannot weigh net empowerment'
+short_label: "Skill isn't empowerment"
 version: 2
 history:
 - version: 2

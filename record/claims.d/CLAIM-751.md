@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx4kjt
 title: 'Provenance can be carried without blame'
+short_label: "Tracing without blame"
 statement: >-
   The upstream provenance of a failure can be carried without blame: an
   investigator barred from assigning blame or liability traced the Tempe

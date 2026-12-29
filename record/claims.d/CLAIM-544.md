@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxes2o
 title: 'Governing governability governs individuation'
+short_label: "Self-rule remakes agents"
 statement: >-
   If a willed agent is the jurisdiction of its will-organization, then
   governing one's own governability is in part governing one's own

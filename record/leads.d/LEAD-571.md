@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow045
 title: Decide whether A71 §13.24's "positive conception of alignment" is recorded
   as a revision of the just-cooperation alignment claim's statement
+short_label: "Revise alignment claim?"
 stage: specified
 delegation: human
 method:

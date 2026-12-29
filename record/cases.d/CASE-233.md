@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpwln61
 title: 'A transition with a capacity barrier'
+short_label: "Capacity barrier"
 statement: >-
   A transition with a barrier: on configurations [0, 1] with a holding
   requirement r(q) = 0.7 + 2.4q(1 − q), both ends cost 0.7, every path

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu6e4u
 title: 'Sufficient views can be incomparable'
+short_label: "Sufficient views differ"
 statement: >-
   Two evaluators of one research record facing the same decision can need
   incomparable views of it: the coarsest observations sufficient for a

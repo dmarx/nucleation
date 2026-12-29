@@ -6,6 +6,7 @@ superseded_by:
 formerly:
 - CLAIM-tmpww3q0
 title: 'What survives is reconstructible distinctions'
+short_label: "What translation keeps"
 statement: >-
   What survives translation is the set of communicative distinctions and
   relations a receiving system can still reconstruct and act upon, not the

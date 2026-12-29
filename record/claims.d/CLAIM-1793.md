@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpq8nlt
 title: 'Some regulatory difficulties are better investigated as the organization of transitions among regimes than as a generic deficit of motivation, with ADHD a candidate domain for testing it'
+short_label: "ADHD as regime switching"
 statement: >-
   Recognizing a commitment's importance, anticipating the consequences of
   neglecting it and being competent to realize it do not secure its

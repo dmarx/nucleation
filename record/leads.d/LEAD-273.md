@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmps9jkd
 title: 'Compare six documented episodes of American governance, the Twenty-Second Amendment, the Electoral Count Reform Act, continuing resolutions, debt-limit impasses, federal disaster assistance and Medicaid redetermination, reconstructing for each the legal specification, the operative arrangements, the dependencies formed, the distribution of authority and costs, how the deficiency became legible and what the interventions did'
+short_label: "Compare US governance"
 version: 2
 history:
 - version: 2

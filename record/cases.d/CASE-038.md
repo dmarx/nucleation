@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpibrot
 title: 'TV Tropes'
+short_label: "TV Tropes"
 statement: >-
   TV Tropes: a community-curated catalogue of narrative tropes and their
   instances, such as the Gilligan Cut

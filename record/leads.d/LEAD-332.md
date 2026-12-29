@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpnxe59
 title: 'Compare recurrent arbitration, negotiated accommodation, affective suppression and protected reflexive coordination at matched performance, by cost per constituent, inquiry repertoire and recovery after perturbation'
+short_label: "Test coordination modes"
 version: 2
 history:
 - version: 2

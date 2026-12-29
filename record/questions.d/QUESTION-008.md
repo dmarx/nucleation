@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - QUESTION-tmp9ecx1
 title: 'Is pragmatic fidelity a form of approximate bisimulation between communicative systems, and which parts of their update structure must it preserve?'
+short_label: "Fidelity a bisimulation?"
 version: 1
 tags:
 - philosophy-of-language

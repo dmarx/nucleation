@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpupm3q
 title: 'Capacity records bound reserve readiness'
+short_label: "Records bound readiness"
 statement: >-
   Records kept of each capacity a response needs bound a reserve's readiness
   for a contingency between the sum of their probabilities less one less

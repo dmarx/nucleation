@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpw6fmc
 title: 'What turns a structure that persists into an anchor that later structure can be built on?'
+short_label: "What makes an anchor?"
 version: 4
 history:
 - version: 2

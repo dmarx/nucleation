@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmple60r
 title: 'Read the transaction-cost and dynamic-optimization literature that Article 3 of the manuscript governance-of-becoming must be compared against: Coase, Williamson, and resource-bounded planning'
+short_label: "Read Coase, Williamson"
 version: 1
 stage: idea
 delegation: agent

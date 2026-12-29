@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2q47q
 title: 'When does governing what a collective selects become governing the perspective it is?'
+short_label: "Selection or identity?"
 version: 1
 tags:
 - social-ontology

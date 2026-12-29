@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp5hhsy
 title: 'Two impairments in an emotional episode'
+short_label: "Arousal vs distraction"
 statement: >-
   Two organizations equally impaired during an emotional episode, one
   dysregulated in DBT's sense, its threat perspective's baseline raised by

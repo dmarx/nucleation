@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5nz21
 title: 'Find or run an anchoring design whose retrieval measure is first shown sensitive to direct priming, holding memory and evidence fixed'
+short_label: "Test anchoring retrieval"
 version: 2
 history:
 - version: 2

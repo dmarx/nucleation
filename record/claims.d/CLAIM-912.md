@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxbgny
 title: 'Rejection needs an imported standing principle'
+short_label: "Rejection needs standing"
 statement: >-
   Alternative reading (c) of the discriminating variants: where what a
   power's holder would do is fixed and known, an arrangement in which the

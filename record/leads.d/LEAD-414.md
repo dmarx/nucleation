@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5wnx4
 title: 'Vary encounter availability with independently elicited commitments and response dispositions held fixed, and measure attainment of endorsed pursuits rather than clicks'
+short_label: "Vary option availability"
 version: 1
 stage: idea
 delegation: human

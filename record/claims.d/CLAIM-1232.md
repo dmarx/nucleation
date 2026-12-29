@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp590sw
 title: 'Memes can diversify the perspectives they touch'
+short_label: "Memes diversify outlooks"
 statement: >-
   Persistent reproduction of a meme can nucleate related but distinct
   perspectives: once reproduced apart from the perspective that produced it,

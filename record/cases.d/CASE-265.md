@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3ioyf
 title: 'Mutual-maintenance construction'
+short_label: "Mutual maintenance"
 statement: >-
   A mutual-maintenance construction: an intact share c repaired through a
   capacity r that c itself produces, both turning over on a standing supply

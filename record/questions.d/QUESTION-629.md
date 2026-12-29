@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2dn76
 title: 'Does an organization acquire affect because it has become an individual, or become an individual partly by acquiring an organization of affect?'
+short_label: "Affect or unity first?"
 version: 1
 tags:
 - emotion-and-affect

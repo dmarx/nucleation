@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7xsyj
 title: 'Independent checks can fail in common mode'
+short_label: "Checks can fail together"
 statement: >-
   Formally independent checks can fail together: where a shared concern,
   such as party alignment, conditions several institutions' dispositions to

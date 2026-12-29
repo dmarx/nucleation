@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkcdfh
 title: 'Experiment is not the only way to advance'
+short_label: "Experiments aren't all"
 statement: >-
   Experiment is not the only way this inquiry advances: a distinction
   previous accounts conflate, a counterexample, a formal result or a

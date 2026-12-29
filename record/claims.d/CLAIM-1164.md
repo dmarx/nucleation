@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprfjkk
 title: 'BERT anaphora data cannot settle the verdicts'
+short_label: "BERT can't settle CbD"
 statement: >-
   The BERT anaphora data cannot show which of the two signalling-allowing
   verdicts is right, because the sentence schema fixes their support and

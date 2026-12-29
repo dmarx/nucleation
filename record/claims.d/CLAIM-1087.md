@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpep410
 title: 'Co-adapting standard converges to no target'
+short_label: "Standard bends to answer"
 statement: >-
   When a response adapts toward its evaluative standard and the standard
   adapts toward the response, their gap closes at the sum of the two rates

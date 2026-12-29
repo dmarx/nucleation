@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdmspt
 title: 'Does a meta-analysis pooling randomized evaluations of cash transfers in low- and middle-income countries find a pooled effect on household alcohol and tobacco spending that is zero or negative, with an upper confidence bound that excludes more than a trivial increase, and no significant difference between conditional and unconditional programs?'
+short_label: "Does cash aid fund vice?"
 version: 2
 history:
 - version: 2

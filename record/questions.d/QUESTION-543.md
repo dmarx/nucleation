@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzhnqy
 title: 'Is work deferred to a later time a movement of work of its own, beside moving it earlier, into upkeep or to other parties, and does it differ from a transfer in that a deferred cost can grow before it is paid?'
+short_label: "Is deferred work moved?"
 version: 1
 tags:
 - operations-research

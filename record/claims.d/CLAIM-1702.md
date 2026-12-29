@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpufy2l
 title: 'Authorization bears on what a process can harm only through the reach it governs'
+short_label: "Authority acts via reach"
 statement: >-
   What an agent or process is authorized to affect bears on what it can
   harm only insofar as the authorization governs the reach of its effects:

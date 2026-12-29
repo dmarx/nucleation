@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow006
 title: Decide whether to restate structural realism without primitive identity
   without its restriction to communicative acts
+short_label: "Realism for all objects?"
 stage: specified
 delegation: human
 method:

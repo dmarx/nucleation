@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpgqdv7
 title: 'Language models can test the theory first'
+short_label: "LMs before human studies"
 statement: >-
   Context-conditioned language models give a controlled computational
   setting in which the theory's frame, order and transport effects can be

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmphe0p9
 title: 'Organizational normativity: four accounts mapped'
+short_label: "Organizational norms"
 statement: >-
   The organizational-normativity line is four accounts that meet at its root
   questions and the older parts' questions: what a normative judgment needs;

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2s2ai
 title: 'Do aid-funded projects whose beneficiaries stated the demand, contributed their own resources, received the benefits and shared the decision to continue keep their benefits after donor support ends more often than projects funded and controlled by the donor, and does a recipient''s own spending on maintaining donor-funded assets fall as its expectation of donor repair rises?'
+short_label: "Does owned aid last?"
 version: 3
 history:
 - version: 3

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg7w69
 title: 'Yoneda distinctions grow with the probes'
+short_label: "Yoneda grows with probes"
 statement: >-
   Distinctions drawn by restricted Yoneda profiles only grow as nested probe
   families grow: a natural isomorphism of profiles on a probe subcategory

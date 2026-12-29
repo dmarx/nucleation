@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmptu1u2
 title: "Does an inquiry need the record of its own development to know its object, as Simondon's method and its organization-studies readers hold, or only to revise its conclusions, which is what the record has shown?"
+short_label: "Inquiry needs its past?"
 version: 2
 history:
 - version: 2

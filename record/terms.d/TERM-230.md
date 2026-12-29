@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpe2nyp
 title: 'engineering of susceptibility'
+short_label: "Engineer susceptibility"
 statement: >-
   engineering of susceptibility: changing the mechanisms through which
   influences produce transformations in an organization, directly through

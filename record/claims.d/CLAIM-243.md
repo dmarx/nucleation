@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp41ad
 title: 'Thesis is near-definitional or a mere schema'
+short_label: "Fidelity thesis a truism"
 statement: >-
   Read as description, the manuscript's thesis is close to true by
   definition; read as a criterion, it is a schema until the decision family

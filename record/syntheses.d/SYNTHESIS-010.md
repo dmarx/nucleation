@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmpfupae
 title: 'When transient support can be withdrawn safely'
+short_label: "Withdrawing support"
 statement: >-
   Transient support can be withdrawn safely when it starts a process that
   keeps itself going on a flux that will stay available, when it is large

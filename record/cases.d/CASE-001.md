@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp11vtm
 title: 'Two reset matrices: noncommuting and classical'
+short_label: "Two reset matrices"
 version: 1
 standing: stipulated
 kind: construction

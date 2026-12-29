@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3sn40
 title: 'Characters classify kinds only in characteristic 0'
+short_label: "Characters need char 0"
 statement: >-
   Characters classify finite-dimensional representations of a finite or
   compact group up to isomorphism only over a field of characteristic zero;

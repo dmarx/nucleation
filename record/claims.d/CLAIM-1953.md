@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpai5tr
 title: 'Cases chosen because they failed cannot show what marks a pathology'
+short_label: "Failure-only sample bias"
 statement: >-
   A set of cases selected because their optimization went wrong cannot
   show which feature marks the pathology, whether the erosion of the

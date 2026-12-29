@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppqdnv
 title: 'Identity stabilization as temporal filtering'
+short_label: "Identity as a filter"
 statement: >-
   Identity stabilization can be read as temporal filtering: an
   organizational variable that adapts at rate k to a noisily observed demand

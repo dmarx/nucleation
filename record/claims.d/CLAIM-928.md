@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7ggg0
 title: 'Better improvers consult the record'
+short_label: "Improvers use the record"
 statement: >-
   In a simulation of a collective that improves its own improver, a later
   improver does better than an earlier one from the same starting state at

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpxkvpz
 title: 'Compatibility-equivalent mechanisms by budget'
+short_label: "Mechanisms by budget"
 statement: >-
   An executed study: two compatibility-equivalent three-bit mechanisms
   probed at rising move budgets in numpy, with the distinguish-or-not

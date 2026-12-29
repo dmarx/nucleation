@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpye2m2
 title: 'Isomorphism is not persistence'
+short_label: "Isomorphic, not the same"
 statement: >-
   Isomorphism is not persistence, in either direction: two separately made
   mechanisms with the same costed transformation structure are isomorphic

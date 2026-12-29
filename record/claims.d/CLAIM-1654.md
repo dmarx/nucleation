@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpus27d
 title: 'A model of the user is not a memory governed with the user'
+short_label: "User model isn't a voice"
 statement: >-
   A service's model of its user, which predicts the user's requests and
   preferences, and a memory governed with the user, whose categories the

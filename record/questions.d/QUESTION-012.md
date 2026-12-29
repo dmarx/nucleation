@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcginb
 title: 'When does reconstruction through an intermediate image preserve or degrade observational structure relative to direct text-to-text reconstruction?'
+short_label: "Does an image step help?"
 version: 1
 tags:
 - compositionality

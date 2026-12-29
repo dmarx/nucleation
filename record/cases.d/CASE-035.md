@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpzeh33
 title: 'Solidarity, condemnation, humour: parity'
+short_label: "Solidarity-humour parity"
 statement: >-
   Solidarity, condemnation and humour: the parity obstruction
 version: 2

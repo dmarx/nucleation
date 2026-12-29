@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpihzdz
 title: 'Does a project memory distribute credibility among an argument''s contributors, by making some contributors'' moves addressable and leaving others'' as unfiled turns, so that what gets a code gets cited and what does not is re-derived or lost?'
+short_label: "Does filing give credit?"
 version: 5
 history:
 - version: 2

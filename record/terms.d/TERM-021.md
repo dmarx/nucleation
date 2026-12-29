@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpmvvf2
 title: 'fidelity (context-indexed matching)'
+short_label: "Fidelity (context match)"
 statement: >-
   fidelity, as context-indexed distribution matching
 version: 1

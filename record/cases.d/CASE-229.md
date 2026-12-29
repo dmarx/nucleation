@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmppdl5x
 title: 'Institutions A and B under a review duty'
+short_label: "Kept vs disabled review"
 statement: >-
   Two institutions under a stipulated duty to maintain independent review
   cause the same harm and reach the same remedy: Institution A keeps its

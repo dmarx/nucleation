@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpsze11
 title: 'Changing-cover transport is the open problem'
+short_label: "Changing-cover transport"
 statement: >-
   Sheaf-theoretic contextuality has to be extended to directed transport
   between observational scenarios whose covers change, and that extension is

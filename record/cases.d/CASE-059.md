@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6whdw
 title: 'Tatiana''s letter: вы and ты'
+short_label: "Tatiana's letter"
 statement: >-
   Tatiana's letter in Eugene Onegin III: вы to ты and back, lost in Kline
   and half kept in Spalding

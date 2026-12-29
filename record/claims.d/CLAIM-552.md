@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgjdby
 title: 'Tolerances are directed'
+short_label: "Tolerances are directed"
 statement: >-
   A perspective's tolerance for another process's contribution is its
   criterion for conferring influence on that contribution, set by its own

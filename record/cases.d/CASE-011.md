@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpbg7r1
 title: 'Hofstadter''s mother''s translation'
+short_label: "Hofstadter's mother"
 version: 1
 standing: documented
 kind: specimen

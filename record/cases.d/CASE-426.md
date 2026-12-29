@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmphtt17
 title: 'Google SRE''s cap on operational work'
+short_label: "Google SRE's toil cap"
 statement: >-
   Google SRE's cap on operational work: operational work for SREs is capped
   at half their time, and the excess is redirected to the product

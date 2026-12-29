@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt6543
 title: 'Safety to challenge an arrangement is distinct from safety within it'
+short_label: "Safety without dissent"
 statement: >-
   An organization can keep it safe to contribute within its existing
   arrangements, asking, reporting a failed procedure, proposing another

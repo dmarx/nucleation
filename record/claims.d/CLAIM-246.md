@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmps7va1
 title: 'Kind-sharing is blind to which is the source'
+short_label: "Source-blind act kinds"
 statement: >-
   Sharing a kind is symmetric and blind to which work is the source, so the
   October thesis cannot say a translation is of its original, against the

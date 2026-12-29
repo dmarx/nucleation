@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpgshc2
 title: 'Compare the career consequences of accurate negative evaluation under transparency- and opacity-reinforcing regimes'
+short_label: "Compare critics' careers"
 version: 1
 stage: idea
 delegation: human

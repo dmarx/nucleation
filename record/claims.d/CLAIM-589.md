@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx3v84
 title: 'Permitted, actuated and affordable motions differ'
+short_label: "Permitted isn't drivable"
 statement: >-
   A motion the constraints permit need not be one the available inputs can
   drive, and a motion the inputs can drive need not be cheap, reliable or

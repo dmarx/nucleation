@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7hqtl
 title: 'Contract-like relations govern deviation'
+short_label: "Contracts govern breach"
 statement: >-
   A relation between processes is contract-like only if it governs
   deviation, conflict or breach and not only the ordinary course: it

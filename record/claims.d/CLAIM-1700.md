@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqxwkj
 title: 'Stewardship reduces to familiar duties in its ground, not in its content'
+short_label: "Stewardship adds content"
 statement: >-
   The duty to keep the grounds others will need may rest entirely on
   familiar duties owed to a service's beneficiaries, as the reduction

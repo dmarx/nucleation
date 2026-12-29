@@ -6,6 +6,7 @@ formerly:
 title: Choose between restating the claim that added hard constraints cannot
   relieve frustration as existential frustration and adding a robust-specification
   bullet to it
+short_label: "Limit frustration claim?"
 stage: specified
 delegation: human
 method:

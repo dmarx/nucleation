@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxxoox
 title: 'Displaced quality assurance crowds out the higher-order curation the same reviewers were to do'
+short_label: "QA crowds out curation"
 version: 1
 role: thesis
 warrant: interpretive

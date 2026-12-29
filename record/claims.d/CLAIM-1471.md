@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmphxx78
 title: 'Affect is level-conditional'
+short_label: "Affect varies by level"
 statement: >-
   Affect is attributable to a perspective only at a declared level of
   organization: whether a circumstance is affectively significant, with

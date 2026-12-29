@@ -6,6 +6,7 @@ formerly:
 complements:
 - TERM-042
 title: 'determinacy cover'
+short_label: "Determinacy cover"
 statement: >-
   determinacy cover, of a receiver population at a threshold: the questions
   it answers determinately, as a thresholded functional of the empirical

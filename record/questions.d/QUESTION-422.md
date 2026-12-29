@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphc3cr
 title: 'Does an independent re-estimate on US portage and fall-line sites find that the portage effect on density is larger in the late 20th century than in the 19th relative to 1850, that the portage coefficient conditional on lagged density falls to insignificance by the mid-20th century, and that conditional on density portage sites show no differences in the age, price or quantity of housing and other sunk assets?'
+short_label: "Portage cities persist?"
 version: 2
 history:
 - version: 2

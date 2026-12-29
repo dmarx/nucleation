@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpauu5r
 title: 'One postmortem is the wrong unit'
+short_label: "One postmortem too few"
 statement: >-
   A single postmortem's causes and action items are the wrong unit for
   testing where a blameless practice's trace stops: Google's practice routes

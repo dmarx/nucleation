@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp2q7w
 title: 'Write up the separation of access, authority and action on a signal as a bounded paper once Bond 2018 is read'
+short_label: "Write up signal handling"
 version: 1
 stage: idea
 delegation: agent

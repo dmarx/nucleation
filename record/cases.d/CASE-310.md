@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpj29sq
 title: 'A manipulated will'
+short_label: "A manipulated will"
 statement: >-
   A manipulated will: one outside input carries an agent's precedence of an
   egoistic regime over a considerate one across the threshold of its own

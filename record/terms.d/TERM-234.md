@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpnzs1m
 title: 'constraint'
+short_label: "Constraint"
 statement: >-
   constraint, in an organization: a maintained relation among its
   processes that restricts which configurations or transitions they can

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpta9y5
 title: 'Compare drift and filing cost under first-occurrence and second-occurrence coding'
+short_label: "Test coding at first use"
 version: 1
 stage: idea
 delegation: agent

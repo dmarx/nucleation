@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpspkbn
 title: 'Normative judgment about organizations'
+short_label: "Judging organizations"
 version: 3
 date: '2026-12-02'
 history:

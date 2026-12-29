@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwkbsy
 title: 'The drafted manuscript dropped items unargued'
+short_label: "Manuscript dropped items"
 statement: >-
   In the What Survives Translation? exchange, the manuscript drafted
   straight from the crystallized argument changed the thesis with no turn

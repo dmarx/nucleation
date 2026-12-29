@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq1lyz
 title: 'Seeds persist only past the unstable threshold'
+short_label: "Seeding has a threshold"
 statement: >-
   In the seeded fold model, a transient seed leaves a maintained
   organization only inside the bistable window and only by carrying the

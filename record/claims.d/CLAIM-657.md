@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpljkzy
 title: 'Two non-censoring routes to normative ignorance'
+short_label: "Two routes to ignorance"
 statement: >-
   An organization can become normatively less informed without censoring
   anyone by two distinct routes, selective disappearance of the harmed from

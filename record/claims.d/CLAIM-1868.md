@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2ijiu
 title: 'An aligned organization reproduces the conditions under which its alignment can continue to be legitimately determined'
+short_label: "Alignment stays governed"
 statement: >-
   Where an organization's operation takes part in developing the
   capabilities, requirements and relationships of those it serves, its

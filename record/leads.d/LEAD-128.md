@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpml4d4
 title: 'Find or make a fit of the expected-value-of-control model in which control intensity falls with its cost'
+short_label: "Fit control-cost model"
 version: 2
 history:
 - version: 2

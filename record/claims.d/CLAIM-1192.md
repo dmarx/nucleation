@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx8csq
 title: 'Slowness is persistence, not hardness to redirect'
+short_label: "Slow isn't hard to steer"
 statement: >-
   A mode's slowness says how it persists, not how hard it is to redirect:
   for ȧ = −γa + bu the least quadratic effort to move a from 0 to Δ by time

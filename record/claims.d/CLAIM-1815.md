@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv2iup
 title: 'Recursive developmental improvement needs no weight update, since an organization can retain its contextual achievements and build later contexts from them, so the safety question is whether improving its learning preserves its capacity to govern the conditions of that improvement'
+short_label: "Weight-free improvement"
 statement: >-
   An LLM-based organization can improve recursively through a loop in
   which contextual learning produces an achievement, the organization

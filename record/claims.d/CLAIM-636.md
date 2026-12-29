@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmte91
 title: 'Compensation can''t beat a lossless literal'
+short_label: "Lossless literal is best"
 statement: >-
   Where a literal rendering loses nothing the source offers on the declared
   report problems, no rendering made from the source without the situation,

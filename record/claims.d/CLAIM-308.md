@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc3sk7
 title: 'Cost-weighted recurrence is the filing rule'
+short_label: "Rent-or-buy filing rule"
 statement: >-
   Where reuse cannot be forecast, recurrence weighted by reconstruction cost
   is the filing criterion, not only evidence for one: filing at the first

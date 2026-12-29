@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpj44my
 title: 'Measure how much a distinction matters to the record by perturbation: change one entry, one relation or one rule in a frozen copy and diff the findings, as a dry-run impact report'
+short_label: "Dry-run record changes"
 version: 1
 stage: idea
 delegation: agent

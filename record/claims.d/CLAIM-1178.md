@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpuvgxw
 title: 'Board changes outlast sanctions'
+short_label: "Board changes last"
 statement: >-
   That firms whose deferred or non-prosecution agreements mandated board
   changes keep fewer penalised violations after the agreement ends, while a

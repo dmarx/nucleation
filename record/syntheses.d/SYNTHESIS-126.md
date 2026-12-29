@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpg0a57
 title: 'Publishing over a record unbundles the paper'
+short_label: "Publishing over a record"
 statement: >-
   Publishing over a governed record unbundles the paper: articles become
   views over a maintained record, editorial judgements attributable events

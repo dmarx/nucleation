@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpq8ynx
 title: 'Labov''s recorded sounding sessions'
+short_label: "Labov's ritual insults"
 statement: >-
   Labov's recorded sounding sessions: ritual insult turning personal, with
   the same exchange shape and a different act

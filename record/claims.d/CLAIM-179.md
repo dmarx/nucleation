@@ -14,6 +14,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp6b44r
 title: 'Agent filing removes the cost disparity'
+short_label: "Agent filers benefit"
 statement: >-
   When an agent does the filing, the cost of capturing argument falls on the
   party that would otherwise pay to re-derive it, which removes the

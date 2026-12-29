@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpslubp
 title: 'Training probes cannot certify preservation'
+short_label: "Training can't certify"
 statement: >-
   A probe family that supplies a transformation's training signal cannot
   also certify what the transformation preserves: preservation must be shown

@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmptme3r
 title: 'A recommendation is a claim to preferential consumption'
+short_label: "Recommending is claiming"
 statement: >-
   If an emotion is affect communicated as a claim to precedence, a
   curator's recommendation has the same structure: a perspective's

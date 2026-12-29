@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpohczg
 title: 'Uptake a standard, not the criterion'
+short_label: "Uptake isn't decisive"
 statement: >-
   Partial constitution by uptake makes competent participants' uptake a
   defeasible standard of a communicative kind, not the criterion: where the

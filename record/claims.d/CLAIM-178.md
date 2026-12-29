@@ -17,6 +17,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp5o4dd
 title: 'A manuscript is a view over the argument'
+short_label: "Manuscript as a view"
 statement: >-
   A manuscript should be a view over the argument and not its only copy: a
   draft written straight from an exchange drops commitments and changes its

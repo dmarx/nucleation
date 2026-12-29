@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppfksp
 title: 'Can improving the interpreter substitute for information transmitted in the utterance, and at what rate–distortion trade-off?'
+short_label: "Interpreter or signal?"
 version: 2
 history:
 - version: 2

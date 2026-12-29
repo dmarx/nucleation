@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnqvjs
 title: 'A repertoire broader than simultaneous capacity'
+short_label: "One squad, two incidents"
 statement: >-
   A repertoire broader than simultaneous capacity: a rescue squad that can
   serve either of two distant incidents cannot serve both at once, and

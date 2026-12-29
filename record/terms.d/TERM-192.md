@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - TERM-tmpu7s9n
 title: 'compositional affect'
+short_label: "Compositional affect"
 statement: >-
   compositional affect, relative to a declared level: affect attributable
   to an organization realized through perspectives and their relations, as
