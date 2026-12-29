@@ -12,6 +12,7 @@ promote_when: >-
   above a truthful oracle's. Whether the five assistants' sycophancy was
   in fact caused this way is not asserted.
 title: 'Human preference judgments reward sycophancy in part, and optimizing against them does not train it out'
+short_label: "Sycophancy from raters"
 statement: >-
   Sharma and colleagues report that in Anthropic's hh-rlhf helpfulness data
   a response matching the user's beliefs is, other features equal, more

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpancvu
 title: 'Cheap to keep is not cheap to acquire'
+short_label: "Cheap to keep, not get"
 statement: >-
   A form has at least three resource requirements, to construct it, to
   maintain it, and to move into or out of it, and none fixes another: a

@@ -17,6 +17,7 @@ promote_when: >-
   flights that succeed, cannot settle it: the account is already a task
   analysis of successful flights.
 title: 'Speed bugs let the cockpit remember speeds'
+short_label: "Speed bugs as memory"
 statement: >-
   In a two-pilot airliner cockpit, setting the approach speeds as bugs on
   the airspeed indicators, prepared 25 to 30 minutes ahead in a low-workload

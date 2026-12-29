@@ -26,6 +26,7 @@ advances:
 - CLAIM-1322
 - CLAIM-1252
 title: "Test whether an institution's answerability to those it affects survives perturbations that make it unprofitable or unobserved, such as credible alternatives appearing, scrutiny ending, a hidden harm coming to light, costly internal objection and leadership turnover"
+short_label: "Test answerability"
 summary: >-
   A46 §13 of the exchange "Memes, Contracts, and Systemic Normativity"
   (ChatGPT, 2026-11-24) proposes characterizing institutions "through response

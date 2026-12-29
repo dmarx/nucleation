@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdalhx
 title: 'When rival communities use one expression with different application rules, inferences, practical responses and conditions of revision, is there one concept with context-dependent extension, several historically related concepts sharing an expression, or an organization of the rivalry among the uses; what observations tell these apart; and in which sense of individuation, if any, is the concept or the symbol individuated?'
+short_label: "One word, one concept?"
 version: 3
 history:
 - version: 2

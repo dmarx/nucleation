@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjmtw0
 title: 'Sortings conflict as arrangements, not facts'
+short_label: "Sortings clash in bins"
 statement: >-
   Sorting schemes over objects with determinate properties never conflict as
   descriptions, since the product of any sortings refines them all; they

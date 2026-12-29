@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpn5ugk
 title: 'The strong reading of the identity–adaptability tension is not the weak'
+short_label: "Identity: cost vs effect"
 between:
 - CLAIM-2047
 - CLAIM-2046

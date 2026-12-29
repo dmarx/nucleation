@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9jvpb
 title: 'Feasible, reachable and reliable are three'
+short_label: "Feasible isn't reachable"
 statement: >-
   That a target configuration is feasible, that it is reachable from the
   start under the admissible transformations, and that the process reliably

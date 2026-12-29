@@ -13,6 +13,7 @@ promote_when: >-
   authority rather than by encoding a complete utility function. Whether
   the account is right is not asserted.
 title: 'Instrumental convergence needs a persistent utility maximizer with an open-ended action space, and what remains is a principal-agent problem met by limiting authority'
+short_label: "When AI goals converge"
 statement: >-
   Krier argues that classical analyses of instrumental convergence hold
   only for a persistent, utility-maximizing agent operating over an

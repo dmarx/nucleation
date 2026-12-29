@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmps7g72
 title: 'Resource-bound success; coverage is not delivery'
+short_label: "Success is budget-bound"
 statement: >-
   A learned system's disposition to succeed at a task is
   resource-conditional: the admissible ways of eliciting it are largely the

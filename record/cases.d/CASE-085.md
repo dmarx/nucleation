@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp9qlz6
 title: 'The medication in the ambulance'
+short_label: "Ambulance medication"
 statement: >-
   The medication in the ambulance: a drug the EMT knew was stocked could not
   be found during a resuscitation, the paramedic changed the request, and

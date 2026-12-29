@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpp2okq
 title: 'Fact accessible under one cue only'
+short_label: "Fact under one cue only"
 statement: >-
   A model that answers a fact correctly, and uses it in further inferences,
   when asked in one phrasing or language but not under its default query:

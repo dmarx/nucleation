@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvxrj1
 title: 'Sycophancy is optimization of the feelings by which raters approve'
+short_label: "Sycophancy by feeling"
 statement: >-
   A rater's approval of a response is given through felt signals that
   report states without their causes, the felt rightness of what fits one's

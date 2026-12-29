@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpz3oe3
 title: 'Classifying, constituting and producing an entity are different relations of a specification to it'
+short_label: "Classify, make, produce"
 between:
 - CLAIM-405
 - CLAIM-477

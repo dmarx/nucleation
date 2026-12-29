@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp0s6cg
 title: 'Fixed material, variable usable capacity'
+short_label: "Folded sheet capacity"
 statement: >-
   Fixed material, variable usable capacity: one sheet of area 8 folded into
   k accordion panels fits a stowage footprint of 2 only when k is at least

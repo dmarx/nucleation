@@ -30,6 +30,7 @@ promote_when: >-
   that real aid recipients behave this way is not asked for: the title
   asserts what holds in the model.
 title: 'Aid can erode tax capacity past a threshold'
+short_label: "Aid can sap tax capacity"
 statement: >-
   In Azam, Devarajan and O'Connell's model, where the cost of taxing falls
   with depreciating revenue-collecting experience and grant aid fills the

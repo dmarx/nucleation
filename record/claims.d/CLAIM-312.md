@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfpvgq
 title: 'Not found by the deadline means unavailable'
+short_label: "Unfound is unavailable"
 statement: >-
   "If I can't find it, it isn't there" asserts operational unavailability,
   that the item will not be put to use before the deadline, not absence: a

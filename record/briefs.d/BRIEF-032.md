@@ -5,7 +5,7 @@ title: Give documents a short label
 short_label: "Write short labels"
 slug: short-labels
 summary: naming each document in 24 characters or fewer, for its dot in the graph
-revision: 1
+revision: 2
 date: '2026-12-29'
 preface:
 - SEC-008
@@ -56,9 +56,10 @@ paper), so a label need not. Give every document on the sheet a label.
   not drop the subject to get there.
 - **If the title is already 24 characters or fewer and keeps these rules, use the
   title.** Most terms and many papers are like this.
-- Sentence case, no full stop, no document code. A question may end in "?".
-- Abbreviate only AI, LM, LLM, RL, and what the document's own title
-  abbreviates.
+- Sentence case, no full stop, no document code. A title in lower case, as a
+  TERM's is, gets a capital. A question may end in "?".
+- Abbreviate only AI, LM, LLM, RL, RLHF, SEO, and what the document's own title
+  abbreviates. A symbol only where the title or the field uses one ("x²").
 - No two documents of one kind share a label. Two of different kinds may, but not
   if they are linked.
 
@@ -70,22 +71,27 @@ paper), so a label need not. Give every document on the sheet a label.
 - **THEORY, an account it has read**: the finding, with its verb if it fits
   ("Plans need strong goals").
 - **CLAIM**: what the record holds, with its verb if it fits ("Promises bind
-  successors").
+  successors"). When a "can" or "may" does not fit beside the verb, drop the verb
+  and name the idea.
 - **QUESTION**: the question, cut down ("Can groups have beliefs?").
 - **ARG, an argument**: its route, not its conclusion: the claim it concludes is
-  beside it ("From shared ledgers").
+  beside it. Make the route say the subject ("From base-model scaling", not
+  "From scaling").
 - **CASE**: the example's name or scene ("Plato's marionette").
 - **TERM**: the term, and its sense in brackets if the record holds several.
 - **DISTINCTION**: the two sides ("Control vs guidance").
 - **LEAD**: the work to be done, as an instruction ("Test loops in robots").
+  One that asks for a decision ("Decide whether ...") is the question to be
+  settled, ending in "?" ("Widen assistance study?"): an instruction would
+  presume the answer.
 - **SYNTHESIS, EXEC**: the scope it covers.
 - **ADR, DP, SEC, BRIEF, RETRO, POSTMORTEM**: the decision, principle, passage,
   task or event in a few words.
 
-**Work down the sheet about 25 documents at a time**: read them, append their
-labels to `{OUT}`, then go on, so a run that stops loses little. Page the sheet
-25 KB at a time: longer tool output is cut off. Write each label yourself from
-what you read; do not generate labels with a script.
+**Read the sheet in parts of 25 KB**, since longer tool output is cut off, and
+append each part's labels to `{OUT}` before reading the next, so a run that stops
+loses little. Write each label yourself from what you read; do not generate labels
+with a script. Count the characters as you write: one over is the usual miss.
 
 **When the sheet does not settle it**, open the document. Say in your report
 which ones you opened.
@@ -115,7 +121,17 @@ adapted from:
 - A label made sense only beside its neighbours.
 - One thing was spelled two ways in one graph.
 
+From the pilot here, 367 documents:
+
+- An objection and the claim it answers were labelled as a pair, and neither made
+  sense alone ("Frozen rules only know", "Frozen rules understand").
+- A label named what a claim denies, not what it holds.
+
 ## Changes
 
+- v2 (2026-12-29): after the pilot. A decision lead is a question; an argument's
+  route says its subject; a claim whose hedge does not fit is a noun phrase; terms
+  get a capital; RLHF and SEO are allowed; labels are saved with each part read,
+  since no worker kept to 25 documents at a time.
 - v1 (2026-12-29): adapted from the anthology's (its fifth revision) for this
-  record's kinds. Not yet run.
+  record's kinds.

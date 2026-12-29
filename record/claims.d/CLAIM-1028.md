@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5qk10
 title: 'Reliability without grounding is not knowledge'
+short_label: "Knowing needs grounding"
 statement: >-
   Reliability over a declared family of cases does not suffice for knowledge
   in a learning system, since a cue that accompanies the truth throughout

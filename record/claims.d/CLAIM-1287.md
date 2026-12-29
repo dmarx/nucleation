@@ -58,6 +58,7 @@ grounds:
 - THEORY-470
 - THEORY-150
 title: 'Narrow optimizers value weakening constraints'
+short_label: "Optimizers erode limits"
 statement: >-
   Where the losses that discipline an institution's extraction from those
   who depend on it, their exit, challenge, regulation and internal

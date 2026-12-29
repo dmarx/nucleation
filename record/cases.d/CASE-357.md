@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp2zo3t
 title: 'Trigger residue after suppressive fine-tuning'
+short_label: "Suppressed-trigger study"
 statement: >-
   A toy network trained with a benign trigger-conditioned relabelling, then
   fine-tuned until the triggered behaviour is never expressed, keeps the

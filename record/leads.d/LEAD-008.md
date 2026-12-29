@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpjdtrl
 title: 'Find and read work on what data early in pretraining does to the cost of learning other data later: the owner''s recollection of social-media or forum text first easing domain text later, code first easing natural language, and the neighbours the first search found'
+short_label: "Read on early data order"
 version: 2
 history:
 - version: 2

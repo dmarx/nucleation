@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprj00l
 title: 'In a percept–action loop with feedback, does the memory that minimizes dissipation retain the interventional partition of histories (the causal information bottleneck), the predictive partition, or neither, once the costs of building, maintaining, operating and revising it are counted?'
+short_label: "Least-dissipation memory"
 version: 1
 tags:
 - thermodynamics

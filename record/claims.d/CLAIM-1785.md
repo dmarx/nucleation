@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn7qby
 title: 'Transmission can pass on a result, a procedure, a distinction, an understanding or a capacity to learn further, and much information can pass with little understanding'
+short_label: "What transmission passes"
 statement: >-
   Transmitting the achievements of earlier learning can pass on a result,
   a procedure for establishing it, the distinctions that matter, an

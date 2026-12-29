@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp181oz
 title: 'When does a learned distinction become a concept rather than a discriminator or a habit (by being reused systematically, transferring to counterfactual cases, integrating with other capacities, or being correctable), is the transition graded or categorical, and how is a concept told apart from the organization that realizes it and from the thing it is about?'
+short_label: "What makes a concept?"
 version: 1
 tags:
 - representation-learning

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpisvzb
 title: 'A system is its process repertoire'
+short_label: "Systems as repertoires"
 statement: >-
   What characterizes a constrained system is a repertoire of realizable
   processes, indexed by resources and dependent on its architecture, rather

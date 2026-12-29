@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpqnl6z
 title: 'When dependent partners become one is open'
+short_label: "Symbiosis to individual"
 statement: >-
   When formerly autonomous partners come to depend on one another, which
   properties each route to dependence brings about, and which make the

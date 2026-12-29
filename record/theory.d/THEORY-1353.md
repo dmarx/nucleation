@@ -14,6 +14,7 @@ promote_when: >-
   concentration and a value-only re-initialization do not. Failure of any
   one refutes that clause.
 title: 'Circuits form when last parts align at once'
+short_label: "Circuits form in one go"
 statement: >-
   In transformer language models to about 1B parameters, a conjunction
   circuit forms when its last missing parts align together in one stochastic

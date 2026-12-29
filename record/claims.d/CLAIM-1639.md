@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjdp78
 title: 'A memory schema can be operationally adequate and developmentally inadequate'
+short_label: "Schema fit can expire"
 statement: >-
   A memory schema can be operationally adequate and developmentally
   inadequate: a schema that serves its present demands on a smaller budget

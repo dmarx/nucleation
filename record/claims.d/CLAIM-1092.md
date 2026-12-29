@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpf4pun
 title: 'Understanding as stable tracking under change'
+short_label: "Understanding tracks"
 statement: >-
   Understanding in a learning system is stable tracking of a structure under
   the changes that preserve it, so a frozen exact rule understands, and

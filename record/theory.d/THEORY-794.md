@@ -18,6 +18,7 @@ promote_when: >-
   selection on the test pairs cannot settle it, since they measure the best
   case by construction.
 title: 'Compositional generalization needs diverse combos'
+short_label: "Diverse combos transfer"
 statement: >-
   In vision models, compositional generalization to unseen combinations of
   concepts is driven by the diversity of the combinations seen in training

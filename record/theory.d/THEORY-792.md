@@ -13,6 +13,7 @@ promote_when: >-
   runs from decoupled starts cannot settle it, since there the result is
   already exact.
 title: 'Orthogonal init keeps deep linear training fast'
+short_label: "Orthogonal init is fast"
 statement: >-
   In a deep linear network trained by gradient descent from generic initial
   weights, not only from decoupled ones, depth slows learning through the

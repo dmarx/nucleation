@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsrc5a
 title: 'Each position of a gamed evaluator yields to a different remedy'
+short_label: "Remedies differ by gamer"
 statement: >-
   The three remedies of CLAIM-1393 do not work alike across the three
   positions of DISTINCTION-001: a fresh evaluator defeats a trained learner,

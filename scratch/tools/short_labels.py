@@ -30,7 +30,7 @@ KINDS = ("LIT", "NOTE", "THEORY", "ADR", "DP", "QUESTION", "CLAIM", "CASE", "TER
          "DISTINCTION", "POSTMORTEM", "RETRO", "SYNTHESIS", "LINE", "WORK", "EXEC", "SEC", "BRIEF")
 CODE = re.compile(rf"(?<![\w-])(?:{'|'.join(KINDS)})-(?:tmp\w+|\d+)\b")
 NOT_LINKS = ("line", "works", "formerly")  # views.yaml `graph.hide_relations`
-ENOUGH = 400  # characters of a statement or summary: the rest is provenance
+STATEMENT, SUMMARY = 600, 250  # characters: beside a statement, a summary is mostly provenance
 NEIGHBOUR = 110  # characters of a linked document's title
 MOST_LINKS = 10  # what the graph draws (`graph.max_nodes`)
 
@@ -121,9 +121,17 @@ def _links(doc: Doc):
                     yield relation, code
 
 
-def _short(text, most: int = ENOUGH) -> str:
+def _short(text, most: int) -> str:
     text = " ".join(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", str(text or "")).split())
     return text if len(text) <= most else text[:most].rsplit(" ", 1)[0] + " ..."
+
+
+def _body(doc: Doc) -> list[str]:
+    statement, summary = doc.meta.get("statement"), doc.meta.get("summary")
+    if not statement:
+        return [f"summary: {_short(summary, STATEMENT)}"] if summary else []
+    return [f"statement: {_short(statement, STATEMENT)}"] + (
+        [f"summary: {_short(summary, SUMMARY)}"] if summary else [])
 
 
 def worksheet(codes: list[str], docs: dict[str, Doc]) -> str:
@@ -140,7 +148,7 @@ def worksheet(codes: list[str], docs: dict[str, Doc]) -> str:
             about.append("keywords: " + ", ".join(map(str, words)))
         out += [f"## {doc.shown}", str(doc.meta.get("title", "")), "; ".join(about),
                 ""]
-        out += [f"{k}: {_short(doc.meta[k])}" for k in ("statement", "summary") if doc.meta.get(k)]
+        out += _body(doc)
         # One line per linked document: most are linked from both ends.
         linked: dict[str, list[str]] = {}
         for relation, target in _links(doc):

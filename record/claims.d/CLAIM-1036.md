@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6ppvo
 title: 'Self-changing values fix no scalar optimum'
+short_label: "Self-changing values"
 statement: >-
   When what a learner learns changes what it values, the valuations of the
   selves its policies would produce fix no scalar optimum: judged by the

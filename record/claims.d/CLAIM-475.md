@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpi1bjh
 title: 'Specifying is resource-bounded realization'
+short_label: "Questions cost to ask"
 statement: >-
   Specifying is itself a resource-bounded realization: formulating a
   question takes time, concepts and computation as realizing a configuration

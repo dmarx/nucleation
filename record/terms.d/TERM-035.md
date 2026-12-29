@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmpx0l4b
 title: 'frame (delivery frame)'
+short_label: "Frame (delivery)"
 statement: >-
   frame, as the delivery frame: interpretive, enunciative and performative
 version: 1

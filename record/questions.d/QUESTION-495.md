@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwqepn
 title: 'What would make a learning process optimal, when some of the most valuable consequences of learning are changes in what the learner can later learn, ask and afford, which cannot be specified in advance; and when is investing in future learnability better than improving present competence?'
+short_label: "Optimal learning?"
 version: 1
 tags:
 - learning-theory

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpuyzeb
 title: 'drive profile'
+short_label: "Drive profile"
 version: 3
 history:
 - version: 2

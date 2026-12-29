@@ -55,6 +55,12 @@ ANTH-ADR-076). The owner asked for the same here on 2026-12-29.
 
 ## Consequences
 
+- The first application is a pilot of 367 documents across every kind but
+  POSTMORTEM, filed with this decision. The lead read each label against its title and changed 16. A
+  second worker labelled 39 of the documents blind: 10 came out the same, and most of
+  the others named the same subject in other words. So a label is one good name among
+  several, and is reviewed for what misleads, not for agreement.
+
 - A dot no longer says its code. Pointing at it shows the title, and the lists beside
   the graph give every code.
 - A document retired later may need a new label, since the graph does not show status.

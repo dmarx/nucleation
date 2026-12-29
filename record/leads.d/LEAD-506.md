@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp728d1
 title: "Trace security communities formed against a common external threat past that threat's end, for whether the threat nucleated the community and then stopped being a condition of its maintenance"
+short_label: "Trace security alliances"
 version: 1
 stage: idea
 method:

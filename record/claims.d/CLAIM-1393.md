@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcv6i6
 title: 'A bounded evaluator reads cheap signals, and what is optimized against them learns the signals'
+short_label: "Cheap signals get gamed"
 statement: >-
   An evaluator short of capacity judges by cheap signals of what it values:
   the felt rightness of fluency, a rater's approval, a ranking's correlates,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmptr0l3
 title: 'Pragmatic transport''s distinctive test is unrun'
+short_label: "Transport's test unrun"
 statement: >-
   What the pragmatic-transport line adds is placed, after conceded prior
   art, in a testable account of which communicative distinctions a

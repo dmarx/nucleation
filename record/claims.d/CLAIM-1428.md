@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnjaik
 title: 'Shortcut learning is greedy agency at learning time'
+short_label: "Shortcuts are greedy"
 statement: >-
   A learner that takes a shortcut is greedy agency in both of TERM-179's
   senses, at learning time: temporally greedy, since the earliest correlate

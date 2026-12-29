@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmp2txzu
 title: When does a distinction an organized agent can observe correspond to an intervention
   it can perform, and when do the two come apart?
+short_label: "Seeing vs intervening?"
 version: 1
 tags:
 - agency

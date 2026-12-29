@@ -12,6 +12,7 @@ promote_when: >-
   validation and indirectness and not in acceptance of the user's framing.
   Whether preference optimization causes the gap is not asserted.
 title: 'Language models preserve the user''s face far more than people do, and preference data rewards validation and indirectness but not accepting the user''s framing'
+short_label: "LLMs preserve user face"
 statement: >-
   Cheng and colleagues report that eleven production language models, asked
   for personal advice, preserve the user's face, by validating them, by

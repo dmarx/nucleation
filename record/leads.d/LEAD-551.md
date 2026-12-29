@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow025
 title: Decide whether the claim on an institutional purpose governing formative
   relationships is a member of the work organizational-origins-of-misalignment
+short_label: "Domestication in a work?"
 stage: specified
 delegation: human
 method:

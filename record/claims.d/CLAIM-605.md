@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6t2vz
 title: 'Capacity support has a withdrawal deadline'
+short_label: "Support has a deadline"
 statement: >-
   Where capacity is learned by doing, decays with disuse and needs capacity
   already present to grow, support that does the work has a deadline after

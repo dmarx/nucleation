@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpngm72
 title: 'Stored, believed, known and understood come apart'
+short_label: "Stored, believed, known"
 statement: >-
   Stored information, belief, correct output, knowledge and understanding
   come apart in a learning system: there are coherent systems with

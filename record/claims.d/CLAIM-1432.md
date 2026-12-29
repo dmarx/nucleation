@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppuz0e
 title: 'Axiological and constitutional frontiers move apart'
+short_label: "Axiological frontier"
 statement: >-
   Beside a learner's operational, developmental and inquiry frontiers, an
   agent or institution has an axiological frontier, what it can become

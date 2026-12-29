@@ -19,6 +19,7 @@ promote_when: >-
   noise, falls and tracks generalisation across nonlinearities and
   optimisers.
 title: 'Later training phases are not I(X;T) compression'
+short_label: "Late phase ≠ compression"
 statement: >-
   The later phases reported in neural-network training differ in kind: after
   the transition a network may simplify its weights, acquire item-specific
