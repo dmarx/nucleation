@@ -12,7 +12,7 @@ statement: >-
   separate question, answered for this designed alarm by its designer's
   intention and left open, between selection history and organizational
   maintenance, for other systems
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-12'
@@ -34,6 +34,11 @@ history:
     means fire only in a non-factive sense that refers to someone's
     intention, so the norm by which a steam alarm is an error lies in
     that second meaning and, in a designed alarm, is the designer's.
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -65,21 +70,23 @@ bears_on:
 - QUESTION-128
 summary: >-
   A reading across the filing of "Meaning Transmission Explained"
-  (2026-11-07), revised at the review of [#483](https://github.com/dmarx/nucleation/issues/483) the owner relayed on
-  2026-11-12. The owner's smoke detector ([CASE-243](../cases.d/CASE-243.md)) has a false
-  alarm from steam. Grice's analysis ([THEORY-444](../theory.d/THEORY-444.md), read in [NOTE-735](../notes.d/NOTE-735.md))
-  answers whether the alarm's content can be false. Natural meaning is
-  factive, and in that sense the steam alarm means only that the
-  detector crossed its threshold, which is true. "Fire" is a non-factive
-  content, and the false alarm's error lies there. That answers question
-  (a). Question (b), what makes "fire" the content the alarm is supposed
-  to carry, is separate: non-factivity shows only that a factive account
-  is insufficient. For this designed alarm the source is the designer's
-  intention, by stipulation. For other systems, selection history and
-  organizational maintenance stay open ([CLAIM-648](CLAIM-648.md) takes up the
-  latter). Proposed; the inference is [ARG-082](../arguments.d/ARG-082.md), and the step that
-  failed is [ARG-081](../arguments.d/ARG-081.md). The wording is the assistant's (Claude, in this
-  session), revised at the review; adopting it is the owner's call.
+  (2026-11-07), revised at the review of
+  [#483](https://github.com/dmarx/nucleation/issues/483) the owner relayed
+  on 2026-11-12. The owner's smoke detector
+  ([CASE-243](../cases.d/CASE-243.md)) has a false alarm from steam. Grice's
+  analysis ([THEORY-444](../theory.d/THEORY-444.md), read in
+  [NOTE-735](../notes.d/NOTE-735.md)) answers whether the alarm's content
+  can be false. Natural meaning is factive, and in that sense the steam
+  alarm means only that the detector crossed its threshold, which is true.
+  "Fire" is a non-factive content, and the false alarm's error lies there.
+  That answers question (a). Question (b), what makes "fire" the content the
+  alarm is supposed to carry, is separate: non-factivity shows only that a
+  factive account is insufficient. For this designed alarm the source is the
+  designer's intention, by stipulation. For other systems, selection history
+  and organizational maintenance stay open ([CLAIM-648](CLAIM-648.md) takes
+  up the latter). The inference is [ARG-082](../arguments.d/ARG-082.md), and
+  the step that failed is [ARG-081](../arguments.d/ARG-081.md). The wording
+  is the assistant's (Claude, in this session), revised at the review.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-648, ARG-082, ARG-081, CLAIM-649 — filed in this pull request, Proposed or Rejected -->
 <!-- pattern-ok-file: retired-citations THEORY-220 — Proposed; readings cited with their standing -->

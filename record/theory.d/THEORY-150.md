@@ -22,11 +22,16 @@ statement: >-
   abusing both to claw the value back for itself, each stage made possible
   by the lock-in the one before it built; how far it can go is set by the
   cost of leaving, so lowering that cost is the remedy
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - society-and-governance
 date: '2026-10-05'
@@ -34,11 +39,11 @@ source:
 - LIT-731
 summary: >-
   Doctorow's enshittification, as he states it in the 2023 essay that named
-  it, [LIT-731](../literature.d/LIT-731.md). Platforms hand surplus to users, then to business
-  customers once users are locked in, then to shareholders once both are;
-  blocked interoperability and monopoly widen what users will bear. The
-  remedy is end-to-end delivery and freedom of exit. Proposed: an
-  essayistic thesis argued from cases, not a study.
+  it, [LIT-731](../literature.d/LIT-731.md). Platforms hand surplus to
+  users, then to business customers once users are locked in, then to
+  shareholders once both are; blocked interoperability and monopoly widen
+  what users will bear. The remedy is end-to-end delivery and freedom of
+  exit. It is an essayistic thesis argued from cases, not a study.
 corroborates:
 - CLAIM-060
 ---

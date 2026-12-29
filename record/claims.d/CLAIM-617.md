@@ -10,11 +10,16 @@ statement: >-
   succession: those who judge one successor illegitimate move their work to
   another, and the move transfers the productive organization the judgement
   was about
-version: 3
+version: 4
 history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -41,14 +46,14 @@ bears_on:
 - QUESTION-118
 summary: >-
   A's, at A36 §5 of the exchange "Individuation, Possibility, and
-  Disposition" (2026-11-06 to 07), restated at A37 §8: "community
-  judgments about identity can be causally productive of the
-  organizational differences they describe". It complements [CLAIM-328](CLAIM-328.md)'s
-  plural succession with a mechanism for how the respects come apart:
-  the verdict moves the producers, and under [CLAIM-329](CLAIM-329.md) moving the
-  producers moves the persistence. The defeat condition is the reader's.
-  Proposed and untested; the study that would test it is filed from the
-  same exchange. The wording is A's; adopting it is the owner's call.
+  Disposition" (2026-11-06 to 07), restated at A37 §8: "community judgments
+  about identity can be causally productive of the organizational
+  differences they describe". It complements [CLAIM-328](CLAIM-328.md)'s
+  plural succession with a mechanism for how the respects come apart: the
+  verdict moves the producers, and under [CLAIM-329](CLAIM-329.md) moving
+  the producers moves the persistence. The defeat condition is the reader's.
+  It is untested; the study that would test it is filed from the same
+  exchange. The wording is A's.
 works:
 - governance-of-possibility
 - political-economy-of-alignment

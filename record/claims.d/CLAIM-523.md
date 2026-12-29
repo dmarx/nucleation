@@ -14,7 +14,7 @@ statement: >-
   is justified, and whether the norm-satisfying histories the agent can
   still realize are empty depends partly on what its earlier actions
   destroyed
-version: 14
+version: 15
 history:
 - version: 7
   date: '2026-11-17'
@@ -38,6 +38,11 @@ history:
 - version: 14
   date: '2026-11-26'
   note: note
+- version: 15
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -79,13 +84,15 @@ bears_on:
 summary: >-
   The owner's synthesis at review of the filing of the exchange "Analyze
   nucleation concepts" (2026-10-31). It was first filed as a dated note on
-  [QUESTION-364](../questions.d/QUESTION-364.md), and filed as a claim at the owner's word ("this should
-  probably be a new CLAIM, not hidden inside the prose of a QUESTION"). It
-  joins three held entries, legibility ([TERM-064](../terms.d/TERM-064.md)), will-organization
-  ([TERM-023](../terms.d/TERM-023.md)) and correctability ([TERM-085](../terms.d/TERM-085.md)), into one account of normative
-  efficacy. It extends [CLAIM-349](CLAIM-349.md)'s split of access, authority and action
-  from an organization's own signals to normatively relevant
-  discrepancies. Proposed: the separations are argued, not built.
+  [QUESTION-364](../questions.d/QUESTION-364.md), and filed as a claim at
+  the owner's word ("this should probably be a new CLAIM, not hidden inside
+  the prose of a QUESTION"). It joins three held entries, legibility
+  ([TERM-064](../terms.d/TERM-064.md)), will-organization
+  ([TERM-023](../terms.d/TERM-023.md)) and correctability
+  ([TERM-085](../terms.d/TERM-085.md)), into one account of normative
+  efficacy. It extends [CLAIM-349](CLAIM-349.md)'s split of access,
+  authority and action from an organization's own signals to normatively
+  relevant discrepancies. The separations are argued, not built.
 ---
 
 <!-- pattern-ok-file: retired-citations CLAIM-1906 — Proposed or new; cited in the note of 2026-12-06 -->

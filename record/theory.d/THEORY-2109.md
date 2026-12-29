@@ -11,11 +11,16 @@ statement: >-
   equal sharing and commitment, then group life giving an agent-neutral
   morality of mutually known norms enforced on others and, through guilt and
   shame, on oneself
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 source:
 - LIT-2929
 tags:
@@ -30,8 +35,9 @@ promote_when: >-
   guilt appear later, around age three, in non-WEIRD as well as WEIRD
   children.
 summary: >-
-  From the reading of [LIT-2929](../literature.d/LIT-2929.md) in [NOTE-2180](../notes.d/NOTE-2180.md), a stand-in for the
-  2016 book. A review. Proposed until its promote_when is met.
+  From the reading of [LIT-2929](../literature.d/LIT-2929.md) in
+  [NOTE-2180](../notes.d/NOTE-2180.md), a stand-in for the 2016 book. A
+  review.
 ---
 
 # THEORY-2109: Human morality arose in two cooperative steps

@@ -12,11 +12,16 @@ statement: >-
   trajectory accuracy by 17.8 points on average over a no-ontology baseline,
   that removing the acceptance gate cost 11.2 points, and that evolving the
   schema layer alone lowered performance by 8.7 points.
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - databases
 - anthology-candidate
@@ -30,8 +35,8 @@ promote_when: >-
 bears_on:
 - QUESTION-458
 summary: >-
-  The central account of [LIT-2311](../literature.d/LIT-2311.md), read in [NOTE-1872](../notes.d/NOTE-1872.md). Proposed until its
-  promote_when is met.
+  The central account of [LIT-2311](../literature.d/LIT-2311.md), read in
+  [NOTE-1872](../notes.d/NOTE-1872.md).
 ---
 
 # THEORY-1733: Gated ontology evolution lifts data agents

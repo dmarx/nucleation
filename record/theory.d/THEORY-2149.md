@@ -19,11 +19,16 @@ statement: >-
   of variables to samples c, each spike above 1 + √c gives its own sample
   eigenvalue converging almost surely to α + cα/(α − 1), and spikes at or
   below it leave the top eigenvalue at the bulk edge
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - mathematics
 - mathematical-statistics
@@ -31,11 +36,12 @@ date: '2026-11-21'
 source:
 - LIT-2988
 summary: >-
-  Baik and Silverstein (2006), [LIT-2988](../literature.d/LIT-2988.md), read in [NOTE-2245](../notes.d/NOTE-2245.md) (§1
-  only). The real, non-Gaussian, any-ratio, every-spike version of the
-  BBP threshold and outlier, for limits. The record's spiked-matrix claims
-  rest on it where BBP's complex Gaussian top-eigenvalue result does not
-  reach ([ARG-151](../arguments.d/ARG-151.md)). Proposed until the theorems are confirmed.
+  Baik and Silverstein (2006), [LIT-2988](../literature.d/LIT-2988.md), read
+  in [NOTE-2245](../notes.d/NOTE-2245.md) (§1 only). The real, non-Gaussian,
+  any-ratio, every-spike version of the BBP threshold and outlier, for
+  limits. The record's spiked-matrix claims rest on it where BBP's complex
+  Gaussian top-eigenvalue result does not reach
+  ([ARG-151](../arguments.d/ARG-151.md)).
 bears_on:
 - QUESTION-510
 ---

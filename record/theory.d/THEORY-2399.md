@@ -20,7 +20,13 @@ statement: >-
   computing them reduces to solving a single-agent POMDP, and that a human
   demonstrating as if alone, as inverse reinforcement learning assumes,
   can be suboptimal in the game
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2540), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - game-theory
 - agency
@@ -30,15 +36,12 @@ source:
 - LIT-3361
 summary: >-
   Hadfield-Menell, Dragan, Abbeel and Russell, Cooperative Inverse
-  Reinforcement Learning (2016). The account the record expects to draw
+  Reinforcement Learning (2016). The account the record expected to draw
   from the work, attributed at the owner's direction of 2026-12-02 ("and
-  yes, go ahead and write expected readings where they're still needed").
-  It is stated from the assistant's prior knowledge of the work. The work
-  is unread, so the statement is unverified until read, and the record may
-  build on it meanwhile: a claim resting on it carries its Proposed
-  standing, and is a reason to read the work sooner (the owner,
-  2026-12-02). The wording is the assistant's (Claude, in this session);
-  adopting it is the owner's call.
+  yes, go ahead and write expected readings where they're still needed"). It
+  was first stated from the assistant's prior knowledge, before the work was
+  read; the reading of 2026-12-08 (NOTE-2540) confirms it. The wording is
+  the assistant's (Claude, in this session).
 ---
 
 # THEORY-2399: Assistance is a cooperative game in which the robot learns a fixed human reward
@@ -58,16 +61,14 @@ and active learning by the robot, that computing them reduces to solving a
 single-agent POMDP, and that a human demonstrating as if alone, as inverse
 reinforcement learning assumes, can be suboptimal in the game.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is NOTE-2540.
 
 ## Bearing on the record
 
 [CLAIM-1626](../claims.d/CLAIM-1626.md) rests on what this account holds: its first clause is that
 published CIRL treats assistance as reducing uncertainty about a fixed
-reward parameter. The lead may add this reading to that claim's `grounds`,
-where it would carry its Proposed standing (the outline tells the point from
-the sketch until [LIT-3361](../literature.d/LIT-3361.md) is read). It is one of the strongest positions
+reward parameter. The lead may add this reading to that claim's `grounds`. It is one of the strongest positions
 Chapter 1 step 6 engages, as research that meets the problem of assistance
 under uncertainty; [THEORY-2387](THEORY-2387.md) is the same group's later treatment of
 rewards that change.

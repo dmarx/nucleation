@@ -13,7 +13,7 @@ statement: >-
   intervention, and in a structural equation y = βx + ε the coefficient β is
   the rate of change of E[Y | do(x)], which equals the regression slope of Y
   on X only when X is uncorrelated with ε
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-20'
@@ -32,6 +32,11 @@ history:
     reading is its premise (ADR-060). The relation was never written
     when the condition moved; sweep of 2026-11-11, from the reading
     review by question. No other change.
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - causality
 - probabilistic-modeling
@@ -42,14 +47,15 @@ source:
 corroborates:
 - CLAIM-1755
 summary: >-
-  Pearl (2009), [LIT-894](../literature.d/LIT-894.md), skimmed in [NOTE-696](../notes.d/NOTE-696.md) from four excerpts the author
-  posts: the contents, the second-edition preface, §§5.3.2–5.4.1 and the
-  Epilogue, 46 of some 480 pages. The account is well established and the
-  excerpts state it in full; Proposed because it rests on a skim. The
-  surgery needs autonomous equations and a diagram saying which equation
-  belongs to which variable. The excerpts state the three rules of the
-  do-calculus without derivation, and contain no three-level hierarchy of
-  association, intervention and counterfactual.
+  Pearl (2009), [LIT-894](../literature.d/LIT-894.md), skimmed in
+  [NOTE-696](../notes.d/NOTE-696.md) from four excerpts the author posts:
+  the contents, the second-edition preface, §§5.3.2–5.4.1 and the Epilogue,
+  46 of some 480 pages. The account is well established and the excerpts
+  state it in full; this reading of it rests on a skim. The surgery needs
+  autonomous equations and a diagram saying which equation belongs to which
+  variable. The excerpts state the three rules of the do-calculus without
+  derivation, and contain no three-level hierarchy of association,
+  intervention and counterfactual.
 bears_on:
 - QUESTION-226
 ---
@@ -67,7 +73,7 @@ the Second Edition (p. xix), §§5.3.2–5.4.1 (pp. 154–163) and the Epilogue
 (pp. 401–428), each in full. Nothing else in the book was read. [NOTE-696](../notes.d/NOTE-696.md)
 filed no THEORY because the excerpts ground no claim about language or
 interpretation. This one is about the operator itself, which the excerpts
-state in full; it is Proposed because it rests on a skim.
+state in full; this reading of it rests on a skim.
 
 ## What was actually shown
 

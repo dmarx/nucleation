@@ -9,11 +9,16 @@ statement: >-
   represented as a micropublication: a principal claim with its attribution
   and, at its fullest, a graph of supporting and challenging statements,
   data and methods that can quote elements of other micropublications
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - design-rationale
 - philosophy-of-science
@@ -29,8 +34,8 @@ promote_when: >-
 bears_on:
 - QUESTION-458
 summary: >-
-  The central account of [LIT-2481](../literature.d/LIT-2481.md), read in [NOTE-1831](../notes.d/NOTE-1831.md). Proposed until
-  its promote_when is met.
+  The central account of [LIT-2481](../literature.d/LIT-2481.md), read in
+  [NOTE-1831](../notes.d/NOTE-1831.md).
 ---
 
 # THEORY-1758: Publications as claim-and-support graphs

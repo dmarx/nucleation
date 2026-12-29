@@ -8,7 +8,7 @@ statement: >-
   The nucleation threshold of an argument is whatever makes a structure
   persist: a persistent structure is available as an anchor, and more
   complex structure can evolve only on anchors
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-14'
@@ -32,6 +32,11 @@ history:
 - version: 6
   date: '2026-12-07'
   note: status
+- version: 7
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -60,12 +65,12 @@ grounds:
 - LIT-920
 summary: >-
   The owner's reframing of 2026-10-11, after two readings showed that no
-  physical nucleation threshold is a count. The threshold is not
-  recurrence as such but whatever triggers persistence. Recurrence is
-  the trigger this record is built around ([CLAIM-176](CLAIM-176.md)), and there are
-  others. The readings fit the reframing: a physical nucleus is defined by
-  persistence, and seeds that do not persist lose their power. Proposed:
-  the generalization is stated, not tested.
+  physical nucleation threshold is a count. The threshold is not recurrence
+  as such but whatever triggers persistence. Recurrence is the trigger this
+  record is built around ([CLAIM-176](CLAIM-176.md)), and there are others.
+  The readings fit the reframing: a physical nucleus is defined by
+  persistence, and seeds that do not persist lose their power. The
+  generalization is stated, not tested.
 complements:
 - CLAIM-303
 - CLAIM-195

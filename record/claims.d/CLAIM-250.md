@@ -37,11 +37,16 @@ statement: >-
   challenged and what justified its revision, not its propositions, so
   fidelity is defined over justificatory and provenance relations while
   propositional content changes
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-07'
   note: metadata
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -63,11 +68,12 @@ complements:
 - CLAIM-295
 - CLAIM-299
 summary: >-
-  From the interlocutor's reading of PR [#121](https://github.com/dmarx/nucleation/issues/121) and its reconciliation,
-  relayed by the owner on 2026-10-12, on the third open tension ([CLAIM-189](CLAIM-189.md)
-  against [CLAIM-252](CLAIM-252.md)). It reads the tension as mostly reconcilable and
-  moves the fidelity object from propositions to justificatory relations.
-  Proposed and not adopted.
+  From the interlocutor's reading of PR
+  [#121](https://github.com/dmarx/nucleation/issues/121) and its
+  reconciliation, relayed by the owner on 2026-10-12, on the third open
+  tension ([CLAIM-189](CLAIM-189.md) against [CLAIM-252](CLAIM-252.md)). It
+  reads the tension as mostly reconcilable and moves the fidelity object
+  from propositions to justificatory relations.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-189 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
 <!-- pattern-ok-file: retired-citations THEORY-1756, THEORY-1806 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->

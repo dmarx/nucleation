@@ -5,13 +5,19 @@ formerly:
 - THEORY-tmp8r2a9
 title: 'Paper arguments can be modelled as a graph'
 statement: >-
-  - **Sentence**: Song, Cheng, Zhou and Wang (2022) model the argumentation
-  of scientific papers as a knowledge graph of typed argumentation units
-  (claim, warrant, backing, rebuttal and others) linked by intra-article
-  relations and citation-based inter-article relations, build one by hand
-  from twelve papers on technology acceptance, and use it to display how
-  claims evolved from TAM to TAM2 and TAM3, without evaluating that use. -
-version: 1
+  Song, Cheng, Zhou and Wang (2022) model the argumentation of scientific
+  papers as a knowledge graph of typed argumentation units (claim, warrant,
+  backing, rebuttal and others) linked by intra-article relations and
+  citation-based inter-article relations, build one by hand from twelve
+  papers on technology acceptance, and use it to display how claims evolved
+  from TAM to TAM2 and TAM3, without evaluating that use.
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    Stray markup removed from the statement and the account; the wording is
+    unchanged.
 tags:
 - information-retrieval
 - design-rationale
@@ -34,5 +40,4 @@ summary: >-
 
 ## The account
 
-- **Sentence**: Song, Cheng, Zhou and Wang (2022) model the argumentation of scientific papers as a knowledge graph of typed argumentation units (claim, warrant, backing, rebuttal and others) linked by intra-article relations and citation-based inter-article relations, build one by hand from twelve papers on technology acceptance, and use it to display how claims evolved from TAM to TAM2 and TAM3, without evaluating that use.
--
+Song, Cheng, Zhou and Wang (2022) model the argumentation of scientific papers as a knowledge graph of typed argumentation units (claim, warrant, backing, rebuttal and others) linked by intra-article relations and citation-based inter-article relations, build one by hand from twelve papers on technology acceptance, and use it to display how claims evolved from TAM to TAM2 and TAM3, without evaluating that use.

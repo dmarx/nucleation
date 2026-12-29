@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpow083
 title: Choose between widening the timing and narrowing the scope of the third
-  clause of the claim on platform power
+  clause of the claim on residual control
 stage: specified
 delegation: human
 method:
@@ -27,7 +27,7 @@ summary: '[CLAIM-728](../claims.d/CLAIM-728.md)''s note of 2026-11-22 sets out t
 ---
 <!-- pattern-ok-file: retired-citations ARG-210 CLAIM-728 — named as the entries the choice is about -->
 
-# LEAD-609: Choose between widening the timing and narrowing the scope of the third clause of the claim on platform power
+# LEAD-609: Choose between widening the timing and narrowing the scope of the third clause of the claim on residual control
 
 ## Why
 

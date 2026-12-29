@@ -22,7 +22,7 @@ statement: >-
   it, slow socialization, a mix of slow and fast learners and moderate
   turnover raise what the organization knows, while without turnover a
   changing environment degrades its knowledge to chance
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-11'
@@ -34,6 +34,11 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - social-science
 - epistemology
@@ -41,13 +46,13 @@ date: '2026-10-05'
 source:
 - LIT-729
 summary: >-
-  March (1991), [LIT-729](../literature.d/LIT-729.md). Exploration's uncertain, distant returns lose
-  out to exploitation's under learning from experience, trapping
-  organizations in suboptimal equilibria. In a simulation of mutual
-  learning between members and a code, deviation is the code's only
-  source of improvement, so fast socialization hurts the organization and
-  moderate turnover helps it. Proposed: the dynamics are shown only in a
-  stylized model, and the trade-off is argued, not measured.
+  March (1991), [LIT-729](../literature.d/LIT-729.md). Exploration's
+  uncertain, distant returns lose out to exploitation's under learning from
+  experience, trapping organizations in suboptimal equilibria. In a
+  simulation of mutual learning between members and a code, deviation is the
+  code's only source of improvement, so fast socialization hurts the
+  organization and moderate turnover helps it. The dynamics are shown only
+  in a stylized model, and the trade-off is argued, not measured.
 corroborates:
 - CLAIM-079
 bounds:

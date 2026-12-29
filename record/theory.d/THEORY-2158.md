@@ -21,11 +21,16 @@ statement: >-
   the system has fading memory and its variables are linearly independent,
   so that such systems differ in how they divide a fixed capacity between
   memory and nonlinear computation, not in its total
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - complex-systems
 - information-theory
@@ -35,14 +40,17 @@ source:
 bears_on:
 - QUESTION-507
 summary: >-
-  Dambre, Verstraeten, Schrauwen and Massar (2012), [LIT-2971](../literature.d/LIT-2971.md), read in
-  [NOTE-2244](../notes.d/NOTE-2244.md) with the supplement. The bound needs only i.i.d. input, a
-  linear readout and infinite data; fading memory and full rank are the
-  conditions for equality; unobserved noise is a further input and takes
-  part of the total. The record uses it for [CLAIM-809](../claims.d/CLAIM-809.md)'s bound
-  ([ARG-128](../arguments.d/ARG-128.md)) and [CLAIM-814](../claims.d/CLAIM-814.md), which is an instance of Theorem 7
-  ([ARG-146](../arguments.d/ARG-146.md)). Its edge is the undriven system's stability edge, and its
-  sweep is input scaling. Proposed until the theorems are confirmed.
+  Dambre, Verstraeten, Schrauwen and Massar (2012),
+  [LIT-2971](../literature.d/LIT-2971.md), read in
+  [NOTE-2244](../notes.d/NOTE-2244.md) with the supplement. The bound needs
+  only i.i.d. input, a linear readout and infinite data; fading memory and
+  full rank are the conditions for equality; unobserved noise is a further
+  input and takes part of the total. The record uses it for
+  [CLAIM-809](../claims.d/CLAIM-809.md)'s bound
+  ([ARG-128](../arguments.d/ARG-128.md)) and
+  [CLAIM-814](../claims.d/CLAIM-814.md), which is an instance of Theorem 7
+  ([ARG-146](../arguments.d/ARG-146.md)). Its edge is the undriven system's
+  stability edge, and its sweep is input scaling.
 ---
 <!-- pattern-ok-file: retired-citations ARG-128, ARG-146 — Proposed; the claims that use this reading, and the arguments of 2026-11-21 -->
 

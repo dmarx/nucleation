@@ -12,11 +12,16 @@ statement: >-
   positive-definite diffusive coupling on a connected graph this gives
   global exponential synchronization above a threshold set by the
   Laplacian's spectrum, with the common phase left to initial conditions
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 source:
 - LIT-2837
 tags:
@@ -36,9 +41,9 @@ bears_on:
 - QUESTION-063
 - QUESTION-147
 summary: >-
-  From the reading of [LIT-2837](../literature.d/LIT-2837.md) in [NOTE-2096](../notes.d/NOTE-2096.md). The partial
-  contraction the reading of Lohmiller and Slotine found missing.
-  Proposed until its promote_when is met.
+  From the reading of [LIT-2837](../literature.d/LIT-2837.md) in
+  [NOTE-2096](../notes.d/NOTE-2096.md). The partial contraction the reading
+  of Lohmiller and Slotine found missing.
 ---
 
 # THEORY-2044: Partial contraction yields synchronization

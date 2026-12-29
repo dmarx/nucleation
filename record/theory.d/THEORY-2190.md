@@ -21,11 +21,16 @@ statement: >-
   CIFAR100 and TinyImageNet this improves cross-model retrieval
   compatibility over Euclidean alignment baselines at little cost to the new
   model, most of all when the architecture changes
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - representation-learning
 - information-retrieval
@@ -33,14 +38,15 @@ date: '2026-11-22'
 source:
 - LIT-2989
 summary: >-
-  Bui, Yang, Chen, Neves, Ju, Ying, Shah & Zhao (2025), [LIT-2989](../literature.d/LIT-2989.md), read in
-  [NOTE-2281](../notes.d/NOTE-2281.md). Temporal cone restriction as a soft regularizer, and it
-  works. The sharp edges: the hinge is weighted 0.3 and cone satisfaction
-  is never reported; the cones are per item, between two separately
-  trained models; one run per configuration; and the clipping radius must
-  rise at every update, which the authors list as a limitation and which
-  follows from the cone geometry ([CLAIM-860](../claims.d/CLAIM-860.md)). Proposed until
-  replicated.
+  Bui, Yang, Chen, Neves, Ju, Ying, Shah & Zhao (2025),
+  [LIT-2989](../literature.d/LIT-2989.md), read in
+  [NOTE-2281](../notes.d/NOTE-2281.md). Temporal cone restriction as a soft
+  regularizer, and it works. The sharp edges: the hinge is weighted 0.3 and
+  cone satisfaction is never reported; the cones are per item, between two
+  separately trained models; one run per configuration; and the clipping
+  radius must rise at every update, which the authors list as a limitation
+  and which follows from the cone geometry
+  ([CLAIM-860](../claims.d/CLAIM-860.md)).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-860 — Proposed; the assistant's derivation of the norm growth -->
 

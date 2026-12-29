@@ -21,7 +21,7 @@ statement: >-
   if intentional agency suffices for moral personhood, which French asserts
   but here says he cannot further argue, such a corporation is a
   full-fledged moral person
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -34,6 +34,11 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - social-ontology
 - personhood
@@ -42,13 +47,13 @@ date: '2026-10-05'
 source:
 - LIT-727
 summary: >-
-  French (1979), [LIT-727](../literature.d/LIT-727.md). Moral persons are non-eliminable subjects
-  of accountability, so intentional agents. A corporation's CID Structure
-  licenses redescribing members' acts as corporate acts, and an act that
-  implements established corporate policy is done for corporate reasons.
-  Proposed: the step from agency to moral personhood is asserted, and
-  corporate intentionality is shown by licensed redescription, not by any
-  test.
+  French (1979), [LIT-727](../literature.d/LIT-727.md). Moral persons are
+  non-eliminable subjects of accountability, so intentional agents. A
+  corporation's CID Structure licenses redescribing members' acts as
+  corporate acts, and an act that implements established corporate policy is
+  done for corporate reasons. The step from agency to moral personhood is
+  asserted, and corporate intentionality is shown by licensed redescription,
+  not by any test.
 answers:
 - QUESTION-009
 ---

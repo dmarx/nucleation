@@ -23,7 +23,7 @@ statement: >-
   distribution on a modified loss, isotropic in the Hessian's column space,
   with probability currents that keep it oscillating, so its speed and
   spread are set by the learning rate, momentum and batch size
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-20'
@@ -37,6 +37,11 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - learning-theory
 - loss-landscapes
@@ -48,17 +53,18 @@ source:
 extends:
 - THEORY-779
 summary: >-
-  Kunin et al. (2021), [LIT-1011](../literature.d/LIT-1011.md), read in [NOTE-711](../notes.d/NOTE-711.md). Modelled as an
-  underdamped Langevin equation with noise covariance proportional to the
-  Hessian, SGD at the end of training converges to a nonequilibrium
-  stationary state: Gibbs on a modified loss whose curvature undoes the
-  Hessian's anisotropy, with inverse temperature S(1 − β²), in broken
-  detailed balance. A ResNet-18 on ImageNet explores isotropically in a
-  plane where the loss is anisotropic, oscillates at Hessian-dependent
-  rates, and moves at the predicted speed across a hyperparameter sweep.
-  For the learned-structure line, a trained solution is in part a property
-  of the regime that trained it. Proposed: the deep-learning evidence is
-  one network, under assumptions the paper concedes are strained.
+  Kunin et al. (2021), [LIT-1011](../literature.d/LIT-1011.md), read in
+  [NOTE-711](../notes.d/NOTE-711.md). Modelled as an underdamped Langevin
+  equation with noise covariance proportional to the Hessian, SGD at the end
+  of training converges to a nonequilibrium stationary state: Gibbs on a
+  modified loss whose curvature undoes the Hessian's anisotropy, with
+  inverse temperature S(1 − β²), in broken detailed balance. A ResNet-18 on
+  ImageNet explores isotropically in a plane where the loss is anisotropic,
+  oscillates at Hessian-dependent rates, and moves at the predicted speed
+  across a hyperparameter sweep. For the learned-structure line, a trained
+  solution is in part a property of the regime that trained it. The
+  deep-learning evidence is one network, under assumptions the paper
+  concedes are strained.
 bears_on:
 - QUESTION-069
 ---

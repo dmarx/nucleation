@@ -19,7 +19,7 @@ statement: >-
   that the organism produces and that, sensitive to the state of the
   system or its environment, modulate which of its constitutive
   constraints operate and so steer it among viable regimes
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-08'
@@ -29,6 +29,11 @@ history:
     closure, not regulation instead of closure, and control constraints
     are sensitive to state, not triggered by perturbations (NOTE-2489,
     pp. 8-9).
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2489), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - philosophy-of-biology
 - agency
@@ -38,17 +43,14 @@ source:
 bears_on:
 - QUESTION-580
 summary: >-
-  Bich, Organisational teleology 2.0 (2024). The account the record
-  expects to draw from the work, attributed at the owner's direction of
-  2026-12-04 ("file anticipated readings from here forward. register the
-  LITs deferred."). It is stated from the assistant's prior knowledge of
-  the work. The work is unread, so the statement is unverified until
-  read, and the record may build on it meanwhile: a claim resting on it
-  carries its Proposed standing, and is a reason to read the work sooner
-  (the owner, 2026-12-02). Filed from A's survey of research on
-  organizational autonomy, which the owner pasted on 2026-12-05. The
-  wording is the assistant's (Claude, in this session); adopting it is
-  the owner's call.
+  Bich, Organisational teleology 2.0 (2024). The account the record expected
+  to draw from the work, attributed at the owner's direction of 2026-12-04
+  ("file anticipated readings from here forward. register the LITs
+  deferred."). It was first stated from the assistant's prior knowledge,
+  before the work was read; the reading of 2026-12-08 (NOTE-2489) confirms
+  it with corrections, which the statement carries. Filed from A's survey of
+  research on organizational autonomy, which the owner pasted on 2026-12-05.
+  The wording is the assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations TERM-241, TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
 
@@ -67,8 +69,8 @@ in regulatory control, dedicated second-order constraints that the organism
 produces and that, triggered by perturbations, modulate which of its
 constitutive constraints operate and so steer it among viable regimes.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is NOTE-2489.
 
 ## Bearing on the record
 

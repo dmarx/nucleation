@@ -13,11 +13,16 @@ statement: >-
   parts come apart: realizability (the tolerance frontier), realization
   (governance frustration), maintenance (viability) and the allocation of
   the tolerance each demand gives up
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-06'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -58,12 +63,12 @@ bears_on:
 summary: >-
   A positive account, filed at the owner's U33 of the exchange "Assess SDT
   Coverage" (2026-11-02): "are there any positive accounts or even just
-  hypotheses we should consider documenting on the record (even if just
-  as proposals)?" It joins the owner's U27, "compatibility of tolerance
-  bounds", to [CLAIM-354](CLAIM-354.md)'s "motivational integration", which the record
-  names and does not analyse. The wording is A29's, sharpened by the
-  reader of U27–U29; adopting it is the owner's call. Proposed: the
-  identification is argued, and its formal half is [CLAIM-538](CLAIM-538.md).
+  hypotheses we should consider documenting on the record (even if just as
+  proposals)?" It joins the owner's U27, "compatibility of tolerance
+  bounds", to [CLAIM-354](CLAIM-354.md)'s "motivational integration", which
+  the record names and does not analyse. The wording is A29's, sharpened by
+  the reader of U27–U29. The identification is argued, and its formal half
+  is [CLAIM-538](CLAIM-538.md).
 ---
 
 # CLAIM-534: Motivational integration as demands jointly met

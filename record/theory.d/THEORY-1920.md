@@ -12,7 +12,13 @@ statement: >-
   takes effect through built-in safeguards, interactive control and ex-ante
   contestation of design choices, and after it through review and
   intervention requests, which are necessarily post hoc
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    A remark removed from the `source` field, which now holds the code
+    alone.
 tags:
 - society-and-governance
 - philosophy-of-technology
@@ -21,7 +27,7 @@ promote_when: >-
   practices, the lifecycle scope of contestability, and the statement that
   subjects' intervention requests are necessarily post hoc
 source:
-- LIT-2684 (the new LIT for Alfrink et al.)
+- LIT-2684
 corroborates:
 - CLAIM-706
 bears_on:

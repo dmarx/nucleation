@@ -16,11 +16,16 @@ statement: >-
   to a factor 1 + o(1), and each metastable point owns one low-lying
   eigenvalue equal to the inverse of that time, with an eigenvector near the
   valley's indicator
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - probabilistic-modeling
 - mathematics
@@ -33,10 +38,10 @@ bears_on:
 - QUESTION-500
 summary: >-
   The sharp, large-N metastability result the record lacked beside its
-  logarithmic Freidlin–Wentzell holdings ([THEORY-1366](THEORY-1366.md), [THEORY-1370](THEORY-1370.md)). It
-  bears on the record's commute-time tree ([CLAIM-780](../claims.d/CLAIM-780.md)) by giving its
-  general reversible counterpart with a size-independent slack. Proposed
-  until its promote_when is met.
+  logarithmic Freidlin–Wentzell holdings ([THEORY-1366](THEORY-1366.md),
+  [THEORY-1370](THEORY-1370.md)). It bears on the record's commute-time tree
+  ([CLAIM-780](../claims.d/CLAIM-780.md)) by giving its general reversible
+  counterpart with a size-independent slack.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1366, THEORY-1370 — Proposed; cited in the readings of 2026-11-21 -->
 

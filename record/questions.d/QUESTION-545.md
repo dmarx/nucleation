@@ -4,7 +4,12 @@ status: Answered
 formerly:
 - QUESTION-tmp5jhwd
 title: "What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary no longer calls CLAIM-1453 Proposed (ADR-188); it is Active.
 tags:
 - design-rationale
 - society-and-governance
@@ -15,16 +20,19 @@ line:
 - record-as-apparatus
 - organizational-normativity
 summary: >-
-  The owner's, at U8 of the exchange "Alignment consequences brainstorm" (ChatGPT, 2026-11-26): "let's pretend luria didn't already exist
-  and we were trying to come up with a platform for governing institutional
-  alignment and ongoing development. according to nucleation's account,
-  what should our requirements be?" Filed in the owner's voice, as a
-  question: it asks the record's account to yield a specification, so that
-  which of Luria's features the account requires, and which it does not,
-  can be seen. A15 answered it ([CLAIM-1453](../claims.d/CLAIM-1453.md), A's, Proposed), and
-  [LEAD-304](../leads.d/LEAD-304.md) holds its tests. The record held Luria as an apparatus for
-  its own objects ([CLAIM-469](../claims.d/CLAIM-469.md)) and questions of what a governed record does
-  to its collaborators ([QUESTION-519](QUESTION-519.md)), not this question.
+  The owner's, at U8 of the exchange "Alignment consequences brainstorm"
+  (ChatGPT, 2026-11-26): "let's pretend luria didn't already exist and we
+  were trying to come up with a platform for governing institutional
+  alignment and ongoing development. according to nucleation's account, what
+  should our requirements be?" Filed in the owner's voice, as a question: it
+  asks the record's account to yield a specification, so that which of
+  Luria's features the account requires, and which it does not, can be seen.
+  A15 answered it ([CLAIM-1453](../claims.d/CLAIM-1453.md), A's), and
+  [LEAD-304](../leads.d/LEAD-304.md) holds its tests. The record held Luria
+  as an apparatus for its own objects
+  ([CLAIM-469](../claims.d/CLAIM-469.md)) and questions of what a governed
+  record does to its collaborators ([QUESTION-519](QUESTION-519.md)), not
+  this question.
 ---
 
 # QUESTION-545: What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model?

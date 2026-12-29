@@ -20,7 +20,7 @@ statement: >-
   combination of parallel and serial flexures, and comparing constraint
   orders with the system's constraint space classifies a design as exactly,
   over- or under-constrained
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-11'
@@ -32,6 +32,11 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - natural-sciences
 - mathematics
@@ -39,12 +44,13 @@ date: '2026-11-05'
 source:
 - LIT-2069
 summary: >-
-  Hopkins (2013), [LIT-2069](../literature.d/LIT-2069.md), read in full in [NOTE-1580](../notes.d/NOTE-1580.md). Proposed:
-  the rules follow from linear reciprocity of screw spaces and are stated
-  with design examples, but there is no experiment and no independent
-  check, and the library's completeness rests on Hopkins (2010),
-  [LIT-2042](../literature.d/LIT-2042.md). It excludes interconnected limbs, is kinematic only, and
-  its over-constraint test says nothing of misfit stress.
+  Hopkins (2013), [LIT-2069](../literature.d/LIT-2069.md), read in full in
+  [NOTE-1580](../notes.d/NOTE-1580.md). The rules follow from linear
+  reciprocity of screw spaces and are stated with design examples, but there
+  is no experiment and no independent check, and the library's completeness
+  rests on Hopkins (2010), [LIT-2042](../literature.d/LIT-2042.md). It
+  excludes interconnected limbs, is kinematic only, and its over-constraint
+  test says nothing of misfit stress.
 bears_on:
 - QUESTION-383
 ---

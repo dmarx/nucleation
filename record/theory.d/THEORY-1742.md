@@ -5,13 +5,18 @@ formerly:
 - THEORY-tmp706lw
 title: 'Vocabulary development needs version control'
 statement: >-
-  - **Sentence**: Halilaj, Grangel-González, Coskun and Auer (2016) argue
-  that collaborative vocabulary development needs version control at its
-  core and propose Git4Voc, which develops vocabularies in Git with
-  discussion in issues, provenance in commit history, role checks in hooks,
-  and syntax and best-practice validation that cancels a commit that fails.
-  -
-version: 1
+  Halilaj, Grangel-González, Coskun and Auer (2016) argue that collaborative
+  vocabulary development needs version control at its core and propose
+  Git4Voc, which develops vocabularies in Git with discussion in issues,
+  provenance in commit history, role checks in hooks, and syntax and
+  best-practice validation that cancels a commit that fails.
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    Stray markup removed from the statement and the account; the wording is
+    unchanged.
 tags:
 - databases
 - design-rationale
@@ -33,5 +38,4 @@ summary: >-
 
 ## The account
 
-- **Sentence**: Halilaj, Grangel-González, Coskun and Auer (2016) argue that collaborative vocabulary development needs version control at its core and propose Git4Voc, which develops vocabularies in Git with discussion in issues, provenance in commit history, role checks in hooks, and syntax and best-practice validation that cancels a commit that fails.
--
+Halilaj, Grangel-González, Coskun and Auer (2016) argue that collaborative vocabulary development needs version control at its core and propose Git4Voc, which develops vocabularies in Git with discussion in issues, provenance in commit history, role checks in hooks, and syntax and best-practice validation that cancels a commit that fails.

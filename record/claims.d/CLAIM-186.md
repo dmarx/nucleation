@@ -9,7 +9,7 @@ statement: >-
   material arrives relative to how fast it is anchored, so a fast, prolific
   exchange branches, as a crystal grown far from equilibrium does, and a
   project memory stabilizes an argument by keeping anchoring up with arrival
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-11'
@@ -60,6 +60,11 @@ history:
 - version: 7
   date: '2026-12-07'
   note: status
+- version: 8
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -82,14 +87,14 @@ rests_on:
 uses:
 - TERM-052
 summary: >-
-  Proposed by the assistant on 2026-10-11, while correcting its own
-  crystal analogy ([CLAIM-181](CLAIM-181.md)), and filed at the owner's request
+  Proposed by the assistant on 2026-10-11, while correcting its own crystal
+  analogy ([CLAIM-181](CLAIM-181.md)), and filed at the owner's request
   rather than on a second occurrence. The analogy is to morphological
-  instability. Near equilibrium a growing crystal faces over, and far
-  from it the faces branch. The evidence so far is anecdotal. The fastest
-  stretch of the translation exchange carried two moves of thesis, and
-  drift has not been measured against pace. There is no slow exchange to
-  compare it with, so the claim is Proposed and untested.
+  instability. Near equilibrium a growing crystal faces over, and far from
+  it the faces branch. The evidence so far is anecdotal. The fastest stretch
+  of the translation exchange carried two moves of thesis, and drift has not
+  been measured against pace. There is no slow exchange to compare it with,
+  so the claim is untested.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-323, THEORY-325 — Proposed; the accounts filed from the readings of LIT-931, LIT-929 and LIT-932, cited in the note of 2026-10-11 and not leaned on -->
 <!-- pattern-ok-file: retired-citations CLAIM-133 — Superseded; cited as the history of a thesis or term, whose change is the point -->

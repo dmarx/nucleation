@@ -21,11 +21,16 @@ statement: >-
   simulated scans with the random seeding, and persist with a shape fixed by
   resonator and pump until the pump is switched off or the detuning is
   pushed beyond the small thermal triangles
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - natural-sciences
 - complex-systems
@@ -38,15 +43,16 @@ bears_on:
 - QUESTION-398
 summary: >-
   Herr, Brasch, Jost, Wang, Kondratiev, Gorodetsky and Kippenberg (2014),
-  [LIT-2204](../literature.d/LIT-2204.md), read in [NOTE-1692](../notes.d/NOTE-1692.md) from arXiv v3; experiment in one
-  MgF2 resonator, simulation of the coupled-mode (Lugiato-Lefever)
-  equations without thermal effects, and approximate analytics. Proposed:
-  the window rests on an infinite-domain analysis the record has not read,
-  and the equations were read from a page image because extraction drops
-  square roots. It does not say that formation shows hysteresis (no
-  reverse sweep is reported), how fast a soliton vanishes after switch-off
-  (not measured), or how the number of solitons varies between
-  experimental runs (reported for simulations only).
+  [LIT-2204](../literature.d/LIT-2204.md), read in
+  [NOTE-1692](../notes.d/NOTE-1692.md) from arXiv v3; experiment in one MgF2
+  resonator, simulation of the coupled-mode (Lugiato-Lefever) equations
+  without thermal effects, and approximate analytics. The window rests on an
+  infinite-domain analysis the record has not read, and the equations were
+  read from a page image because extraction drops square roots. It does not
+  say that formation shows hysteresis (no reverse sweep is reported), how
+  fast a soliton vanishes after switch-off (not measured), or how the number
+  of solitons varies between experimental runs (reported for simulations
+  only).
 ---
 # THEORY-1500: Kerr solitons exist in a detuning window
 

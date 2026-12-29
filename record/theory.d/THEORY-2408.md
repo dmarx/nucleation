@@ -17,11 +17,16 @@ statement: >-
   locally invariant slow manifold within order of that ratio of it, on which
   the flow is a regular perturbation of the reduced slow flow, and that its
   stable and unstable manifolds and their fibrations persist with it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - mathematics
 - complex-systems
@@ -34,10 +39,7 @@ summary: >-
   of 2026-12-02 ("and yes, go ahead and write expected readings where
   they're still needed"). It is stated from the assistant's prior knowledge
   of the work. The work is unread, so the statement is unverified until
-  read, and the record may build on it meanwhile: a claim resting on it
-  carries its Proposed standing, and is a reason to read the work sooner
-  (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
-  session); adopting it is the owner's call.
+  read. The wording is the assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-781 — the unread source and the entries not in force that the expected account is read against -->
 

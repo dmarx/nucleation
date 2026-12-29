@@ -27,7 +27,13 @@ statement: >-
   at identity and not at structure, so that coding what recurs, not argument
   mapping, is the remedy, and this holds beyond one owner and one assistant
   family
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and a heading no longer say the entry is Proposed (ADR-188);
+    it is Active. What it holds is unchanged.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -50,13 +56,14 @@ rests_on:
 answers:
 - QUESTION-037
 summary: >-
-  The comparative and general half of [CLAIM-177](CLAIM-177.md) version 1, split off by
-  the status review of 2026-10-27 ([ADR-057](../decisions.d/ADR-057.md)) and kept Proposed. [CLAIM-177](CLAIM-177.md)
-  now says what the record observed: identity failures recurring across
-  six exchanges with one owner and one assistant family. Whether they
-  outnumber structure defects was counted in one exchange only, and the
-  population is one owner and one family, which [CLAIM-177](CLAIM-177.md)'s own body
-  called "a pattern, not a measurement".
+  The comparative and general half of [CLAIM-177](CLAIM-177.md) version 1,
+  split off by the status review of 2026-10-27
+  ([ADR-057](../decisions.d/ADR-057.md)). [CLAIM-177](CLAIM-177.md) now says
+  what the record observed: identity failures recurring across six exchanges
+  with one owner and one assistant family. Whether they outnumber structure
+  defects was counted in one exchange only, and the population is one owner
+  and one family, which [CLAIM-177](CLAIM-177.md)'s own body called "a
+  pattern, not a measurement".
 ---
 <!-- pattern-ok-file: retired-citations CASE-306 — Proposed; the move-by-move study of 2026-11-22 -->
 <!-- pattern-ok-file: retired-citations CLAIM-176 — Proposed; the dependent whose "exactly" leans on this half -->
@@ -79,7 +86,7 @@ If both hold generally, the remedy follows: code a thing the second time
 it turns up ([CLAIM-176](CLAIM-176.md)), and do not expect argument mapping to help. That
 is the design argument of the nucleating-argument line.
 
-## Why it is Proposed
+## What would settle it
 
 What would settle it is the move-by-move reading the defeater names, done
 on a second exchange and on an exchange with another owner or another

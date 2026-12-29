@@ -26,7 +26,7 @@ statement: >-
   Mental disorders are maintained by self-reinforcing causal loops rather
   than expressing a latent common cause, which is how they can outlast their
   triggers
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-03'
@@ -37,6 +37,11 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - psychopathology-and-treatment
 - complex-systems
@@ -52,15 +57,16 @@ source:
 - LIT-539
 summary: >-
   Three traditions that do not cite one another for it put self-sustaining
-  loops where a latent cause would be. Borsboom ([LIT-547](../literature.d/LIT-547.md)) makes disorder an
-  alternative stable state of a strongly connected symptom network, kept up
-  by hysteresis after its trigger has gone. Salkovskis, Sighvatsson and
-  Sigurdsson ([LIT-538](../literature.d/LIT-538.md)) make it a threat meaning protected by the behaviour
-  it drives. Kendler ([LIT-539](../literature.d/LIT-539.md)) finds causal loops across levels, from genes
-  to culture. The convergence is real; the evidence is indirect,
-  simulated or clinical, and none of it is an individual time series
-  showing hysteresis, so the account is Proposed. It says nothing about
-  what starts a disorder.
+  loops where a latent cause would be. Borsboom
+  ([LIT-547](../literature.d/LIT-547.md)) makes disorder an alternative
+  stable state of a strongly connected symptom network, kept up by
+  hysteresis after its trigger has gone. Salkovskis, Sighvatsson and
+  Sigurdsson ([LIT-538](../literature.d/LIT-538.md)) make it a threat
+  meaning protected by the behaviour it drives. Kendler
+  ([LIT-539](../literature.d/LIT-539.md)) finds causal loops across levels,
+  from genes to culture. The convergence is real; the evidence is indirect,
+  simulated or clinical, and none of it is an individual time series showing
+  hysteresis. It says nothing about what starts a disorder.
 bears_on:
 - QUESTION-045
 ---
@@ -124,7 +130,7 @@ constituents of a symptom or of a connection. Salkovskis's loop runs
 through exactly those. Kendler's runs across genes, persons and cultures.
 That the three converge without citing one another for it is the
 account's strength. That none of them measures a loop in an individual
-patient is why it is Proposed.
+patient is its limit.
 
 ## How it bears on causation, composition and emergence
 

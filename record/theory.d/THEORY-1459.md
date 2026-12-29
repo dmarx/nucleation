@@ -18,11 +18,16 @@ statement: >-
   bureaucracy, stay present on the ground and bargain with taxpayers, while
   unearned income from natural-resource rents or aid does not, and lets
   those capacities decay
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - society-and-governance
 - social-science
@@ -30,13 +35,14 @@ date: '2026-11-05'
 source:
 - LIT-2182
 summary: >-
-  Moore (2004), [LIT-2182](../literature.d/LIT-2182.md), read in [NOTE-1663](../notes.d/NOTE-1663.md): the fiscal (social)
-  contract proposition and its rentier-state converse, with aid counted as
-  a strategic rent, and the further point that easy concessional finance
-  turns governments from negotiating with taxpayers. Proposed: a review
-  that argues from European history and others' cross-national evidence,
-  convincing for oil and, by the author's own account, weak and possibly
-  reverse-caused for aid.
+  Moore (2004), [LIT-2182](../literature.d/LIT-2182.md), read in
+  [NOTE-1663](../notes.d/NOTE-1663.md): the fiscal (social) contract
+  proposition and its rentier-state converse, with aid counted as a
+  strategic rent, and the further point that easy concessional finance turns
+  governments from negotiating with taxpayers. It is a review that argues
+  from European history and others' cross-national evidence, convincing for
+  oil and, by the author's own account, weak and possibly reverse-caused for
+  aid.
 corroborates:
 - CLAIM-602
 ---

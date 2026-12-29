@@ -10,7 +10,13 @@ statement: >-
   accountability is answerability where a specific obligation to others has
   been violated, and differences in warranted response belong to the ethics
   of blame, not to distinct conceptions of responsibility
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    A remark removed from the `source` field, which now holds the code
+    alone.
 tags:
 - ethics
 - moral-psychology
@@ -20,7 +26,7 @@ promote_when: >-
   in the warranted response, are checked against Shoemaker 2011 and found
   to engage his cases as he states them
 source:
-- LIT-2658 (the new LIT for Smith 2012)
+- LIT-2658
 rivals:
 - THEORY-147
 ---

@@ -19,7 +19,7 @@ statement: >-
   that the proposals they examine, including making the agent indifferent
   to whether the button is pressed, each fail at least one desideratum,
   leaving corrigibility an open problem
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-21'
@@ -27,6 +27,11 @@ history:
     "What it does not show" now names Krier (2026) as one side of the
     dispute over whether the results bear on trained systems. Folded in
     from the dated note of 2026-12-05 on Krier's reading.
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2498), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - agency
 - philosophy-of-technology
@@ -37,14 +42,12 @@ bears_on:
 - QUESTION-568
 summary: >-
   Soares, Fallenstein, Yudkowsky and Armstrong, Corrigibility (2015). The
-  account the record expects to draw from the work, attributed at the
+  account the record expected to draw from the work, attributed at the
   owner's direction of 2026-12-02 ("and yes, go ahead and write expected
-  readings where they're still needed"). It is stated from the assistant's
-  prior knowledge of the work. The work is unread, so the statement is
-  unverified until read, and the record may build on it meanwhile: a claim
-  resting on it carries its Proposed standing, and is a reason to read the
-  work sooner (the owner, 2026-12-02). The wording is the assistant's
-  (Claude, in this session); adopting it is the owner's call.
+  readings where they're still needed"). It was first stated from the
+  assistant's prior knowledge, before the work was read; the reading of
+  2026-12-08 (NOTE-2498) confirms it. The wording is the assistant's
+  (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-511 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
@@ -65,8 +68,8 @@ examine, including making the agent indifferent to whether the button is
 pressed, each fail at least one desideratum, leaving corrigibility an open
 problem.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is NOTE-2498.
 
 ## Bearing on the record
 

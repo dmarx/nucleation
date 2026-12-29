@@ -3,8 +3,8 @@ number: 598
 status: Open
 formerly:
 - LEAD-tmpow072
-title: Choose between "orthogonal" and "complements" for the claim on dependence
-  and organization
+title: Choose between "orthogonal" and "complements" for the claim that paperclip
+  maximizing is already here
 stage: specified
 delegation: human
 method:
@@ -29,7 +29,7 @@ summary: The owner said "orthogonal" (U12); the drafts at A27 and A30 of the
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1398 — named as the entries the choice is about -->
 
-# LEAD-598: Choose between "orthogonal" and "complements" for the claim on dependence and organization
+# LEAD-598: Choose between "orthogonal" and "complements" for the claim that paperclip maximizing is already here
 
 ## Why
 
