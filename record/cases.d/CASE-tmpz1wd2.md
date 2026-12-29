@@ -31,8 +31,8 @@ summary: >-
   Filed at the owner's request of 2026-12-29: "we should record observations
   and insights of our recent work as a case study in nucleation". The work
   was the owner's and the assistant's, across strata-g, mantle, luria and
-  this record. It serves CLAIM-tmpgsrzp, which it grounds, and
-  CLAIM-tmpr6xm2 and CLAIM-tmpxqkw6, which it illustrates. The account and
+  this record. It serves [CLAIM-tmpgsrzp](../claims.d/CLAIM-tmpgsrzp.md), which it grounds, and
+  [CLAIM-tmpr6xm2](../claims.d/CLAIM-tmpr6xm2.md) and [CLAIM-tmpxqkw6](../claims.d/CLAIM-tmpxqkw6.md), which it illustrates. The account and
   the observations are the assistant's (Claude, in this session), who also
   did the work, so nobody independent has checked how the episodes are read.
 ---
@@ -103,7 +103,7 @@ The first point is the owner's observation. The rest are the assistant's.
 
 - **Regluing need not restore the original.** Episodes 2, 3 and 4 each ended in
   something that resembles what was cut and is not equivalent to it
-  (CLAIM-tmpgsrzp).
+  ([CLAIM-tmpgsrzp](../claims.d/CLAIM-tmpgsrzp.md)).
 - **The cut found what the parts had in common.** While the key belonged to the
   marks, nothing showed that an entry needs only a name, a sign and a test.
   That was found by taking it out for a second use.
@@ -114,21 +114,21 @@ The first point is the owner's observation. The rest are the assistant's.
   rule that a superseded entry must name its successor is still copied on 16
   schemes, because a relation in luria cannot carry a rule. The remedy proposed
   is to let it (dmarx/luria#529), which would separate the rule from
-  the scheme. It has not been built (CLAIM-tmpxqkw6).
+  the scheme. It has not been built ([CLAIM-tmpxqkw6](../claims.d/CLAIM-tmpxqkw6.md)).
 - **Being self-contained can cost a copy.** The viewer is one file that imports
   nothing, so that it can be pasted into any page. For that reason it has its
   own copy of the code that assigns marks, and a test holds the two copies
-  equal. This tells against a simple reading of CLAIM-tmpr6xm2.
+  equal. This tells against a simple reading of [CLAIM-tmpr6xm2](../claims.d/CLAIM-tmpr6xm2.md).
 
 ## What it cannot show
 
 - **That any cut was necessary.** Other routes were open: the key could have
   been written into mantle, or the panel kept and restyled. The case shows a
-  route that worked (QUESTION-tmpk6iho).
+  route that worked ([QUESTION-tmpk6iho](../questions.d/QUESTION-tmpk6iho.md)).
 - **What the parts are worth later.** The work is days old, and at filing
   dmarx/strata-g#840 and dmarx/mantle#112 are open pull requests.
 - **Anything about rates or frequency.** The five episodes were chosen because
   they suit the point. Work in the same days that needed no cut is not counted.
 - **That inquiry works this way.** This is software and configuration. Whether
-  an argument's parts behave alike is a further step, which CLAIM-tmpxqkw6
+  an argument's parts behave alike is a further step, which [CLAIM-tmpxqkw6](../claims.d/CLAIM-tmpxqkw6.md)
   takes and this case does not support.

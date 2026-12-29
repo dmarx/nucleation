@@ -33,7 +33,7 @@ summary: >-
   The owner's, 2026-12-29: "slicing things up into small parts (e.g.
   excising and individuating the legend component) makes it possible to glue
   them back together again in similar but nonequivalent ways." Active as a
-  claim of possibility, which CASE-tmpz1wd2 witnesses. The wording of the
+  claim of possibility, which [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) witnesses. The wording of the
   statement is the assistant's (Claude, in this session), and adopting it is
   the owner's call.
 ---
@@ -47,7 +47,7 @@ parts are individuated, so that each can be picked out, left out or altered
 without the rest, there are more things to do with it, and one is to put the
 parts together differently.
 
-CASE-tmpz1wd2 has three instances. The clearest is the key to a graph. A
+[CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) has three instances. The clearest is the key to a graph. A
 legend for links, fixed in a side panel, has a counterpart that sits under the
 drawing, explains nodes, follows what the reader picks and picks out the nodes
 an entry is about. The two are alike in what they are for, and neither can
@@ -68,6 +68,6 @@ were not similar, it would be another thing that happens to share some parts.
 
 ## Beside it
 
-CLAIM-583 shows that two systems can agree on which of their parts fit together
+[CLAIM-583](CLAIM-583.md) shows that two systems can agree on which of their parts fit together
 and still differ in what can be reached from where. That is a formal instance of
 wholes that match in one respect and are not equivalent.

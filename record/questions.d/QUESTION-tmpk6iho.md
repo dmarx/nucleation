@@ -14,7 +14,7 @@ line:
 summary: >-
   Raised by the assistant (Claude, in this session) in filing the owner's
   observation of 2026-12-29 that such reconfigurations "may be necessary to
-  progress an inquiry". CASE-tmpz1wd2 shows one working and not that it was
+  progress an inquiry". [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) shows one working and not that it was
   needed.
 ---
 
@@ -22,9 +22,9 @@ summary: >-
 
 ## Why it is a question
 
-CLAIM-tmpxqkw6 says that splitting a thing and assembling its parts
+[CLAIM-tmpxqkw6](../claims.d/CLAIM-tmpxqkw6.md) says that splitting a thing and assembling its parts
 differently can open a way to a consolidation that was blocked. "Can" is
-supported by one case. "Must" is not: in CASE-tmpz1wd2 other routes were
+supported by one case. "Must" is not: in [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) other routes were
 open, and nobody compared them.
 
 ## What would count as an answer
@@ -32,7 +32,7 @@ open, and nobody compared them.
 - **Necessity, in a model.** A set of configurations, the moves between them and
   a target, in which every path to the target passes through a configuration not
   equivalent to the start, with merging and equivalence-keeping moves alone
-  shown not to reach it. CLAIM-568 and CLAIM-571 have the vocabulary: no path
+  shown not to reach it. [CLAIM-568](../claims.d/CLAIM-568.md) and [CLAIM-571](../claims.d/CLAIM-571.md) have the vocabulary: no path
   at all, or a path that costs more than there is.
 - **Cost, where it is not necessary.** The peak cost of the route through the
   split against that of the best route without it.

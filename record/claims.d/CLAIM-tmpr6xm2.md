@@ -27,7 +27,7 @@ line:
 bears_on:
 - QUESTION-579
 summary: >-
-  The owner's, 2026-12-29, on the work in CASE-tmpz1wd2: "locality
+  The owner's, 2026-12-29, on the work in [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md): "locality
   facilitates consolidation". The owner's words are the title. The statement
   is the assistant's reading of them (Claude, in this session), and adopting
   it is the owner's call. Proposed because one case, chosen after the fact,
@@ -43,7 +43,7 @@ To replace several versions of a thing by one, someone has to find them all, see
 what they share, and check that nothing else relied on the differences. All three
 are cheaper when what bears on the thing is in one place.
 
-In CASE-tmpz1wd2, the wording of this record's relations could be merged
+In [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md), the wording of this record's relations could be merged
 once there was a single place in the configuration for it, and the result could
 be checked by comparing the configuration before and after. The key under the
 graph could serve a second use once it no longer sat inside the code for the
@@ -55,15 +55,15 @@ first.
 
 - **All of one thing in one place.** This is the sense the claim uses.
 - **Self-contained, needing nothing from outside.** This can work against
-  consolidation. The graph viewer in CASE-tmpz1wd2 is a single file that
+  consolidation. The graph viewer in [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) is a single file that
   imports nothing, and has to hold a second copy of code the application also
   has.
 
 ## What it does not say
 
-- That consolidation is always worth making. CLAIM-1857 holds that development
+- That consolidation is always worth making. [CLAIM-1857](CLAIM-1857.md) holds that development
   refines in some places and coarsens in others.
 - That locality is enough. Things in one place may still differ in a way that
   matters, and then merging them loses something.
-- Anything about consolidation only in the sense of TERM-182, which is about
+- Anything about consolidation only in the sense of [TERM-182](../terms.d/TERM-182.md), which is about
   entries of the record. Here it is any replacement of several versions by one.
