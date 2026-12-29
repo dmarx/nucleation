@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfcufz
 title: 'A learner''s model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence as a model of that movement is partly a population achievement'
+short_label: "Foresight needs others"
 statement: >-
   Since a single uncopied learner cannot observe the effect of
   alternative acquisitions at any one of its states, the accuracy of its

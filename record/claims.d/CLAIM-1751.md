@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfa1gr
 title: 'Self-play is an endogenous curriculum that makes the movement of a learner''s problem distribution observable, but a curriculum that moves with the learner is not thereby developmentally informed'
+short_label: "Self-play as curriculum"
 statement: >-
   In self-play the learner's acquired capabilities generate the
   distribution of problems it next learns from, so the movement of its

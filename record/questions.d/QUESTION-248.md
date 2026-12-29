@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmphwjsk
 title: 'In a stable linear Gaussian VAR(1), does a scalar linear coarse variable whose reduced dynamics carry memory admit an exact finite-dimensional Markovian augmentation?'
+short_label: "Finite memory in VAR(1)?"
 version: 1
 tags:
 - complex-systems

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpkefdg
 title: 'What makes the terms on which an organization''s sustaining activities are organized unjust, so that an organization reproducing them exploits the participants it depends on and does not only subordinate them?'
+short_label: "What makes terms unjust?"
 version: 2
 history:
 - version: 2

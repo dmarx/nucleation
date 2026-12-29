@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwc2nk
 title: 'Infinite-intensity α-Rank tracks sink components'
+short_label: "α-Rank finds sinks"
 statement: >-
   The α-Rank chain over pure strategy profiles, built from Fermi-imitation
   fixation probabilities in finite populations with rare mutation, has a

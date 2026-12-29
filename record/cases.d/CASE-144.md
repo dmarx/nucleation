@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp4ozxp
 title: 'The evaluator that stops tracking'
+short_label: "Evaluator stops tracking"
 statement: >-
   The evaluator that stops tracking: two populations of specialists with
   identical capabilities and task streams, one scored against independent

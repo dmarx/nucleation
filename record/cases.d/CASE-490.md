@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpodqth
 title: 'A million one-dollar extractions'
+short_label: "A million $1 extractions"
 version: 1
 standing: fictional
 kind: thought-experiment

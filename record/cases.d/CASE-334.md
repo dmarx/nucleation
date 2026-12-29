@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpwyp15
 title: 'Block test on a phi4 kink and Kuramoto cluster'
+short_label: "Block test on phi4 kink"
 statement: >-
   Compensation, entrainment and the block test measured by computation in
   two closed modes that are not blocks, the kink of a phi4 lattice and the

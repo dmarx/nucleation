@@ -14,6 +14,7 @@ promote_when: >-
   implementation capability than comparable organizations rewarded for
   performance or loaded gradually.
 title: 'Mimicry and premature loading stall states'
+short_label: "Mimicry stalls states"
 statement: >-
   Many low-capability states, at their measured pace of improvement, would
   take centuries to millennia to reach high state capability, and the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpv2pte
 title: 'Challenger to Columbia'
+short_label: "Challenger to Columbia"
 statement: >-
   Challenger to Columbia: NASA corrected its launch decisions and its safety
   organization after 1986, and the Columbia board found in 2003 that related

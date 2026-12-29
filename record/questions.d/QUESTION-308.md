@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcfxdl
 title: 'Do the process effects of implementation intentions, the immediacy, efficiency under load and running without conscious intent of the planned response and the better detection of its cue, survive correction for publication bias or preregistered replication, and do they mediate goal attainment rather than merely accompany it?'
+short_label: "If-then plans automatic?"
 version: 2
 history:
 - version: 2

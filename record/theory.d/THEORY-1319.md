@@ -17,6 +17,7 @@ promote_when: >-
   satisfaction while mediator and outcome are self-reports measured
   together.
 title: 'Extrinsic attainment adds no well-being'
+short_label: "Empty extrinsic success"
 statement: >-
   In Niemiec, Ryan and Deci's post-college sample, attaining intrinsic
   aspirations went with more well-being and less ill-being, and attaining

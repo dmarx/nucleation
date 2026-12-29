@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2s146
 title: 'Design a matched-outcome contrast for group agency'
+short_label: "Design group-agency test"
 version: 1
 stage: idea
 delegation: agent

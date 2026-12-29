@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxf70b
 title: "Delegating a record's upkeep can widen its governance"
+short_label: "Delegation can empower"
 statement: >-
   Externalizing a record's remembering, reference tracking, indexing,
   consistency checking, review worklists and drafting to software and AI

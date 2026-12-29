@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpilsf5
 title: 'Is the presheaf of causal functions on a space of input histories, with the lowerset topology, a sheaf exactly when the space has no solipsistic contextuality witness, as Theorem 2.34 of The Topology of Causality states?'
+short_label: "Are causal maps a sheaf?"
 version: 1
 tags:
 - contextuality

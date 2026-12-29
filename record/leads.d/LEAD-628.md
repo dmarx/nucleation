@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow110
 title: Decide whether to add the Fredericksen study to the zombie-ant case's
   reported works
+short_label: "Add zombie-ant source?"
 stage: specified
 delegation: human
 method:

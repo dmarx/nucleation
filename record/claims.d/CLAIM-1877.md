@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7ihy1
 title: 'Personalized advertising removes the shared object a population needs to scrutinize a campaign collectively, while the advertiser keeps the aggregate view'
+short_label: "Targeting shields ads"
 statement: >-
   A public advertisement is a shared object that others can inspect,
   discuss and challenge, while a personalized one is a transient,

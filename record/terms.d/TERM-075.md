@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpo92fy
 title: 'attributed self'
+short_label: "Attributed self"
 statement: >-
   attributed self, and which sense: held, imagined, imagined audience or
   appropriated

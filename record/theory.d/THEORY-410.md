@@ -15,6 +15,7 @@ promote_when: >-
   settle it, and it does not reach interventionist accounts that do without
   proportionality.
 title: 'BCI decoding fits intention–neural identity'
+short_label: "BCI fits neural identity"
 statement: >-
   Brain–computer interface decoding does not show intentions to be causes
   distinct from their neural realisers: what is many-to-one realised there

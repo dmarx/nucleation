@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpuoufv
 title: 'Run repeated reconstruction chains, cross-modal (text, image, caption, image) against text-only of the same length, scored with an overlapping-context design at each stage'
+short_label: "Run cross-modal chains"
 version: 2
 history:
 - version: 2

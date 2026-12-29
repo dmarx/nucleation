@@ -23,6 +23,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp4g4je
 title: 'Willed agency between agency and selfhood'
+short_label: "Willed agency in between"
 statement: >-
   Willed agency is a kind between agency and selfhood: a control system
   whose behaviour is governed by a will-organization over several regimes is

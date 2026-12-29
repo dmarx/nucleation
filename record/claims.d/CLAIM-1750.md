@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpf0ck8
 title: 'Delegated realization of a will, a constituted will and a reflexively governed will are distinct achievements, and the first does not establish the second'
+short_label: "Delegated isn't own will"
 statement: >-
   Delegated realization of a will, in which a process takes part in
   realizing demands maintained elsewhere, a constituted will, in which an

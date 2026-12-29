@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsj1yx
 title: 'Land Ethic extends value to communities'
+short_label: "Land Ethic's wider value"
 statement: >-
   Wardrope reads Leopold's Land Ethic as giving biotic and human communities
   intrinsic value that extends, rather than replaces, the value of their

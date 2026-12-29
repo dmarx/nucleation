@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CASE-tmp7rnou
 title: 'CoreWeave''s climate-concerned workforce'
+short_label: "CoreWeave's workforce"
 statement: >-
   CoreWeave: a climate-concerned workforce building fossil-powered
   datacenters

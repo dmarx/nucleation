@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpciv40
 title: 'Loot-box whales are at-risk gamblers, not rich'
+short_label: "Whales are risk gamblers"
 statement: >-
   Close and colleagues, pooling six open-access surveys of 7,771 loot-box
   purchasers, find that self-reported loot-box spending is heavily

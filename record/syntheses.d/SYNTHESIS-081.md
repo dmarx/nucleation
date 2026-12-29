@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpgtv7b
 title: 'Criteria for naming a structure, relation open'
+short_label: "When to name a structure"
 statement: >-
   When a structure is worth naming: a candidate is kept when its
   effect-to-noise ratio beats its Occam cost, but only where its model stays

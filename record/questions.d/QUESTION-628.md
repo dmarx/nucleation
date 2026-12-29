@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp13nmy
 title: 'Can an organization reproduce itself by producing members who are free not to reproduce it?'
+short_label: "Can successors be free?"
 version: 1
 tags:
 - self-governance

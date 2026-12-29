@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnvg2n
 title: 'A coral reef'
+short_label: "A coral reef"
 version: 2
 history:
 - version: 2

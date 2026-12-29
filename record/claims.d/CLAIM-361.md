@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq80iq
 title: 'Judge relief against fixed original demands'
+short_label: "Relief needs a baseline"
 statement: >-
   Relief of an organization's frustration must be judged for an identified
   organization against a fixed reference set of its original demands, under

@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the no-estimators claim's title "have no finite-data
   estimators" is narrowed for signalling, now that the signalling-estimators
   lead has built estimators and a test
+short_label: "Narrow estimator claim?"
 stage: specified
 delegation: human
 method:

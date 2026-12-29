@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyfcov
 title: 'Coarse-graining keeps EI only on causal partition'
+short_label: "Lossless EI coarsening"
 statement: >-
   For a discrete mechanism scored with one full-support intervention
   distribution over micro causes at both levels, a coarse-graining of cause

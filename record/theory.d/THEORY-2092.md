@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpowquo
 title: 'Only reasoning-path models compose new facts'
+short_label: "Shortcuts don't compose"
 statement: >-
   He and colleagues find that in a parameter-sharing transformer on a
   synthetic two-hop fact-composition task, models that reach held-out

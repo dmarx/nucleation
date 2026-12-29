@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgu8no
 title: 'Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike'
+short_label: "Extraneous context load"
 statement: >-
   Extraneous cognitive load is material held along a solution path that no
   solution needs, which raises the path's peak without changing the task,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjk3nm
 title: 'Diversity without coverage needs another metric'
+short_label: "Wrong views look alike"
 statement: >-
   Under a pseudometric that compares perspectives by their probabilities of
   answering adequately, no two perspectives are further apart than the

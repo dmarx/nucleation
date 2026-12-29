@@ -12,6 +12,7 @@ promote_when: >-
   the age policy affecting the cost and timing of reclamation and not which
   objects are kept. Whether the lifetime premise holds is not asked.
 title: 'A collector that condemns small regions less often as they age, routing the rare pointers from older to younger objects through entry tables, makes short-lived storage cheap without changing which objects are kept'
+short_label: "Collect by memory age"
 statement: >-
   Lieberman and Hewitt propose a real-time copying collector in which
   memory is divided into small regions tagged by generation, young regions

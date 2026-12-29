@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxdk37
 title: 'Transformers learn function classes in context'
+short_label: "ICL learns functions"
 statement: >-
   Garg and colleagues show that a transformer trained from scratch on
   prompts of input–output pairs from a simple function class learns unseen

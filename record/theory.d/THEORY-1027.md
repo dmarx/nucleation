@@ -17,6 +17,7 @@ promote_when: >-
   objective is named in their data cannot settle it: that is the evidence
   it already rests on.
 title: 'SAEs add to black-box hidden-objective audits'
+short_label: "SAEs aid model audits"
 statement: >-
   In audits of language models for hidden objectives, sparse-autoencoder
   features add to what black-box attacks and semantic search over the

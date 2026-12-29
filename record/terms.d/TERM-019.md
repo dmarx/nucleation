@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmplcspp
 title: 'action-generating regime'
+short_label: "Action-generating regime"
 version: 1
 tags:
 - agency

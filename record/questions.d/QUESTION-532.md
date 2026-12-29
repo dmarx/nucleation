@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpeiurf
 title: "Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground?"
+short_label: "Duties from control?"
 version: 1
 tags:
 - ethics

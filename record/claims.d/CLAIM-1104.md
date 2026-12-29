@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmph25dl
 title: 'Revisable constraints matched to demand timescales'
+short_label: "Fit constraints to tempo"
 statement: >-
   Identity stabilization and adaptability are not two ends of one scale:
   constraints that conserve selected relations across time make coordinated

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpswgqi
 title: "Measure the owner's own noticing of misfits over time against the share noticed by procedures"
+short_label: "Measure owner's noticing"
 version: 1
 stage: idea
 priority: 25

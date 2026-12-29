@@ -13,6 +13,7 @@ promote_when: >-
   such amplification is possible does not settle it, and neither does
   behavioural variability, which noise without amplification also gives.
 title: 'Conflict stirs chaos making choices undetermined'
+short_label: "Torn choices stir chaos"
 statement: >-
   On Kane's account, self-forming actions occur under motivational conflict,
   when tension moves the relevant brain regions away from thermodynamic

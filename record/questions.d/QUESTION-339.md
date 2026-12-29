@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpacesm
 title: 'In a random sample of English-source human translations drawn without a named-entity or alignment filter, annotated by at least two annotators with agreement per category reported, how often per sentence does each language''s translation add material for the target audience, and are measurement and entity explicitations the most frequent types?'
+short_label: "Explicitation base rate?"
 version: 1
 tags:
 - translation

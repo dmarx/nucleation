@@ -11,6 +11,7 @@ promote_when: >-
   selfish AI does not go through in general. Whether the account is right is
   not asserted.
 title: 'That AI development meets the minimal conditions for natural selection says little about which traits it favours, since humans largely set the selective environment'
+short_label: "AI selection by humans"
 statement: >-
   Boudry and Friederich argue that, although the development of AI systems
   may satisfy the minimal conditions for selection, variation, inheritance

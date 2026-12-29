@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4sei8
 title: 'Test-time training beats in-context alone'
+short_label: "Test-time training helps"
 statement: >-
   Given the same few demonstrations, temporarily updating a language model's
   weights on them and then conditioning beats conditioning alone, most on

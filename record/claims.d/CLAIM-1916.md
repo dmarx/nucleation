@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppchwm
 title: 'An advertiser can profit from the gap between what an agent is susceptible to and what serves it, and adaptive targeting has an incentive to keep the gap open'
+short_label: "Susceptibility arbitrage"
 statement: >-
   An advertiser need not create something of value to an agent if it can
   profit from a discrepancy between what the agent is susceptible to and

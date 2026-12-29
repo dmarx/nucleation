@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzeamh
 title: "Does the depth law of deep linear networks hold from starts off the decoupled set: learning time, counted in iterations at the stable step size, bounded in depth when every mode's initial end-to-end gain is of order one, and growing as a power of 1/ε when it is ε, for random orthogonal or small random weights not aligned with the task's singular vectors?"
+short_label: "Does the depth law hold?"
 version: 1
 tags:
 - learning-theory

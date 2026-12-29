@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwl8e3
 title: 'Fused GW interpolates Wasserstein and GW'
+short_label: "Fused GW interpolates"
 statement: >-
   The fused Gromov–Wasserstein discrepancy between two attributed graphs, a
   single coupling that pays (1 − α) for moving node features and α for

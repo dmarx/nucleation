@@ -12,6 +12,7 @@ promote_when: >-
   neither needs nor permits an external justification a general thesis of
   determinism could undermine. Whether the account is true is not asked.
 title: 'Determinism can''t undermine the reactive attitudes'
+short_label: "Reactive attitudes stand"
 statement: >-
   Strawson holds that holding people morally responsible consists in the
   reactive attitudes, which rest on a demand for goodwill or regard; that

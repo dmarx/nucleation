@@ -14,6 +14,7 @@ promote_when: >-
   individual's detection and inference once the coupling is controlled.
   Further illustrative examples cannot settle it.
 title: 'Interaction can gain autonomy of its own'
+short_label: "Interaction autonomy"
 statement: >-
   When coordination between two autonomous agents and the continuation of
   their encounter shape each other, the interaction gains an autonomy of its

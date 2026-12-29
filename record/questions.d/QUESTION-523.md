@@ -6,6 +6,7 @@ formerly:
 title: Against which reference set is an organization scored for a demand that
   was never in its specification, when neither the original specification nor
   its own current one names it?
+short_label: "Scoring unnamed demands?"
 version: 1
 tags:
 - society-and-governance

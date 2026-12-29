@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmxjti
 title: 'Self-governance: authority from grounds'
+short_label: "Grounds over popularity"
 statement: >-
   A perspective governs itself with respect to social judgement to the
   extent that it keeps access to others' judgements of it while making their

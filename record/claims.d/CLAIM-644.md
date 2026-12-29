@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphi4so
 title: 'Inherited trauma''s route unsettled in humans'
+short_label: "Trauma route unsettled"
 statement: >-
   No human study the record has read separates a germline route of inherited
   trauma from the womb, parenting and cultural inheritance, and none of the

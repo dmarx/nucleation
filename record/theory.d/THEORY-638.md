@@ -17,6 +17,7 @@ promote_when: >-
   nor the program can show them. More intuitions about the room cannot
   settle it, since the dispute is over whose intuition the room reports.
 title: 'Running a program isn''t understanding'
+short_label: "Programs aren't minds"
 statement: >-
   Instantiating a formal program is never by itself sufficient for
   understanding or intentionality, since a person can carry out a program

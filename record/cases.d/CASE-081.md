@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpxtzj0
 title: 'Self-maintenance learned for a designer''s reward'
+short_label: "Trained self-maintenance"
 statement: >-
   Self-maintenance learned for a designer's reward: a system that maintains
   itself because it was trained to, and later revises the policy and keeps

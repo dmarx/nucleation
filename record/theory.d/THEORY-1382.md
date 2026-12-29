@@ -16,6 +16,7 @@ promote_when: >-
   checks it, confirms that every finite idempotent algebra with a weak
   near-unanimity term has a polynomial-time CSP.
 title: 'Weak NU polymorphism makes CSPs polynomial'
+short_label: "Weak NU makes CSPs easy"
 statement: >-
   Bulatov shows that for every finite constraint language over a finite
   domain, deciding satisfiability is solvable in polynomial time when the

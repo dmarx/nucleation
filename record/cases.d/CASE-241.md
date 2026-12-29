@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpfobkh
 title: 'Upkeep-set forager against stored-yield forager'
+short_label: "Upkeep vs yield forager"
 statement: >-
   A forager whose expected profile is set by its own upkeep against one
   whose profile is a designer's stored yield: they flag the same silent

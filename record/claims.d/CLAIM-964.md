@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp59ejz
 title: 'Rendering equivalences imply a contextuality bound'
+short_label: "Rendering probe bound"
 statement: >-
   A pragmatic rendering experiment's operational equivalences, equal probe
   predictabilities in the four sign patterns plus one mixture equivalence

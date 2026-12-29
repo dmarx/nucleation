@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzmf41
 title: 'Best agent solves ~25% of DiscoveryBench'
+short_label: "DiscoveryBench at 25%"
 statement: >-
   Majumder et al. (2024) report that on DiscoveryBench, 264 tasks derived
   from published data-driven studies in six domains plus 903 synthetic

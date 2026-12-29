@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxcbet
 title: 'Choice of category decides what is the same'
+short_label: "Category sets sameness"
 statement: >-
   Which category is chosen changes which configurations count as the same:
   in the fundamental groupoid of a degree-4 vertex's configuration space

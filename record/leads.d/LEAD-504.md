@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp4nl98
 title: 'Find long feuds whose record lets the four sources of persistence be told apart'
+short_label: "Find long feud records"
 version: 1
 stage: idea
 method:

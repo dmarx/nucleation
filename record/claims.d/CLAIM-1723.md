@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5gfzu
 title: 'A recorded demonstrated warrant is not independent verification'
+short_label: "Proved isn't verified"
 statement: >-
   That a claim's warrant is recorded as demonstrated does not establish
   that its result has been independently verified, so the record's load-

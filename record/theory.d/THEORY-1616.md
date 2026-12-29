@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpspmaz
 title: 'Payoff to future generations cut cooperation'
+short_label: "Less giving to posterity"
 statement: >-
   Hurlstone et al. report that in a threshold climate game 9 of 10 groups
   reached the target when the saved endowment paid the players the next day,

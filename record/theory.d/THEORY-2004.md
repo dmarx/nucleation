@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1kxhj
 title: 'Logical probability is analytic confirmation'
+short_label: "Logical probability"
 statement: >-
   Carnap (1950) holds that logical probability is degree of confirmation, a
   relation between evidence and hypothesis whose statements are analytic,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt2wef
 title: 'Excess log loss on developmental outcomes splits into information the representation lost and error in reading it'
+short_label: "Foresight error splits"
 statement: >-
   For a learner whose representation R is a function of its history H,
   predicting an outcome Y under a randomly assigned intervention A, the

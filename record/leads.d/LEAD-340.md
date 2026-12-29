@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptd2xm
 title: 'Add a version-pinned citation to luria, a code that names the version or commit it relied on beside the code that follows the entry'
+short_label: "Add version-pinned cites"
 version: 1
 stage: idea
 delegation: human

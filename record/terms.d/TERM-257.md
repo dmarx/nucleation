@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmppks73
 title: 'Dark conferral'
+short_label: "Dark conferral"
 version: 1
 tags:
 - persuasion-and-influence

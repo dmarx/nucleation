@@ -16,6 +16,7 @@ promote_when: >-
   reports of having noticed oneself cannot settle it, since they are what
   is in question.
 title: 'Self-model claims control''s return as one''s act'
+short_label: "Refocus claimed as own"
 statement: >-
   When mental control returns after mind-wandering, the self-model
   represents the return as the person's own act whether or not the person's

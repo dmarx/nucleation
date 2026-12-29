@@ -14,6 +14,7 @@ promote_when: >-
   non-identifiable parameters are unimportant admit log T. The review's
   statement of this does not suffice.
 title: 'Dual control trades performance for information'
+short_label: "Dual control trade-off"
 statement: >-
   Optimal control of a system with unknown dynamics must probe it to learn,
   trading immediate performance for information, by acting on an extended

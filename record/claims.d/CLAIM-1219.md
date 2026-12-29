@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp1nubb
 title: 'Implicit contracts can''t be read off behaviour'
+short_label: "Reading hidden contracts"
 statement: >-
   An implicit contract cannot be read off consistent behaviour: arrangements
   with the same ordinary interaction differ in how they respond to

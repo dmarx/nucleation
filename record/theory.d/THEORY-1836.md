@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4ajaz
 title: 'Meaning is loving worthy objects actively'
+short_label: "Wolf on meaning"
 statement: >-
   Wolf argues that meaningfulness is a dimension of a good life distinct
   from happiness and morality, arising when a person loves objects worthy of

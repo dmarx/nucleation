@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpd9e32
 title: 'Reconstruct benchmark histories, starting with ImageNet and Kaggle, to separate capability development, adaptive depreciation and resolution exhaustion, and test whether exposure predicts depreciation better than age'
+short_label: "Chart benchmark history"
 version: 3
 history:
 - version: 2

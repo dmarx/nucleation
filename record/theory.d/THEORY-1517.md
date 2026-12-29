@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpymvl9
 title: 'More aid goes with worse governance gains'
+short_label: "Aid worsens governance"
 statement: >-
   Knack finds, across 80 aid-receiving countries from 1982 to 1995, that
   higher mean aid relative to GNP or to government spending goes with

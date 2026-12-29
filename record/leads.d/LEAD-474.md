@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2n8a1
 title: 'Read Schmitz, Besley and Ghatak, Francois, and Cabral and Saussier for contract forms and ownership rules that could align a provider paid per unit of a coercive service'
+short_label: "Read on prison contracts"
 version: 1
 stage: specified
 delegation: agent

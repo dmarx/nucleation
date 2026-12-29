@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpga1fv
 title: 'What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else?'
+short_label: "What must inquiry keep?"
 version: 5
 history:
 - version: 2

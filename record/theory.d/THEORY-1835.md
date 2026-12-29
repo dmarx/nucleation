@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0dvpy
 title: 'Societies must accelerate just to stand still'
+short_label: "Dynamic stabilization"
 statement: >-
   Rosa holds that social acceleration has three dimensions, technological
   acceleration, acceleration of social change and of the pace of life,

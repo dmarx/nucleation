@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9zqvq
 title: 'SGD does not reach the 5 → 6 transition'
+short_label: "SGD misses the 6-gon"
 statement: >-
   In the toy model of superposition, Chen et al.'s missing transition 5 → 6
   is not reached by plain SGD at any of the sample sizes, batch sizes,

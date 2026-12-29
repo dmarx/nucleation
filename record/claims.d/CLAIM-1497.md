@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6svtt
 title: 'Curatorial favour compounds across scales and generations with no taste changing'
+short_label: "Curator bias compounds"
 statement: >-
   When each curator an item passes through multiplies the relative odds of
   encountering it by its own favour, the odds compound as the product of

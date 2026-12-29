@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp74s2o
 title: 'Trace the record''s configuration changes forward, measuring which perturbations each made consequential, what work it amortized, what it made possible, what it cost and whether it stayed revisable'
+short_label: "Trace config changes"
 stage: idea
 delegation: agent
 urgency: medium

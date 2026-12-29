@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp7x8l1
 title: 'In the linearized operator model, is scoring operators against predictions committed before the evidence equivalent to Regime B''s independent scoring?'
+short_label: "Does precommitment work?"
 version: 2
 history:
 - version: 2

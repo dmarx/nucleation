@@ -18,6 +18,7 @@ promote_when: >-
   differ across practices. Further syntheses of expert texts, or arguments
   about what counts as content, cannot settle it.
 title: '''Contentless'' meditation states aren''t, nor alike'
+short_label: "Meditation keeps content"
 statement: >-
   The so-called contentless goal-states of Shamatha, Transcendental and
   Stillness Meditation are neither truly contentless nor identical: they

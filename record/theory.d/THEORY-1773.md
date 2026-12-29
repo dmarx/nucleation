@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmplr84w
 title: 'Agents score 39% on paper tool-use questions'
+short_label: "Agents weak on paper QA"
 statement: >-
   Wang and colleagues report that on 784 expert-curated questions requiring
   tool use across several AI papers, the best LLM agent configuration

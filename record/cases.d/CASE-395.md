@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp5b6rr
 title: 'Research organizations facing novel inquiries'
+short_label: "Matched research labs"
 statement: >-
   A proposed study: research organizations matched in initial expertise,
   technical resources and performance on familiar inquiries but differing in

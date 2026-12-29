@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt4nh7
 title: 'TE is unique plus synergistic information'
+short_label: "TE = unique + synergy"
 statement: >-
   Under any partial information decomposition satisfying the consistency
   equations, a transfer entropy T_{Y→X} = I(X_{t+1}; Y_t | X_t) is the

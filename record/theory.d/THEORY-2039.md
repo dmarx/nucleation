@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppqtz3
 title: 'Task learning, not recognition, scales with size'
+short_label: "Task learning scales"
 statement: >-
   Pan and colleagues show that, in few-shot classification with GPT-3, LLaMA
   and OPT, accuracy with randomly drawn labels from the right label set

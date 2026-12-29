@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpukbg3
 title: 'Local meanings kept, global structure changed'
+short_label: "Meaning shifts globally"
 statement: >-
   In documented reconstruction chains, steps that keep most local judgements
   commonly change their global compatibility: translation preserves local

@@ -16,6 +16,7 @@ promote_when: >-
   orderings to unseen pairs would not settle it either way, since the
   title asserts none.
 title: 'LoRA merge non-additivity depends on inputs'
+short_label: "Merge error by input"
 statement: >-
   In task-arithmetic merges of two LoRA task vectors into Qwen2.5 and
   Llama-3.1 language models, the non-additivity of the first-token output

@@ -8,6 +8,7 @@ status_note: >-
   Mettler (2014, [LIT-4061](../literature.d/LIT-4061.md)) and of Cellini and Turner ([LIT-4029](../literature.d/LIT-4029.md)),
   none read; unverified until read.
 title: 'For-profit colleges managing the default rates that keep their aid'
+short_label: "College default gaming"
 statement: >-
   For-profit colleges dependent on federal student aid, as A reports a
   2018 Government Accountability Office investigation: some hired

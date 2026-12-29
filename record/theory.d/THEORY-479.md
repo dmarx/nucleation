@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa30ou
 title: 'Entropy is the unique information 1-cocycle'
+short_label: "Entropy as 1-cocycle"
 statement: >-
   Shannon's chain rule is the 1-cocycle equation of a cohomology of finite
   probability spaces whose action is averaged conditioning, and on

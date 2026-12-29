@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp7d1ws
 title: 'What replaces singular learning theory''s fixed-dimension asymptotics, n → ∞ with the parameter count held fixed, when width or parameter count grows in proportion to the data, and does a learning coefficient estimated in that regime still measure the singular geometry?'
+short_label: "SLT when width grows?"
 version: 1
 tags:
 - learning-theory

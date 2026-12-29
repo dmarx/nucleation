@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp61i14
 title: 'Possibility as a query–target game'
+short_label: "Possibility as a game"
 statement: >-
   The organization of possibility can be treated as a game between queries
   and targets, between what can be asked of an organization and what it can

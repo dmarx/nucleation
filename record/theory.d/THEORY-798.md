@@ -18,6 +18,7 @@ promote_when: >-
   data. More stitching tables of the kind the source reports cannot settle
   it, since they do not separate distortion from anchor coverage.
 title: 'Encoders differ by an angle-preserving map'
+short_label: "Encoders share angles"
 statement: >-
   Independently trained neural encoders of the same data learn latent spaces
   that differ mainly by an angle-preserving map, a rotation or reflection

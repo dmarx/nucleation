@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpgrg7u
 title: 'taste (consummatory orderings)'
+short_label: "Taste (consummatory)"
 statement: >-
   taste: a historically developed and comparatively stable repertoire of
   consummatory evaluative distinctions and orderings, a disposition to

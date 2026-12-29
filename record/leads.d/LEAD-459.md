@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprsv24
 title: 'Build a version of the slow-register case''s arm C with a stated cost of forming the rule, so that the archived rule''s saving is computed, not implied'
+short_label: "Price the archived rule"
 version: 1
 stage: idea
 delegation: agent

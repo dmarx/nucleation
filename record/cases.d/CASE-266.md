@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp5mact
 title: 'Equal charge, different tokens'
+short_label: "Equal charge, two kinks"
 statement: >-
   Equal charge, different tokens: two φ⁴ kinks with the same boundary charge
   and energy sit anywhere on the line, a perturbed kink can return to the

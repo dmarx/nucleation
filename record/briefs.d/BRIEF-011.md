@@ -2,6 +2,7 @@
 number: 11
 status: Active
 title: Draft a manuscript's outline
+short_label: "Draft manuscript outline"
 slug: manuscript-outline
 summary: drafting a manuscript's outline for the owner to workshop before any prose
   (write-manuscript step 2a)

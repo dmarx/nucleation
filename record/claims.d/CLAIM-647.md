@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnwq8a
 title: 'Reader turnover is a staleness term of its own'
+short_label: "Base turnover ages LoRAs"
 statement: >-
   Replacing the base model a specialization was learned into can impose a
   compatibility or transfer cost that shortens the specialization's useful

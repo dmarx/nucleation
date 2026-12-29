@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8nmh7
 title: 'Active inquiry is a sequential decision problem over developmental states, in which an action can change how later information becomes useful'
+short_label: "Inquiry is sequential"
 statement: >-
   A learner choosing what to acquire faces a sequential decision problem
   whose state must include not only what it knows but how it can

@@ -19,6 +19,7 @@ status_note: >-
 formerly:
 - CASE-tmpw6jjd
 title: 'Identifying rule maintenance from probes'
+short_label: "Probing rule maintenance"
 statement: >-
   Identifying how governing rules are maintained from diagnostic probes: a
   predictor fitted under reciprocal production fails under self-dependent

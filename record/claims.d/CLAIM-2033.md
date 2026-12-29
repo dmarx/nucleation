@@ -9,6 +9,7 @@ status_note: >-
   conflictual exchange has been checked for mutual adjustment of timing as
   against one side driving the other.
 title: 'A conflictual interaction ritual is a combined form of peers while it lasts'
+short_label: "A quarrel is one system"
 statement: >-
   A conflictual interaction ritual, an exchange in which each party
   answers the other's negation with its own in a shared rhythm, is a

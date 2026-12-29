@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv33l7
 title: 'No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it'
+short_label: "No universal resolution"
 statement: >-
   There is in general no universally optimal allocation of
   representational or computational resolution independently of the

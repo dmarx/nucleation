@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5ty0h
 title: 'Lévi-Strauss is direct prior art for transport'
+short_label: "Lévi-Strauss came first"
 statement: >-
   Lévi-Straussian transformational analysis, as Descola reads it and as it
   has been modelled computationally, is direct prior art for structural

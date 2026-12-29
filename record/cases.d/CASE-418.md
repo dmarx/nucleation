@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmptkkgm
 title: 'Google turndown erasure, 11 August 2014'
+short_label: "Google turndown erasure"
 statement: >-
   Google, 11 August 2014: a bug in turndown automation sent every satellite
   machine to disk erasure; the postmortem the SRE workbook shows as good

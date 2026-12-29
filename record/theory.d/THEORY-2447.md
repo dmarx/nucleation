@@ -10,6 +10,7 @@ promote_when: >-
   tightening as L grows, and that the two-step example's learned first
   design beats the exact myopic policy on total EIG.
 title: 'Total information gain of an adaptive experiment is a function of the design policy, so a policy trained before the experiment can be non-myopic'
+short_label: "Non-myopic experiments"
 statement: >-
   Foster, Ivanova, Malik and Rainforth show that the total expected
   information gain of a T-step adaptive Bayesian experiment, taken as a

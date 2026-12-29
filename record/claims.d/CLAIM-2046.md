@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphpd93
 title: 'Identity stabilization and adaptability always bear on each other'
+short_label: "Identity bears on change"
 statement: >-
   Identity stabilization and adaptability always bear on each other and must
   be managed together, for better or worse, and the appropriate response to

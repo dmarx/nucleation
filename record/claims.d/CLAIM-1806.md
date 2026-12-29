@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsxp44
 title: 'The paradox of aspiration loosens if developmental agency is governing the conditions of becoming rather than specifying the completed state'
+short_label: "Aspiration paradox eased"
 statement: >-
   The problem of how one can rationally pursue values one does not yet
   have is eased if developmental agency is located in governing the

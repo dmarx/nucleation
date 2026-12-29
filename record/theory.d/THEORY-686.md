@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyncg4
 title: 'Join-preserving observations are left adjoints'
+short_label: "Join-preserving adjoints"
 statement: >-
   An observation modelled as a monotone map between preorders can show of a
   joined system more than the join of its observations of the parts, and out

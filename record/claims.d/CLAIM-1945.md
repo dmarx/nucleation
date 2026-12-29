@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd5py8
 title: 'Dependence can raise an organization''s responsibilities to its constituents while lowering their power to hold it to them'
+short_label: "Duties outgrow leverage"
 statement: >-
   As an organization makes its constituents more dependent on it, their
   vulnerability to its discretion can ground stronger responsibilities

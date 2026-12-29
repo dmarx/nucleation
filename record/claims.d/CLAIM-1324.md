@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu5cap
 title: 'Confirmation feedback: unbiased state unstable'
+short_label: "Confirmation bias grows"
 statement: >-
   In A11's model of confirmation feedback, where an agent adds each
   observation's log-likelihood ratio a·y to its log odds ℓ while ℓ tilts

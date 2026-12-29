@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0ww8w
 title: 'A governed record can build epistemic niches'
+short_label: "Records build niches"
 statement: >-
   A shared governed record can construct the niches in which different
   epistemic dispositions stay useful, keeping objections addressable for a

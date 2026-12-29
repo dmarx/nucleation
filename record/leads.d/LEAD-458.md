@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpofbog
 title: 'Find or run an intervention on members'' access to a collective variable, such as what new members are told about a rivalry or what is published about a reputation'
+short_label: "Vary what members know"
 version: 1
 stage: idea
 delegation: human

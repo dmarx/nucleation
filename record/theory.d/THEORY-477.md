@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9vso8
 title: 'No cross-linguistic definition of word yet'
+short_label: "No definition of word"
 statement: >-
   None of the ten morphosyntactic criteria linguists use to identify words
   is necessary and sufficient for the orthographic word across languages,

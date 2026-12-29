@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9u7p2
 title: 'Staged slave dance defused a feared power'
+short_label: "Staged slave dance tamed"
 statement: >-
   Prest argues that white performers' imitations of slave dance in the
   public theatres of pre-revolutionary Saint-Domingue presented a

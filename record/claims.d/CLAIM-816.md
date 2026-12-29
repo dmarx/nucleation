@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdwm3z
 title: 'Hyperbolic depth must be calibrated across widths'
+short_label: "Width skews cone depth"
 statement: >-
   Hyperbolic entailment embeddings encode depth by radius, and dimension
   narrows that range twice: Gaussian-like representations projected into the

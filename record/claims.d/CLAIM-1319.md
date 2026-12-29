@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsf9hp
 title: 'Invoking a relationship can change it'
+short_label: "Use can alter a contract"
 statement: >-
   Invoking a relationship differs from reusing a stored result in that the
   invocation can change the relationship it invokes, so one operation can

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpub08y
 title: 'Separated sets extend Lipschitz maps at O(D/ε)'
+short_label: "Separated-set extensions"
 statement: >-
   A Lipschitz map from a subset of a metric space whose points are at least
   ε apart and whose diameter is D extends to the whole space into Hilbert

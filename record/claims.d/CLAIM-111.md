@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpw9mi0
 title: 'Faithfulness preserves a situation distribution'
+short_label: "Fidelity keeps ambiguity"
 statement: >-
   A text supports a distribution over possible communicative situations, and
   a translation can be faithful by preserving that distribution and its

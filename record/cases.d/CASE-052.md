@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpdat4f
 title: 'Stokely Carmichael''s two speaking styles'
+short_label: "Carmichael's two styles"
 statement: >-
   Stokely Carmichael's two speaking styles, kept apart by audience and
   collapsed by broadcast

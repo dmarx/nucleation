@@ -9,6 +9,7 @@ status_note: >-
   prestige is A's and unverified. Which claim it illustrates is offered as
   two alternatives.
 title: 'Journals influencing the citation metrics that justify their prestige'
+short_label: "Journals gaming metrics"
 statement: >-
   Academic journals, as A reports Wilhite and Fong (2012) and Wilhite,
   Fong and Wilhite (2019): researchers confer authority on journals by

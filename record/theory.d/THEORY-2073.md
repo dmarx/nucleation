@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmplutfz
 title: 'Domain-adaptive pretraining raises end tasks'
+short_label: "Domain pretraining helps"
 statement: >-
   Gururangan and colleagues show that continuing to pretrain RoBERTa on
   unlabelled text from a task's domain, or from the task's own training set,

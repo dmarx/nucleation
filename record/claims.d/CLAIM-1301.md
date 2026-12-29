@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmp2wh
 title: 'Originalism does not assume exhaustiveness'
+short_label: "Originalism admits gaps"
 statement: >-
   Originalism as its defenders state it does not assume specification
   exhaustiveness: it separates meaning from construction, grounds the

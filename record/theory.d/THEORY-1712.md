@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvmddc
 title: 'Tube-site algorithms shape porn demand and supply'
+short_label: "Algorithms shape porn"
 statement: >-
   Adler argues that pornography's move since 2007 to ad-supported,
   algorithm-driven tube sites controlled by one near-monopoly firm makes it

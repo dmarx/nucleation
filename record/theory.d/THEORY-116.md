@@ -29,6 +29,7 @@ promote_when: >-
   together cannot settle it. They are the evidence already held, and they
   test the two directions jointly.
 title: 'Surviving barriers mark different mechanisms'
+short_label: "Barriers mark mechanisms"
 statement: >-
   A linear barrier between two minima that survives the removal of
   symmetries marks a difference in the input attributes the two models rely

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpk1e42
 title: 'Read the sociology of gangs and mafias as feuding organizations, the literature the owner expected to be prominent'
+short_label: "Read on gangs and mafias"
 stage: idea
 delegation: agent
 method:

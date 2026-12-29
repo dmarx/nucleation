@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpe3itu
 title: 'Twenty folding cells and three actuators'
+short_label: "20 folds, 3 actuators"
 statement: >-
   Twenty folding cells and three actuators: with each actuator driving a
   fixed group of cells, the configurations the actuators can command form a

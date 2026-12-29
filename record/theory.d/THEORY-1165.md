@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9nzdb
 title: 'Agency needs a self-revising standpoint'
+short_label: "Agency revises standards"
 statement: >-
   Kahl proposes that agency in the sense that bears on responsibility needs
   a standpoint that settles and carries forward revised evaluative standards

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwe5km
 title: 'Persistence landscapes extend to multiparameter'
+short_label: "Persistence landscapes"
 statement: >-
   Vipond shows that the persistence landscape extends to multiparameter
   persistence modules as a function that is stable with respect to the

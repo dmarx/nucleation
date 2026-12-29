@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6btcq
 title: 'A collective improving its own improver'
+short_label: "Improving the improver"
 statement: >-
   A simulation of a collective that improves its own improver over
   generations: from the same fresh state at the same budget the later

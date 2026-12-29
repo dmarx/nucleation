@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdq0ah
 title: 'Memes can carry portable protocols'
+short_label: "Memes carry protocols"
 statement: >-
   A meme can carry a portable specification of a governance or inquiry
   protocol, a precedence, a threshold or a burden of evidence, which is not

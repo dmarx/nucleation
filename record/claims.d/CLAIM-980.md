@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpllgpb
 title: 'VAR(1) aggregate dependence of order ε²'
+short_label: "Dependence of order ε²"
 statement: >-
   In a stable linear Gaussian VAR(1) the dynamical dependence of a linear
   aggregate Y = LX lies between ½ log det(I + G⁻¹ LA Σ_|L AᵀLᵀ) and the same

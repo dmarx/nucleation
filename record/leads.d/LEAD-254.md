@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeo8wq
 title: 'Index the resource-bounded constraint system''s reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition'
+short_label: "Index reach by actor"
 version: 7
 history:
 - version: 5

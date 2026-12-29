@@ -14,6 +14,7 @@ promote_when: >-
   if the post-disruption reaction is equally strong when the disruption
   has no security meaning.
 title: 'Securitized publics keep threat anxiety latent'
+short_label: "Latent threat anxiety"
 statement: >-
   A securitised public keeps its routines by not attending to routine
   security practices, which keeps an anxiety about the threat latent rather

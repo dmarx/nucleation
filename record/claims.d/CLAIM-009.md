@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp1ycte
 title: 'Pragmatic judgements may be contextual'
+short_label: "Readings may not cohere"
 statement: >-
   Pragmatic judgements may be formally contextual: their context-relative
   distributions may admit no global extension once direct context effects

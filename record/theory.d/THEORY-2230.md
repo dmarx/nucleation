@@ -12,6 +12,7 @@ promote_when: >-
   It is refuted by a mitochondrial hallmark protein, an ISC component or an
   organelle with a mitochondrial import system found in the organism.
 title: 'A eukaryote can lack mitochondria entirely'
+short_label: "Mitochondrion-free cell"
 statement: >-
   Karnkowska and colleagues report that the genome of the oxymonad
   Monocercomonoides sp. PA203 encodes no hallmark mitochondrial protein,

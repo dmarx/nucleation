@@ -34,6 +34,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpny1e4
 title: 'Role grants keep disagreement working inside'
+short_label: "Role grants keep critics"
 statement: >-
   Granting influence by role lets a process empower another as a critic
   while opposing its preferred policy, so an organization that allocates

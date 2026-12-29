@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpfoeer
 title: 'LLM hypotheses predict but miss true rules'
+short_label: "LLMs predict, miss rules"
 statement: >-
   Liu, Huang, Hu, Zhou and Tan (2025) report that, on a benchmark that
   defines hypothesis generation as explaining observed data, data-driven LLM

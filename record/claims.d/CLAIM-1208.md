@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp01pyt
 title: 'Proof relevance turns on later use of evidence'
+short_label: "Proof kept if later used"
 statement: >-
   In Martin-Löf's type theory a proof may be dropped, writing "A true" for
   "a ∈ A for some a", only where nothing that follows depends on it; so

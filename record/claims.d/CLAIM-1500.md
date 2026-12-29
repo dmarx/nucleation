@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9zssv
 title: "Curation takes part in forming an organization's curiosity"
+short_label: "Curation forms curiosity"
 statement: >-
   Curatorial networks govern the conditions of both the question-answer
   game and the production-consumption game, since they decide which

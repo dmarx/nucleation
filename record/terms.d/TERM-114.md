@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpr3hl8
 title: 'resource-bounded constraint system'
+short_label: "Resource-bounded system"
 statement: >-
   resource-bounded constraint system: architectures, the configurations and
   costed processes each admits, costed changes of architecture and the

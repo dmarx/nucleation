@@ -16,6 +16,7 @@ promote_when: >-
   shaped a threshold cannot settle it, since they show that values were
   used, not that they were required.
 title: 'Non-epistemic values enter only via error costs'
+short_label: "Values weigh error costs"
 statement: >-
   Where the non-epistemic consequences of error are foreseeable, sound
   scientific reasoning requires weighing them in the internal choices that

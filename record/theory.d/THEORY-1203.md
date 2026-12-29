@@ -19,6 +19,7 @@ promote_when: >-
   archaeal ones, or if the onset marker is shown to lag endosymbiosis by
   more than the gap between them.
 title: 'Host complexity preceded mitochondria'
+short_label: "Pre-mitochondrial host"
 statement: >-
   The host lineage elaborated its cytoskeleton, endomembrane system and
   nuclear machinery before mitochondrial endosymbiosis began, about 2.2

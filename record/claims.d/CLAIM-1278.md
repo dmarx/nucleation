@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphi3mx
 title: 'Memes are characters of perspectives'
+short_label: "Memes are characters"
 statement: >-
   Memes are characters of perspectives in the representation-theoretic
   sense: what a meme carries between carriers is a realization-independent

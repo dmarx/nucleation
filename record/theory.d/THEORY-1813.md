@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp2zfsi
 title: 'Slave archive''s violence erases enslaved women'
+short_label: "Archive erases enslaved"
 statement: >-
   Fuentes argues that the archive of Caribbean slavery was produced by the
   violence it records, so that enslaved women survive in it only as

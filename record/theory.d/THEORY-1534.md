@@ -13,6 +13,7 @@ promote_when: >-
   cannot settle it: further secondary readings that quote the same few
   pages of the 1989 volume.
 title: 'Information is disparity, not a signal'
+short_label: "Information as disparity"
 statement: >-
   In Simondon's ontology, information is not a signal transmitted between
   finished entities but a disparity between two differently ordered domains

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow077
 title: Decide whether the circularity charge applies to the competent-uptake
   standard
+short_label: "Is uptake test circular?"
 stage: specified
 delegation: human
 method:

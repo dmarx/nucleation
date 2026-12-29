@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcwz1m
 title: 'Subsidy displacement and objective displacement are complementary mechanisms of the loss of investigative capacity, not rival explanations'
+short_label: "Two shocks to journalism"
 statement: >-
   Contemporary advertising infrastructure weakens investigative journalism
   by two analytically separable mechanisms that act together: subsidy

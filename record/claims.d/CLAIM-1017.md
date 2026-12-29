@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3qsdg
 title: 'No design isolates germline trauma transmission'
+short_label: "No germline-only design"
 statement: >-
   Each human design found for isolating a germline route of inherited trauma
   removes some of the other routes and leaves at least one: donor gametes

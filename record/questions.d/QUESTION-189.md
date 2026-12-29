@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpc62ca
 title: "Does keeping every earlier round's data bound the error of a model refit on its own outputs beyond least squares with reused Gaussian covariates, when covariates are regenerated or the model class is nonlinear or over-parameterised?"
+short_label: "Old data vs collapse?"
 version: 1
 tags:
 - learning-theory

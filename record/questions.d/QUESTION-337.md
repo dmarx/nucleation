@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpf4yf4
 title: "Does payoff-driven phase synchronisation still form along the strong couplings, and still turn those groups into units that switch as one, when modules overlap or constraints are frustrated, or when entrainment runs through the units' outputs rather than a payoff gradient on phase?"
+short_label: "Is module sync robust?"
 version: 1
 tags:
 - agency

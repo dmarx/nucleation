@@ -9,6 +9,7 @@ promote_when: >-
   measuring progress as compute to a fixed target. Whether the account is
   right is not asserted.
 title: 'The training compute needed to reach AlexNet-level ImageNet accuracy fell 44-fold from 2012 to 2019, halving about every sixteen months'
+short_label: "AlexNet compute fell 44x"
 statement: >-
   Hernandez and Brown measure algorithmic progress as the reduction in
   training compute needed to reach a fixed performance, and find that

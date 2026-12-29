@@ -8,6 +8,7 @@ promote_when: >-
   establish the convergence, the eigenvalue cos²α and the minimum slope as
   titled.
 title: 'Rimless wheel gait is stable by geometry'
+short_label: "Rimless gait by geometry"
 statement: >-
   Asano shows that a passive rimless wheel's gravity-powered gait on a slope
   is asymptotically stable and period-1 because its impact posture and the

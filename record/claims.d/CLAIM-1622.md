@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7cpsy
 title: 'Writing a requirement into an objective does not give the organization what it requires'
+short_label: "Encoding isn't enacting"
 statement: >-
   An objective that encodes independent authorization, protected
   contestation, appropriate amendment and resource-bounded correction

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpru4se
 title: 'Design interventions that tell influencing, enabling, reproducing and governing a perspective apart'
+short_label: "Separate four influences"
 version: 1
 stage: idea
 delegation: agent

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1cus0
 title: 'Interchange interventions test causal abstraction'
+short_label: "Causal abstraction test"
 statement: >-
   Geiger and colleagues define a high-level causal model as a constructive
   abstraction of a network when, under an alignment that partitions the

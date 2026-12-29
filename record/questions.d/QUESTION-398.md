@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdbsh1
 title: 'Under what conditions does a partial organization become independent of the intervention that originally established it?'
+short_label: "When can support end?"
 version: 5
 history:
 - version: 3

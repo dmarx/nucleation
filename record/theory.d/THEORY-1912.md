@@ -4,13 +4,20 @@ status: Proposed
 formerly:
 - THEORY-tmp30k8f
 title: 'Blame''s fittingness depends on the blamer too'
+short_label: "Blamer's standing counts"
 statement: >-
   Tognazzini and Coates find no agreed account of what blame is, among
   cognitive, emotional, conative and functional theories, and hold that
   whether blaming is appropriate depends not only on whether its target is
   blameworthy but on the blaming interaction and on the blamer, whose
   standing hypocrisy, complicity in the wrong and meddling can undermine
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    A remark removed from the `source` field, which now holds the code
+    alone.
 tags:
 - ethics
 - moral-psychology
@@ -22,7 +29,7 @@ promote_when: >-
   depends on the blamer's relation to the wrong as well as on the target's
   blameworthiness
 source:
-- LIT-2720 (the new LIT for SEP "Blame")
+- LIT-2720
 corroborates:
 - CLAIM-708
 bears_on:

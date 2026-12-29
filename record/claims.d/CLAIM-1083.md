@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdsu37
 title: 'Kept levels are definite above the residual'
+short_label: "When levels are definite"
 statement: >-
   In the compressed diffusion-wavelet chain, where each level's operator is
   the orthogonal compression of the square of the one before onto the

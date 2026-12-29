@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmppqshj
 title: 'The wanting–liking distinction separates two appraisals within consumption, not supply–demand from production–consumption'
+short_label: "Wanting–liking's place"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbelph
 title: 'Perspective-taking grows from joint attention'
+short_label: "Joint attention first"
 statement: >-
   Moll and Meltzoff argue that perspective-taking is founded on joint
   attention, developing from shared attention at about 12 months through

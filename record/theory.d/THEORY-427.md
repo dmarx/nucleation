@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3fv4l
 title: 'Shampoo preconditions at least as full AdaGrad'
+short_label: "Shampoo vs full AdaGrad"
 statement: >-
   For gradient matrices of rank at most r, the Kronecker product of the
   square roots of the accumulated row and column gradient second moments

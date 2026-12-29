@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpryshn
 title: 'Representational development is the selective reallocation of resolution, refining in some places and coarsening in others, not monotone consolidation'
+short_label: "Reallocating resolution"
 statement: >-
   A representation that develops well does not move monotonically toward
   finer distinctions or toward more consolidated primitives: it refines

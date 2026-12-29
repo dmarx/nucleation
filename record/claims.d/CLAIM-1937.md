@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmd6zm
 title: 'Under veto-only advertiser controls, a falling rate of creator blocks does not show fewer objectionable placements'
+short_label: "Ad veto rates mislead"
 statement: >-
   Where a creator's only control over which advertisers their work
   platforms is to notice and block (proceed unless vetoed), the

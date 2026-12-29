@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy56v4
 title: 'Representational capacity is not representational allocation'
+short_label: "Capacity not allocation"
 statement: >-
   Enlarging a representation's capacity, more vocabulary entries or more
   categories, does not ensure that the capacity goes to the distinctions a

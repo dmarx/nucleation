@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj6tb1
 title: 'An arrangement can produce exploitable dependence'
+short_label: "Supply breeds dependence"
 statement: >-
   An arrangement can produce the dependence through which it exploits: by
   reliably supplying what a party then ceases to supply for itself, it

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfhvm8
 title: 'The mechanisms of recursive misalignment are told apart by which test of continued delegation they act on'
+short_label: "Misalignment's six tests"
 version: 1
 role: thesis
 warrant: interpretive

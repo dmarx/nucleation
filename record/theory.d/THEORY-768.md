@@ -24,6 +24,7 @@ promote_when: >-
   by itself measure self-location: the hand drift it is modelled on
   arises from vision alone (THEORY-766).
 title: 'Minimal self is whole-body identification'
+short_label: "Whole-body minimal self"
 statement: >-
   Minimal selfhood is identification with the whole body, located where that
   body is felt to be and seen from inside it; owning a body part does not

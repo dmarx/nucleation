@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvp6di
 title: 'Correct attribution and payment do not settle who governs the relationships a contribution produced'
+short_label: "Credit isn't governance"
 statement: >-
   An organization can appropriate a contribution in two separable ways: by
   taking it up without recognizing its authors (attributional

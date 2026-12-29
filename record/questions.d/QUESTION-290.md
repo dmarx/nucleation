@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpmmgls
 title: 'When the continuities bundled in a collective come apart, can several later collectives each be a genuine successor of it in a different respect without numerical identity branching?'
+short_label: "Plural group successors?"
 version: 1
 tags:
 - individuation

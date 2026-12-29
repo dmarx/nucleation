@@ -10,6 +10,7 @@ status_note: >-
   does not rule on them. One alternative only: the reading did not
   support another.
 title: 'Under Birch''s framework, the parasitized caterpillar and the parasitoid larva are investigation priorities and the adult wasp a sentience candidate, and precaution binds only harm people cause'
+short_label: "Wasps may be sentient"
 statement: >-
   Applied to parasitoidism, Birch's framework makes the adult parasitoid,
   an insect, a sentience candidate, and the host caterpillar and the

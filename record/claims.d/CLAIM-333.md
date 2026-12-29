@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6nu4a
 title: 'Measuring everything is not enough for Granger'
+short_label: "Granger needs exogeneity"
 statement: >-
   Measuring every relevant variable is necessary but not sufficient for a
   Granger-causal analysis to say anything about interventions: the

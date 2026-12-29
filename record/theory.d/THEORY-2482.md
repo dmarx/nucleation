@@ -9,6 +9,7 @@ promote_when: >-
   cycles that outgrew selfish autocatalytic replicators. Whether the
   account is right is not asserted.
 title: 'Cooperative ribozyme cycles form spontaneously and outgrow selfish replicators'
+short_label: "Ribozyme cooperators win"
 statement: >-
   Vaidya and colleagues find that fragments of the Azoarcus group I
   ribozyme, which can catalyse their own covalent assembly, form when

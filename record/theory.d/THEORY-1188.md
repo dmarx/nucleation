@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsjqto
 title: 'Full symmetry alignment removes most LMC barrier'
+short_label: "Full symmetry alignment"
 statement: >-
   Once the architecture's symmetries are factored out, most of the linear
   barrier between independently trained solutions disappears; the group that

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjv8f5
 title: simple-substrate converts its checks into native entries
+short_label: "Checks become entries"
 version: 1
 standing: documented
 kind: specimen

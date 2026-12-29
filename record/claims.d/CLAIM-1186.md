@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwb6dg
 title: 'Declared tests give a pseudometric on measures'
+short_label: "Tests give a distance"
 statement: >-
   A response profile that is positive, linear and normalized in the
   continuous test is a probability measure, and a declared family of tests

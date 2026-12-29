@@ -10,6 +10,7 @@ promote_when: >-
   the base vocabulary, most in high out-of-vocabulary settings. Whether
   the account is right is not asserted.
 title: 'Adapting a pretrained summarizer''s vocabulary to the task''s reference summaries improves medical summarization, most where out-of-vocabulary terms are dense'
+short_label: "Medical vocabulary helps"
 statement: >-
   Balde, Roy, Mondal and Ganguly propose MEDVOC, which treats a
   pretrained summarizer's vocabulary as a parameter fitted during

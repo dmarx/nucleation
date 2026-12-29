@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpkoyrc
 title: 'framing intervention'
+short_label: "Framing intervention"
 version: 1
 tags:
 - philosophy-of-language

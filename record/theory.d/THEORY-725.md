@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg2o44
 title: 'Premise-based voting is robustly rational'
+short_label: "Premise-based voting"
 statement: >-
   On the court agenda {P, Q, R, R iff (P and Q)} under universal domain,
   proposition-wise majority voting is not robustly rational, while the

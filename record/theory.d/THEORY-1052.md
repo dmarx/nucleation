@@ -14,6 +14,7 @@ promote_when: >-
   normal-form examples, which the paper already gives, nor by
   simulations that bracket a critical rate.
 title: 'Rate tipping is failed time-scale separation'
+short_label: "Rate-tipping timescales"
 statement: >-
   A quasi-static attractor describes an open system only while the drift of
   that attractor in state space is slow against the system's slowest
@@ -21,11 +22,16 @@ statement: >-
   tipping is the failure of that time-scale separation, and it can occur
   while the parameter itself moves slowly, if the attractor is sensitive to
   it, and with no slowing of any mode
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - complex-systems
 - mathematics
@@ -33,14 +39,15 @@ date: '2026-10-27'
 source:
 - LIT-1654
 summary: >-
-  Ashwin, Wieczorek, Vitolo and Cox (2012), [LIT-1654](../literature.d/LIT-1654.md), read in
-  [NOTE-1215](../notes.d/NOTE-1215.md). Shown for the linear tipping-radius model, where the
-  sufficient condition for tracking is a rate comparison, and stated for
-  a fast-slow example ("rate dependent tipping occurs when the slow and
-  very slow timescales are no longer separable"). Proposed because for
-  nonlinear systems the paper says "no exact analogy possible" and gives
-  no general condition. It bears on [CLAIM-478](../claims.d/CLAIM-478.md), whose constraints hold
-  over a window between time scales.
+  Ashwin, Wieczorek, Vitolo and Cox (2012),
+  [LIT-1654](../literature.d/LIT-1654.md), read in
+  [NOTE-1215](../notes.d/NOTE-1215.md). Shown for the linear tipping-radius
+  model, where the sufficient condition for tracking is a rate comparison,
+  and stated for a fast-slow example ("rate dependent tipping occurs when
+  the slow and very slow timescales are no longer separable"). For nonlinear
+  systems the paper says "no exact analogy possible" and gives no general
+  condition. It bears on [CLAIM-478](../claims.d/CLAIM-478.md), whose
+  constraints hold over a window between time scales.
 ---
 
 # THEORY-1052: Rate tipping is failed time-scale separation

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4dj55
 title: 'Care and Fairness are endorsed across politics'
+short_label: "Care crosses politics"
 statement: >-
   In Moral Foundations Questionnaire responses, Care and Fairness are
   endorsed across the political spectrum, while Loyalty, Authority and

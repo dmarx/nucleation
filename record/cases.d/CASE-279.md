@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpwrhkd
 title: 'Two couples, stipulated'
+short_label: "Two violent couples"
 statement: >-
   Two couples, stipulated: in one both partners fight and neither controls
   the other; in the other the partner who strikes more often is the one

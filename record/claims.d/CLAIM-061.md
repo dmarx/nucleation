@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphg89g
 title: 'Keeping the proposition is not sufficient'
+short_label: "Proposition isn't enough"
 statement: >-
   Renderings that keep the proposition can perform a different communicative
   act, so preserving the proposition is not sufficient for preserving the

@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpt97t5
 title: 'Is endogenous governance part of what makes a system self-governing: can an organization that allocates authority among its own processes be self-governing in a stronger sense than a behaviourally equivalent one whose allocation an external scheduler sets?'
+short_label: "Endogenous rule needed?"
 version: 3
 history:
 - version: 2

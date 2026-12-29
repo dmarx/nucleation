@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpv3s18
 title: 'Join learned excision to self-certification: let the institution that learns to stop inquiring choose whether to excise or to revise a demand the specification does not name, and score each run against the original specification, its own and the true demands'
+short_label: "Test learned demand cuts"
 version: 3
 stage: specified
 delegation: agent

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp82n3z
 title: 'When do conferral dynamics turn a transient conflict among an organization''s demands into a persistent regime of frustration, and can the condition be stated in an architecture-sensitive update geometry such as modular duality''s?'
+short_label: "When do conflicts stick?"
 version: 2
 history:
 - version: 2

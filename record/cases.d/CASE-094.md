@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpd5exw
 title: 'The LEGO bin'
+short_label: "The LEGO bin"
 statement: >-
   The LEGO bin: a brick owned in one copy and buried among hundreds of
   similar ones may as well not be owned, a black brick among white ones

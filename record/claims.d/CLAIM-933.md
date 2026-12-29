@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcpr7t
 title: 'Quarter-power law is not gradient descent'
+short_label: "Quarter-power law not GD"
 statement: >-
   In small models trained by gradient descent on MSE without continual
   re-whitening, the whitened class-separation singular values neither grow

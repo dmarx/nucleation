@@ -15,6 +15,7 @@ promote_when: >-
   refuted if one aligner succeeds where the measure says the spaces are
   far apart, or if most failures disappear with restarts.
 title: 'Unsupervised alignment needs near-isometric spaces'
+short_label: "Word maps need isometry"
 statement: >-
   Unsupervised alignment of two monolingual word-embedding spaces recovers
   translations only where the spaces are close to isometric, and the

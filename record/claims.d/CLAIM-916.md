@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpke0ap
 title: 'What realizes a capacity fixes its constraints'
+short_label: "Realizer bounds capacity"
 statement: >-
   A regulatory capacity's constraint set is fixed by what realizes it: K
   holds each constraint the capacity's own constraints depend on for their

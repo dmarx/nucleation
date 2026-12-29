@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - TERM-tmp3p5ss
 title: 'agent (Barandiaran et al.)'
+short_label: "Agent (Barandiaran)"
 statement: >-
   agent, as an individual that is the active source of modulations of its
   coupling with its environment and regulates them against norms its own

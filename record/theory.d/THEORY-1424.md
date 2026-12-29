@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsm9h9
 title: 'Motor skills decay roughly linearly with disuse'
+short_label: "Linear skill decay"
 statement: >-
   Tatel finds that procedural skills with motor components decline roughly
   linearly with months of infrequent use, by about 0.06 to 0.08 standard

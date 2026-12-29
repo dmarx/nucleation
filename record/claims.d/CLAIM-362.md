@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqofon
 title: 'Non-domination is part of authenticity, not all'
+short_label: "Undominated ≠ authentic"
 statement: >-
   Non-domination of an agent's subcomponents is a candidate constituent of
   authenticity as an organizational achievement, not a sufficient criterion

@@ -13,6 +13,7 @@ promote_when: >-
   against other baselines, would not settle it, since the title is about
   the OFT case.
 title: 'Rescaling mean so(d) generator lifts OFT merges'
+short_label: "Rescaled rotation merges"
 statement: >-
   Averaging the so(d) generators of models adapted by orthogonal finetuning
   shrinks the merged rotation as conflicting directions cancel, and

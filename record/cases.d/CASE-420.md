@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpw3vii
 title: 'Role-indexed vs scalar grants'
+short_label: "Role vs scalar grants"
 statement: >-
   Role-indexed against scalar grants, and operators bound by the two grant
   conditions against unbound ones, in a population built on the coupled

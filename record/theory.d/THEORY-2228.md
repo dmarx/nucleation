@@ -12,6 +12,7 @@ promote_when: >-
   generalised between physical and rivalrous alternation. A replication in
   other animals or another laboratory would also promote it.
 title: 'Prefrontal cortex tracks no-report rivalry'
+short_label: "PFC code without report"
 statement: >-
   In macaques viewing binocular rivalry without any trained report,
   ventrolateral prefrontal populations carry the perceived direction of

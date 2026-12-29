@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpeptl5
 title: 'Collective correction is a run of separable steps'
+short_label: "Collective correction"
 statement: >-
   In the record a collective's correction runs through separable
   achievements, from admission to recognition, credibility, uptake and a

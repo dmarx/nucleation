@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz5c3x
 title: 'Scoring against a null certifies categories'
+short_label: "Null scoring a 4th route"
 statement: >-
   Scoring against a null is a fourth route to certifying categories, beside
   evidence that does not pass through them, a model of the effect of using

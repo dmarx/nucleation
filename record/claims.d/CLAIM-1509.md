@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkgpxo
 title: "A resharing policy probed across transformed content samples a perspective's character"
+short_label: "Probe resharing policies"
 statement: >-
   A node's resharing policy q_i(x), probed across systematically
   transformed content q_i(gx), changing source, target, framing or

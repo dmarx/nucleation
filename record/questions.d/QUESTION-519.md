@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2elxk
 title: 'What does a governed record such as Luria do to the perspectives of the collaborators who keep it: stabilize how they evolve, synchronize them, or make them converge, and can it do one without the others?'
+short_label: "Do records align views?"
 version: 1
 tags:
 - social-ontology

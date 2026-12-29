@@ -16,6 +16,7 @@ promote_when: >-
   the governing institutions. Further single-item cross-sectional
   surveys cannot settle it.
 title: 'Fans can hold a European identity too'
+short_label: "European fan identity"
 statement: >-
   Football fans can identify with a superordinate community of fans across
   clubs and countries, a European fan community, alongside their club

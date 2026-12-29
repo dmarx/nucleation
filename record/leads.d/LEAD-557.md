@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow031
 title: Choose whether the randomized-exposure claim corroborates the collapsed-equivalences
   claim or only illustrates it
+short_label: "Exposure corroborates?"
 stage: specified
 delegation: human
 method:

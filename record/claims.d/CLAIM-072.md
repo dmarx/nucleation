@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpjmeg6
 title: 'Saussure: the sign as a whole is positive'
+short_label: "Saussure's positive sign"
 statement: >-
   Saussure says purely differential only of signifier and signified taken
   apart; the sign as a whole is a positive fact, and signs stand in

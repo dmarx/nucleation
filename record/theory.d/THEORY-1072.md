@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgts50
 title: 'Well-structuredness is solver-relative and graded'
+short_label: "Problem structure graded"
 statement: >-
   In Simon's analysis, whether a problem is well structured is a relation
   between the problem and a bounded solver, judged by practicable rather

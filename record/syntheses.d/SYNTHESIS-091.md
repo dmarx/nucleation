@@ -51,6 +51,7 @@ history:
     and a self-maintaining system's failure norm is proposed to be set by
     its own upkeep, while what fixes a signal's content is left open; whether such a norm is the system's own is pressed by an etiological objection, a constitutivism test and a run of the learning forager, each held in alternative readings"
 title: 'Viability does not settle what ought to persist'
+short_label: "What norm judgments need"
 statement: >-
   What a normative judgment about an organization needs: viability does not
   establish what ought to persist, a judgment is well-defined only once its

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1drab
 title: 'Bimanual switch is loss of a stable phase'
+short_label: "Bimanual stability loss"
 statement: >-
   Haken, Kelso and Bunz model the switch of rhythmic bimanual coordination
   from anti-phase to in-phase at a critical frequency as the loss of one

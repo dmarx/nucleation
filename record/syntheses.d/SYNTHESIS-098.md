@@ -26,6 +26,7 @@ history:
     claims, in no account, are named and not integrated. Arm B is run
     again with the readings; no candidate passes.
 title: 'Faits accomplis foreclose remedies before review'
+short_label: "Foreclosed remedies"
 statement: >-
   Remedies foreclosed before review, by faits accomplis, speed, friction and
   siege: acting before an opportunity to intervene can take effect is

@@ -11,6 +11,7 @@ promote_when: >-
   that also measures felt connection with future people neither confirms
   nor defeats the title, which asserts nothing about connection.
 title: 'A brief longtermist reflection extends how many future generations people hold in moral concern'
+short_label: "Longtermism widens care"
 statement: >-
   Law, Syropoulos, Young and O'Connor report that lay Americans' moral
   concern for future generations, high for about seven generations, falls

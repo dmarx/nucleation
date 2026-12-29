@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpiw6t1
 title: 'RKHS minimizers lie in the training kernels'' span'
+short_label: "Kernel-span minimizers"
 statement: >-
   Every minimizer of an arbitrary cost on the training outputs plus a
   strictly increasing function of the RKHS norm lies in the span of the

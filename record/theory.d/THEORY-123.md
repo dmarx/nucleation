@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6iizp
 title: 'Moods spread through groups by contagion'
+short_label: "Moods spread in groups"
 statement: >-
   In ad hoc groups of students negotiating a bonus, a confederate's randomly
   assigned pleasant or unpleasant mood spread to the other members, by their

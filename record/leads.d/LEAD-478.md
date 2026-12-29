@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp6u1dh
 title: 'Read Fredericksen and Andersen on the zombie-ant fungus, for whether the manipulated ant''s nervous tissue is intact and its last climb an adaptation of the fungus'
+short_label: "Read zombie-ant studies"
 stage: specified
 method:
 - reading

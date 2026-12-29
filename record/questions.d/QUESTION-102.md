@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmp9ypvv
 title: Can a family of interpretations each feasible in its own context fail to
   admit a feasible global integration when a compatible global interpretation exists?
+short_label: "Missed global readings?"
 version: 1
 tags:
 - contextuality

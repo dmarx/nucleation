@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmpxqcui
 title: 'The dialectic session of 2026-11-26 and 27'
+short_label: "Session of 26–27 Nov"
 tags:
 - record
 date: '2026-11-27'

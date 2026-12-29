@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpn8tsl
 title: 'ICT moves discretion to system designers'
+short_label: "Discretion moves to code"
 statement: >-
   Bovens and Zouridis find, in two Dutch executive agencies, that ICT turned
   street-level bureaucracies into system-level ones in which routine cases

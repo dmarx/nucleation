@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp1z8l
 title: 'The perpetual newcomer is the limiting case of the service triad'
+short_label: "The perpetual newcomer"
 statement: >-
   A collaborator who keeps no memory across sessions, a perpetual
   newcomer such as an LLM agent, is the limiting case of the relation in

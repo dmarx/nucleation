@@ -13,6 +13,7 @@ promote_when: >-
   the max equation X = AX ∨ B has P{X > x} ∼ c x^(−κ) under the same
   conditions, with c > 0 if and only if P{B > 0} > 0.
 title: 'X = AX + B has a Pareto tail, index EA^κ = 1'
+short_label: "X = AX + B Pareto tail"
 statement: >-
   Kevei restates the Kesten–Grincevičius–Goldie theorem: the stationary
   solution of X = AX + B has a two-sided Pareto-like tail with index κ

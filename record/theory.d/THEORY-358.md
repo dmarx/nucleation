@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy998n
 title: 'Conjunction search is serial, feature search not'
+short_label: "Conjunctions slow search"
 statement: >-
   In visual search among up to about 36 well-spaced items, a target that
   alone carries one colour or one distinctive shape part is found in time

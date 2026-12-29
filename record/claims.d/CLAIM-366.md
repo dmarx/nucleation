@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuia0a
 title: 'Shared descent survives reparameterization'
+short_label: "Coordinate-free descent"
 statement: >-
   Whether several objectives share a strict first-order descent direction, 0
   ∉ conv{g_i}, is invariant under smooth invertible reparameterization,

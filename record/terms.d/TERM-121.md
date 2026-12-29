@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmplqaer
 title: 'cultural reflexivity'
+short_label: "Cultural reflexivity"
 statement: >-
   cultural reflexivity: the capacity, held by no single organization, of the
   many organizations that share a perspective to recognize, contest and

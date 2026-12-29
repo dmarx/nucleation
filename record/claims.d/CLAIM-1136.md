@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm9a3z
 title: 'Monitor effects do not outlast the monitor'
+short_label: "Monitor effects fade"
 statement: >-
   Among firms under deferred or non-prosecution agreements, the fall in
   penalised violations that an on-site monitor brings lasts only while the

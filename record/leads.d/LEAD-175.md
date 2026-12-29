@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpvdouu
 title: 'Re-run the toy-model-of-superposition check: SGD at n = 1,000 and on both sides of n = 600, and posterior sampling across n for the chain''s critical sample sizes'
+short_label: "Rerun superposition toy"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpd243w
 title: 'Affective communication can reshape how the receiver appraises, not only what it pursues'
+short_label: "Emotion shifts appraisal"
 statement: >-
   What an affective communication propagates can be an appraisal (the
   receiver learns that another perspective favours something), salience

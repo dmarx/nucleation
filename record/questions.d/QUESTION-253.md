@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp4147z
 title: 'In the coupled meaning–authority model, is authority''s effect on what becomes legible as evidence a third channel beside β and γ, a slower variable with an instability condition of its own, or is it already the commitment regime''s κ′, how far the prevailing interpretation bends the reading of the evidence?'
+short_label: "Is legibility a channel?"
 version: 6
 history:
 - version: 2

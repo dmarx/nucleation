@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpaw5e2
 title: 'Iterated learners converge to positive linear'
+short_label: "Learner chains go linear"
 statement: >-
   Chains of human function learners, each trained on the previous learner's
   responses, forget their starting function and in 28 of 32 families

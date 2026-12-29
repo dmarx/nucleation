@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpygqjz
 title: 'Filing is worth it only when reuse covers cost'
+short_label: "File only if reuse pays"
 statement: >-
   Filing an argument moves work across time: it is paid for now, in filing,
   indexing, tracking dependencies and checking it is still current, against

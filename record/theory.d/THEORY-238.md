@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxydgv
 title: 'Encoder alone bounds generalization error'
+short_label: "Encoder bounds error"
 statement: >-
   The expected generalization error of an encoder–decoder learner is bounded
   by the encoder alone, through the KL divergence of its train-and-ghost

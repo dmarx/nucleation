@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnz4z2
 title: 'Ultrafilter extension is Lindenbaum''s lemma'
+short_label: "Ultrafilters as theories"
 statement: >-
   A filter over a set of worlds is a finitely consistent propositional
   theory and an ultrafilter a negation-complete one; read so, the

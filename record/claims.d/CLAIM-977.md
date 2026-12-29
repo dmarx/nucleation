@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpm4oom
 title: 'No single span is decision-sufficient'
+short_label: "No span serves all tasks"
 statement: >-
   Beyond linear probes no single span of the conditional-expectation
   operator is the decision-sufficient signature: a nonlinear readout

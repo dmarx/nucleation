@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5fv9h
 title: 'Nucleation''s misfits were answered by generalizing'
+short_label: "Misfits broadened luria"
 statement: >-
   Luria's own decision record shows Nucleation's transfer forcing changes to
   luria, answered as configurable mechanisms rather than code for one

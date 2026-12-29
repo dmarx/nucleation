@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprk262
 title: 'Multiparameter persistence has no good barcode'
+short_label: "Barcodes fail beyond 1D"
 statement: >-
   Botnan and Lesnick report that multiparameter persistence modules are of
   wild representation type, so that no barcode-like complete invariant is

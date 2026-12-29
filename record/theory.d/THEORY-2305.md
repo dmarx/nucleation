@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpw69kb
 title: 'Fine-tuning biases toward reusing features'
+short_label: "Fine-tuning reuse bias"
 statement: >-
   Lippl and Lindsey show that in diagonal linear and one-hidden-layer ReLU
   networks both multi-task learning and pretraining then fine-tuning are

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9h2k0
 title: 'Selective accessibility''s key step is unmeasured'
+short_label: "Anchor access unmeasured"
 statement: >-
   Selective accessibility, the account that comparing a target with a
   plausible anchor makes anchor-consistent knowledge more accessible and

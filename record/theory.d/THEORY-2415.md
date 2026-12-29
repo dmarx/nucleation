@@ -9,6 +9,7 @@ promote_when: >-
   show Q-learning has it and Sarsa can be modified to have it. Whether the
   account is right is not asserted.
 title: 'Some learners can be made indifferent to being interrupted'
+short_label: "Interruptible learners"
 statement: >-
   Orseau and Armstrong define a reinforcement-learning agent as safely
   interruptible when a human's repeated interruptions, which take over its

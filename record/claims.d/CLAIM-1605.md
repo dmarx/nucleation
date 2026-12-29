@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjy3cm
 title: 'An inadequate representational grammar can obstruct the effective realization of standing'
+short_label: "Terms can deny standing"
 statement: >-
   An organization whose representational grammar cannot draw a
   normatively consequential distinction, such as preference from justified

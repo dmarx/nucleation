@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprpct4
 title: 'Platform quality collapse can be irreversible'
+short_label: "Platform decay can stick"
 statement: >-
   Montero-Porras, Smets and Lenaerts show that in a two-population
   replicator model of a platform that rewards costly quality content and

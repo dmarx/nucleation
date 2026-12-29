@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeolav
 title: 'Plasticity needs neuromodulator within seconds'
+short_label: "Seconds-long eligibility"
 statement: >-
   As reviewed by Gerstner et al. (2018) from five papers, mostly in slices
   and one laboratory per region, pairing pre- and postsynaptic activity

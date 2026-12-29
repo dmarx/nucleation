@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbs7vi
 title: 'Coercion works through options and payoffs, and the load it imposes is a symptom, not the mechanism'
+short_label: "Coercion acts on options"
 statement: >-
   Against CLAIM-1442: coercive control entraps by what it does to the
   target's options, payoffs and beliefs about them, such as isolation,

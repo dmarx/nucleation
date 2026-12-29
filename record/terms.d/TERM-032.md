@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmpujaye
 title: 'levels (latent hierarchy)'
+short_label: "Levels (of latents)"
 statement: >-
   levels, as a hierarchy of latent representations
 version: 1

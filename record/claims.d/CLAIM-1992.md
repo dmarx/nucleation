@@ -9,6 +9,7 @@ status_note: >-
   and Rolston's step from a lineage's biological identity to its value,
   on which it chiefly rests, is asserted in the work rather than argued.
 title: 'Deliberately extinguishing a species is a distinct but defeasible wrong, and preventing serious harm can outweigh it without cancelling the loss'
+short_label: "Extinction its own wrong"
 statement: >-
   Deliberately extinguishing a species wrongs in a way that killing its
   members does not add up to, because the lineage bears a value its

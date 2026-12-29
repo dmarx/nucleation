@@ -25,6 +25,7 @@ status_note: >-
 formerly:
 - TERM-tmp8gbrt
 title: 'goal-conduciveness valence'
+short_label: "Goal-conducive valence"
 statement: >-
   goal-conduciveness valence, organizational: a regime in which the
   negotiation among a system's perspectives has, approximately, a potential,

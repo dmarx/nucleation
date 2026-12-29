@@ -9,6 +9,7 @@ promote_when: >-
   cutoff grows with lattice size, reached from generic initial conditions
   with no tuned parameter.
 title: 'Threshold systems self-organize to criticality'
+short_label: "Untuned criticality"
 statement: >-
   Bak, Tang and Wiesenfeld propose that spatially extended threshold systems
   in two or more dimensions relax to a critical state as an attractor, with

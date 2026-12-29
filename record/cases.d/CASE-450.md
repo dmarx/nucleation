@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpc5by1
 title: "Appliances that did not shorten the housewife's week"
+short_label: "Housework appliances"
 statement: >-
   In the American household of roughly 1900 to 1960, washing machines,
   vacuum cleaners, refrigerators, running water and gas and electric

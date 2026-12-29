@@ -9,6 +9,7 @@ promote_when: >-
   interactions arising at second order in the coupling from purely pairwise
   physical coupling.
 title: 'Pairwise coupling yields higher-order phases'
+short_label: "Group phases from pairs"
 statement: >-
   Battiston and colleagues report that phase reduction of oscillators with
   purely pairwise physical coupling yields nonpairwise phase interactions at

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjni98
 title: 'Diffusion models meet conditions, fail binding'
+short_label: "Diffusion fails binding"
 statement: >-
   In text-to-image diffusion models each condition of a prompt can be met
   while their conjunction or relational binding fails: benchmarks find

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj2rdc
 title: 'Measured inefficiency can be rational slack'
+short_label: "Inefficiency as slack"
 statement: >-
   Bogetoft and Hougaard hold that an organization's measured technical
   inefficiency can be a rational choice of on-the-job slack traded against

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfbwix
 title: 'Intelligence is in part the capacity to anticipate and coordinate the development of the resolutions through which later possibilities become accessible'
+short_label: "Coordinating resolutions"
 statement: >-
   Intelligence is in part the capacity to anticipate and coordinate the
   development of an organization's observational, representational,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpd83bj
 title: 'r/place'
+short_label: "r/place"
 statement: >-
   r/place: a shared pixel canvas on which each Reddit user could place one
   pixel at a time under a cooldown, and communities built, defended and

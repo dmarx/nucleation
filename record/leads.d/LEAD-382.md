@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpfp1sa
 title: 'Construct cases that tell apart the grounds on which reliance could make conduct owed: knowing inducement, reasonableness, control of what the reliance needs, and vulnerability'
+short_label: "Build cases on reliance"
 version: 1
 stage: idea
 priority: 10

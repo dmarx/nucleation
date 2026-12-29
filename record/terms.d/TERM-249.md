@@ -8,6 +8,7 @@ draws_on:
 - THEORY-1166
 - THEORY-2443
 title: 'autopoiesis'
+short_label: "Autopoiesis"
 statement: >-
   autopoiesis, of a system: the organization of a network of processes that
   produces and repairs the components, and the boundary or interface

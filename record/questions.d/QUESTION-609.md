@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpm8dhr
 title: 'When a fanbase is set against an outside party, can a vocal minority fix its public stance through a group process, and not only through a biased sample of who speaks?'
+short_label: "Can a few sway fandoms?"
 version: 1
 tags:
 - social-ontology

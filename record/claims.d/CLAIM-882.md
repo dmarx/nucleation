@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmop4m
 title: 'Optimizer changes skill timing in ReLU nets'
+short_label: "Optimizers retime skills"
 statement: >-
   In a small two-layer ReLU network trained full-batch on four independent
   skills of unequal frequency, changing only the optimizer from gradient

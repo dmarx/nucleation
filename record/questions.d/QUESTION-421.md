@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmph06t3
 title: 'Does an independent re-estimate on Davis and Weinstein''s Japanese city data find 2SLS coefficients on instrumented 1940–47 growth indistinguishable from −1 for 1947–60 without the prewar-trend control and for 1947–65 with it?'
+short_label: "Bombed cities recovered?"
 version: 2
 history:
 - version: 2

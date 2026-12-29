@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxcy5s
 title: 'Lorentz cones force norm growth'
+short_label: "Lorentz cones grow norms"
 statement: >-
   In the Lorentz model every point of an entailment cone of the widest
   transitive family lies farther from the origin than the cone's apex, so a

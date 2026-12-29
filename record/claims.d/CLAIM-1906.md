@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpldzw9
 title: 'Inquiry, civic coordination and contestation institutions realize legibility, efficacy and correctability'
+short_label: "Self-rule needs inquiry"
 statement: >-
   A collective's capacity to act on a normatively relevant discrepancy
   rests on distinct institutions for each of CLAIM-523's three

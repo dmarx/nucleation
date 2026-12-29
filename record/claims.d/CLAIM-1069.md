@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc7tmg
 title: 'PTSD sampling account gets no support'
+short_label: "No PTSD-gaze support"
 statement: >-
   A later first look at a background that says nothing about whether a
   trauma cue is dangerous withholds no evidence, so the nearest study gives

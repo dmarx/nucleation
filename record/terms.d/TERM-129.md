@@ -4,6 +4,7 @@ formerly:
 - TERM-tmprcm2c
 status: Active
 title: 'capability'
+short_label: "Capability"
 statement: >-
   capability, decomposed for restriction: competence (the skill,
   knowledge, equipment or capacity to act), exercise (whether the act

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsuto2
 title: 'Two contrastive losses share a density-ratio min'
+short_label: "Shared density-ratio min"
 statement: >-
   On a finite augmentation space, over unconstrained functions of the two
   views, the spectral contrastive and NT-Logistic losses are both minimized

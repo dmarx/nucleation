@@ -19,6 +19,7 @@ promote_when: >-
   the same renormalized model cannot settle it, nor can NC1–NC4 curves
   alone, which any account of collapse predicts.
 title: 'MSE nets reach collapse along the central path'
+short_label: "How MSE nets collapse"
 statement: >-
   Deep classifiers trained with MSE loss stay near the least-squares
   classifier for their own features and move along the central path by the

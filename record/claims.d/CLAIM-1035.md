@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6ksyy
 title: 'Discrete perspectives are not primitive'
+short_label: "Perspectives not basic"
 statement: >-
   A self-like organization may be realized over a continuous measure of
   dispositions, with linear representations giving locally accessible tests,

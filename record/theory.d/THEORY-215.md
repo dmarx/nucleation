@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4cyrt
 title: 'Subcritical Hawkes processes are stationary'
+short_label: "Hawkes stationarity"
 statement: >-
   A Hawkes process with a Lipschitz rate function and signed kernels has a
   unique stationary regime, which suitably started versions approach, when

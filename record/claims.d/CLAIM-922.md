@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmvt0a
 title: 'Staging creates reachability only if disconnected'
+short_label: "When staging adds reach"
 statement: >-
   In a model with a home and a staging architecture and one capacity, the
   same intervention, admitting the staging architecture, creates

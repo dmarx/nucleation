@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7ijze
 title: 'Sloppiness carries over, by another route'
+short_label: "Nets are sloppy too"
 statement: >-
   Sloppy-model behaviour, behavioural complexity set by a few combinations
   of many parameters, probably does carry over to overparameterized neural

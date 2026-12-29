@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpkifhm
 title: 'What do the kinds of persistence an organization has, and lacks, tell us about what kind of organization it is?'
+short_label: "Kinds from persistence?"
 version: 1
 tags:
 - individuation

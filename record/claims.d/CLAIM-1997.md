@@ -10,6 +10,7 @@ status_note: >-
   and on Leopold, whose maxim governs human action and gives no rule for
   wild conflicts; Wille could not be read.
 title: 'In wild nature the readings rank the system and the species above the individual''s pain, and leave no level privileged only across the line between nature and culture'
+short_label: "Ecosystems outrank pain"
 statement: >-
   Value is reckoned at several levels, the individual, the species and
   the ecosystem, and the readings do not leave them unordered: for wild

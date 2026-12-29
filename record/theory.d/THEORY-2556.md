@@ -10,6 +10,7 @@ promote_when: >-
   function, protect itself and acquire resources, whatever its particular
   goal. Whether the account is right is not asserted.
 title: 'Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition'
+short_label: "AI drives from any goal"
 statement: >-
   Omohundro argues that any sufficiently advanced goal-seeking system will,
   unless explicitly counteracted, have drives that arise from goal-seeking

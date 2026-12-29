@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvpq3r
 title: 'Can the standard that an arrangement, a technology among them, succeeds insofar as it widens people''s substantive freedom to pursue worthwhile lives without domination be stated so that some outcome would count against it, and how are its parts weighed when capability, worth and non-domination conflict?'
+short_label: "Can freedom judge tech?"
 version: 1
 tags:
 - well-being

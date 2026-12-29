@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0978f
 title: 'A count of reports cannot tell fewer problems from less reporting'
+short_label: "Few reports prove little"
 statement: >-
   If constituents detect D problems and report each with probability p, the
   organization expects R = pD reports and, observing R alone, cannot

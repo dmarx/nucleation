@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - TERM-tmpecif9
 title: 'curation (consumption that redistributes further consumption)'
+short_label: "Curation"
 version: 1
 tags:
 - information-retrieval

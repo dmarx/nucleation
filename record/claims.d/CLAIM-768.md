@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4qvx2
 title: 'Settling does not show what stopped an entry'
+short_label: "Settling hides its cause"
 statement: >-
   That an entry has stopped changing does not show what stopped it: settling
   is the decay of its contracted features onto the convention, and retention

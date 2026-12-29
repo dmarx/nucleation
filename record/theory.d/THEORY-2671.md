@@ -13,6 +13,7 @@ promote_when: >-
   caused by the environment's, and whether the stopping rule is how memory
   works, are not asked.
 title: 'Memory makes items available in proportion to their need, which the environment sets by recency, frequency and spacing'
+short_label: "Memory tracks need odds"
 statement: >-
   Anderson and Schooler argue that a memory too large to keep everything
   accessible behaves optimally by making most available the items most

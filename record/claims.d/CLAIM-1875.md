@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp66s7s
 title: 'Independent ad curation with advertiser pools risks cartels that organizational design can counteract'
+short_label: "Ad pools risk cartels"
 statement: >-
   Independent advertising curation, in which communities of publishers
   share advertiser pools, is a promising way to restore their judgment over

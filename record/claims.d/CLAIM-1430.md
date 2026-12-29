@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpotbk7
 title: 'Revealed demand fails as alignment evidence once shaped'
+short_label: "Shaped demand misleads"
 statement: >-
   What people choose is evidence that a system serves them only so far as
   the system lacks influence over those choices; an optimizer can reach

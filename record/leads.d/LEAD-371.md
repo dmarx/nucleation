@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpwhrej
 title: 'Read the system-identification and experimental-design results that would say when a family of formative interventions is separating'
+short_label: "Read on identifiability"
 version: 1
 stage: idea
 delegation: agent

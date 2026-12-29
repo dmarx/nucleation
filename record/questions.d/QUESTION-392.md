@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpt9dhv
 title: 'When does an intervention on a constraint architecture create a capability the system lacked, rather than make one it already had cheaper, faster or more reliable to reach, and how can the two be told apart?'
+short_label: "New ability or cheaper?"
 version: 1
 tags:
 - operations-research

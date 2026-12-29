@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpivh27
 title: 'DNA origami folds hierarchically, sometimes traps'
+short_label: "Hierarchical DNA folding"
 statement: >-
   In mesoscopic simulation, DeLuca et al. find that DNA origami folds
   hierarchically, accessible structures collapsing into a locally ordered

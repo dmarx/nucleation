@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmjn0i
 title: 'Dependence-first bias rests on one mapping'
+short_label: "Fragile dependence-first"
 statement: >-
   In Athreya, Czuppon and Gokhale's adaptive-dynamics model of an incipient
   endosymbiosis, mutual dependence (the product of the partners' obligacies)

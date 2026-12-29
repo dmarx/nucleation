@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmp190ai
 title: 'fidelity (preserved constraints)'
+short_label: "Fidelity (constraints)"
 statement: >-
   fidelity, as the number of preserved constraints
 version: 1

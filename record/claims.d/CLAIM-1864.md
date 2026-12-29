@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0b5qp
 title: 'An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it'
+short_label: "Answers starve sources"
 statement: >-
   An intermediary that answers from the products of distributed knowledge
   production (journalism, open source, research) without sending its users

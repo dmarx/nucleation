@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp544fr
 title: 'Quasi-potential minimizer is the escape path'
+short_label: "Quasi-potential escape"
 statement: >-
   For a small-noise diffusion the Freidlin–Wentzell quasi-potential equals 2
   inf ∫ |b| sin²(θ/2) ds over curves, θ the angle between curve and drift,

@@ -10,6 +10,7 @@ promote_when: >-
   majority-vote or reward-model accuracy plateauing while coverage keeps
   rising.
 title: 'More samples raise coverage, often log-linearly'
+short_label: "Sampling scaling law"
 statement: >-
   Drawing more independent samples from a language model raises coverage,
   the fraction of problems at least one sample solves, smoothly and often

@@ -2,6 +2,7 @@
 number: 2
 status: Active
 title: Compile the cross-line proposals of a set of summaries
+short_label: "Compile line proposals"
 slug: cross-line-compile
 summary: compiling a set of summaries' membership and link proposals into one table
   for the owner

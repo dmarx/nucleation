@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpwq77a
 title: 'A recursive voice model with learned risk and impact'
+short_label: "Recursive voice model"
 statement: >-
   A constituent with unresolved discrepancy d speaks up with probability
   p = σ(6(d − 0.4 − r + 0.65e)), where r is the risk and e the impact it

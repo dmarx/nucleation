@@ -21,6 +21,7 @@ promote_when: >-
   not causes, or field correlations of spawning with lunar phase, which
   were the starting point.
 title: 'Coral spawning needs the natural night light'
+short_label: "Spawning needs moonlight"
 statement: >-
   In Acropora millepora the natural night-light regime is necessary for
   spawning on the expected night, and displacing it delays or abolishes both

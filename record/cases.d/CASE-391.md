@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp3axlj
 title: 'Thermodynamics of prediction reproduced'
+short_label: "Nostalgia bound rerun"
 statement: >-
   Still, Sivak, Bell and Crooks's thermodynamics of prediction reproduced on
   small driven Markov systems, then with feedback from system to drive, and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpo8bsc
 title: 'Regulation model under six budget regimes'
+short_label: "Six budget regimes"
 statement: >-
   A matched-performance model of regulation run under six budget regimes:
   every regime produces the same output until a contingency arrives, while

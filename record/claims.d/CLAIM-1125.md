@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpklggb
 title: 'Beacon miscalibration unidentifiable from inside'
+short_label: "Sensors miss beacon bias"
 statement: >-
   A protected beacon's miscalibration is unidentifiable from inside the
   sensor network by a symmetry: a world whose beacon reports z* + d and a

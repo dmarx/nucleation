@@ -12,6 +12,7 @@ promote_when: >-
   only. Not met by the birth-and-death or branching results, which the
   title does not assert.
 title: 'Exponential growth killed at random is Pareto'
+short_label: "Killed growth is Pareto"
 statement: >-
   Reed and Hughes show that a process growing exponentially in expectation
   and killed at a time with constant hazard has a power-law tail, a single

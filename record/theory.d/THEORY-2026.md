@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpg9anb
 title: 'Pinwheel density is π per hypercolumn'
+short_label: "Pinwheel density is π"
 statement: >-
   Kaschube, Schnabel and Wolf show that in a long-range-interaction
   pattern-formation model of orientation-map development the density of

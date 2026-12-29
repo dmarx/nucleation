@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpaurtg
 title: 'Read the shared-dysphoria studies and their replication, for the owner''s claim that shared hardship nucleates a collective whose bonds outlast it'
+short_label: "Read on shared dysphoria"
 stage: specified
 delegation: agent
 method:

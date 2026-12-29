@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpfhzxg
 title: 'Learning changes what can still be learned'
+short_label: "What learning changes"
 statement: >-
   What learning is and what it does to what can still be learned: learning
   as an experience-dependent change in a costed repertoire; three frontiers,

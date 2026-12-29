@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxw8fg
 title: 'Rewriting queries using views is NP-complete'
+short_label: "Rewriting is NP-complete"
 statement: >-
   For conjunctive queries and views without comparison predicates, a stored
   view can be used in an equivalent rewriting of a query exactly when the

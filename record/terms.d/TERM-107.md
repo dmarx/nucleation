@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp46hcg
 title: 'organizational slack'
+short_label: "Organizational slack"
 statement: >-
   organizational slack: resources an organization holds beyond what its
   current output requires, some useful and some wasteful, which the output

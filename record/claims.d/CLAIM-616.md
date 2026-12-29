@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpg7aqc
 title: 'Synchronization as organizational laboratory'
+short_label: "Synchrony as laboratory"
 statement: >-
   Synchronization phenomena can serve as a laboratory for the record's
   organizational distinctions: locking regions for compatibility, external

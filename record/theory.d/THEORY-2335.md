@@ -10,6 +10,7 @@ promote_when: >-
   standing to demand and from blameworthiness. Whether the account is
   right is not asserted.
 title: 'Responsibility is answerability to demands for justification'
+short_label: "Answerable for attitudes"
 statement: >-
   Smith argues that to be morally responsible for an attitude or action is
   to be answerable for it, an appropriate subject of requests to justify

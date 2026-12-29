@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp6ae9
 title: 'Test whether content exposing a deceptive advertiser becomes inventory through which similar advertisers reach its audience'
+short_label: "Test ads on scam exposés"
 stage: idea
 method:
 - empirical

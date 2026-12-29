@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpr79u7
 title: 'Self-modifications don''t target shown failures'
+short_label: "Self-edits miss target"
 statement: >-
   He reports that, in the public Darwin Gödel Machine logs,
   self-modifications did not repair the randomly chosen failure they were

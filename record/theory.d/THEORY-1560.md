@@ -11,6 +11,7 @@ promote_when: >-
   protect against such a binary. Whether the attack is practical, or how
   it is detected, is not asked.
 title: 'Source verification can''t stop compiler Trojans'
+short_label: "Compiler Trojans persist"
 statement: >-
   Thompson describes a compiler binary that miscompiles the login command to
   accept a known password and reinserts that Trojan horse, and itself,

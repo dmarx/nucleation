@@ -34,6 +34,7 @@ promote_when: >-
   Further well-chosen illustrations like Saussure's, and the success of
   analyses that presuppose the account, cannot settle it.
 title: 'A term''s value is set by its coexisting terms'
+short_label: "Saussurean value"
 statement: >-
   In a language a term's value is fixed by its relations to the coexisting
   terms of the same system, so terms that share a signification can differ

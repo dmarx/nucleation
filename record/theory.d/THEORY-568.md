@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkqoc2
 title: 'RSI counts k-way redundancy k−1 times'
+short_label: "Redundancy–synergy index"
 statement: >-
   Whatever redundancy measure a partial information decomposition uses,
   provided its atoms satisfy the consistency equation, the average number of

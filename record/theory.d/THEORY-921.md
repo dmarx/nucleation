@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxdq9s
 title: 'Within-session fear drop doesn''t predict return'
+short_label: "Fear drop not predictive"
 statement: >-
   As Craske et al.'s 2014 review reports it, citing six studies and
   reporting no data of its own, how far fear falls during an extinction or

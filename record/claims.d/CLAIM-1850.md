@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3zm3u
 title: 'The optimal histogram bin width moves with the sample size even when the target density and the loss are fixed'
+short_label: "Best bin width shrinks"
 statement: >-
   For a regular histogram estimating a smooth density under integrated
   squared error, the asymptotic mean integrated squared error is

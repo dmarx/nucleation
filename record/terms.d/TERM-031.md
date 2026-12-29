@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpuhia8
 title: 'frame (measurement context)'
+short_label: "Frame (measurement)"
 statement: >-
   frame, as a measurement context
 version: 1

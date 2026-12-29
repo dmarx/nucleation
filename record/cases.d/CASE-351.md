@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp7n58t
 title: 'Acquisition order on a known tree'
+short_label: "Learning a known tree"
 statement: >-
   Acquisition order on a known tree with each level's strength set
   independently, in kernel, deep linear and small ReLU learners

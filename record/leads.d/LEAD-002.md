@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp5lpoy
 title: 'Read the data-scheduling and curriculum literature for experiments that order acquisitions, so that the cost of a later acquisition can be measured with and without an earlier one'
+short_label: "Read curriculum studies"
 version: 2
 history:
 - version: 2

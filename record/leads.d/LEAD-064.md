@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpatscm
 title: 'Run the study at matched budgets of adaptive single trajectories against fixed queries and independent trajectories'
+short_label: "Test adaptive querying"
 version: 2
 history:
 - version: 2

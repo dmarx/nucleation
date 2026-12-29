@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzar1j
 title: 'Attention approximates SDM reads only locally'
+short_label: "Attention is locally SDM"
 statement: >-
   Sparse distributed memory's read weights each stored pattern by the number
   of hard locations within the read radius of both query and pattern, a

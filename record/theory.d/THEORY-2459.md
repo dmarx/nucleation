@@ -9,6 +9,7 @@ promote_when: >-
   activations during training, and chart what is learned, when and where.
   Whether the account is right is not asserted.
 title: 'Human chess concepts become linearly decodable from AlphaZero''s network during a period of training, with when and where they emerge measurable'
+short_label: "Chess concepts decodable"
 statement: >-
   McGrath and colleagues find that many human chess concepts can be read
   from AlphaZero's activations by linear probes, that they emerge during a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmph9upm
 title: 'inquiry-policy competence'
+short_label: "Inquiry competence"
 statement: >-
   How well a learner's own choices among experiments, observations or
   demonstrations improve the conditions of its later inquiry, measured

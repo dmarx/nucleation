@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpazs93
 title: 'Bound the commutator of Conjecture A''s kind for the hierarchy question, reading Nadler and colleagues first'
+short_label: "Derive commutator bound"
 version: 2
 history:
 - version: 2

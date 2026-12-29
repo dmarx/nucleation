@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp008ey
 title: 'Conserved observables remember the start'
+short_label: "Conservation is memory"
 statement: >-
   Under Markov reconstruction kernels, an observable conserved exactly at
   every step and not constant on the support of the starting law keeps

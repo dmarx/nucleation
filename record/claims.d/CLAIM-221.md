@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpc25sn
 title: 'Intention-based rivals meet the defeat condition'
+short_label: "Intention rival stands"
 statement: >-
   The relational-constitution thesis's defeat condition describes a standard
   rival the record holds no counter for, intention-based accounts of

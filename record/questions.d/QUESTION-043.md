@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp30mmu
 title: 'For a person, what coherence measure is conserved along the trajectory when the person persists as the same self, and is a life story, whose content is known to change, a candidate for it?'
+short_label: "What persists in a self?"
 version: 1
 tags:
 - narrative-unity

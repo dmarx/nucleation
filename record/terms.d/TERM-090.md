@@ -7,6 +7,7 @@ complements:
 - TERM-093
 - TERM-091
 title: 'effective boundary constraint'
+short_label: "Boundary constraint"
 statement: >-
   effective boundary constraint, of a composite: the relation its
   interconnected parts impose on the variables an outside system can reach,

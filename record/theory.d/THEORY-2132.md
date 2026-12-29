@@ -9,6 +9,7 @@ promote_when: >-
   coreference, with syntactic tasks more concentrated across layers than
   semantic ones.
 title: 'BERT puts syntax lower, semantics higher'
+short_label: "BERT puts syntax lower"
 statement: >-
   Tenney, Das and Pavlick find in frozen BERT, by probes pooling layers with
   learned weights, syntactic information best extracted lower and more

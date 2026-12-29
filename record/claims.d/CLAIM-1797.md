@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr4cd2
 title: 'Repeated reflective endorsement can leave a learned disposition through which an endorsed commitment gains authority without the reflection being repeated, which is amortized endorsement and not endorsement'
+short_label: "Amortized endorsement"
 statement: >-
   Repeated reflective endorsement of a commitment, where it repeatedly
   effects conferral, can leave a learned disposition, such as a bias in a

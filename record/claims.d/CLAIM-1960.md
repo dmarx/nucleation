@@ -5,6 +5,7 @@ formerly:
 - CLAIM-tmpxt0p1
 title: 'A local learning coefficient''s finite-sample underestimate does not tell sloppy
   directions from an unsettled sampler'
+short_label: "Low LLC, two causes"
 statement: >-
   When a local learning-coefficient estimate at finite sample size falls
   below the true value, two causes predict the same sign: directions too

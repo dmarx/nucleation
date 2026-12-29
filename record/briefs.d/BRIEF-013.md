@@ -2,6 +2,7 @@
 number: 13
 status: Active
 title: Audit one chunk of a motivating draft
+short_label: "Audit a motivating draft"
 slug: motivating-draft-audit
 summary: auditing one chunk of a manuscript's motivating draft against the record
   and the outline (write-manuscript step 2)

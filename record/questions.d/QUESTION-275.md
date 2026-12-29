@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpivbso
 title: 'Can the development of a transformer''s circuits in training be described as organizational regimes forming over shared, overlapping latent features, so that a model coupling feature allocation to circuit interaction, fitted to early checkpoints, predicts the effects of held-out training interventions that feature-only and circuit-only descriptions fitted to the same checkpoints miss?'
+short_label: "Circuits as regimes?"
 version: 2
 history:
 - version: 1

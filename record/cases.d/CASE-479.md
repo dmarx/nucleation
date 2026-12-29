@@ -8,6 +8,7 @@ status_note: >-
   ([LIT-4085](../literature.d/LIT-4085.md)), registered and not read; the feedback A draws from it is
   unverified until the report is read.
 title: "Ferguson's policing financed by its own fines and fees"
+short_label: "Ferguson fines and fees"
 statement: >-
   The police department and municipal court of Ferguson, Missouri, as A
   reports the Department of Justice's 2015 investigation: the city's

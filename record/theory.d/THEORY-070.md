@@ -24,16 +24,22 @@ promote_when: >-
   that dACC responds to conflict, errors, pain or reward, which every
   account of dACC accommodates.
 title: 'Control allocation is a cost-benefit computation'
+short_label: "Control by cost-benefit"
 statement: >-
   How much cognitive control to exert, and on what, is decided by a
   cost-benefit computation (the expected value of control) in a
   specification system distinct from the structures that implement the
   control
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - behavioral-integration
 - neuroscience
@@ -45,16 +51,15 @@ source:
 bears_on:
 - QUESTION-054
 summary: >-
-  Shenhav, Botvinick & Cohen ([LIT-585](../literature.d/LIT-585.md)) unify dACC's many reported
-  functions as one: deciding whether, where and how much control to
-  allocate. A control signal has an identity (a task set, a threshold, an
-  attention template) and an intensity; its expected value is its
-  probability-weighted payoff, with future value discounted, minus an
-  intrinsic cost rising with intensity. dACC monitors and specifies;
-  lateral prefrontal and subcortical structures implement. The paper
-  reviews evidence and fits nothing, so Proposed. It does not say what
-  the cost is, how EVC is computed, or that it governs emotion
-  regulation.
+  Shenhav, Botvinick & Cohen ([LIT-585](../literature.d/LIT-585.md)) unify
+  dACC's many reported functions as one: deciding whether, where and how
+  much control to allocate. A control signal has an identity (a task set, a
+  threshold, an attention template) and an intensity; its expected value is
+  its probability-weighted payoff, with future value discounted, minus an
+  intrinsic cost rising with intensity. dACC monitors and specifies; lateral
+  prefrontal and subcortical structures implement. The paper reviews
+  evidence and fits nothing. It does not say what the cost is, how EVC is
+  computed, or that it governs emotion regulation.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-056, THEORY-029 — Proposed; THEORY-056 is the account this one is weighed against, THEORY-029 is named to say this one does not bear on it -->
 <!-- pattern-ok-file: retired-citations THEORY-067, THEORY-062, THEORY-061 — new in this batch; accounts this one is set beside -->

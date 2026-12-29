@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpif6z9
 title: 'Idealized LMs track narrative, not truth'
+short_label: "Ideal LMs track story"
 statement: >-
   A language model idealized as continuing any text with a plausible next
   word from the collection of all plausible texts follows narrative

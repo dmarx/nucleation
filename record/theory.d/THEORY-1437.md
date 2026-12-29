@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp07nzo
 title: 'Origami staples bind fully once started'
+short_label: "DNA staples bind fully"
 statement: >-
   Cumberworth and Reinhardt review simulation results indicating that, in
   DNA origami, a staple's later domains bind without a second translational

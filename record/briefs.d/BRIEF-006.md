@@ -2,6 +2,7 @@
 number: 6
 status: Active
 title: An executive summary says where its line is weak
+short_label: "Summary weak points"
 slug: exec-weak-points
 summary: refreshing an executive summary so its third section says where its line
   is weak and what would strengthen it ([ADR-199](../decisions.d/ADR-199.md))

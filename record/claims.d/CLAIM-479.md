@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpoe0v5
 title: 'Typed relations are more constrained than relata'
+short_label: "Relations are more rigid"
 statement: >-
   In the record a typed relation is more constrained than either of its
   relata: a claim's content is open prose, while `rests_on` fixes the scheme

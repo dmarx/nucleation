@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpiyoc5
 title: 'Can an authority structure that reproduces itself be pathological by a standard grounded in the organization''s own organization, and not in goals assigned to it from outside?'
+short_label: "Pathological authority?"
 version: 2
 history:
 - version: 2

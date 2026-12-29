@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpipa8k
 title: 'If an agent is a population of interests, what makes it act as one: bargaining among the interests, a change in which of them may act, or agreement among them?'
+short_label: "What unifies interests?"
 version: 1
 tags:
 - behavioral-integration

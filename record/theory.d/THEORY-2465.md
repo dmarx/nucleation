@@ -11,6 +11,7 @@ promote_when: >-
   imagine and be guided toward goals. Whether the account is right is not
   asserted.
 title: 'Agents that set their own goals should internalize language and culture, using them to represent, imagine and receive guidance about goals'
+short_label: "Culture-taught agents"
 statement: >-
   Colas, Karch, Moulin-Frier and Oudeyer argue, following Vygotsky, that
   artificial agents which generate and pursue their own goals should

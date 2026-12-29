@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz1gnk
 title: 'Contrastive kernel is L² iff χ² is finite'
+short_label: "Contrastive L² iff χ²"
 statement: >-
   The integral operator with kernel w(u,v)/√(w(u)w(v)) to which the spectral
   contrastive analysis applies the spectral theorem is the

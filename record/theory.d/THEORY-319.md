@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqpbhy
 title: 'Contrastive ratio''s linear readout nears Bayes'
+short_label: "Contrastive near Bayes"
 statement: >-
   When two views are redundant for a label, the predictor that infers one
   view from the other is within εX + 2√(εXεZ) + εZ of the Bayes predictor in

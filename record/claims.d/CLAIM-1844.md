@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvx5yr
 title: 'Generality belongs to an apparatus for developing representational organizations, not to any one substantive organization'
+short_label: "General means revisable"
 statement: >-
   Since no substantive representational organization (a vocabulary, a memory
   schema, an abstraction library) is optimal for every activity and every

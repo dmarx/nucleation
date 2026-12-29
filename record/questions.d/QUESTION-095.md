@@ -7,6 +7,7 @@ title: Is leaving the result of a computation where it can be cheaply retrieved
   the same trade as amortizing the computation, and does one account of when it
   pays cover a crew's speed bugs, a record's filed arguments and a reasoner's reused
   inferences?
+short_label: "Is retrieval amortizing?"
 version: 3
 history:
 - version: 3

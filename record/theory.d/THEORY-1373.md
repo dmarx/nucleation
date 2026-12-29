@@ -11,6 +11,7 @@ promote_when: >-
   functions per element exceeds that of a gate array realizing the same
   functions by rewiring.
 title: 'Moving origami switches reconfigures logic'
+short_label: "Movable origami logic"
 statement: >-
   Combinational logic built from flat-foldable origami switches can be
   reconfigured by moving the switching elements rather than rewiring them,

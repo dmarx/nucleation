@@ -9,6 +9,7 @@ promote_when: >-
   models at matched compute and scale better at fixed inference cost.
   Whether the account is right is not asserted.
 title: 'Byte patches sized by next-byte entropy match tokenized language models at scale and scale better at fixed inference cost'
+short_label: "Bytes can match tokens"
 statement: >-
   Pagnoni and colleagues propose the Byte Latent Transformer, which
   groups bytes into variable-length patches, starting a new patch where

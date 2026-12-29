@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1w7aa
 title: 'Class-wise Kronecker exceeds averaged product'
+short_label: "Class-wise Kronecker gap"
 statement: >-
   For any classes with weights π_c and per-class factor matrices H_c and
   Δ_c, the class-wise Kronecker product Σ_c π_c H_c ⊗ Δ_c exceeds the

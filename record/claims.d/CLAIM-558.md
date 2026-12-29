@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4g8e1
 title: 'Rare capabilities are kept by practice'
+short_label: "Drills keep rare skills"
 statement: >-
   A procedural capability that operation seldom calls on decays with the
   time since its last use, and practice in the interval slows the decay, so

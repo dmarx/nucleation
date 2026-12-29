@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1qyzj
 title: 'Compare centralized ad screening alone with layered publisher discretion, matching candidate ads, exposure, false rejections, labour and revenue'
+short_label: "Compare ad screening"
 version: 1
 stage: idea
 delegation: human

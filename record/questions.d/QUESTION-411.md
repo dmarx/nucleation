@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3t9hj
 title: 'Does an independent replicated comparison of applied nucleation, plantation and natural regeneration, 15 years or more after maintenance ended, show both planted treatments raising later-successional seedling and sapling recruitment and lowering among-site compositional variability relative to natural regeneration, while the tree layer in every treatment stays dominated by a few pioneers and the planted cohort, whose own seedlings seldom reach the sapling layer?'
+short_label: "Do tree islands work?"
 version: 2
 history:
 - version: 2

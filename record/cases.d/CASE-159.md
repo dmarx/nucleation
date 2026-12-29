@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmplg5jg
 title: 'Authority geometry and response geometry'
+short_label: "Authority-share geometry"
 statement: >-
   Authority geometry and response geometry: when an organization's response
   is the authority-weighted mixture p_π(y | c) = Σ πᵢ pᵢ(y | c), the Fisher

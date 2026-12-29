@@ -12,6 +12,7 @@ promote_when: >-
   in fact constitutive of cognition is not what this asks: that is for the
   warrant and its defeater.
 title: 'Institutions at least enable, and may constitute, the cognition that engages them'
+short_label: "Institutions enable mind"
 statement: >-
   Gallagher argues that institutions such as the legal system are mental
   institutions: practices and rules produced at particular times and

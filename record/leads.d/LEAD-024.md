@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2da3n
 title: 'Fit Twitch Plays Pokemon''s anarchy-mode input logs with a drift process against a switching model'
+short_label: "Fit Twitch Plays Pokemon"
 version: 2
 history:
 - version: 2

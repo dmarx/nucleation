@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1ng5k
 title: 'A meme can be a nucleation site'
+short_label: "Memes can nucleate"
 statement: >-
   A meme can act as a nucleation site: a seed around which beliefs,
   practices and relations organize, and not only a unit that copies itself

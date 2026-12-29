@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsaql8
 title: 'Earlier irreversibility erodes oversight gradually'
+short_label: "Speed erodes oversight"
 statement: >-
   In a queueing model whose overseer keeps the same authority, information
   and reviewers at every speed, making the acting institution's actions

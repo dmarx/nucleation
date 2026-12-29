@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprcmsd
 title: 'Agents handle literature understanding fairly well'
+short_label: "Agents read papers well"
 statement: >-
   Bragg et al. (2025) report that across 57 agents on AstaBench's 2,400+
   problems, scored with standardized date-restricted literature tools and

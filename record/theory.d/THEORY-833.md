@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1kuko
 title: 'Public weighs harms beyond price in mergers'
+short_label: "Mergers: more than price"
 statement: >-
   In a 2024 survey of a quota-matched online sample of 2,092 US adults and a
   convenience sample of 103 antitrust lawyers, the public weighed layoffs,

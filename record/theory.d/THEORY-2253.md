@@ -10,6 +10,7 @@ promote_when: >-
   valid behaviours under a history-dependent safety contract form a
   presheaf that is not a sheaf.
 title: 'Wired sheaf machines are again machines'
+short_label: "Wired sheaf machines"
 statement: >-
   Schultz, Spivak and Vasilakopoulou model open dynamical systems as spans
   of sheaves on time intervals, so that any wiring of such machines,

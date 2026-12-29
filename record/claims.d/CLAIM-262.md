@@ -22,6 +22,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp6vyef
 title: 'Discrete and continuous regime change both occur'
+short_label: "Regimes switch or drift"
 statement: >-
   Whether an agent's regimes are coordinated by discrete switches or by
   continuous reorganization depends on how the agent is constituted; both

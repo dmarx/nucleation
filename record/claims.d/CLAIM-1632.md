@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf9yhl
 title: 'Persistent commitments make independently realizable transactions interfere'
+short_label: "Commitments interfere"
 statement: >-
   Where a demand expires with its transaction, later transactions can be
   realized independently; where a demand establishes a commitment that

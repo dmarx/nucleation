@@ -17,6 +17,7 @@ promote_when: >-
   verdict. More documentaries, and more examples of fans' kinship talk,
   cannot settle it.
 title: 'Refusing persona change denies recognition'
+short_label: "Fans can freeze personas"
 statement: >-
   In fan–celebrity parasocial relationships the celebrity mostly directs
   fans' identities and the fans mostly interpret the celebrity's, so a mass

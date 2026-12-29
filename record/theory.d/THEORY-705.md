@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8ox3d
 title: 'Min conditional MI bounds unique information'
+short_label: "Unique information bound"
 statement: >-
   For a target and two sources with finite alphabets, if unique information
   is to depend only on the two source–target pair marginals, then the

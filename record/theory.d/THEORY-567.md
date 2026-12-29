@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkifk7
 title: 'Five mechanisms each stabilise cooperation'
+short_label: "Cooperation, five ways"
 statement: >-
   In the donation game, where a cooperator pays c for another to get b,
   defectors win in a well-mixed population, and each of five mechanisms

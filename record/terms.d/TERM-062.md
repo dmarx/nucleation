@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp23du2
 title: 'causal state'
+short_label: "Causal state"
 statement: >-
   causal state, of a process relative to a target future: a class of pasts
   that induce the same conditional law over a declared target future, the

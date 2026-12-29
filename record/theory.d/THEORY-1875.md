@@ -12,6 +12,7 @@ promote_when: >-
   velocity-angle spread growing more slowly than L^1/2, is reproduced or
   shown with its error in a read source.
 title: 'Anisotropic disorder steers branched light flow'
+short_label: "Anisotropy steers light"
 statement: >-
   Chang and co-authors imprint designed, anisotropic correlated disorder on
   nematic liquid-crystal films by photoalignment and observe branched flow

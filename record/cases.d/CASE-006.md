@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp7f9bu
 title: 'Open Horizon'
+short_label: "Open Horizon"
 version: 1
 standing: fictional
 kind: thought-experiment

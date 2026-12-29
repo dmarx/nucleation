@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpd3j5r
 title: 'JTMS holds beliefs with a valid justification'
+short_label: "Justified belief in JTMS"
 statement: >-
   Doyle's truth maintenance system records, for each belief, the
   justifications offered for it and holds a belief exactly when at least one

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqhntz
 title: 'Show whether action readiness with control precedence can be had without hedonic valence, reading Veit first-hand'
+short_label: "Seek unvalenced affect"
 version: 2
 history:
 - version: 2

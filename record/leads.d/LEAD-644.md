@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpow130
 title: Decide whether the dual-control account is promoted
+short_label: "Promote dual control?"
 stage: specified
 delegation: human
 method:

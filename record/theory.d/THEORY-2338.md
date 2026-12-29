@@ -10,6 +10,7 @@ promote_when: >-
   rejected alternatives, though no real design proceeds that way. Whether
   the account is right is not asserted.
 title: 'Design documentation should present an idealized rational process'
+short_label: "Document ideal design"
 statement: >-
   Parnas and Clements argue that no real software design proceeds as a
   rational derivation from requirements, but that a team should still

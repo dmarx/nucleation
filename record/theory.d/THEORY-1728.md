@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1o5v5
 title: '185k claims labelled against Wikipedia evidence'
+short_label: "Wikipedia-checked claims"
 statement: >-
   Thorne et al. (2018) built a dataset of 185,445 claims derived by altering
   Wikipedia sentences, with independent annotators labelling each claim

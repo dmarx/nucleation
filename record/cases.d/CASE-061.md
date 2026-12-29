@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpa82q4
 title: 'Wonder-working power in a national address'
+short_label: "Wonder-working power"
 statement: >-
   Wonder-working power: one hymn phrase in a national address, heard as
   faith by those who sing it and as boilerplate by others

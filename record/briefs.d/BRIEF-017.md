@@ -2,10 +2,11 @@
 number: 17
 status: Active
 title: Repair missing provenance edges
+short_label: "Repair provenance edges"
 slug: provenance-repair
 summary: adding missing `grounds` and `corroborates` edges so claims credit their
   prior literature
-revision: 3
+revision: 4
 date: '2026-12-24'
 preface:
 - SEC-002
@@ -65,8 +66,10 @@ used:
   text out of date (it calls the work unread, or says no relation is
   written), add a dated note there too.
 - **Inbound edges.** The tree lacks the converses CI writes. Before
-  calling an edge missing, grep for inbound `corroborates`, `bounds`
-  and `grounds` naming the entry.
+  calling an edge missing, read the entry's inbound `links` from the record
+  server (QUERYING.md at the repository's root says how), and grep for
+  inbound `corroborates`, `bounds` and `grounds` naming it, for what isn't
+  published yet.
 - **Write bare codes.** Never a link target.
 - **Extend while you are there.** If an entry you open names in its
   prose another work the record holds and does not link, treat it as a

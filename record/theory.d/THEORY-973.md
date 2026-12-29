@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8cat0
 title: 'Induction heads cause abrupt in-context learning'
+short_label: "Induction-head onset"
 statement: >-
   In small attention-only transformer language models of two to six layers,
   in-context learning, measured as the loss at token 500 minus the loss at

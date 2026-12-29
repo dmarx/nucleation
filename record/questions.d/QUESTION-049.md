@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6ondj
 title: 'When a corporation is said to know or intend something no member does, is the attribution tracking a mind the corporation has, or shaping the corporation to meet it?'
+short_label: "Do firms have minds?"
 version: 2
 history:
 - version: 2

@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the constraint term also takes the sense of a constraint
   productive by refusal, as in the claim that refusing the narrow fix can
   force a general one
+short_label: "Constraint by refusal?"
 stage: specified
 delegation: human
 method:

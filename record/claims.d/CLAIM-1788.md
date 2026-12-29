@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpo267m
 title: 'Strategic and developmental valuation come apart: an experience can be bad to meet in play and valuable to learn from'
+short_label: "Bad play, good lesson"
 statement: >-
   A value function for play estimates the expected outcome of continuing a
   game, V_play(s, a) = E[R_game | s, a], and a developmental value

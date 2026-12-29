@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpk3qls
 title: 'Probe-decodable fact the model contradicts'
+short_label: "Fact only a probe reads"
 statement: >-
   A fact a linear probe reads from a model's activations almost without
   error, while the model's answers and its further inferences use a contrary

@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpkxn0w
 title: 'Contextual pragmatic information transport'
+short_label: "Contextual transport"
 version: 3
 date: '2026-12-02'
 history:

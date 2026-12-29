@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2bjd2
 title: 'Preventing, detecting and reversing capture are distinct problems'
+short_label: "Capture: three problems"
 version: 1
 role: thesis
 warrant: interpretive

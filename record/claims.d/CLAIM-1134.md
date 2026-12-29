@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpm58vk
 title: 'Intelligence is epistemic richness'
+short_label: "Intelligence is richness"
 statement: >-
   Intelligence is epistemic richness, the ecological richness of an
   organization's ways of asking and answering

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprn8pl
 title: 'A harmonic observable conserves only its mean'
+short_label: "Harmonic, not symmetric"
 statement: >-
   A harmonic observable conserves only its mean, and Baez and Fong show that
   mean conservation for every initial state does not make an observable a

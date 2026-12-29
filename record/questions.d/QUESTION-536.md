@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpp8flf
 title: 'What makes an organizational contract persist as the same contract through renegotiation, a change of the processes party to it and a substitution of how it is implemented, and is it that its terms and its responses to deviation survive when the processes are replaced?'
+short_label: "Same contract over time?"
 version: 1
 tags:
 - society-and-governance

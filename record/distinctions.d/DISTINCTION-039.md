@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpnmx2i
 title: 'The kernel under the policy followed is not the kernel under admissible revisions'
+short_label: "Kept vs revisable policy"
 between:
 - TERM-272
 - TERM-271

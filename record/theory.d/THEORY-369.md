@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpc74vc
 title: 'Partitioning NN indexes lose to scans in high dim'
+short_label: "Scans win in high dims"
 statement: >-
   Under uniformly distributed, independent data and queries in the unit cube
   with Euclidean distance and a fixed number of points, an optimal

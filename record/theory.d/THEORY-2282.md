@@ -13,6 +13,7 @@ promote_when: >-
   incentives without a reliable service, which tests a different
   comparison.
 title: 'Small incentives doubled immunisation over camps'
+short_label: "Lentils lift vaccination"
 statement: >-
   Banerjee, Duflo, Glennerster and Kothari find, in a clustered randomized
   trial in 134 Rajasthan villages, that reliable monthly immunisation camps

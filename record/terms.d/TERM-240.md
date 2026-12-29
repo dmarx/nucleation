@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpruqzk
 title: 'temporality'
+short_label: "Temporality"
 statement: >-
   temporality, of an organization: how the persistence of its structures,
   the deadlines its requirements carry and the relative rates at which its

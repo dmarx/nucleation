@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjo7qe
 title: 'Negative probability does not mark contextuality'
+short_label: "Negativity is no KS mark"
 statement: >-
   An empirical model is Kochen–Specker-noncontextual exactly when its
   context distributions glue to one global distribution, and since signed

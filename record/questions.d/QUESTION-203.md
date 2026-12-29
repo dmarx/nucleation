@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpenqmz
 title: 'How does the average degree of the S¹ hidden-metric model flow under geometric coarse-graining when the closure fails between nearby supernodes, and does an exact ν(γ, β, r) confirm or move the phase boundaries γ = 3 and β = 2?'
+short_label: "S¹ model's degree flow?"
 version: 1
 tags:
 - network-science

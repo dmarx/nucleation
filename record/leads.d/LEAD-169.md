@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpujx6c
 title: 'Run the reader test with Russian readers as the reference for Dolly''s slip into the familiar form, against the English versions'
+short_label: "Run Russian reader test"
 version: 2
 history:
 - version: 2

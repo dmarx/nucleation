@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp08c0w
 title: 'Repeatable records require orthogonal states'
+short_label: "Orthogonal record states"
 statement: >-
   Under unitary evolution, two states of a quantum system can each leave a
   record in another system while themselves staying undisturbed only if they

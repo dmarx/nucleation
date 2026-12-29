@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphm85g
 title: 'Attention-only logits decompose into path terms'
+short_label: "Logits as sums of paths"
 statement: >-
   In an attention-only transformer without layer norm or biases, once every
   attention pattern is held at its value on the input, the logits are

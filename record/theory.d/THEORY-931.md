@@ -15,6 +15,7 @@ promote_when: >-
   equilibrium of matching pennies. A result about more players, deeper
   shaping or asymmetric capacity neither promotes nor refutes it.
 title: 'Opponent shaping reaches tit-for-tat'
+short_label: "Shaping gets tit-for-tat"
 statement: >-
   A learner that ascends its own return after one anticipated naive gradient
   step of its opponent, differentiating through that step, reached

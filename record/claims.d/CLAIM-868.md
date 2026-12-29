@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz9dqf
 title: 'Only a formation record reveals manipulation'
+short_label: "Past shows manipulation"
 statement: >-
   A manipulation that installs a will-organization within the agent's own
   reach and then withdraws its channel leaves no feature of

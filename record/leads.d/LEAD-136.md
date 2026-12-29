@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpoh85r
 title: 'Specify measures that separate aggregate, shared orientation, norm and corporate judgment in a real fanbase, with a test of a visible minority holding a stance the private majority rejects'
+short_label: "Measure fanbase stances"
 version: 2
 history:
 - version: 2

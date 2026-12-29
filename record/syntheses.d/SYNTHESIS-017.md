@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpnakke
 title: 'Records secure traceability, not correctness'
+short_label: "What records secure"
 statement: >-
   What a record of a developing argument can secure is traceable change over
   its accountability structure, which is neither sufficiency for revision

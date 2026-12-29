@@ -9,6 +9,7 @@ promote_when: >-
   qσ² > β₂′X₂′(I − H₁)X₂β₂, is checked by derivation on the record or by
   reading Wu, Harris and McAuley (2007).
 title: 'Explaining and predicting are different modelling goals, and a misspecified model can predict better than the true one'
+short_label: "False models can predict"
 statement: >-
   Shmueli argues that modelling to test causal explanations and modelling
   to predict new observations differ at every step of statistical

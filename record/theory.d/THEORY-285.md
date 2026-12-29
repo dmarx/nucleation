@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpta57o
 title: 'Precise harm priors can sustain themselves'
+short_label: "Harm priors self-sustain"
 statement: >-
   In an illustrative active-inference simulation of post-traumatic context
   inference, run once per phenotype, a prior that one is in a harmful

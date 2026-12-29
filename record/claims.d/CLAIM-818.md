@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpet76z
 title: 'Shared-kernel coupling does not make flow active'
+short_label: "Kernel coupling relaxes"
 statement: >-
   Under gradient flow, embeddings coupled through a shared-parameter kernel
   relax: the loss falls at the rate of a positive-semidefinite quadratic

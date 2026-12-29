@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpoz8qx
 title: 'Test relational measures against surface or embedding similarity as predictors of trope-identity judgements on recasts, with held-out trope families'
+short_label: "Predict trope identity"
 version: 2
 history:
 - version: 2

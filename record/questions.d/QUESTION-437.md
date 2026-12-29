@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2p196
 title: 'When locally realizable histories of a reduced variable have no common realization in the full system, does the failure identify a capacity or constraint the reduction omitted, and can it be told apart from modelling error or from observations of different systems?'
+short_label: "Do gluing gaps diagnose?"
 version: 1
 tags:
 - mathematics

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpd1jgy
 title: 'Correct once in two hundred samples'
+short_label: "Right once in 200 tries"
 statement: >-
   A model that answers a question correctly once in two hundred samples and
   otherwise scatters its answers with no stable preference: a correct output

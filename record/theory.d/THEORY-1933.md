@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphieqr
 title: 'Following algorithms doesn''t shield judges'
+short_label: "AI doesn't shield judges"
 statement: >-
   Ozer, Waggoner and Kennedy find, in pre-registered vignette experiments on
   three US samples, that a judge whose release decision ends in a death is

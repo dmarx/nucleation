@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4zhyp
 title: 'Every finite game is potential plus harmonic'
+short_label: "Hodge split of games"
 statement: >-
   A flow of pairwise comparisons on a graph splits orthogonally and uniquely
   into a gradient part, the l2-best global ranking, and a cyclic part, which

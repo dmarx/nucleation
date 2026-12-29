@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyaro8
 title: 'Stable classes are one way inquiry progresses'
+short_label: "Progress by stable class"
 statement: >-
   Noticing a distinction that keeps a class stable, so that instances of one
   kind are still recognized as that kind across changes of context,

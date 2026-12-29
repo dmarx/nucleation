@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpg3qms
 title: 'Can the independence of individuals be approximately true of a world in which individuals are relationally constituted, as Newtonian mechanics is approximately true of a quantum world, or do some ontological features resist approximation however well a system is decoupled?'
+short_label: "Is independence graded?"
 version: 1
 tags:
 - metaphysics

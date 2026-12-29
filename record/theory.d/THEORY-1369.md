@@ -12,6 +12,7 @@ promote_when: >-
   a proof, or a computation over periodic triangulated origami beyond the
   paper's, finds no triangulation with nonzero polarization.
 title: 'Marginal origami carries topological polarization'
+short_label: "Origami polarization"
 statement: >-
   Chen and colleagues show that marginally rigid origami and kirigami carry
   a topological polarization, so that a quasi-1D origami strip folds at the

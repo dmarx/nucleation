@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp6i5mw
 title: 'One control blackboard unifies control strategies'
+short_label: "One control blackboard"
 statement: >-
   Johnson and Hayes-Roth describe BB1, in which domain knowledge sources
   work on a domain blackboard while control knowledge sources post

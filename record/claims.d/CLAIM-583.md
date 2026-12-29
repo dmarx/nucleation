@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsbz28
 title: 'Compatibility equivalence isn''t reach equivalence'
+short_label: "Same fit, unequal reach"
 statement: >-
   Two constraint systems can have the same compatibility complex, the same
   move rule and the same costs and differ in whether a configuration meeting

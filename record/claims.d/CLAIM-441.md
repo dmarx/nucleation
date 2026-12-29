@@ -18,6 +18,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp0eikz
 title: 'Flow tells against no-contest, no-valence'
+short_label: "Flow without contest"
 statement: >-
   Flow tells against the potential account's condition that valence is
   undefined where no pair is contested: on the record's own account of flow

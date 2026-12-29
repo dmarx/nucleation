@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpr4p3a
 title: 'What drives the emergence of sycophancy in language models, and do its kinds have different drivers?'
+short_label: "What drives sycophancy?"
 version: 1
 tags:
 - sycophancy

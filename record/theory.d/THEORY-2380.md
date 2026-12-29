@@ -9,12 +9,19 @@ promote_when: >-
   combinable in principle with more or less any final goal. Whether the
   account is right is not asserted.
 title: 'Any level of intelligence can pursue almost any final goal'
+short_label: "Orthogonality thesis"
 statement: >-
   Bostrom argues that intelligence and final goals are orthogonal: more or
   less any level of intelligence could in principle be combined with more or
   less any final goal, so that the goals of a superintelligent agent cannot
   be inferred from its intelligence and need not resemble human values
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2477), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - philosophy-of-technology
 - agency
@@ -22,15 +29,12 @@ date: '2026-12-02'
 source:
 - LIT-3309
 summary: >-
-  Bostrom, The Superintelligent Will (2012). The account the record expects
+  Bostrom, The Superintelligent Will (2012). The account the record expected
   to draw from the work, attributed at the owner's direction of 2026-12-02
   ("and yes, go ahead and write expected readings where they're still
-  needed"). It is stated from the assistant's prior knowledge of the work.
-  The work is unread, so the statement is unverified until read, and the
-  record may build on it meanwhile: a claim resting on it carries its
-  Proposed standing, and is a reason to read the work sooner (the owner,
-  2026-12-02). The wording is the assistant's (Claude, in this session);
-  adopting it is the owner's call.
+  needed"). It was first stated from the assistant's prior knowledge, before
+  the work was read; the reading of 2026-12-08 ([NOTE-2477](../notes.d/NOTE-2477.md)) confirms it. The
+  wording is the assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1398 — the unread source and the entries not in force that the expected account is read against -->
 
@@ -50,8 +54,8 @@ as narrow as making paperclips. Against the hope that a highly intelligent
 agent would come to share human values, the thesis says nothing about
 intelligence guarantees it.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2477](../notes.d/NOTE-2477.md).
 
 ## Bearing on the record
 

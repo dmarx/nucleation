@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxmp6r
 title: 'Leaving justificatory debt shifts epistemic labour onto others'
+short_label: "Lost reasons cost others"
 statement: >-
   An agent who leaves justificatory debt can take the benefit of faster
   delivery while the reconstruction, uncertainty, deference, lost options

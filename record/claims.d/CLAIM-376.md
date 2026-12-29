@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp007ve
 title: 'Instantaneously stable yet positive Lyapunov'
+short_label: "Pointwise-stable growth"
 statement: >-
   A linear system that is stable at every instant can have a positive
   Lyapunov exponent: shifting any operator with exponent λ > 0 by −δI lowers

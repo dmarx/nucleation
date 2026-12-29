@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp8q1aw
 title: 'Read the μP, depth-scaling and modular papers registered on 2026-11-20, to test the three claims that relate the record''s rate and drift results to them: the order of learning under spectral steepest descent, residual depth scaling as a choice of drift kind, and parameterization as an allocation of rates among modules'
+short_label: "Read μP and depth papers"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplh4g2
 title: 'Gene ancestries can''t tell partner from transfer'
+short_label: "Gene trees miss partners"
 statement: >-
   Gene ancestries alone cannot tell a symbiotic partner from a source of
   transferred genes: a partner whose genes were mostly lost, replaced or

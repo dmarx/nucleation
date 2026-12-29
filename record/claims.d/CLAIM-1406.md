@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgmvhl
 title: 'A shortcut is the earliest-learnable correlate that is reliable over the training family'
+short_label: "Shortcuts learned first"
 statement: >-
   When both a truthmaker and a correlate of it are reliable over the
   family a learner is trained on, the learner acquires whichever is

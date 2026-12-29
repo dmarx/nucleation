@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpegbva
 title: 'Multi-period covering lets ambulances relocate'
+short_label: "Multi-period covering"
 statement: >-
   De Oliveira, de Sá and Martins give multi-period forms of the FLEET and
   local-reliability expected covering models, letting ambulances move among

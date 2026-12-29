@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptn4xd
 title: 'Factorial HMMs avoid flat-HMM overfitting'
+short_label: "Flat HMMs overfit"
 statement: >-
   On synthetic data from factorial hidden Markov models with three or five
   hidden chains of two or three states, an unconstrained hidden Markov model

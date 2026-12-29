@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbvvmp
 title: 'Legible form is split from productive form'
+short_label: "Papers aren't inquiry"
 statement: >-
   The form in which knowledge becomes institutionally legible is separated
   from the form in which it is productively developed, so a researcher who

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa16u7
 title: 'Under what conditions can organizational constraint architectures be synthesized from a specified family of desired, jointly realizable capabilities?'
+short_label: "Organizations by design?"
 version: 1
 tags:
 - society-and-governance

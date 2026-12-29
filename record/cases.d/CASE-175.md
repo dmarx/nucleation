@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprc3on
 title: 'CECOT removals, 2025'
+short_label: "CECOT removals, 2025"
 statement: >-
   CECOT, 2025: people removed from the United States into Salvadoran custody
   despite court orders, the US saying it could not bring them back and El

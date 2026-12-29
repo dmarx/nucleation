@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0k1j3
 title: 'Set the structural identifiability results of network reconstruction against the record''s results on locating maintenance'
+short_label: "Compare identifiability"
 version: 1
 stage: idea
 delegation: human

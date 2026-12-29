@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzsuh2
 title: 'A journal can be a feed over editors'
+short_label: "Journal as editor feed"
 statement: >-
   A journal can be a feed over editors: a view, maintained as a dynamic
   object, on a record the journal does not keep, such as Bluesky and

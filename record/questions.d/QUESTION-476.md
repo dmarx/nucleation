@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmp2t6ve
 status: Open
 title: 'Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies?'
+short_label: "Accountable sans blame?"
 version: 5
 history:
 - version: 2

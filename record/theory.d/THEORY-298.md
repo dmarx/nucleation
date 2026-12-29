@@ -14,6 +14,7 @@ promote_when: >-
   reported experience, since those are the evidence whose reach is in
   question.
 title: 'Report can''t test posterior sufficiency'
+short_label: "Report's anterior bias"
 statement: >-
   Report-based evidence cannot test whether posterior cortex suffices for
   experience, because report itself needs anterior activity, and no marker

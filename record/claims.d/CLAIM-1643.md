@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpml1q6
 title: 'Competence and jurisdiction extend separately'
+short_label: "Skill isn't authority"
 statement: >-
   The domain in which a process's competence has been established and the
   domain over which it is justified in deciding extend separately: it can

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8mpgs
 title: 'Irreversibility gives waiting an option value'
+short_label: "Waiting has option value"
 statement: >-
   In a comparison of preserving an arrangement against transforming it,
   uncertainty about the alternative's costs together with an irreversible

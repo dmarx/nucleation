@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzi0ri
 title: 'Counting states at binding predicts assembly'
+short_label: "State count rates seeds"
 statement: >-
   In a kinetic constraint-growth system, counting the states each component
   could still take when it first reaches the binding threshold, under

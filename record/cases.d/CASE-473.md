@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpcumzu
 title: 'The pantry as a cache of the food-acquisition process'
+short_label: "Pantry as cache"
 statement: >-
   A household's pantry holds food bought on earlier trips, so that eating
   does not wait on a trip to the store; what it holds was chosen under the

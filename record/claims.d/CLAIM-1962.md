@@ -8,6 +8,7 @@ status_note: >-
   gives no mechanism; the assistant's reading below narrows it to the
   extension of a capacity, which the record can test against [TERM-193](../terms.d/TERM-193.md).
 title: 'Greater cognitive integration does not imply greater autonomy for the integrated'
+short_label: "Integration vs autonomy"
 statement: >-
   An outside structure that extends what a member can do may at the same
   time subordinate those capacities to another organization's

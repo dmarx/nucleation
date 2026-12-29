@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpaqtir
 title: 'Find or design a study that measures the self''s extent apart from caring and tests whether concern for future people and for one''s legacy follows it, including legacy priming where no one will know'
+short_label: "Test self-extent vs care"
 version: 3
 stage: idea
 delegation: human

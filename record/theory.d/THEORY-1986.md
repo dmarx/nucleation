@@ -10,6 +10,7 @@ promote_when: >-
   satisfied by a sample drawn only from injury or police records, which
   the account says miss the pattern.
 title: 'Coercive control is the typical partner abuse'
+short_label: "Abuse is mostly control"
 statement: >-
   Stark holds that coercive control, a strategic course of conduct combining
   violence, intimidation, isolation and control to dominate a partner and

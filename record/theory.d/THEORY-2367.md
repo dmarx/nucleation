@@ -10,6 +10,7 @@ promote_when: >-
   everyday and public than as an individual medical pathology. Whether the
   account is right is not asserted.
 title: 'Queer public cultures keep an archive of feelings, in which trauma is held as ordinary and public, not only as pathology'
+short_label: "Queer archives of trauma"
 statement: >-
   Cvetkovich argues that lesbian and queer public cultures, in activism such
   as ACT UP, performance, memoir and other ephemeral, unofficial materials,

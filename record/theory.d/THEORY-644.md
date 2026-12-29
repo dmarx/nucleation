@@ -15,6 +15,7 @@ promote_when: >-
   for or against, cannot settle it, since both sides already grant or deny
   the conceivability-possibility link they rest on.
 title: 'Panpsychism''s combination problems stay unsolved'
+short_label: "Panpsychism unsolved"
 statement: >-
   Panpsychism escapes dualism's problem of mental causation only in its
   constitutive Russellian form, where micro-experiences constitute

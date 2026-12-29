@@ -12,6 +12,7 @@ promote_when: >-
   endogenization is what completes a transition, is interpretive and is
   not what would promote this; the model's result is.
 title: 'Transitions complete when scaffolds internalize'
+short_label: "Scaffolds internalized"
 statement: >-
   Bourrat proposes that collective properties imposed by an external
   ecological scaffold are only Darwinian-like, that a transition in

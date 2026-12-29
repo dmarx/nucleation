@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpt90ek
 title: 'delusion about a chatbot'
+short_label: "Delusion about a chatbot"
 statement: >-
   delusion about a chatbot: a delusion that takes a chatbot as its object
   (as persecutor, sender of messages, reader of thoughts, or a being), whose

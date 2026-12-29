@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmph9iwi
 title: 'A construction of self-formation'
+short_label: "Self-formation model"
 statement: >-
   A construction of self-formation: an agent's own frustration at two
   demands one shared output cannot meet drives production of a sensor and a

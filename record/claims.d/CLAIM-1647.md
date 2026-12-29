@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpra2ym
 title: "An organization's alignment capacity can outlast its model"
+short_label: "Alignment outlives LMs"
 statement: >-
   What a governed organization acquires through a model's participation,
   distinctions, procedures, retained corrections and governing

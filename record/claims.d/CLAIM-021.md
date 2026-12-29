@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5znml
 title: 'Will-organization mechanisms are not novel'
+short_label: "Will mechanisms not new"
 statement: >-
   The mechanisms composing a will-organization are not novel
 version: 2

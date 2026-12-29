@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp4fgys
 title: 'Transport, not invariant structure, as object'
+short_label: "Transport over structure"
 statement: >-
   Classical structuralism studies relations within a system, whereas this
   theory makes the transport of relational systems its object and does not

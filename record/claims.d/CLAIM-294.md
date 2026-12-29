@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2rwpl
 title: 'Current belief is not sufficient for updating'
+short_label: "Belief won't fix updates"
 statement: >-
   Two inquiry histories can agree on every current conclusion and still call
   for different revisions of it, so a current marginal belief is not a

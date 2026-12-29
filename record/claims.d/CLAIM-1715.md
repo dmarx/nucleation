@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp410v9
 title: 'Intelligence is evidence of acquired causal organization that can inform its own further formation'
+short_label: "Intelligence as evidence"
 statement: >-
   The accuracy CLAIM-1580 calls intelligence is, relative to a separating
   family of formative interventions, evidence of acquired causal

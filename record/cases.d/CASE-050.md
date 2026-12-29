@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpk52n6
 title: 'The all-hands as a synchronization mechanism'
+short_label: "The all-hands meeting"
 statement: >-
   The all-hands: a corporate event as a synchronization mechanism for the
   firm

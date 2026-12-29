@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmprxg15
 title: 'self-perpetuating feud'
+short_label: "Self-perpetuating feud"
 statement: >-
   self-perpetuating feud, between two collectives: opposition maintained by
   the enmity itself, each party's hostile act supplying the other's next

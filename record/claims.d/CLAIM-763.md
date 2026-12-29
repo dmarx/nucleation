@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpitvrh
 title: 'Triage questions by kind of uncertainty'
+short_label: "Triage questions by kind"
 statement: >-
   Open questions are best triaged by the kind of uncertainty each contains
   (conceptual, formal, explanatory, empirical, normative, historical), which

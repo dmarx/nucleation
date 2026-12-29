@@ -3,8 +3,9 @@ number: 597
 status: Open
 formerly:
 - LEAD-tmpow071
-title: Decide whether the claim on the burden of rightful power states its
-  monotone-burden premise
+title: Decide whether the claim that aligned components need not compose into
+  an aligned whole states its monotone-burden premise
+short_label: "State monotone burden?"
 stage: specified
 delegation: human
 method:
@@ -27,7 +28,7 @@ summary: The same note of 2026-12-02 finds that "Why the second half follows"
   it keeps the step as written.
 ---
 
-# LEAD-597: Decide whether the claim on the burden of rightful power states its monotone-burden premise
+# LEAD-597: Decide whether the claim that aligned components need not compose into an aligned whole states its monotone-burden premise
 
 ## Why
 

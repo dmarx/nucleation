@@ -50,6 +50,7 @@ promote_when: >-
   emotion and regulation tasks, since the account allows one state of
   readiness to be built differently from another.
 title: 'Regulation is not separate from emotion generation'
+short_label: "Emotion self-regulates"
 statement: >-
   Emotion regulation is not a process separate from emotion generation: most
   of it is one motive state checking another, with no distinct regulating

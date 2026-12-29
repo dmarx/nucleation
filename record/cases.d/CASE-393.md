@@ -5,6 +5,7 @@ formerly:
 - CASE-tmp4niuz
 
 title: 'Coding restatements in workbench reconstructions'
+short_label: "Counting restatements"
 statement: >-
   Coding the restatements the workbench reconstructions report finds them
   recorded almost only when they fail: 76 re-derived as new against one

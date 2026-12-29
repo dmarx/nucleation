@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5nt8h
 title: 'Evidence heat capacity is half parameters or RLCT'
+short_label: "Evidence heat capacity"
 statement: >-
   Treating the Bayesian evidence as a partition function with sample size as
   inverse temperature, the analogue of heat capacity, the rate at which

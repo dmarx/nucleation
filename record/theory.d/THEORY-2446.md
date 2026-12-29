@@ -9,6 +9,7 @@ promote_when: >-
   power and allowing sovereignty to be non-absolute in scope. Whether the
   account is right is not asserted.
 title: 'Sovereignty is supreme authority within a territory, a modern institution whose holders, limits and absoluteness have varied'
+short_label: "Philpott on sovereignty"
 statement: >-
   Philpott defines sovereignty as supreme authority within a territory,
   distinguishes the holder of sovereignty from its scope, notes that

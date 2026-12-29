@@ -7,6 +7,7 @@ title: 'Tell the structural and the regime-relative answers apart on an industri
   ecosystem that adopts a shared standard: compute the pseudo-self integration diagnostic
   at two horizons, before and after adoption, and look for a threshold at a fixed
   horizon'
+short_label: "Test self vs ecosystem"
 version: 2
 history:
 - version: 2

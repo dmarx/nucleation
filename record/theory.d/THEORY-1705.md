@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpthqa0
 title: 'No-regret recommenders erode producer effort'
+short_label: "Recommenders sap effort"
 statement: >-
   Hu, Jagadeesan, Jordan and Steinhardt prove that, in a model where
   non-myopic, discounting producers choose content every round and a

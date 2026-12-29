@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp37bdg
 title: 'Roles only respectively available in disjoint contexts cannot conflict'
+short_label: "Role clash needs overlap"
 statement: >-
   A person's roles that are each available only in its own context, where
   those contexts do not meet, cannot contradict one another: role conflict

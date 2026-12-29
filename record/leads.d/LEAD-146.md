@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqgbxs
 title: 'Fix what the discriminating fidelity study must fix before data: a strong contextual baseline, named receiver populations and sampling frames, an equivalence margin with power, and an interlingual arm'
+short_label: "Design fidelity study"
 version: 1
 stage: specified
 delegation: human

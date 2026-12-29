@@ -11,6 +11,7 @@ promote_when: >-
   span kinds without supplying identity (pp. 105, 112-113). Whether the
   typology is right about the world, or fits organizations, is not asked.
 title: 'Only a kind, a rigid sortal, supplies identity: phases and roles restrict a kind, and mixins span kinds without supplying it'
+short_label: "Only kinds give identity"
 statement: >-
   Guizzardi holds that among the universals classifying enduring things
   only a sortal supplies a principle of identity, and that each individual

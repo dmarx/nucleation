@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpabzve
 title: "One proposition under five epistemic attitudes: a memory that keeps only the proposition lets an assistant's suggestion pass for the user's belief"
+short_label: "One idea, five attitudes"
 statement: >-
   One proposition X stands in a collaboration under five attitudes, the
   user's belief, the user's open question, a premise assumed for one

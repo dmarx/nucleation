@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpg829x
 title: 'Cognitive load theory prices peaks and resource-rational analysis prices totals; bounded inquiry needs both'
+short_label: "Inquiry has two budgets"
 statement: >-
   Two accounts of bounded cognition price different budgets: cognitive load
   theory a peak, the elements held at once in working memory, and

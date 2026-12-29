@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpqw6mz
 title: 'Readiness: two accounts meeting at budget rules'
+short_label: "Two readiness accounts"
 statement: >-
   The readiness line is two accounts, of keeping a rare capability and
   judging its worth and of reaching and paying for configurations under

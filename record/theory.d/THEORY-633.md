@@ -16,6 +16,7 @@ promote_when: >-
   supplies. Restating the Moorean conviction that we feel pain cannot
   settle it, since the account predicts exactly that conviction.
 title: 'Experiences have no phenomenal properties'
+short_label: "No phenomenal properties"
 statement: >-
   Experiences have no phenomenal properties: introspection represents
   physical, quasi-phenomenal properties of sensory states as phenomenal, so

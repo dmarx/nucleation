@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxg0zs
 title: 'Germane load is past inquiry stored so later tasks need a lower peak, and it can raise the peak of others'
+short_label: "Germane load stores work"
 statement: >-
   Cognitive load theory's germane load, the effort of building schemas that
   chunk elements a learner would otherwise hold separately, is CLAIM-475's

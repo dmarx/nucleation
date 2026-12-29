@@ -8,6 +8,7 @@ status_note: >-
   fourth degree the host's experience and endorsement may be unchanged, and
   A gives no account of whose interest is then set back.
 title: 'The conscious host'
+short_label: "The conscious host"
 statement: >-
   The conscious host: a sentient organism whose parasite needs its body but
   could leave its consciousness intact, taken at four degrees, its

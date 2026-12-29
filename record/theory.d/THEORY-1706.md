@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptueyh
 title: 'Rewrite tissue setpoints, not molecular states'
+short_label: "Rewrite tissue setpoints"
 statement: >-
   Levin argues that cells and tissues are an agential material whose
   collective problem-solving in anatomical, transcriptional and

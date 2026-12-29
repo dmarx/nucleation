@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbzf9h
 title: 'First-order Reptile matches MAML'
+short_label: "Reptile matches MAML"
 statement: >-
   Nichol, Achiam and Schulman show that Reptile, which repeatedly trains on
   a sampled task for k steps and moves the initialization toward the result,

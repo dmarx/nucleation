@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2pvi2
 title: 'Closure needs one slow and one fast dependence'
+short_label: "Closure needs two rates"
 statement: >-
   Under Montévil and Mossio's definition of closure, a closed set of
   constraints has at least two members, and if each constraint is produced

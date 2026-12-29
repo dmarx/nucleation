@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpadjsm
 title: 'Understanding is developmental value'
+short_label: "Understanding as value"
 statement: >-
   Understanding in a learning system is the developmental value of its
   acquired organization, what it makes cheap to learn next, so a frozen

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu1iuu
 title: 'Influence can reach the expression, the organization or the development of a population''s will'
+short_label: "Influence on public will"
 statement: >-
   Political and commercial influence can act at three levels: on the
   expression of will (what people decide among the alternatives before

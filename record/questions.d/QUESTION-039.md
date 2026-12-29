@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0dy29
 title: 'What sets the order and the moment, in training time or in examples, at which a network acquires a structure, and is acquisition one kind of event or several?'
+short_label: "What orders learning?"
 version: 2
 history:
 - version: 2

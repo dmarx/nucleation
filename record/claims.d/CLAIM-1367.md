@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6n4ed
 title: 'Enshittification of search is the engine optimizing its own ranking against its users'
+short_label: "Search enshittification"
 statement: >-
   In the three-stage decay of a platform, the engine's later stages are the
   engine doing to its users what publishers' optimization does, putting

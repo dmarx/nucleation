@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk6t4e
 title: 'Self-governance is not the sovereignty of one internal regulator, since a process that suppresses competing concerns can gain regulatory power while the wider individual loses autonomy'
+short_label: "Self-rule has no ruler"
 statement: >-
   Self-governance is not the sovereignty of whichever internal process
   claims to be the self: a regulatory process that suppresses competing

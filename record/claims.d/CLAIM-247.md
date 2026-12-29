@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpsxsr8
 title: 'Bearer of identity reversed, unargued'
+short_label: "Shift in identity bearer"
 statement: >-
   The bearer of communicative identity reversed, from an operational object
   defined on observed responses to a kind that can outrun observation, and

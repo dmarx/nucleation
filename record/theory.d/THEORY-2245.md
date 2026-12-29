@@ -10,6 +10,7 @@ promote_when: >-
   within-group noise correlation well below 1, and diverging when the
   common noises differ.
 title: 'Common noise syncs uncoupled oscillator groups'
+short_label: "Shared noise can sync"
 statement: >-
   Ko shows that two groups of phase oscillators with no coupling between
   them, each driven by a common noise plus independent local noise,

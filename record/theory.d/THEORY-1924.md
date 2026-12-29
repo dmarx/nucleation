@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpc426e
 title: 'Care theory judges and repairs bad care'
+short_label: "Tronto on bad care"
 statement: >-
   Tronto, interviewed by Parra Jounou, describes privileged irresponsibility
   as a kind of bad care whose danger is to cut off one's reaction to others,

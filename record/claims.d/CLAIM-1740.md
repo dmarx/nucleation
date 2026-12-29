@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb7126
 title: 'A governed record should compile the recurring regulatory operation, not the assumption that executing it settles the question that motivated it'
+short_label: "Automated isn't settled"
 statement: >-
   A maintained constraint is stored work (CLAIM-761): a mechanism that
   repeats a recurring regulatory operation replaces part of the work the

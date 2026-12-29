@@ -10,6 +10,7 @@ promote_when: >-
   reachable node and vᵀb = 0 converging to L†b + (vᵀx₀)1 from several
   starts.
 title: 'Seminorm contraction leaves the kernel free'
+short_label: "Semicontraction's kernel"
 statement: >-
   Jafarpour, Cisneros-Velarde and Bullo show that a continuous-time system
   contracting in a seminorm converges to a translate of the seminorm's
@@ -17,11 +18,16 @@ statement: >-
   along it; that one also weakly contracting, with a kernel of equilibria,
   converges to a single equilibrium; and that in affine averaging that
   equilibrium is fixed by a conserved linear functional, not by the seminorm
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - control-theory
 - mathematics
@@ -30,11 +36,11 @@ date: '2026-11-21'
 source:
 - LIT-2945
 summary: >-
-  The reading the record needed for [CLAIM-772](../claims.d/CLAIM-772.md)'s appeal to
-  semicontraction. Semicontraction is the forgetting half of the record's
-  picture only: it contracts what lies off the kernel. The keeping half
-  comes from an exact invariant (vᵀx, as πF in [THEORY-960](THEORY-960.md)). Proposed until
-  its promote_when is met.
+  The reading the record needed for [CLAIM-772](../claims.d/CLAIM-772.md)'s
+  appeal to semicontraction. Semicontraction is the forgetting half of the
+  record's picture only: it contracts what lies off the kernel. The keeping
+  half comes from an exact invariant (vᵀx, as πF in
+  [THEORY-960](THEORY-960.md)).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2043 — Proposed; cited in the readings of 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations CLAIM-772 — Proposed, Deferred or new; filed in this contribution of 2026-11-21 or the ones it builds on -->

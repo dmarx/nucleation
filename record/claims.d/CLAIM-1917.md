@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprihet
 title: 'Automated ad placement makes creators platform advertisers they would not endorse, while placement can still be read as endorsement'
+short_label: "Auto ads look endorsed"
 statement: >-
   Patronage goes both ways: where a relationship between a platform and its
   advertisers was assumed, advertising on the platform was read as the

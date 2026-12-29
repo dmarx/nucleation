@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpjsjd1
 title: 'contestable fluency'
+short_label: "Contestable fluency"
 statement: >-
   contestable fluency, of an organization: fluent coordination among its
   constituent perspectives, with the benefits of stored coordination work,

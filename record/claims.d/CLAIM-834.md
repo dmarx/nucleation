@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp83vc
 title: 'Singularity theory may explain coarse-to-fine'
+short_label: "Singular coarse-to-fine"
 statement: >-
   Singularity theory's account of phase transitions in learning as
   resolutions of singularities might be useful for the account of

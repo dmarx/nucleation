@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz726y
 title: 'Concentration c_j sets how much groups share'
+short_label: "Groups share features"
 statement: >-
   Groups of objects drawn from beta processes share features only if the
   measure they are drawn around is discrete; in the hierarchical beta

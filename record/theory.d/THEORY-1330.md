@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmple55n
 title: 'Role space''s main axis ends at the Assistant'
+short_label: "Assistant ends role axis"
 statement: >-
   In Gemma 2 27B, Qwen 3 32B and Llama 3.3 70B, activation vectors for 275
   prompted character roles span a low-dimensional space whose first

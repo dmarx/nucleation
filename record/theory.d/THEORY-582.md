@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpma6ht
 title: 'Coupling alone doesn''t make cognition extended'
+short_label: "Coupling isn't cognition"
 statement: >-
   Causal coupling between a process and something outside it does not by
   itself make that thing part of the process, so an argument from coupling

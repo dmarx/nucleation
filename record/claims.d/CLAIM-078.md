@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplxqew
 title: 'Success: predicting what text similarity misses'
+short_label: "Beat text similarity"
 statement: >-
   The theory succeeds if its observational and decision measures predict
   changes of communicative identity that text similarity misses and follow

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8v6pp
 title: 'Does an independent experiment or simulation on prestressed multistable origami cells reproduce continuous tuning of the energy barrier and of bistability by prestress, and show that reordering the barriers of the cells in an assembly makes feasible folding sequences the unprestressed assembly cannot follow?'
+short_label: "Prestress tuning holds?"
 version: 1
 tags:
 - natural-sciences

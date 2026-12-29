@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgeseh
 title: 'Long chain keeps most of full flexibility''s sales'
+short_label: "Long-chain flexibility"
 statement: >-
   Chou, Chua, Teo and Zheng report that Jordan and Graves found by
   simulation that limited flexibility configured as a chain gives most of

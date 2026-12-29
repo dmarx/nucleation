@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpdbpsr
 title: 'Separate structural frustration from operative thwarting in each direction, and run the self-protecting sentry in full with hidden state and evidence restriction'
+short_label: "Run full sentry study"
 version: 2
 history:
 - version: 2

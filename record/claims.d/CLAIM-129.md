@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1xaiq
 title: 'Factorizations see only fitted relations'
+short_label: "Topic factors miss acts"
 statement: >-
   A factorization recovers only the structure visible in the relations it is
   fitted to, so a topic can survive a transformation that changes the

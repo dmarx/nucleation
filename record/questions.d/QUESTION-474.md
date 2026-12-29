@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpz5twh
 title: 'When automation changes a consequential action from proceeding only on affirmative approval to proceeding unless someone vetoes it, with the reviewer, information, authority and capacity held fixed, what changes in the capacity to prevent harm, in who bears the burden of preventing it, and in whether nonintervention may be read as authorization?'
+short_label: "From approval to veto?"
 version: 3
 history:
 - version: 2

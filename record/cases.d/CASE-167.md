@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp30dzl
 title: 'The nitroplast (UCYN-A)'
+short_label: "The nitroplast (UCYN-A)"
 statement: >-
   The nitroplast: UCYN-A, a streamlined nitrogen-fixing cyanobacterium in a
   marine alga, whose division is coupled to the host's and which imports

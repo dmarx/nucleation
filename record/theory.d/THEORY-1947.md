@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpus53c
 title: 'Automated decisions evade due process'
+short_label: "Code evades due process"
 statement: >-
   Citron argues that automated administrative decision systems merge
   adjudication and rulemaking while observing the procedures of neither:

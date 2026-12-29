@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpifr7i
 title: 'Captured allocation acts as a fixed weighting'
+short_label: "Capture as fixed weights"
 statement: >-
   In the coupled meaning–influence model with declared demands, the
   frustration of satisfiable demands follows the allocation of influence

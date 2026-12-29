@@ -18,6 +18,7 @@ promote_when: >-
   Neither can further measurements under the deterministic protocol of
   LIT-617, which the existing evidence already covers.
 title: 'Top Fisher eigenvalues span the class means'
+short_label: "Top Fisher eigenvalues"
 statement: >-
   The top C eigenvalues of a trained C-class classifier's Fisher are carried
   by the second moment of its class-mean logit derivatives, so a cut at the

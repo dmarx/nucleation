@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp93gnh
 title: 'transmission'
+short_label: "Transmission"
 statement: >-
   transmission: the carrying of distinctions, procedures, structures or
   capacities from one participant or time to another, which can preserve,

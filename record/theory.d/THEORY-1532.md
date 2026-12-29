@@ -10,6 +10,7 @@ promote_when: >-
   origami is 2^Vi, and that the branches pair with the patterns of vertex
   popping states up to global sign.
 title: 'Folding from flat is exponentially ambiguous'
+short_label: "Exponential fold paths"
 statement: >-
   A flat triangulated rigid origami sits at a singular point of its
   configuration space where generically 2^Vi folding branches meet, one pair

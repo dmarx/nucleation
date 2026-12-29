@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphn7l4
 title: 'Outside MNIST and CIFAR-10, or under a second probe family such as a regularized nonlinear readout, do encoders constrained to preserve their input''s information exactly still span a range of downstream quality that includes worse than the raw input?'
+short_label: "Lossless encoders vary?"
 version: 1
 tags:
 - representation-learning

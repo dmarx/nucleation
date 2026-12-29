@@ -11,6 +11,7 @@ promote_when: >-
   by a self-improving agent, without a unitary agent with open-ended goals.
   Whether the account is right is not asserted.
 title: 'Advanced AI can be delivered as comprehensive services bounded in task, time and resources, without a unitary agent'
+short_label: "AI as bounded services"
 statement: >-
   Drexler proposes that general, even superintelligent, AI capability can be
   delivered as an expanding set of comprehensive AI services, each

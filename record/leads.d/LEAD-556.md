@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the who-structures-a-wrong claim names the enabling
   direction of responsibility for another's conditions as well as the wrong
   of structuring them
+short_label: "Add an enabling duty?"
 stage: specified
 delegation: human
 method:

@@ -10,6 +10,7 @@ promote_when: >-
   worth nor natural historical value, and that the book holds species not
   sacred, so that letting one go extinct is sometimes permissible.
 title: 'Species have instrumental and subjective final value but neither inherent worth nor natural historical value, so they are not sacred and may sometimes be let go extinct'
+short_label: "Species are not sacred"
 statement: >-
   Sandler holds that a species, a group of related organisms sharing a
   form of life, has instrumental value and subjective final value

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp84yvk
 title: 'Measure how much of the owner''s originating turn each settled claim retains, judged blind in a metric fixed in advance, to tell entries whose content was copied exactly from entries contracted onto the record''s conventions'
+short_label: "Measure source retention"
 version: 2
 history:
 - version: 2

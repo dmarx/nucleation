@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppkqzl
 title: 'Re-reading settles at a fixed offset'
+short_label: "Re-reading bias is fixed"
 statement: >-
   Where an inquiry keeps its sources and each step reads the stored source
   rather than the last restatement of it, re-reading is not a second route

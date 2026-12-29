@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppzkl3
 title: 'Transition threshold is stable under error'
+short_label: "Stable reach threshold"
 statement: >-
   The transition threshold is stable under error in the resource function:
   if an estimate of the requirement is within ε of the true one at every

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpyegzd
 title: 'E4: within-session chains under a moral shift'
+short_label: "Chains under moral shift"
 statement: >-
   E4: within-session chains, stable complicit against a shift to moral
   instruction

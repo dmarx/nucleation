@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwzwpl
 title: 'Is word co-occurrence close to independent, multiplicative binary attributes in the analogy families where spectral embeddings complete parallelograms, and does adding an interaction between two attributes break their parallelogram?'
+short_label: "Analogy premise in text?"
 version: 1
 tags:
 - representation-learning

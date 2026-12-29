@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2guat
 title: 'Simulate populations with the same turnover and aggregate statistics where the criteria of individuality disagree, and test a search procedure and a lagged block criterion against them'
+short_label: "Simulate equal turnover"
 version: 4
 history:
 - version: 3

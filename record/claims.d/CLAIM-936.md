@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4223o
 title: 'Suppression vs removal is elicitation-relative'
+short_label: "Suppressed vs removed"
 statement: >-
   In a small network trained with a benign trigger-conditioned behaviour,
   fine-tuning against the trigger that drives the behaviour's expression to

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0qupq
 title: 'A learned prior over who governs'
+short_label: "Prior over who governs"
 statement: >-
   A learned prior over which processes govern, P(g | z, H) ∝ exp(βQ(g, z) +
   b_H(g, z)), its bias b_H trained by reward-modulated Hebbian updates to

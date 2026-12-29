@@ -18,6 +18,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp5g7xc
 title: 'Blameless review''s trace stops at its governor'
+short_label: "Blameless trace stops"
 statement: >-
   Blameless post-incident review can stop its trace at "the system", which
   names no decision-maker, so that those who set budgets, staffing and

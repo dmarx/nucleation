@@ -13,6 +13,7 @@ promote_when: >-
   the outcome. A further laboratory study with alignment assigned would
   not settle it.
 title: 'Insulating regulators entrenches designers'' aims'
+short_label: "Regulators lock in aims"
 statement: >-
   Insulating a regulator from future political revision fixes in place the
   interests of whoever designs the insulated regime: it relieves the

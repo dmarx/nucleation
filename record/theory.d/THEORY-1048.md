@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp20e6b
 title: 'Leaky functions are lost by individual selection'
+short_label: "Leaky functions get lost"
 statement: >-
   On the Black Queen Hypothesis of Morris, Lenski and Zinser, losing a
   costly function whose product leaks to neighbours is favoured by ordinary

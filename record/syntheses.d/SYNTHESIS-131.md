@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpix86o
 title: 'Affect is conditioned on the level that bears it'
+short_label: "Affect by level"
 statement: >-
   The record has not settled what affect is, and holds five answers; what the
   filing of 2026-11-28 adds is that whichever kind it is, an attribution of

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpb5t9j
 title: 'A positively curved origami vertex'
+short_label: "Curved origami vertex"
 statement: >-
   A positively curved origami vertex: its popped-up and popped-down states
   lie in components that no rigid, non-self-intersecting motion joins, so no

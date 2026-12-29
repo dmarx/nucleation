@@ -11,6 +11,7 @@ promote_when: >-
   concept cannot settle it, nor can evidence that some setting shapes
   affect, which the account does not dispute.
 title: 'Affect is patterned in local arrangements whose set-up and live dynamics are one formation'
+short_label: "Settings pattern affect"
 statement: >-
   Slaby, Mühlhoff and Wüschner propose that affect is patterned, channeled
   and modulated in recurrent ways by affective arrangements, local

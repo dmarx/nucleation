@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeqr8u
 title: 'Captive-bred releases decline on average'
+short_label: "Captive releases decline"
 statement: >-
   In a global review of 514 conservation translocations of terrestrial
   vertebrates, practitioner-judged success was similar for captive-bred and

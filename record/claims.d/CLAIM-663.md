@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyc5md
 title: 'PASS@(k,T) is resource-bounded realization'
+short_label: "PASS@(k,T) as reach"
 statement: >-
   The distinctions of the PASS@(k,T) analysis are the record's distinctions
   of resource-bounded realization: its capability boundary is reachability

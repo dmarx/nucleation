@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpfomje
 title: 'coherence'
+short_label: "Coherence"
 statement: >-
   coherence, of a family of descriptions, transports or judgements: their
   agreement with one another under a stated correspondence structure (on

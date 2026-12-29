@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkd2ju
 title: 'Symmetry alignment removes barriers with width'
+short_label: "Alignment cuts barriers"
 statement: >-
   Aligning independently trained solutions over the architecture's
   symmetries removed the linear barrier between them for MNIST MLPs and

@@ -10,6 +10,7 @@ promote_when: >-
   artificial life has mostly modelled the first, and call for models of
   the second. Whether the account is right is not asserted.
 title: 'Behavioural autonomy and constitutive autonomy are distinct'
+short_label: "Two kinds of autonomy"
 statement: >-
   Froese, Virgo and Izquierdo argue that artificial life uses "autonomy"
   for two different things, behavioural autonomy, a system acting

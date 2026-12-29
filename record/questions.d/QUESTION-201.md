@@ -11,6 +11,7 @@ formerly:
 
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: 'Do random patterns stored by the Hebbian outer-product rule stay attractors with basins of nonzero width up to a load near 0.14N at large N, does recall then collapse for every pattern at once, and at what overlap do two stored patterns fuse?'
+short_label: "Large-N Hopfield limits?"
 
 version: 2
 history:

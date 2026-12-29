@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg8yl2
 title: 'Redesign lowers the reserve, rarely replaces it'
+short_label: "Redesign trims reserve"
 statement: >-
   Under a budget set each period to the last period's peak use, a redesigned
   transition is lost like the original unless its threshold is at most the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplqqqc
 title: 'Correct artifacts do not make an adequate collection'
+short_label: "Curation beyond accuracy"
 version: 3
 role: thesis
 warrant: interpretive

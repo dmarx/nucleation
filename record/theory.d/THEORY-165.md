@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8ly9g
 title: 'Contextual fraction is a linear programme'
+short_label: "Contextual fraction LP"
 statement: >-
   Within a fixed measurement scenario, the non-contextual fraction is the
   value of a linear programme whose constraint vector is the empirical

@@ -12,6 +12,7 @@ promote_when: >-
   survey's statement of them does not suffice, and neither does the
   one-player inclusion re-derived below.
 title: 'More information shrinks what designers achieve'
+short_label: "Informed players resist"
 statement: >-
   Giving players more information shrinks what an information designer can
   make them do: for one player, being more informative in Blackwell's sense,

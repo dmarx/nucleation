@@ -14,6 +14,7 @@ promote_when: >-
   fixed probability. More proofs inside relative analysis cannot settle it;
   they show the model is consistent, not that belief works this way.
 title: 'Ultraclose credence dissolves the lottery paradox'
+short_label: "Lottery paradox resolved"
 statement: >-
   If outright belief is credence ultraclose to 1 relative to a context
   level, conjunction holds for any standard ('few') number of believed

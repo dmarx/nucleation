@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwc2c3
 title: 'Does coupling mechanisms of institutional misalignment produce qualitatively different regimes?'
+short_label: "Do misalignments couple?"
 version: 1
 tags:
 - society-and-governance

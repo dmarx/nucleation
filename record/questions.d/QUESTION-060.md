@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplynfm
 title: 'When a network is trained on data from a structured system, are the variables it comes to represent fixed by its training objective or by what its architecture can represent cheaply, and since an architecture that can represent the system''s coarse-graining need not learn it, when do they coincide with the system''s own relevant variables?'
+short_label: "What fixes net features?"
 version: 2
 history:
 - version: 2

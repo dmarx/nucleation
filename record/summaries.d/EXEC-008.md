@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmp9bkxx
 title: 'Resource-bounded realizability and individuation'
+short_label: "Bounded realizability"
 version: 3
 date: '2026-12-02'
 history:

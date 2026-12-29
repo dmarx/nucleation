@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgx2ej
 title: 'Unresolved misunderstanding can be productive'
+short_label: "Working misunderstanding"
 statement: >-
   A misunderstanding can be productive because it is left unresolved: where
   each party's reading is satisfied on every case the cooperation meets,

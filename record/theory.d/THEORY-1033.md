@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwtgvz
 title: 'FF keys show patterns; values rarely predict'
+short_label: "FF keys show patterns"
 statement: >-
   In a 16-layer transformer language model trained on WikiText-103, the
   training prefixes that most activate a sampled feed-forward hidden unit

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpz91qv
 title: 'A feed manages availability; a record keeps persistence and provenance'
+short_label: "Feed vs record"
 between:
 - TERM-197
 - TERM-196

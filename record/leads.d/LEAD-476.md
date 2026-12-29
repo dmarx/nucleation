@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp57m6x
 title: 'Read Francione, Cochrane and Porcher on domestication, for whether benevolent sole say over an animal is wrong by its status or only by its risks'
+short_label: "Read on domestication"
 stage: specified
 method:
 - reading

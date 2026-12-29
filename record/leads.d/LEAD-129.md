@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpn4zba
 title: 'Compare institutions with and without effective means to revise their governing standards, matched on resources and independence of evidence'
+short_label: "Compare revisable rules"
 version: 4
 stage: idea
 delegation: agent

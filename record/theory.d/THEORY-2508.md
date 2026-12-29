@@ -10,6 +10,7 @@ promote_when: >-
   and so persists through the turnover of all its components. Whether
   the account is right is not asserted.
 title: 'A living cell is a self-fabricating factory closed to efficient causation'
+short_label: "Cells make themselves"
 statement: >-
   Hofmeyr argues that a living cell is a factory that fabricates itself:
   every catalyst it uses is made by processes the cell itself catalyses,

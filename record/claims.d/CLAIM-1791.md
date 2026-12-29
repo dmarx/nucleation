@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpq4vl8
 title: 'Locally, engineering susceptibility is a mixed derivative, how a change of governing organization changes the response to a present input, and conferral between processes can be modelled the same way where its variables are interventions'
+short_label: "Conferral as derivative"
 statement: >-
   If a consequence f(x, g) depends on present state x and governing
   organization g, the engineering of susceptibility is locally the mixed

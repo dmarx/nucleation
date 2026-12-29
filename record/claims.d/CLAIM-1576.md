@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9qno9
 title: Reachable questions split the two readings of intelligence
+short_label: "Intelligence in two ways"
 statement: >-
   The two readings of the owner's turn of 2026-11-29 hold for different
   capabilities: where a capability's value lies in questions the inquiry

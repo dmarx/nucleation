@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpt247p
 title: 'Authenticity, deferred, gains non-domination'
+short_label: "Authenticity, set aside"
 statement: >-
   The authenticity line holds, set aside, that a will is the agent's own to
   the degree its commitments arise through, remain integrated with and are

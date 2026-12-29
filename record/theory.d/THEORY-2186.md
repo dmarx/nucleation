@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9ltxi
 title: 'Spike outliers can''t increase with depth'
+short_label: "Depth adds no outliers"
 statement: >-
   Wang, Wu and Fan prove that in a deep network with random Gaussian weights
   at linear width and an odd-type activation a bounded input spike yields an

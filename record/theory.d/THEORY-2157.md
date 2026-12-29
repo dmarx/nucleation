@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpousrw
 title: 'LLC estimator is only calibrated in linear nets'
+short_label: "LLC calibrated if linear"
 statement: >-
   Lau and colleagues define the local learning coefficient of a local
   minimum as the volume-scaling exponent of its low-loss set and estimate it

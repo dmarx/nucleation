@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnqoln
 title: 'Preparedness-based dispatch lowers EMS cost'
+short_label: "EMS preparedness pays"
 statement: >-
   Guigues, Kleywegt and Nascimento propose that a per-station steady-state
   Markov-chain preparedness metric, used inside a one-step integer program

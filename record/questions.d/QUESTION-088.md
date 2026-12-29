@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpkkobi
 title: 'Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive?'
+short_label: "Influence model of mind?"
 version: 4
 history:
 - version: 3

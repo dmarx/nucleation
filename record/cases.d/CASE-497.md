@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpujtz6
 title: 'A threshold learner that keeps only its largest positive loses, when that witness is retracted, an inference its other observations supported'
+short_label: "Threshold witness lost"
 statement: >-
   A learner of a threshold rule 1[x ≤ θ] has seen positives at 2, 5 and 8
   and keeps only 8, which preserves every present inference (all x ≤ 8 are

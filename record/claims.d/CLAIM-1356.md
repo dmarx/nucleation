@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3ao8j
 title: 'Closing a possibility can foreclose a valuing'
+short_label: "Lost paths, lost values"
 statement: >-
   Because new capacities and experiences can make new desires,
   commitments and purposes available, a space of possibilities is also an

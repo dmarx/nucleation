@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpllqzv
 title: 'In-context conditioning is training, in kind'
+short_label: "Conditioning is training"
 statement: >-
   For unnormalized causal linear attention and for softmax attention,
   conditioning on a context is exactly training a learner on it and

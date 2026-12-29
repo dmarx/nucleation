@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvy222
 title: 'Padded decompositions give Lipschitz extension'
+short_label: "Extension by padding"
 statement: >-
   A metric space that admits, at every scale, random partitions into small
   pieces with each point padded away from piece boundaries with constant

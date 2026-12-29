@@ -10,6 +10,7 @@ promote_when: >-
   wetlands where management continues, so that their stability is shown
   to depend on the management continuing.
 title: 'Hawai''i wetland birds need perpetual management'
+short_label: "Waterbirds need managing"
 statement: >-
   Without perpetual active management of invasive plants, predators and
   water levels in Hawai'i's wetlands, the endangered Coot, Stilt and

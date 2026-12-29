@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp2jk3n
 title: 'United 173 and Crew Resource Management'
+short_label: "United 173 crew reform"
 statement: >-
   United 173 and Crew Resource Management: a crew whose concern about the
   fuel did not reach the captain as a demand to act, and the training that

@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpkcch3
 title: 'Being felt is held apart from being functional'
+short_label: "When affect is felt"
 statement: >-
   Whether organizational affect is felt is held apart from whether it is
   functional: the binding of a distributed response can be real while the

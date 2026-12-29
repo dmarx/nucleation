@@ -24,6 +24,7 @@ promote_when: >-
   or intention as primitive to meet them. A skim of the model's
   definitions, which is what this rests on now, cannot settle it.
 title: 'Assertion is commitment in deontic scorekeeping'
+short_label: "Assertion as commitment"
 statement: >-
   Asserting is undertaking a commitment that entitles others to reassert it
   and carries a responsibility to show entitlement if challenged; every

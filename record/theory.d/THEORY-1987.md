@@ -11,6 +11,7 @@ promote_when: >-
   neither notion extends to the other face. Whether the view is true is
   not asked.
 title: 'Attributability and accountability deserts differ'
+short_label: "Desert: fitting or fair"
 statement: >-
   King holds that responsibility as attributability carries desert as
   fittingness and responsibility as accountability carries desert as

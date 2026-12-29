@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo9r23
 title: 'NTK fits eigenspaces at eigenvalue-set rates'
+short_label: "NTK eigenvalues set pace"
 statement: >-
   In the kernel regime gradient descent fits the target eigenspace by
   eigenspace of the neural tangent kernel, at rates set by their

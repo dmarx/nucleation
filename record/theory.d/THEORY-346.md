@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkxugz
 title: 'Costlier access shifts reliance to memory'
+short_label: "Memory over slow access"
 statement: >-
   When information stays in view at a known place, people consult it less
   and rely on memory more as the time to reach it rises, in a graded trend

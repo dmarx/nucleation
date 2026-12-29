@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvu6cb
 title: 'What follows if the representational manifold a deep network learns, a high-dimensional system, is modelled as an active-matter system?'
+short_label: "Nets as active matter?"
 version: 1
 tags:
 - representation-learning

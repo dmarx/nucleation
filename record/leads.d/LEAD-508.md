@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7qcj4
 title: 'Read Butler''s temporal interpersonal emotion systems, for whether a coupled emotional system is a group subject of affect'
+short_label: "Read Butler on emotion"
 stage: idea
 delegation: agent
 method:

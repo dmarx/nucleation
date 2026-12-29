@@ -36,6 +36,7 @@ promote_when: >-
   Onsager–Prigogine theory agree, nor a failure explained afterwards as too
   few degrees of freedom.
 title: 'Open systems settle at maximum entropy production'
+short_label: "Max entropy production"
 statement: >-
   An open system with enough internal degrees of freedom settles, among its
   possible steady states, into the one of maximum entropy production; this

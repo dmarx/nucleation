@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpajv4l
 title: 'Coercive control''s PTSD link matches psych IPV''s'
+short_label: "Coercive control: PTSD"
 statement: >-
   Lohmann and colleagues' meta-analysis finds exposure to coercive control
   moderately associated with PTSD and depression symptoms, comparably to

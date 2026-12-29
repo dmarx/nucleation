@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphxde6
 title: 'Does the O(σ²) gap between the kernel and Shannon relative entropies hold for translation-invariant kernels on the torus beyond the exponential Fourier family, and on other compact spaces?'
+short_label: "Kernel-KL gap general?"
 version: 1
 tags:
 - information-theory

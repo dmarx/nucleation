@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7wy54
 title: 'Author–topic likelihood is unidentified in basis'
+short_label: "Unidentified topic basis"
 statement: >-
   In the author–topic model the likelihood of a corpus depends on the topics
   Φ and the authors' topic distributions Θ only through the document–word

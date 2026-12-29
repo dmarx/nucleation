@@ -9,13 +9,14 @@ promote_when: >-
   autocatalytic network contains one, and classify the cores into five
   types. Whether the account is right is not asserted.
 title: 'Every autocatalytic network contains one of five kinds of minimal autocatalytic core'
+short_label: "Five autocatalytic cores"
 statement: >-
   Blokhuis, Lacoste and Nghe find, from a stoichiometric definition of
   autocatalysis, that every autocatalytic network contains at least
   one minimal autocatalytic subnetwork, an autocatalytic core, and
   that such cores fall into exactly five structural types, each a
   strongly connected cycle of at least two species
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-08'
@@ -24,6 +25,11 @@ history:
     statement is corrected: the single-reaction core is dropped: under
     the paper's convention every core is a strongly connected cycle of
     at least two species (NOTE-2480; THEORY-2631 corrects this point).
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2480), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - natural-sciences
 - complex-systems
@@ -35,15 +41,13 @@ bears_on:
 - QUESTION-580
 summary: >-
   Blokhuis, Lacoste and Nghe, Universal motifs and the diversity of
-  autocatalytic systems (2020). The account the record expects to draw
-  from the work, attributed at the owner's direction of 2026-12-04
-  ("file anticipated readings from here forward. register the LITs
-  deferred."). It is stated from the assistant's prior knowledge of the
-  work. The work is unread, so the statement is unverified until read,
-  and the record may build on it meanwhile: a claim resting on it
-  carries its Proposed standing, and is a reason to read the work sooner
-  (the owner, 2026-12-02). The wording is the assistant's (Claude, in
-  this session); adopting it is the owner's call.
+  autocatalytic systems (2020). The account the record expected to draw from
+  the work, attributed at the owner's direction of 2026-12-04 ("file
+  anticipated readings from here forward. register the LITs deferred."). It
+  was first stated from the assistant's prior knowledge, before the work was
+  read; the reading of 2026-12-08 ([NOTE-2480](../notes.d/NOTE-2480.md)) confirms it with corrections,
+  which the statement carries. The wording is the assistant's (Claude, in
+  this session).
 ---
 
 # THEORY-2498: Every autocatalytic network contains one of five kinds of minimal autocatalytic core
@@ -62,8 +66,8 @@ The smallest type is a single reaction that consumes one copy of a species
 and returns two; the others are cycles of several reactions. The authors
 argue that the type of core shapes how autocatalytic systems grow and
 compete, so that the diversity of autocatalytic chemistry is organized by a
-few motifs. This is the account the record expects to find. It is not quoted
-from the work, which is unread.
+few motifs. This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2480](../notes.d/NOTE-2480.md).
 
 ## Bearing on the record
 

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzas6q
 title: 'Reliance on restraint makes departures costly'
+short_label: "Breaking restraint costs"
 statement: >-
   Institutions can come to rely on another institution's historically
   reliable restraint beyond what law guarantees and stop maintaining

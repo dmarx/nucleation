@@ -31,6 +31,7 @@ promote_when: >-
   soliton can end only by annihilation or at a boundary is not asserted and
   not asked.
 title: 'Topological charge bounds soliton energy'
+short_label: "Topological charge bound"
 statement: >-
   A configuration of finite energy must approach a vacuum at spatial
   infinity, and the map from the boundary into the vacua falls into

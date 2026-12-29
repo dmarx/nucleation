@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpui6ic
 title: 'E2: assistant-authored reconstruction chains'
+short_label: "Assistant-written chains"
 statement: >-
   E2: assistant-authored reconstruction chains with content-word overlap
   (C4)

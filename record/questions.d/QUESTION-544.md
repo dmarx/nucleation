@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppt23x
 title: "What is affect, as the kind the record's affective entries are kinds of: claims to precedence, any concern-relative regime claimed or granted, or no single kind?"
+short_label: "What is affect?"
 version: 1
 tags:
 - emotion-and-affect

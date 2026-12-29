@@ -15,6 +15,7 @@ promote_when: >-
   non-significant interaction terms in small cross-sectional student
   samples cannot settle it.
 title: 'Need effects hold across cultures and values'
+short_label: "Universal need effects"
 statement: >-
   In Chen et al.'s student samples from Belgium, China, the USA and Peru,
   need satisfaction related to life satisfaction and vitality and need

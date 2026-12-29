@@ -6,6 +6,7 @@ formerly:
 bears_on:
 - QUESTION-398
 title: 'Most patients can stop ventilation abruptly'
+short_label: "Abrupt ventilator stop"
 statement: >-
   Alía and Esteban hold, from the randomized weaning trials of the 1990s,
   that ventilation can be withdrawn abruptly in about three quarters of

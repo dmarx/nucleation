@@ -16,6 +16,7 @@ promote_when: >-
   theories cannot settle it, since that is the method whose inputs are in
   dispute.
 title: 'LLM consciousness barriers are mostly removable'
+short_label: "LLM mind gaps fixable"
 statement: >-
   Every leading reason to deny consciousness to current large language
   models except biology names a missing feature, recurrent processing, a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpz67ew
 title: 'Regulations operationalize demand specifications'
+short_label: "Regulation from demands"
 statement: >-
   Regulations are constraints that operationalize a demand specification,
   chosen so as to steer an industrial ecosystem optimally toward harmonious

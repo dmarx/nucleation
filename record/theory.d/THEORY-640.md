@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptjbe9
 title: 'Cross-modal representation convergence is weak'
+short_label: "Weak cross-modal match"
 statement: >-
   Measured as mutual 10-nearest-neighbour overlap, competent vision models
   agree more with one another and better language models agree more with

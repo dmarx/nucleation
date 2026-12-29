@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpahk38
 title: 'Fidelity is one translation goal among several'
+short_label: "Fidelity is one goal"
 statement: >-
   Fidelity is one evaluative goal among adaptation, critique and parody, and
   a deliberately adaptive translation calls for one-way simulation of the

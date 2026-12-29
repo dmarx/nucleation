@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8ue1z
 title: "Does warrant conversion bring a lag in the converting agent's answerability to those whose purposes warrant its authority?"
+short_label: "Warrant conversion lag?"
 version: 1
 tags:
 - society-and-governance

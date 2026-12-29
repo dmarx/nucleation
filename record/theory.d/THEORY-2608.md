@@ -11,6 +11,7 @@ promote_when: >-
   communities grow before a jump and shrink relatively after. Whether
   community structure causes the jumps is not asserted.
 title: 'State-of-the-art jumps on popular AI benchmarks go disproportionately to multi-institution, hybrid academia–industry and repeat-attempt communities'
+short_label: "Who makes SOTA jumps"
 statement: >-
   Martínez-Plumed, Barredo, Ó hÉigeartaigh and Hernández-Orallo link 1,943
   results on 25 popular Papers With Code benchmarks to co-author

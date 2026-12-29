@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0gocc
 title: 'Extend the synthetic separation with three organizations of matched behaviour and different endorsement relations, measuring registration apart from the experimenter''s setting'
+short_label: "Model three endorsements"
 version: 3
 history:
 - version: 3

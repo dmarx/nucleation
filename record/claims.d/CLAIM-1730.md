@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7cbcu
 title: 'Curiosity recruits inquiry toward the inadequacies of intelligence''s developmental models, so intelligence and curiosity develop each other'
+short_label: "Curiosity aids foresight"
 statement: >-
   Intelligence anticipates which investigations may be fruitful, and
   curiosity recruits investigative activity toward the inadequacies of the

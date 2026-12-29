@@ -9,6 +9,7 @@ promote_when: >-
   4d shows error decreasing with diminishing returns as actuators are
   added.
 title: 'Origami springs fit 3D curves with few actuators'
+short_label: "Origami fits 3D curves"
 statement: >-
   Liu, Zhang and Fang show that an origami spring, modelled as a chain of
   one-degree-of-freedom cells by adding virtual creases, can be fitted to a

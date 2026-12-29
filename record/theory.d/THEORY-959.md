@@ -19,6 +19,7 @@ promote_when: >-
   for by invariants of the stimulus, with no internal transformation
   needed.
 title: 'Constancies are invariants within experience'
+short_label: "Constancy as invariance"
 statement: >-
   Perceptual constancies are invariants of transformations that act within
   experience, not only of physical transformations or planar projections,

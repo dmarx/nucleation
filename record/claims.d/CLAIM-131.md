@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2xpga
 title: 'Event sheaf sections always glue'
+short_label: "Event sheaf always glues"
 statement: >-
   A compatible family of sections of the event sheaf always glues, so where
   a communicative object lacks a global realization the obstruction lies in

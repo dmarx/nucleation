@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmps8ou2
 title: 'Justification and support of a norm come apart'
+short_label: "Norms persist on support"
 statement: >-
   A norm's original justification and its baseline support come apart: the
   justification can vanish while the norm keeps support from replacement

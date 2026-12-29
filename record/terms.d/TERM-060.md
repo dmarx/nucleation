@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp9lmlt
 title: 'frustration'
+short_label: "Frustration"
 statement: >-
   frustration, of an organization's demands: the failure of the demands it
   maintains to be jointly realizable under its admissible transformations

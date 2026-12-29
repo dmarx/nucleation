@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo4ghu
 title: 'Organizations lack moral status; members have it'
+short_label: "Groups lack moral status"
 statement: >-
   Lovett and Riedener argue that organizations, being group agents without
   welfare, have no moral status, and that what we seem to owe them, such as

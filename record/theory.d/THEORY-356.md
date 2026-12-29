@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxfpa7
 title: 'Greedy view selection gets 1 − 1/e of optimum'
+short_label: "Greedy view guarantee"
 statement: >-
   When stored views are never updated, greedily storing the view of largest
   marginal saving in query cost gets at least 1 − 1/e of the optimal saving

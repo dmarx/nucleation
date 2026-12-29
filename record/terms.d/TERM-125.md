@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp91lqy
 title: 'independent execution gate'
+short_label: "Execution gate"
 statement: >-
   independent execution gate, of a process: a step past which the process
   cannot continue unless a condition holds that its executor does not

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpehwvz
 title: 'Measure compensation and entrainment in a mode that is dynamically closed but not a weakly coupled block, to see whether the block test misses a unit'
+short_label: "Test closed non-blocks"
 version: 2
 history:
 - version: 2

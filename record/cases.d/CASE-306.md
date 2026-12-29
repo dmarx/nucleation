@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpzi1u3
 title: 'Coding "Rich Get Richer Power Laws" moves'
+short_label: "Rich Get Richer coding"
 statement: >-
   Coding the exchange "Rich Get Richer Power Laws" move by move under a
   codebook fixed in advance finds identity failures outnumbering structure

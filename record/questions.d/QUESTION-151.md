@@ -4,6 +4,7 @@ status: 'Open'
 formerly:
 - QUESTION-tmpsg8s1
 title: 'Does the decoupling of reproducibility from convergence survive a consensus with memory, where a challenger must win repeatedly or evidence accumulates, and scientists can learn?'
+short_label: "Consensus with memory?"
 version: 1
 tags:
 - philosophy-of-science

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow069
 title: Decide whether the claim on weakening constraints rests on the claim
   the exchange names as its premise
+short_label: "Is optimizer a premise?"
 stage: specified
 delegation: human
 method:

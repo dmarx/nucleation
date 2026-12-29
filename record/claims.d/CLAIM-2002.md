@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprfmk0
 title: 'A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost'
+short_label: "Labels compress safely"
 statement: >-
   For a class whose only queries are labels, a subset W of a
   monochromatic sample S whose labels infer everything S's labels infer

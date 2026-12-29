@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp35ca9
 title: 'prospective answerability'
+short_label: "Forward answerability"
 statement: >-
   prospective answerability, of an agent to another who must act in a
   situation the agent's action helped make: the answerability whose answer

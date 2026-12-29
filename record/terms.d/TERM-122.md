@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpt8p9e
 title: 'cross-scale concordance (relative)'
+short_label: "Concordance (relative)"
 statement: >-
   cross-scale concordance, relative to declared parties, claims and horizon:
   of an encompassing organization's operation and development with the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp69icj
 title: 'An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show'
+short_label: "Authority must answer"
 statement: >-
   Recursive conferral can produce two regimes, one in which authority
   helps reproduce the conditions of its own warranted evaluation and one

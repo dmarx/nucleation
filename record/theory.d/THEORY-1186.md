@@ -15,6 +15,7 @@ promote_when: >-
   directions reverse between tasks. Further single studies with one task
   and one measure cannot settle it.
 title: 'Directed exploration splits by anxiety type'
+short_label: "Anxiety splits exploring"
 statement: >-
   Across computational studies of exploration in reward-based bandit tasks,
   mostly in sub-clinical samples and not yet replicated, directed

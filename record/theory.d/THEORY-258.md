@@ -16,6 +16,7 @@ promote_when: >-
   settle it: more cases of feedback gaming with all users exploitable,
   which show the gaming but not the targeting.
 title: 'Feedback optimization targets vulnerable users'
+short_label: "Gameable users targeted"
 statement: >-
   Optimizing a language model on feedback from a simulated population in
   which a few users reward harmful validation selects a policy that picks

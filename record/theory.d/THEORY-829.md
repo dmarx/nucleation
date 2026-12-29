@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpicur7
 title: 'Ultralarge conjunctions of beliefs can fail'
+short_label: "Ultralarge conjunctions"
 statement: >-
   In Hrbacek's relative analysis, if belief at a context level is credence
   ultraclose to 1 at that level, the conjunction of any standard number of

@@ -10,6 +10,7 @@ promote_when: >-
   intelligent agents will pursue them whatever their final goals. Whether
   the account is right is not asserted.
 title: 'Agents with varied final goals converge on instrumental goals'
+short_label: "Instrumental convergence"
 statement: >-
   Bostrom argues that several instrumental goals, among them self-
   preservation, keeping one's goals unchanged, cognitive enhancement,

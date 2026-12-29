@@ -4,14 +4,21 @@ status: Proposed
 formerly:
 - THEORY-tmprmh1c
 title: 'Explanations don''t beat confidence for teams'
+short_label: "AI explanations: no gain"
 statement: >-
-  - **Sentence**: Bansal et al. (2021) report from studies with 1,626 crowd
-  workers, on tasks where the AI was about as accurate as the humans, that
-  human-AI teams outperformed both but that no form of AI explanation raised
-  team accuracy above simply showing the AI's confidence, because
-  explanations increased acceptance of the AI's recommendation whether or
-  not it was correct. -
-version: 1
+  Bansal et al. (2021) report from studies with 1,626 crowd workers, on
+  tasks where the AI was about as accurate as the humans, that human-AI
+  teams outperformed both but that no form of AI explanation raised team
+  accuracy above simply showing the AI's confidence, because explanations
+  increased acceptance of the AI's recommendation whether or not it was
+  correct.
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    Stray markup removed from the statement and the account; the wording is
+    unchanged.
 tags:
 - social-science
 - cognition
@@ -32,5 +39,4 @@ summary: >-
 
 ## The account
 
-- **Sentence**: Bansal et al. (2021) report from studies with 1,626 crowd workers, on tasks where the AI was about as accurate as the humans, that human-AI teams outperformed both but that no form of AI explanation raised team accuracy above simply showing the AI's confidence, because explanations increased acceptance of the AI's recommendation whether or not it was correct.
--
+Bansal et al. (2021) report from studies with 1,626 crowd workers, on tasks where the AI was about as accurate as the humans, that human-AI teams outperformed both but that no form of AI explanation raised team accuracy above simply showing the AI's confidence, because explanations increased acceptance of the AI's recommendation whether or not it was correct.

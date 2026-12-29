@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6ez71
 title: 'Does revocability compromise the maintained organization that resolve needs?'
+short_label: "Revocable yet resolute?"
 version: 1
 tags:
 - society-and-governance

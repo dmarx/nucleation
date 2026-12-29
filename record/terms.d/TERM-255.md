@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpfdiyg
 title: 'Asymmetric curatorial permeability'
+short_label: "Asymmetric permeability"
 statement: >-
   asymmetric curatorial permeability: an organizational condition in which
   external agents acquire increasingly differentiated and adaptive

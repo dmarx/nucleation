@@ -10,6 +10,7 @@ promote_when: >-
   answers between points well separated in a noisy-sorted order enter its
   inference program, and that no constraint is ever removed.
 title: 'Under persistent bounded noise, comparisons give learning that makes no errors with high probability, by admitting only the answers that noisy sorting makes reliable rather than by withdrawing wrong ones'
+short_label: "Noisy answers screened"
 statement: >-
   Hopkins, Kane, Lovett and Mahajan show that a class with finite
   inference dimension under comparison queries can be learned under

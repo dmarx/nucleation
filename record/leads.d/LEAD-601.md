@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow075
 title: Decide whether the claim on levels of learning is restated with the
   exchange's five achievements
+short_label: "Restate learning levels?"
 stage: specified
 delegation: human
 method:

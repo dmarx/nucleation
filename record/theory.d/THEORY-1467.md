@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6gkfy
 title: 'Translocation amid threats sustains reliance'
+short_label: "Translocation reliance"
 statement: >-
   Mussmann and colleagues argue, from greater prairie chickens in Illinois,
   that supplying individuals by translocation while the habitat threat

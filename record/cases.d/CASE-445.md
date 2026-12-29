@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp85mfw
 title: 'The delay removed as unnecessary'
+short_label: "The deleted delay"
 statement: >-
   An engineer adds a delay to a distributed system because a downstream
   service has a particular failure mode; the failure stops; months later

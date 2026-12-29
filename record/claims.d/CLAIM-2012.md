@@ -9,6 +9,7 @@ status_note: >-
   closure in [TERM-070](../terms.d/TERM-070.md)'s sense is not established, and [CASE-503](../cases.d/CASE-503.md)'s
   standing cannot settle it.
 title: 'A transient injury can nucleate an antagonistic organization spread across two opposed collectives, whose opposition maintains it'
+short_label: "Injuries can seed feuds"
 statement: >-
   A transient injury can nucleate an antagonistic organization distributed
   across two opposed collectives: once each side's grievances, hostile

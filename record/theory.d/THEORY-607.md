@@ -16,6 +16,7 @@ promote_when: >-
   finest partition always minimises that, and neither can more toy
   arithmetic of operation counts.
 title: 'Evolved individuals are coarse-grained summaries'
+short_label: "Collectives as summaries"
 statement: >-
   The individuals that appear in an evolutionary transition in individuality
   are a summary description of lower-level processes, not a new level of

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpby6hz
 title: 'Retention requirements join over an entry''s uses'
+short_label: "Retention set by uses"
 statement: >-
   Instead of scoring entries by relevance, a record can let each use of an
   entry impose a minimum retention requirement, a pair of an availability

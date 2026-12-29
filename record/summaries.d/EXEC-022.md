@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpwwlgh
 title: 'Readiness and slack'
+short_label: "Readiness and slack"
 version: 3
 date: '2026-12-02'
 history:

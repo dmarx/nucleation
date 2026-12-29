@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp100uk
 title: 'HKB switching raises then lowers phase spread'
+short_label: "HKB spread rises, falls"
 statement: >-
   In the Haken–Kelso–Bunz potential V(φ) = −a cos φ − b cos 2φ, switching
   the parameters in time from no landscape (a = b = 0) to two wells (a = b =

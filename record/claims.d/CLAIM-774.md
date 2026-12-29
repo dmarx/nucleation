@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmugkp
 title: 'Spectral descent learns weakest modes first'
+short_label: "Spectral GD flips order"
 statement: >-
   In a two-layer linear network learning from small weights, steepest
   descent in the spectral norm, which moves every singular direction of each

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7plj0
 title: 'Confidence-bound control stays safe, nears oracle'
+short_label: "Safe confidence control"
 statement: >-
   When a conservative experiment is safe under every plausible model, can be
   repeated from a common state and keeps informing, a controller that acts

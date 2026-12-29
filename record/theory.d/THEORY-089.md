@@ -26,6 +26,7 @@ promote_when: >-
   is needed before the account could be Active. More Twin Earth cases
   cannot settle it, because both sides grant the verdicts.
 title: 'Content has narrow-role and referential factors'
+short_label: "Content has two factors"
 statement: >-
   The content of a mental representation has two factors, a narrow
   conceptual role inside the head and a referential factor relating it to

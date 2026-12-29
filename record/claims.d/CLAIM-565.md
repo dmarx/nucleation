@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp84a10
 title: 'Reconfiguration complexity cuts across clones'
+short_label: "Clones miss navigation"
 statement: >-
   For Boolean constraint languages with constants and single-variable flips,
   the language fixes whether deciding that one solution reaches another is

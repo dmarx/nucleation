@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpjntfl
 title: 'Fetal microchimeric cells heal maternal wounds'
+short_label: "Fetal cells repair skin"
 statement: >-
   Castela and colleagues (2017) show that CCL2 recruits a CCR2-high fetal
   microchimeric progenitor subset to injured maternal skin, where it drives

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgbmce
 title: 'An open problem can lack a theoretical answer, a formalization, empirical validation, engagement with rivals, or only integration of an answer held elsewhere, and each calls for different follow-up'
+short_label: "Open problems differ"
 statement: >-
   An open problem in the record can be the absence of a theoretical
   answer, an incomplete formalization, insufficient empirical validation,

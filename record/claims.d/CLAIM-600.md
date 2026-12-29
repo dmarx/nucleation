@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc3x0c
 title: 'Safe withdrawal needs a self-sustaining process'
+short_label: "Safe withdrawal of aid"
 statement: >-
   Transient support can be withdrawn safely only if it started a process
   that keeps itself going on a flux that will stay available, was large

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpd2g4g
 title: 'Chakravartty''s dilemma reaches only two of seven'
+short_label: "Chakravartty's dilemma"
 statement: >-
   Chakravartty's dilemma reaches only structural realisms that keep relata
   but deny them every intrinsic identity-fixing feature, and of the seven

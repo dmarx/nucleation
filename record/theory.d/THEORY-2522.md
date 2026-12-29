@@ -11,6 +11,7 @@ promote_when: >-
   least-squares cross-validation. Whether the account is right is not
   asserted.
 title: 'A plug-in bandwidth that estimates the density''s curvature with a pilot bandwidth of its own is a reliable data-based choice for kernel density estimation'
+short_label: "Plug-in kernel bandwidth"
 statement: >-
   Sheather and Jones propose choosing the bandwidth of a kernel density
   estimate by solving the equation for the asymptotically optimal

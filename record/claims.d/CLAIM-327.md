@@ -24,6 +24,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp11auq
 title: 'Collective variables are dynamics when read'
+short_label: "Reputations act if read"
 statement: >-
   A slowly changing collective variable, such as a reputation, a rivalry or
   a standing, is part of a collective's dynamics and not only an observer's

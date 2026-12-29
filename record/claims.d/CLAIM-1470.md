@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfy74l
 title: 'Attributing affect at a level takes three conditions'
+short_label: "Three tests for affect"
 statement: >-
   Affect is attributable to a process at a declared level only where there
   is an identifiable organization of concern-relative significance, a

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9eh28
 title: "Does it change whether a relationship is exploitation, whether it is excused, or what the exploited may do, when exploiting the other is a precondition of the exploiter's existence?"
+short_label: "Exploiting to survive?"
 version: 3
 history:
 - version: 1

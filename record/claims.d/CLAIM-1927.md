@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu3lwk
 title: 'Commercial, political and technological selection can converge on eroding epistemic capability without coordination'
+short_label: "Knowledge eroded 3 ways"
 statement: >-
   Three selection regimes, commercial (revenue and realized consumption),
   political (compatibility with governing priorities) and technological

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpodgn4
 title: 'Linear group interactions reduce to pairwise'
+short_label: "When groups are pairwise"
 statement: >-
   Group interactions that enter a dynamical model linearly, as in diffusion
   on simplices or random walks on hypergraphs with edge-independent vertex

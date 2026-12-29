@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwl4t7
 title: 'Requirements can develop through cooperation in five senses that need separate arguments'
+short_label: "Five ways needs develop"
 statement: >-
   Requirements can develop through cooperation in five senses, existing
   requirements becoming known, new means for established requirements, new

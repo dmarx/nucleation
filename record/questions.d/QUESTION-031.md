@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpybqw8
 title: 'When does a chosen family of observational probes separate the communicative realizations a task needs told apart, and when does it collapse distinct ones, beyond the cases in which the task''s target and the probes'' outcome laws are linear in one state?'
+short_label: "How rich must probes be?"
 version: 5
 history:
 - version: 3

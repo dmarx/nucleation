@@ -12,6 +12,7 @@ promote_when: >-
   without computing entrenchment, as most of this paper's do, do not
   meet it.
 title: 'Entrenched elements resist evolutionary change'
+short_label: "Entrenched parts persist"
 statement: >-
   Wimsatt and Schank define the generative entrenchment of an element as the
   magnitude of what depends on it downstream in a directed causal graph of

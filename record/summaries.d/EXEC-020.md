@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpsdty9
 title: 'The organization of perspective'
+short_label: "Perspective organization"
 version: 3
 date: '2026-12-02'
 history:

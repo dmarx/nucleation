@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow096
 title: Decide whether the near-decomposability question's linear Gaussian
   VAR(1) part is split off as Answered
+short_label: "Split off the VAR case?"
 stage: specified
 delegation: human
 method:

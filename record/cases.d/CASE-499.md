@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpsjfcm
 title: 'Pre-registration: allocation and governing organization crossed'
+short_label: "Crossed governance plan"
 version: 1
 standing: stipulated
 kind: proposed-study

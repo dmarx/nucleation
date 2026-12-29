@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwcxn9
 title: 'Train skills before AI, inject AI failures'
+short_label: "Train first, then AI"
 statement: >-
   Ahn reads Bainbridge's ironies of automation as holding that automation
   takes the routine work and leaves the operator the atypical cases, recalls

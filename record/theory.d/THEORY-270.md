@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkpfpe
 title: 'Shared nonsense enables unsupervised translation'
+short_label: "Translation by nonsense"
 statement: >-
   In Goldwasser, Gruber, Kalai and Paradise's common-nonsense model, where
   the source language and the plausibility prior are uniform over sets from

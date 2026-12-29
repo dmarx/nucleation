@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpb86b3
 title: "An endorsement cycle's health is not institutional health that includes justice to those affected"
+short_label: "Cycle health vs justice"
 between:
 - CLAIM-1943
 - CLAIM-1940

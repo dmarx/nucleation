@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpypzp0
 title: 'Technique is an autonomous, total milieu'
+short_label: "Technique is autonomous"
 statement: >-
   Ellul holds that technique, the totality of efficient methods and not
   machines alone, has become the milieu in which modern humans must live,

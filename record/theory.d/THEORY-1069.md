@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmper2kf
 title: 'Measurement information grows continuously'
+short_label: "Measurement is gradual"
 statement: >-
   In a von Neumann measurement the measuring variable's information about
   the measured variable grows continuously under the unitary coupling, in Di

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpten7m
 title: 'Inductive risk pervades the whole inquiry'
+short_label: "Pervasive inductive risk"
 statement: >-
   Inductive risk arises not only when a hypothesis is accepted but in
   choosing a significance level, in characterising data and in interpreting

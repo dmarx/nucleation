@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4ezx1
 title: 'Interval-cache SUM reads are a knapsack problem'
+short_label: "Interval SUM as knapsack"
 statement: >-
   When each cached value is an interval its source guarantees to contain the
   current value, and a query must return an answer interval no wider than R

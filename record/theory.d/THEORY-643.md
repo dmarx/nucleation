@@ -24,6 +24,7 @@ promote_when: >-
   reaching into words that neither X0/XP nor affix selection states. More
   English examples, or parsimony arguments, cannot settle it.
 title: 'One component can build words and phrases'
+short_label: "Syntax builds words too"
 statement: >-
   The restrictions on syntax reaching into words that a separate
   word-formation component was credited with are restrictions on heads

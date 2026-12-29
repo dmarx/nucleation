@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmptiim0
 title: 'sloppy'
+short_label: "Sloppy model"
 statement: >-
   sloppy, of a parametric model at a point and for an observation design:
   its Fisher information spectrum, in a declared chart, spreads evenly over

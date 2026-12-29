@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp52yl2
 title: 'Small Procrustes forces small decoding distance'
+short_label: "Procrustes vs decoding"
 statement: >-
   The Procrustes distance between regularization-normalized representations
   and their average linear-decoding distance bound each other only through

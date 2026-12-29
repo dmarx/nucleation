@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp66yzx
 title: 'Waveform shape can fake phase-amplitude coupling'
+short_label: "Waveform fakes coupling"
 statement: >-
   A phase-amplitude coupling measure can be significant when only one
   non-sinusoidal rhythm is present, because the rhythm's harmonics carry

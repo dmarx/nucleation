@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpuj0wr
 title: 'The timeout with three rationales'
+short_label: "Three-rationale timeout"
 statement: >-
   A configuration, request_timeout 45s and retry_attempts 0, says how a
   system behaves and not why: it is consistent with three rationales,

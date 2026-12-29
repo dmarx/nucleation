@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpu7z72
 title: 'will engineering'
+short_label: "Will engineering"
 statement: >-
   will engineering: the deliberate development of the maintained relations
   through which an organization's demands acquire practical efficacy,

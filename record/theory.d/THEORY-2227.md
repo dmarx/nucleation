@@ -11,6 +11,7 @@ promote_when: >-
   matched a response proportional to that reportability. A replication of
   the proportionality in another sample would also promote it.
 title: 'Frontoparietal rivalry activity tracks report'
+short_label: "Rivalry BOLD is noticing"
 statement: >-
   When binocular rivalry switches are made so inconspicuous that observers
   rarely detect them, fronto-parietal BOLD responses to the switches shrink

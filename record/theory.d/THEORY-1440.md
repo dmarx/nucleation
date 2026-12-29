@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp500wn
 title: '3D origami folds in a narrow 5 °C window'
+short_label: "DNA folds in 5 °C window"
 statement: >-
   Sobczak reports, from work in the Dietz group, that 3D DNA origami folds
   cooperatively within a structure-specific window of about 5 °C and can be

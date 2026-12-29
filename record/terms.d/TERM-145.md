@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpeguzj
 title: 'Matthew effect'
+short_label: "Matthew effect"
 statement: >-
   Matthew effect: Merton's sense, recognition for a given contribution
   allotted by the contributor's standing, kept apart from the formal sense,

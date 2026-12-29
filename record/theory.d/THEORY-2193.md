@@ -15,6 +15,7 @@ promote_when: >-
   showing that the probe's crossing does not cause the network's
   plateau, which the title does not assert.
 title: 'Features split by pitchfork long before seen'
+short_label: "Features split unseen"
 statement: >-
   Yang finds that a detached Gaussian-mixture probe fitted to an encoder's
   output loses its collapsed state through a supercritical pitchfork at a

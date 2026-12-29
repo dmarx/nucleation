@@ -10,6 +10,7 @@ promote_when: >-
   needs (least authority), bounding the damage it can do, against ambient
   authority. Whether the account is right is not asserted.
 title: 'Least authority is good modular design, so security is not a separable concern'
+short_label: "Least authority"
 statement: >-
   Miller, Tulloh and Shapiro argue that security is not a separable concern
   but follows from the same modularity and abstraction that make programs

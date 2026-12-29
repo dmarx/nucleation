@@ -21,6 +21,7 @@ promote_when: >-
   together cannot settle it, however many, since each is a case of the
   confound.
 title: 'Joint loss doesn''t show a phenomenal function'
+short_label: "Qualia's role not shown"
 statement: >-
   A deficit in which consciousness and a capacity are lost together does not
   show that the capacity is a function of phenomenal consciousness, since

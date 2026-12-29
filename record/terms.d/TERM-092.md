@@ -6,6 +6,7 @@ formerly:
 complements:
 - TERM-095
 title: 'inquiry frontier (formulable questions)'
+short_label: "Inquiry frontier"
 statement: >-
   inquiry frontier, of an agent at a budget: the questions it can formulate,
   making them determinate enough to pursue, with the concepts, records,

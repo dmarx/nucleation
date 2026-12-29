@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpptlor
 title: 'An organization can reproduce itself by recruiting members who already have the dispositions it needs or by developing those dispositions in them'
+short_label: "Recruit vs form members"
 between:
 - TERM-267
 - CLAIM-1744

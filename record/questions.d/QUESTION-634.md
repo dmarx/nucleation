@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpp0h9g
 title: "Can normativity grounded in self-maintenance license an organization's endorsing its own supersession?"
+short_label: "Endorse own replacement?"
 version: 1
 tags:
 - ethics

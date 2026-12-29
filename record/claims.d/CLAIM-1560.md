@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpcyu83
 title: "What a whole counts as friction can be a part's attempt at regulation"
+short_label: "Friction as regulation"
 version: 2
 role: thesis
 warrant: interpretive

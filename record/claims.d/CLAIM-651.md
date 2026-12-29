@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz1xb5
 title: 'Registering absence needs no sentience'
+short_label: "Devices register absence"
 statement: >-
   To register that an expected event failed to occur within a specified
   interval, an apparatus must physically distinguish the tested interval

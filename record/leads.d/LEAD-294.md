@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpe579v
 title: "Replay forgetting policies over the record's history: at past dates, cool by age, standing, recent activity, structural reachability or a combination, using only what was known then, and measure which later-used entries each would have cooled and at what recovery cost"
+short_label: "Replay forgetting rules"
 version: 3
 history:
 - version: 1

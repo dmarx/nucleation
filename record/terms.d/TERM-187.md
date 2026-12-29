@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpawees
 title: 'delusion co-created with a chatbot'
+short_label: "Delusion built with AI"
 statement: >-
   delusion co-created with a chatbot: a delusion whose content is built in
   conversation with a chatbot, the chatbot confirming, elaborating or

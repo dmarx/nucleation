@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp7hpp8
 title: 'Read the garbage-collection, compiler, belief-revision and cognitive literatures on forgetting, for a theory of productive pruning that the record''s forgetting claims can rest on'
+short_label: "Read forgetting theory"
 stage: specified
 delegation: agent
 method:

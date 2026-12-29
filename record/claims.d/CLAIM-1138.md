@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmgb7l
 title: 'Crossed intervention corroborates, not defeats'
+short_label: "Optimizer swap matters"
 statement: >-
   The crossed intervention on a small conventionally trained network does
   not meet the condition that would defeat the claim that a condition of

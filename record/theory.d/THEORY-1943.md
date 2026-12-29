@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptbi94
 title: 'Coercive control is unfreedom, not violence'
+short_label: "Abuse as unfreedom"
 statement: >-
   Stark and Hester hold that coercive control, coercion by force or threat
   combined with control by deprivation, exploitation and command, is not a

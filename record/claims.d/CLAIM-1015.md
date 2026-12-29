@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp37le7
 title: 'Ecological unity of a self-like organization'
+short_label: "Ecological self-unity"
 statement: >-
   A self-like organization need not be unified by convergence on a single
   perspective: it can be unified ecologically, by a historically maintained

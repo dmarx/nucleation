@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp511ss
 title: 'Scalar memory kernels fixed by autocovariance'
+short_label: "Scalar memory kernels"
 statement: >-
   For a scalar stationary process with autocovariance C, the Mori–Zwanzig
   memory kernels for the projection onto the current value are fixed by C

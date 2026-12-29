@@ -14,6 +14,7 @@ promote_when: >-
   words' once seeds are controlled. More before-and-after tables for
   hand-picked words cannot settle it.
 title: 'Holism''s meaning instability is local and graded'
+short_label: "Meaning shifts locally"
 statement: >-
   If a word's meaning in a distributional model is read differentially, as
   its relations to its nearest neighbours rather than its coordinates, then

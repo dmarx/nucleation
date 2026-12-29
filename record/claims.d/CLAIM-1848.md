@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpprsug
 title: 'Minimizing token count does not maximize downstream performance'
+short_label: "Token count misleads"
 statement: >-
   The tokenization of a corpus with the fewest tokens is not in general the
   one under which a language model trained on it performs best downstream:

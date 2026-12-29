@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpmjn9t
 title: 'Complementary capacities that decorrelate'
+short_label: "Decorrelated capacities"
 statement: >-
   Two complementary capacities whose success probabilities each rise from
   0.8 to 0.85 while the probability that both hold falls from 0.8 to 0.7,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpakyaw
 title: 'If an agent''s interests need not synchronize to act as one, can differentiated interests keep distinct roles, boundaries and pathways of influence within a stable or metastable pattern of coordination, and what collective variable would show it?'
+short_label: "Do interests keep roles?"
 version: 2
 history:
 - version: 2

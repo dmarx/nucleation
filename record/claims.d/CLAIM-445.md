@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp28sti
 title: 'Protective regimes become self-maintaining'
+short_label: "Protection entrenches"
 statement: >-
   A protective regime, in a person, an institution or a system of states,
   becomes self-maintaining when the interventions it authorizes shift the

@@ -23,6 +23,7 @@ promote_when: >-
   predict; and decoding of an upcoming choice slightly above chance
   seconds early, which a biased fluctuation also produces.
 title: 'Readiness potential doesn''t show a prior decision'
+short_label: "Libet's inference fails"
 statement: >-
   The readiness potential does not show that a neural decision to act
   precedes awareness of the urge to act

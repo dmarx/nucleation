@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph89ue
 title: 'Restoration must first break degraded feedbacks'
+short_label: "Break degraded feedbacks"
 statement: >-
   On Suding, Gross and Houseman, where degradation has built biotic–abiotic
   feedbacks that hold the degraded state, such as invader-driven fire and

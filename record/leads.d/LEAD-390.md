@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmplzfu4
 title: 'Settle whether an executive summary is an entry or a presentation of a synthesis, and fit the status vocabularies the argument schemes borrow'
+short_label: "Are summaries entries?"
 version: 1
 stage: idea
 method:

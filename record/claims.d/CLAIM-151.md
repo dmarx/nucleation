@@ -21,6 +21,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpw83rc
 title: 'Changing relations can change the act'
+short_label: "Relations change the act"
 statement: >-
   Which communicative act an utterance performs is partly constituted by its
   relations to participant roles, norms and expected uptake, so a

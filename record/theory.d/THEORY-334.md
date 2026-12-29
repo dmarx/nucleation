@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6oz2d
 title: 'Block copiers look back rather than memorize'
+short_label: "Block copiers look back"
 statement: >-
   In copying a pattern of coloured blocks that stays in view, seven subjects
   told to work quickly looked back at the model about 1.3 times per block,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpimdnt
 title: 'Is the ε⁻² sample complexity of estimating the bisimulation metric between finite Markov chains from occupancy samples optimal, and does an estimator keep a polynomial guarantee on samples from one running trajectory?'
+short_label: "Bisimulation data needs?"
 version: 1
 tags:
 - mathematical-statistics

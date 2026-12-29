@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp065ii
 title: 'Classical toy field reproduces Mach–Zehnder'
+short_label: "Classical Mach–Zehnder"
 statement: >-
   The single-photon Mach–Zehnder phenomenology with balanced beamsplitters
   and phases 0 or π, including which-way detection, the bomb tester, delayed

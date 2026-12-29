@@ -10,6 +10,7 @@ promote_when: >-
   study that manipulates adult neurogenesis and measures generalization.
   Whether neurogenesis is the brain's regularizer is not asked.
 title: 'Turnover of a small fraction of a network''s units during training regularizes it, as dropout does'
+short_label: "Unit turnover as dropout"
 statement: >-
   Tran and colleagues find that resetting the weights of a small random
   fraction of a convolutional network's hidden units during training, as a

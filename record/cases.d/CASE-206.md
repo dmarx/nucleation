@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpe48yq
 title: 'A degree-4 vertex under a footprint budget'
+short_label: "Degree-4 origami vertex"
 statement: >-
   A single flat-foldable degree-4 vertex under a footprint budget: its two
   folding modes meet only at the flat state, so passing between folded

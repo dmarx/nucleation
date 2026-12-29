@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0bk10
 title: "The tobacco industry's management of demand and doubt"
+short_label: "Tobacco demand and doubt"
 statement: >-
   The cigarette manufacturers, from the 1950s, as a federal court found in
   2006: cigarette design managed to sustain nicotine dependence, consumers

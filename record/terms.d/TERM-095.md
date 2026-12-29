@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmppwzer
 title: 'inquiry'
+short_label: "Inquiry"
 statement: >-
   inquiry: a process that pursues a question, written (Σ, A, 𝓘, 𝓞, 𝓚, 𝓑): a
   language in which it is posed, an answer space that says which differences

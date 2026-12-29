@@ -11,6 +11,7 @@ promote_when: >-
   wronging or exclusionary reasons may suffice for obligation. Whether
   Stern is right is not asked.
 title: 'Obligation needs no second-personal authority'
+short_label: "Duty without a demander"
 statement: >-
   Stern argues that Darwall's account, on which moral obligation consists in
   what persons have legitimate second-personal authority to demand of one

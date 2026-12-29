@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpeqkfk
 title: "The line's formal results are indexed by budgets"
+short_label: "Budgets index inquiry"
 statement: >-
   The demonstrated results of the learning-and-inquiry line on
   distinctions, maintained capacity and inquiry each index an achievement

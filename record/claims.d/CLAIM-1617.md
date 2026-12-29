@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2lsj8
 title: 'Acquired governance can make further delegation appropriate, with its requirements kept'
+short_label: "Delegable once governed"
 statement: >-
   Governance can enable as well as restrict: where delegating an activity
   to a service is inappropriate because its consequences cannot be

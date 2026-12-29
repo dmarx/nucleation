@@ -9,6 +9,7 @@ promote_when: >-
   organize behaviour across time. Whether the account is right is not
   asserted.
 title: 'ADHD is a deficit of behavioural inhibition that impairs the executive functions through which behaviour is organized across time'
+short_label: "ADHD as poor inhibition"
 statement: >-
   Barkley proposes that the core deficit in ADHD, of the hyperactive-
   impulsive and combined kinds, is in behavioural inhibition, which in

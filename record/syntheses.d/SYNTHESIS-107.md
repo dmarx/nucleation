@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpk81pz
 title: 'Equivalence to capability: a proposed chain'
+short_label: "Equivalence → capability"
 statement: >-
   From equivalence to recursive capability, as a chain of separable
   achievements: differences cease to matter to a family of operations, the

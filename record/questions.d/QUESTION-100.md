@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8ixku
 title: 'Beyond the linearization at symmetry, when does coupling interpretation-dependent retrieval to performance-dependent grants produce stable expertise, and when does it produce self-reinforcing interpretive capture?'
+short_label: "Expertise or capture?"
 version: 4
 history:
 - version: 2

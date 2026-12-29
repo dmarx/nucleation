@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow038
 title: Decide whether the optimization-jurisdiction term is restated as the
   authorized domain, dropping "through A and L"
+short_label: "Restate jurisdiction?"
 stage: specified
 delegation: human
 method:

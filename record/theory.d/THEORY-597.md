@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo9c4c
 title: 'Meditation difficulties arise outside retreats'
+short_label: "Daily meditation trouble"
 statement: >-
   Meditation-related experiences that Western Buddhist practitioners report
   as challenging span 59 kinds in seven domains, from fear and sleep change

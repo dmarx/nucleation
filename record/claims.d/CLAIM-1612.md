@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyuzfp
 title: 'Governing functions arise from keeping a portfolio of commitments, and arising does not legitimate them'
+short_label: "Upkeep breeds governance"
 statement: >-
   A producer that keeps a portfolio of heterogeneous commitments meets
   recurring obstructions among them that better production alone does not

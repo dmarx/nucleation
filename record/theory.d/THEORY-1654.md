@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp4rc81
 title: 'Microchimerism is bidirectional and long-lived'
+short_label: "Two-way microchimerism"
 statement: >-
   Microchimeric cells pass in both directions between mother and offspring,
   are rare, can persist for decades and colonize almost any tissue, the

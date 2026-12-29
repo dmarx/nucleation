@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkr3ti
 title: 'Absent response is diagnostic evidence'
+short_label: "Silence is diagnostic"
 statement: >-
   An absence of response under an inserted intervention with an expected
   response profile is diagnostic evidence about the mechanism under test,

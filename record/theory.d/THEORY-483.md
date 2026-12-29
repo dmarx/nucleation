@@ -14,6 +14,7 @@ promote_when: >-
   suggest. Vignettes, recollections and further typologies cannot settle
   it.
 title: 'Inner disposition decides who turns fascist'
+short_label: "Fascists by temperament"
 statement: >-
   Whether a person joins a fascist movement in a showdown is decided by
   inner disposition, whether she is secure and has a standard of her own

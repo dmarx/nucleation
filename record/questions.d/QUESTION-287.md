@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpf2ohw
 title: 'In a deterministic singularly perturbed system whose eliminated variable is fast and contracting and whose reduced system is contracting, does the memoryless quasi-steady-state reduction predict the coarse variable with an error bounded uniformly in time in terms of the eliminated dynamics?'
+short_label: "Drop fast variables?"
 version: 1
 tags:
 - complex-systems

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow133
 title: Choose between the fixed-policy and the anticipating reading of where
   independent and conditioned enforcement first differ
+short_label: "When does gating show?"
 stage: specified
 delegation: human
 method:

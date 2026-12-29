@@ -11,6 +11,7 @@ promote_when: >-
   and markets applies to machine intelligence. Whether the account is right
   is not asserted.
 title: 'Machines, bureaucracies and markets are kindred artificial intelligences, so experience in governing the older two applies to the newest'
+short_label: "Markets are AIs too"
 statement: >-
   Danzig argues that machines, bureaucracies and markets are kindred
   artificial intelligences: each is a human-made system that reduces the

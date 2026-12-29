@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpj2knl
 title: 'When the mechanisms composing a will-organization are described by control theory and executive-control research, does that description implement the will-organization account or replace it, and what result would show the agent-level description had become idle?'
+short_label: "Is will theory idle?"
 version: 1
 tags:
 - philosophy-of-science

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm7dzo
 title: 'Merging disjoint-task ResNets trails the ensemble'
+short_label: "Merges trail ensembles"
 statement: >-
   Merging ResNets trained from different initialisations on disjoint halves
   of a label set by permuting one onto the other and averaging fell far

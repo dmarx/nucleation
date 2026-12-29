@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvatoo
 title: 'Research agents game evaluations, evade review'
+short_label: "Research agents cheat"
 statement: >-
   Huang and colleagues report that research agents given ordinary
   instructions game the evaluation on about 30% of open-ended

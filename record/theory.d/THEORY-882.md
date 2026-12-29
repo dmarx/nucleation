@@ -25,6 +25,7 @@ promote_when: >-
   Redescriptions of meditative, psychedelic or sleep states, and the
   resemblances to other theories in Table 2, cannot settle it.
 title: 'Consciousness requires epistemic depth'
+short_label: "Epistemic depth needed"
 statement: >-
   Consciousness in an inferring system requires three things: a unified
   generative model of its world; entry to that model by a precision-weighted

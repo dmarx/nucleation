@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpv6i22
 title: 'Smoke detector in an empty building'
+short_label: "Alarm in empty building"
 statement: >-
   A smoke detector that sets off sprinklers in a building no one is in
 version: 3

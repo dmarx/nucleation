@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmpq93du
 title: When does cue-dependent retrieval make bounded reasoning better, and when
   does it produce anchoring, path dependence or entrenchment?
+short_label: "When does recall anchor?"
 version: 1
 tags:
 - cognition

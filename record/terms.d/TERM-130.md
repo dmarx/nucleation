@@ -4,6 +4,7 @@ formerly:
 - TERM-tmpsit04
 status: Active
 title: 'protected contestability'
+short_label: "Protected contestability"
 statement: >-
   protected contestability, of an arrangement, for those with standing under
   a declared standard: the maintained, resource-bounded capability of those

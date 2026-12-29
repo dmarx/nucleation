@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvnjh2
 title: 'Identifiability and localization come apart'
+short_label: "Identifying vs locating"
 statement: >-
   Two properties of what a learner retains come apart in all four
   combinations: identifiability, whether a retained change and its

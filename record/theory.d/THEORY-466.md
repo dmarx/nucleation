@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8lv8d
 title: 'Hawk isn''t stable; conventional fighting can be'
+short_label: "Hawk strategy unstable"
 statement: >-
   Among contestants of equal prowess with dangerous weapons, individual
   selection can favour conventional fighting backed by retaliation: an

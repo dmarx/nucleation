@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbudbb
 title: "When fans of one club perceive their rivalry with another as reciprocated, do the rival's fans in fact return it, and do the identity benefits of rivalry depend on the perception or on the fact?"
+short_label: "Is rivalry reciprocated?"
 version: 1
 tags:
 - social-identity

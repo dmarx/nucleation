@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprudey
 title: 'When does one party''s having come to rely on another''s regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations?'
+short_label: "When is reliance owed?"
 version: 1
 tags:
 - ethics

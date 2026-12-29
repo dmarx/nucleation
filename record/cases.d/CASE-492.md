@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpr0hf2
 title: "A confined person's compelled contribution to the operator's revenue"
+short_label: "Prisoner as revenue"
 statement: >-
   A person held in a privately operated prison generates revenue for the
   operator by being confined, under a contract that pays per person or per

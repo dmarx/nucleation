@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpse4aa
 title: 'Translations need not be group actions'
+short_label: "Translation as semigroup"
 statement: >-
   Translation and cross-modal reconstruction need not be group actions: they
   form a category or semigroup of directed stochastic transformations, in

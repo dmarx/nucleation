@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnws9d
 title: 'Coupling alone cannot outlast representation'
+short_label: "Hyperstition alone fades"
 statement: >-
   In the salience–realization model of hyperstition, coupling alone never
   lets a realization outlast its representation: once circulation stops the

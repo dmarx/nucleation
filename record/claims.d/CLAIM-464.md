@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdhkhm
 title: 'Interventions can raise the cost of correction'
+short_label: "Acts can outrun remedies"
 statement: >-
   An intervention can change what it would take to correct it: by altering
   the distribution of control, access, resources or enforcement before it is

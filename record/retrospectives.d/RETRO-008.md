@@ -4,6 +4,7 @@ status: Accepted
 formerly:
 - RETRO-tmpd00ym
 title: "The filing of Rich Get Richer Power Laws and the evening after: an exchange, eight readings, a manuscript refresh and two decisions on how the record files, in five pull requests; what went right was separate readers checking the drafters' work and the owner's corrections becoming rules the same evening, and what went wrong was the assistant settling for one reading, one framing or one file where the owner wanted all of them"
+short_label: "Rich-get-richer filing"
 version: 2
 history:
 - version: 2

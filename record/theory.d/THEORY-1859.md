@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvlt2n
 title: 'Artifacts can embody power and authority'
+short_label: "Artifacts embody power"
 statement: >-
   Winner holds that artifacts can embody forms of power and authority in two
   ways, by a design or arrangement that settles an issue in a community and

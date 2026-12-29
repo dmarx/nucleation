@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpalzo4
 title: 'Inquiry is a form of specification'
+short_label: "Inquiry is specification"
 statement: >-
   Inquiry is a form of specification: a question fixes which differences
   would count as an answer, an inquiry adds the operations that make those

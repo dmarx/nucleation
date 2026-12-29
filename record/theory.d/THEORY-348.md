@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplx6hr
 title: 'Switch-when-paid-equals-price is 2-competitive'
+short_label: "Switch when paid = price"
 statement: >-
   When staying in one state costs a fixed amount per request and leaving it
   costs a fixed one-time price, switching once the extra cost paid for

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjwpuk
 title: 'KS contradictions refute measurement identity'
+short_label: "KS denies fixed identity"
 statement: >-
   In Kolmogorovian probability, joint distributedness is transitive, so
   representing a measurement by one random variable in every context it

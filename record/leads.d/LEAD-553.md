@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow027
 title: Decide whether the cost-weighted-recurrence filing rule says it does
   not price filings that change which uses occur
+short_label: "Exclude induced reuse?"
 stage: specified
 delegation: human
 method:

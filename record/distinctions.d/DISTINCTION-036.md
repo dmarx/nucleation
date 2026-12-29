@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpymxt7
 title: 'Rivals oppose over a shared object, retaliators over a past injury, a self-perpetuating feud over the enmity itself'
+short_label: "Rivalry, revenge, feud"
 between:
 - TERM-269
 - TERM-265

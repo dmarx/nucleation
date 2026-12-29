@@ -16,6 +16,7 @@ promote_when: >-
   changes the course. Cases of platforms that decayed after a constraint
   weakened cannot settle it; the account was told from them.
 title: 'Enshittification follows weakened constraints'
+short_label: "Enshittification's cause"
 statement: >-
   Platform decay of the enshittification kind is caused not by a change in
   the character of those who run platforms but by the weakening of four

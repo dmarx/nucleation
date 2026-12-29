@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvm5mu
 title: 'Cooperation is praised everywhere, weakly tested'
+short_label: "Cooperation called good"
 statement: >-
   In the ethnographic record of the 60-society HRAF Probability Sample,
   seven cooperative behaviours are described as good in 961 of 962 valenced

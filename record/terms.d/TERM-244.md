@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmptoegs
 title: 'developmental dual control'
+short_label: "Dual control (growth)"
 statement: >-
   developmental dual control: the coordination of an organization's
   present realization of its commitments with the acquisition and

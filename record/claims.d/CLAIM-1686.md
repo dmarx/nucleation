@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkb1yi
 title: 'Undocumented workarounds assign duties without notice'
+short_label: "Workarounds hide duties"
 statement: >-
   A change whose grounds go unrecorded can assign duties to later agents,
   to monitor an assumption it depends on or to bear a risk it accepted,

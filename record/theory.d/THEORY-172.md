@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprknoj
 title: 'Listeners infer speakers choose by informativeness'
+short_label: "Listeners model speakers"
 statement: >-
   In Frank and Goodman's one-shot reference games, listeners' mean bets
   matched a parameter-free listener inverting a speaker who chooses among

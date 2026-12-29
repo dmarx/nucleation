@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplz9zf
 title: 'Dirichlet persistence is observer learning'
+short_label: "Dirichlet only observes"
 statement: >-
   The persistence a Dirichlet–categorical hierarchy gives a run of
   selections is an observer's learning about a fixed mixture, not a change

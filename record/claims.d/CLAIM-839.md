@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpr4k9z
 title: 'Learning as a branching order of distinctions'
+short_label: "Learning as branching"
 statement: >-
   Progressive learning can be described by two partial orders, semantic
   entailment among the regions a representation assigns and informational

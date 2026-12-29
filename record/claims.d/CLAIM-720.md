@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmp6vck6
 status: Active
 title: 'Inalienability limits powers, not exercise'
+short_label: "Standing can't be ceded"
 statement: >-
   Inalienability is a limit on normative powers, not on exercise: a person
   may restrict the exercise of a right or delegate limited authority over

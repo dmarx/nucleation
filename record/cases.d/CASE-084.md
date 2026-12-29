@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp96sdo
 title: 'The perfectly accountable false theory'
+short_label: "Accountable false theory"
 statement: >-
   The perfectly accountable false theory: a community whose record traces
   every commitment and whose vocabulary leaves out the right explanation

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphbp5a
 title: 'Teacher spike detaches by a BBP transition'
+short_label: "Teacher spike detaches"
 statement: >-
   Park, Bocchi, D'Amico, Lucini and Aarts show, exactly for a linear rank-1
   teacher–student model under full-batch gradient descent and heuristically

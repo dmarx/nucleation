@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj8qhk
 title: 'Rewarding uninterrupted flow can select against the signals that should interrupt it'
+short_label: "Prized flow mutes alarms"
 version: 1
 role: thesis
 warrant: interpretive

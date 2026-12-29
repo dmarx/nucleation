@@ -9,6 +9,7 @@ promote_when: >-
   standards and tasks kept full-time housewives' hours from falling.
   Whether the account is right is not asserted.
 title: 'Household technology reorganized housework rather than reducing it'
+short_label: "Appliances saved no time"
 statement: >-
   Cowan finds that the industrialization of the American household from
   the late nineteenth to the mid twentieth century did not reduce the time

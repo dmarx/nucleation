@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp7c466
 title: 'Circumcision makes a Danish-Jewish family'
+short_label: "Circumcision makes kin"
 statement: >-
   Dræbel, Sørensen and Meyrowitsch (2025) find in interviews with 20 Danish
   parents of Jewish background that non-therapeutic circumcision of boys is

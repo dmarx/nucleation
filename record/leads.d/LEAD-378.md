@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpa2fr7
 title: 'State the operational and developmental adequacy of a memory schema as a standalone conditional result'
+short_label: "Write up schema adequacy"
 version: 1
 stage: idea
 priority: 40

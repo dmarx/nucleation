@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpno7px
 title: 'legitimate jurisdiction'
+short_label: "Legitimate jurisdiction"
 statement: >-
   Legitimate jurisdiction: the decisions over which a criterion's authority
   to decide is normatively justified, as distinct from the decisions it has

@@ -13,6 +13,7 @@ promote_when: >-
   beyond Benjamin–Ono, the corresponding KdV laws found in a read source
   (such as Ott and Sudan 1970) rather than only cited.
 title: 'Damped solitons shrink and shed a shelf'
+short_label: "Damped solitons shrink"
 statement: >-
   A soliton of an integrable wave equation under weak loss does not break up
   but shrinks along its family of shapes at a rate set by energy balance,

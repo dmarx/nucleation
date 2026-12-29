@@ -17,6 +17,7 @@ promote_when: >-
   insensitivity of slow eigenvalues to L in a model whose IOMs are exact
   eigenoperators.
 title: 'Weak noise makes near-conserved Q slowest mode'
+short_label: "Slow modes at large size"
 statement: >-
   The first-order picture in which a small integral of motion Q of a
   many-body Hamiltonian is, under weak local noise, the slowest Lindbladian

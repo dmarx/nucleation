@@ -21,6 +21,7 @@ promote_when: >-
   More cases of perception without report cannot settle it, since both
   sides predict them.
 title: 'Sensory quality alone doesn''t make experience'
+short_label: "Quality isn't experience"
 statement: >-
   Representing a sensory quality, even in the distinctively sensory way,
   does not make there be something it is like for the subject to have it: a

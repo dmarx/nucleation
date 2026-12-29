@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpnm1gx
 title: 'Skilled practice is the remedy for distraction'
+short_label: "Skill cures distraction"
 statement: >-
   Dijkema reads Crawford as holding that distraction dissolves individuality
   and freedom because modern epistemology relocated truth inside the head,

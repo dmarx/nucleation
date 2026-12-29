@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnmf9j
 title: 'Northstar'
+short_label: "Northstar"
 version: 1
 standing: fictional
 kind: thought-experiment

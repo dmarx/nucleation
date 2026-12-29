@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpeonjp
 title: 'Grounding as reliability under interventions'
+short_label: "Grounding as reliability"
 statement: >-
   Grounding in a learning system is reliability over a family of cases
   closed under interventions that separate what makes an answer true from

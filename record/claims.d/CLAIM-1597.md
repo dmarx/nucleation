@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5k0lc
 title: 'Alignment concerns the organization of a developing service relationship, not only the producer''s fidelity'
+short_label: "Align service relations"
 statement: >-
   Where intelligent service provision couples the specification,
   realization, evaluation and incorporation of requirements among

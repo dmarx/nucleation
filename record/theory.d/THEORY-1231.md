@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp3xe34
 title: 'Mean-field Q-learning reduces to two-body terms'
+short_label: "Mean-field Q convergence"
 statement: >-
   When each agent's Q-function is approximated as an average of pairwise
   terms and expanded about the mean action of its neighbours, the

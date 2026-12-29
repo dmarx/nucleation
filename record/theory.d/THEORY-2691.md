@@ -16,6 +16,7 @@ promote_when: >-
   are lost as width grows with sparsity fixed. More decompositions of small-SAE features into wide-SAE
   features cannot settle it: that is the evidence it rests on now.
 title: 'SAE feature splitting is a budget mixing fixed atoms'
+short_label: "SAE atoms are fixed"
 statement: >-
   Peng, Kleinberg and Garg hold that a language model's representations
   are built from a unique set of atomic features, and that sparse

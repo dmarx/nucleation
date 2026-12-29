@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpciy9q
 status: Active
 title: 'Arranged wrongs: true accusation vindicates none'
+short_label: "Provokers aren't cleared"
 statement: >-
   A party can arrange the conditions under which another commits a real
   wrong and then use the true accusation, before an audience whose judgement

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp048av
 title: 'Twitch Plays Pokémon: democracy mode'
+short_label: "Twitch Pokémon democracy"
 statement: >-
   Twitch Plays Pokémon in democracy mode, with the running tally shown while
   the votes come in

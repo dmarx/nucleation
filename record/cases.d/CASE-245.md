@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3431v
 title: 'Start state with a target and a trap edge'
+short_label: "Target-or-trap choice"
 statement: >-
   A start state with a one-step edge to the target and a one-step edge to an
   absorbing trap, and a process that takes the target edge when one step

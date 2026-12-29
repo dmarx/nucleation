@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk787u
 title: 'Luria''s status field records institutional standing and this record''s warrant field epistemic standing; neither records operational or moral standing'
+short_label: "Two standings unrecorded"
 statement: >-
   In a Luria record the status field represents institutional standing
   and, in this record, the warrant field epistemic standing, while neither

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp31d9a
 title: 'Graph fibrations induce maps of network dynamics'
+short_label: "Graph fibration dynamics"
 statement: >-
   DeVille and Lerman show that a graph fibration between networks of
   continuous-time systems, a map lifting each incoming edge uniquely,

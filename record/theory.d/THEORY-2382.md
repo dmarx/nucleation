@@ -10,6 +10,7 @@ promote_when: >-
   question and explanatory power is pragmatic. Whether the account is right
   is not asserted.
 title: 'An explanation answers a why-question fixed by its context'
+short_label: "Explanations answer whys"
 statement: >-
   van Fraassen proposes that an explanation is an answer to a why-question,
   and that a why-question is fixed only by its topic, a contrast class of

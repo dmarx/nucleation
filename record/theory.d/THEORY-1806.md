@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpx4v17
 title: 'PROV-O has no terms for evidential standing'
+short_label: "PROV-O omits evidence"
 statement: >-
   The W3C's PROV-O (Lebo, Sahoo and McGuinness, eds., 2013) represents
   provenance as entities, activities and agents linked by generation, use,

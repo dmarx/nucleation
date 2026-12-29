@@ -11,6 +11,7 @@ promote_when: >-
   into cannot be read off a count of its violent acts. Not satisfied by a
   study that only counts acts, nor by one that assumes the types.
 title: 'Partner violence splits into three control types'
+short_label: "Partner abuse: 3 types"
 statement: >-
   Johnson holds that intimate partner violence divides by its control
   context into situational couple violence, intimate terrorism and violent

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp5yrlq
 title: 'Knowing, acting and remaining correctable'
+short_label: "Knowing and correcting"
 statement: >-
   An organization can hold evidence of an inadequacy, keep or improve its
   ordinary effectiveness and still fail to correct it, because admitting a

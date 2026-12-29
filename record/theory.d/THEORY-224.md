@@ -24,6 +24,7 @@ promote_when: >-
   settle it: more illustrated outputs, or SSIM scores without a persistence
   baseline.
 title: 'Off-canvas designs defy local canvas dynamics'
+short_label: "r/place art from outside"
 statement: >-
   Objects on a crowd-built canvas are of two kinds, those that spread by a
   local recolouring rule and are predictable from the canvas itself, and

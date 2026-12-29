@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpnlf5c
 title: 'Reporting breaches of an hours cap'
+short_label: "Hours-cap reporting"
 statement: >-
   Reporting by total output against reporting that also records breaches of
   the hours cap: under self-scored regime selection the aggregate regime is

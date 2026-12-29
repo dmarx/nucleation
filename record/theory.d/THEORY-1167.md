@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphfpe7
 title: 'EI emergence is a change of distribution'
+short_label: "EI gain is reweighting"
 statement: >-
   When one intervention distribution over micro states is used at both
   levels, the effective information of a coarse-graining of a discrete

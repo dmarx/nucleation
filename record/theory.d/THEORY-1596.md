@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpefw5s
 title: 'Grandparental diet tracks grandchild mortality'
+short_label: "Grandparent diet effects"
 statement: >-
   Pembrey, Saffery and Bygren report that in the Överkalix cohorts a
   paternal grandparent's mid-childhood food supply was associated,

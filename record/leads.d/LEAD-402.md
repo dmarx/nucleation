@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmppubu8
 title: 'Compare a model''s original and domain-adapted tokenizers layer by layer, with interventions, to see whether adaptation moves compositional work out of the early layers'
+short_label: "Trace tokenizer work"
 version: 1
 stage: idea
 delegation: agent

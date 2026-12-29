@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpfezzd
 title: 'closure'
+short_label: "Closure"
 statement: >-
   closure, and which sense
 version: 3

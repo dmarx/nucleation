@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpaxs5j
 title: 'Remove core units from Ito and Kaneko''s core-periphery system and see whether the periphery refills the core'
+short_label: "Remove Ito–Kaneko core"
 version: 4
 history:
 - version: 3

@@ -14,6 +14,7 @@ promote_when: >-
   games, as they do in Blotto. Theorems about long cycles among weak
   strategies do not bear on it.
 title: 'Skill games have a spinning-top geometry'
+short_label: "Spinning-top skill games"
 statement: >-
   Real-world games of skill have a spinning-top geometry: their
   non-transitive part, measured as Nash cluster size, is largest at

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgqlal
 title: 'Learned rotations beat axis-aligned alignments'
+short_label: "Rotated alignments win"
 statement: >-
   In Geiger et al.'s three-layer feed-forward network trained on
   hierarchical equality and in BERT fine-tuned on monotonicity inference,

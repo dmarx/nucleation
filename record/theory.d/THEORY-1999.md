@@ -12,6 +12,7 @@ promote_when: >-
   investigations are not conducted to determine rights, liabilities or
   blame. How courts apply the bar is not asserted.
 title: 'NTSB causal findings are barred from liability'
+short_label: "NTSB: cause, not blame"
 statement: >-
   US law bars any part of an NTSB report of its determinations on an
   accident, probable cause included, from evidence or use in a civil action

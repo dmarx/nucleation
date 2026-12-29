@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3xg7a
 title: 'Diffusion-map truncation error is absolute'
+short_label: "Diffusion-map truncation"
 statement: >-
   For the reversible walk p = k/d built from a symmetric non-negative kernel
   on a finite connected set, the t-step diffusion distance is exactly the

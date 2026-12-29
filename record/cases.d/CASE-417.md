@@ -5,6 +5,7 @@ formerly:
 - CASE-tmpskejj
 
 title: 'BERT anaphora study reanalysed'
+short_label: "BERT anaphora reanalysis"
 statement: >-
   The BERT anaphora study's published figures, reanalysed by its
   signalling-corrected sheaf test and by Contextuality-by-Default 2.0: the

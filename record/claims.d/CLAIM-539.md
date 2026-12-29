@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplyicq
 title: 'Jennings''s attention is Frankfurt with a process'
+short_label: "Jennings as Frankfurt"
 statement: >-
   Jennings's attention as the source of a free will has Frankfurt's
   two-level architecture with its upper level changed from an attitude to a

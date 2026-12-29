@@ -15,6 +15,7 @@ promote_when: >-
   the formal impossibility results alone, which concern aggregation
   functions, not explanation.
 title: 'Group attitudes are real and non-redundant'
+short_label: "Group attitudes are real"
 statement: >-
   A group agent's attitudes are real and non-redundant: each group belief
   needs members' role-based acceptance, by assent in the group's name or by

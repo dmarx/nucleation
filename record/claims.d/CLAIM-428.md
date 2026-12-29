@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm3ah3
 title: 'Interdependence does not fix its organization'
+short_label: "Trade alone isn't peace"
 statement: >-
   Material interdependence couples parties' outcomes without fixing the
   perspective that organizes the coupling: the same dependence can be

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - DISTINCTION-tmp68xjw
 title: 'An evaluator can be gamed from inside, by a learner trained on it, or from outside'
+short_label: "Gamed inside vs outside"
 between:
 - CLAIM-1374
 - CLAIM-1446

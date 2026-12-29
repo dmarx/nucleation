@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpebtmy
 title: 'Is there a governing level among an agent''s regimes, a system that specifies control apart from the systems that carry it out, or is governance the interaction of the regimes themselves?'
+short_label: "Separate control system?"
 version: 2
 history:
 - version: 2

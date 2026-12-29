@@ -20,6 +20,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp8yo01
 title: 'Structural realism without primitive identity'
+short_label: "No primitive identity"
 statement: >-
   Communicative acts and their participants exist as relata but have no
   identity beyond what their relations differentiate: non-eliminative

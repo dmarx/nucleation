@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsxnaq
 title: 'Capture is cheaper to prevent than to reverse where its regimes are bistable'
+short_label: "Capture is hard to undo"
 version: 1
 role: thesis
 warrant: interpretive

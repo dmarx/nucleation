@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpc51c3
 title: 'Measure the quantities of the pragmatic-geometry account in released language models'
+short_label: "Measure LM pragmatics"
 version: 2
 history:
 - version: 2

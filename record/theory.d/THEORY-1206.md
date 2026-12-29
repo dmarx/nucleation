@@ -17,6 +17,7 @@ promote_when: >-
   denser sampling of close relatives, or if the non-alpha bacterial genes
   are dated after the mitochondrion's entry.
 title: 'Late mitochondria, host already chimaeric'
+short_label: "Mitochondria came late"
 statement: >-
   The mitochondrion was acquired late in eukaryogenesis, by a host whose
   proteome was already chimaeric, with genes from several bacterial sources

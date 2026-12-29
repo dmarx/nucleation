@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp3t5y3
 title: 'Revisable safeguards relocate the trade-off'
+short_label: "Safeguards hurt dissent"
 statement: >-
   In a simulated federated learner with two of seven evaluators compromised,
   revisable safeguards relocated the trade-off between attack and dissent

@@ -14,6 +14,7 @@ promote_when: >-
   commit-to-one-structure rule or a fixed interaction prior predicts
   held-out data as well. A further fit to the 2007 data cannot settle it.
 title: 'Observers infer whether cues share a cause'
+short_label: "Shared-cause inference"
 statement: >-
   Körding, Beierholm, Ma, Quartz, Tenenbaum and Shams propose that in
   auditory-visual localization the observer infers whether the two cues

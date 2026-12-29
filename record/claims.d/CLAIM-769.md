@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6q7ma
 title: 'Rate hierarchies give hyperbolic-like discounting'
+short_label: "Rate-tree discounting"
 statement: >-
   Seen from one of its states, a tree of rate differences relaxes as a power
   of time, not exponentially, because the escape it sees is an average of

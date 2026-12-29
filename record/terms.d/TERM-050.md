@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpu28lt
 title: 'intrapersonal synchronization'
+short_label: "Intrapersonal synchrony"
 version: 2
 history:
 - version: 2

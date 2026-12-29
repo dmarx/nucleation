@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplookm
 title: 'GCOS orientations independent, weakly validated'
+short_label: "Causality scale validity"
 statement: >-
   Deci and Ryan's General Causality Orientations Scale measures autonomy,
   control and impersonal orientations as three separately scored and largely

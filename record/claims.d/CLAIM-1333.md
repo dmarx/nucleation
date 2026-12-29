@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvic6m
 title: 'Circulation amplifies realization if gains win'
+short_label: "Hyperstition's threshold"
 statement: >-
   In a linear model of a representation's cultural salience and its material
   or organizational realization, each decaying alone and each raising the

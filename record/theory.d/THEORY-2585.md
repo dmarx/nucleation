@@ -13,6 +13,7 @@ promote_when: >-
   paper's does, cannot settle it, and neither can further illustrations of
   culture shock.
 title: 'Phenomenal attunement is constituted diachronically by coupling to cultural practice'
+short_label: "Culture forms attunement"
 statement: >-
   Kirchhoff and Kiverstein hold that phenomenal attunement, the felt
   at-homeness in a culturally constructed environment that culture shock

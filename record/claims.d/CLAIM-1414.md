@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpi0rdz
 title: 'Entrenchment needs one-way moves or a lower budget'
+short_label: "What entrenchment needs"
 statement: >-
   Reading A23's "can become entrenched" as ◇□C, possibly necessarily
   consequential, over reachability within a budget: under peak costs with

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppgbfq
 title: 'PRGs exist iff one-way functions exist'
+short_label: "PRG iff one-way function"
 statement: >-
   A pseudorandom generator exists if and only if a one-way function exists,
   where both are secure against uniform adversaries and every reduction is

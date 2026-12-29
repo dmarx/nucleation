@@ -22,6 +22,7 @@ promote_when: >-
   about where dissipation would sit in a vanishing-viscosity limit is not
   covered by this entry and would need a different theorem.
 title: 'Locally dissipative Euler solutions exist, α<1/15'
+short_label: "Local Euler dissipation"
 statement: >-
   For every α < 1/15 there are weak solutions of the 3D incompressible Euler
   equations on the periodic box, Hölder-continuous of exponent α in space

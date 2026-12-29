@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsbj0x
 title: 'Changing an entry, changing a scheme and changing who may change a scheme are three orders of intervention on a governed record'
+short_label: "Three orders of change"
 statement: >-
   Interventions on a governed record come in three orders, changing an
   entry, which alters the represented state; changing a scheme, which

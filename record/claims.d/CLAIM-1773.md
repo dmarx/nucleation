@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkhvtw
 title: 'Curiosity can take as its object the adequacy of one''s own learning and its governance, beyond the answer to a question'
+short_label: "Curiosity about oneself"
 statement: >-
   Curiosity can take as its object not only the answer to a question but
   the adequacy of one's own capacity to answer and of the organization

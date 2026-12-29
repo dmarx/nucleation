@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmplkelf
 title: 'Hold the model fixed and vary the governing apparatus, and hold the apparatus fixed and vary the model, in a crossed design, to separate where a collaboration''s capability and its will reside'
+short_label: "Cross model & governance"
 version: 2
 history:
 - version: 2

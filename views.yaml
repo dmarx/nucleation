@@ -72,10 +72,14 @@ hover: "{title}"
 # links here: most of an argument shares one, so they say little about how
 # two documents stand to each other. A kind not listed under `colors` takes
 # the site's link colour. mantle/neighbourhood.py gives every key; a kind may
-# have its own under `schemes`, or `graph: false`.
+# have its own under `schemes`, or `graph: false`. A node shows its document's
+# `short_label`; `controls` puts a gear on the
+# graph, where a reader changes how long the labels are.
 graph:
   max_nodes: 10
   hide_relations: [line, works]
+  label_by: short_label
+  controls: [label_length]
   color_by: scheme
   colors:
     CLAIM: "#4e79a7"

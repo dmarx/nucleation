@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwp3ru
 title: 'Critical slowing has no single meaning'
+short_label: "Critical slowing varies"
 statement: >-
   Critical slowing has no single organizational meaning: when a collective
   mode slows, reduction to it improves; when the mode that restores a

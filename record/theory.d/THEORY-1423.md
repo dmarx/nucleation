@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps6lqg
 title: 'Positive-curvature vertex splits near flat'
+short_label: "Origami pops up or down"
 statement: >-
   Berry, Lee-Trimble and Santangelo find that near the flat state a
   non-intersecting rigid origami vertex with small positive Gaussian

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjnqe9
 title: 'Cooperation and group coexistence trade off'
+short_label: "Cooperation culls groups"
 statement: >-
   Cooperation within groups and the coexistence of groups are distinct
   targets that can trade off: in the group-selection rule of Nowak's five,

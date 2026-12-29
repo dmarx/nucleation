@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpv314m
 title: 'Care robots may sustain care-work exploitation'
+short_label: "Care robots can exploit"
 statement: >-
   Liedo, Van Grunsven and Marin argue that paid care workers' emotional
   labor is prone to exploitation because care duties are allocated by what

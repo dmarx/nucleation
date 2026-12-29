@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpfrw11
 title: 'In a small network trained on a synthetic hierarchy whose signal strengths and dependencies are known, date for each distinction the onset of decodability, the sign change of its stability eigenvalue, its gain in held-out fit and any change in the local learning coefficient, with its variance and task sensitivity along the way; then move the onsets by changing parent strength, regularization and the timing of fine examples'
+short_label: "Date feature onsets"
 version: 3
 history:
 - version: 2

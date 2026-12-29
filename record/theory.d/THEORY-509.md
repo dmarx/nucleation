@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe5k4b
 title: 'MoE gate symmetry is only expert permutation'
+short_label: "MoE expert permutation"
 statement: >-
   Under genericity conditions, two dense or top-k (k ≥ 2) mixture-of-experts
   layers compute the same function only if they differ by a permutation of

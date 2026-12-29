@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpubad0
 title: 'What evidence would show that a maintaining link, and not a regime''s content, keeps a disorder in place: does the efficacy of a treatment that targets the link count, or only change in the link that is specific and comes before the outcome?'
+short_label: "Does cure prove cause?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpoe54n
 title: 'Run individuation by probing at rising budgets'
+short_label: "Probe at rising budgets"
 version: 3
 history:
 - version: 2

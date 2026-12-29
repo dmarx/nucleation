@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpho867
 title: 'Reversible VAR slow features are closed'
+short_label: "Slow features can close"
 statement: >-
   In a stationary linear Gaussian VAR(1) that is time-reversible (AΠ = ΠAᵀ,
   Π the stationary covariance), every slow-feature direction is a left

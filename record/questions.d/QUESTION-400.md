@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpg0j9y
 title: 'Can changing how a fixed stock of resources is allocated among otherwise unchanged components alter which form nucleates, and so which form results, even when the set of attainable final forms stays the same?'
+short_label: "Allocation picks form?"
 version: 1
 tags:
 - complex-systems

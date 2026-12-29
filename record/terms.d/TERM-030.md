@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpu9tab
 title: 'frame (communicative situation)'
+short_label: "Frame (situation)"
 statement: >-
   frame, as a configuration of the communicative situation
 version: 1

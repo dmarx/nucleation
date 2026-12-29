@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzojtc
 title: 'Fake Weibo posts carry more anger than true ones'
+short_label: "Fake posts are angrier"
 statement: >-
   In 32,479 Weibo posts of 2011–2016 scored with an emotion lexicon, posts
   tagged fake by the platform's fact-checkers carry more anger and less joy

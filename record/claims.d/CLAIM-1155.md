@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq1213
 title: 'Suppressing standing wrongs beyond the harm'
+short_label: "Silencing is a wrong too"
 statement: >-
   Where those an organization harms have standing to contest the harm with
   it, reproducing the projections that keep their claims from registering

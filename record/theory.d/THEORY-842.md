@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbonn4
 title: 'Voters'' issue emphasis tracks news emphasis'
+short_label: "Voters track news issues"
 statement: >-
   Among 100 Chapel Hill voters not yet committed to a candidate in
   September–October 1968, the aggregate emphasis they gave the campaign's

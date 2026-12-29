@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5pwlw
 title: 'Run the forgetting study in small transformers: whether apparent forgetting is loss, readdressing, interference or suppression'
+short_label: "Run the forgetting study"
 version: 3
 history:
 - version: 2

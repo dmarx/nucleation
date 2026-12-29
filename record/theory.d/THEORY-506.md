@@ -14,6 +14,7 @@ promote_when: >-
   theories cannot promote it: the claim generalizes over the theories
   actually developed, and adding to the list only lengthens the induction.
 title: 'Every theory of mind is bizarre, none compels'
+short_label: "Universal bizarreness"
 statement: >-
   Every well-developed theory of how mind fits into the cosmos is bizarre,
   contrary to what most people confidently believe, and none is

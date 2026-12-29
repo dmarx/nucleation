@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpmf12z
 title: 'Desynchronized valuation produces interests'
+short_label: "Delay splits interests"
 statement: >-
   On Ainslie's account the population of interests is produced by
   desynchronized valuation, not given by a fixed architecture: an agent is

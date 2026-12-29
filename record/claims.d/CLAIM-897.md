@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0uism
 title: 'Evaluative-space channels are perspectives'
+short_label: "Channels as perspectives"
 statement: >-
   The evaluative space model's positivity and negativity channels are
   perspectives in the thin sense goal-conduciveness valence uses: each ranks

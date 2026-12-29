@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp1xg9w
 title: 'dependence'
+short_label: "Dependence"
 statement: >-
   dependence, of one participant's activity on another's: the conditioning
   of what the first can realize on the second's continued provision or

@@ -14,6 +14,7 @@ promote_when: >-
   reads. Further examples of hiding, without the capacity manipulation,
   do not settle it.
 title: 'Round-trip agreement says nothing of fidelity'
+short_label: "Round trip ≠ fidelity"
 statement: >-
   When one domain carries more information than the other, a translation
   trained only to make the round trip close cannot meet that requirement

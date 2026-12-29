@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprscqw
 title: 'Measure, for each generation of image model, the number of generations of one character at which training a character LoRA becomes cheaper than conditioning on references'
+short_label: "Measure LoRA break-even"
 version: 2
 history:
 - version: 2

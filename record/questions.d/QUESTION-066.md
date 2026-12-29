@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprxh41
 title: 'Does the way a course of action is held, under felt external control or for the agent''s own reasons, set how long it persists once outside support is removed, with the agent''s valuation of the activity held fixed?'
+short_label: "Do own reasons persist?"
 version: 1
 tags:
 - motivation

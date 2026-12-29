@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptx70g
 title: 'Commercial influence over an assistant that interprets and carries out intentions acts inside the user''s pursuit, not beside it'
+short_label: "Ads inside the assistant"
 statement: >-
   Where an intermediary takes part in interpreting what a user intends,
   choosing how to realize it and carrying it out, commercial influence over

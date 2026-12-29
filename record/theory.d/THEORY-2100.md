@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp82rjz
 title: 'Level-1 reasoning predominates in asymmetric games'
+short_label: "Level-1 reasoning leads"
 statement: >-
   Colman, Pulford and Lawrence find in asymmetric three-by-three and
   four-by-four games that level-1 cognitive hierarchy reasoning

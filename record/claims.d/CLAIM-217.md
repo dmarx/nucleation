@@ -16,6 +16,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpawn12
 title: 'Competent uptake as the standard of sufficiency'
+short_label: "Uptake tests sufficiency"
 statement: >-
   For a communicative kind, the standard of sufficiency is the uptake of
   competent participants who know the standings and norms in play: a

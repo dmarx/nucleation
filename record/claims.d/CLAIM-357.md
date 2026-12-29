@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpl8vsy
 title: 'Frustration residual and regret are not thwarting'
+short_label: "Unmet isn't thwarted"
 statement: >-
   The frustration residual and governance regret separate structural
   infeasibility, realized violation and minimax suboptimality, and identify

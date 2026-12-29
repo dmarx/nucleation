@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx1kxu
 title: 'Where identity is carried by an opaque token, a stale label is an error of presentation, not of identity'
+short_label: "Stale labels, same entry"
 statement: >-
   In a record whose entries are identified by a token that no revision
   changes and nothing resolves by label, a label left stale in prose, after

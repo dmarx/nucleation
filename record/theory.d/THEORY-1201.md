@@ -18,6 +18,7 @@ promote_when: >-
   correction for the identified factors, cluster tightly in stem length,
   or if stem-length orderings match an independent clock across donors.
 title: 'Stem length is not a clock of acquisition'
+short_label: "Stem length is no clock"
 statement: >-
   Normalized stem length is not a clock of gene acquisition time: it is set
   mainly by factors other than when a gene was acquired, such as adaptation

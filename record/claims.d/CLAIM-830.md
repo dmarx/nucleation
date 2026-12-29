@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmply70l
 title: 'New entry, not proportionality, makes BA''s law'
+short_label: "New entry makes BA's law"
 statement: >-
   The mean-field derivation of the Barabási–Albert power law is the age
   mechanism in logarithmic time, so what separates linear preferential

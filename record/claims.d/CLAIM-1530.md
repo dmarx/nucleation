@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf63mn
 title: 'Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer'
+short_label: "LLMs burden reviewers"
 version: 2
 history:
 - version: 2

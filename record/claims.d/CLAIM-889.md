@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp92xul
 title: 'Will-organization beats control on Northstar'
+short_label: "Will beats control model"
 statement: >-
   In a model of Northstar in which authority composes by relations of
   precedence, jurisdiction, suspension and override, a will-organization

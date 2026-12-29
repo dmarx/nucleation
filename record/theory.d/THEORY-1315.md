@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7q08l
 title: 'Early warnings mark thresholds, not their kind'
+short_label: "Slowing marks thresholds"
 statement: >-
   As a stochastically forced system approaches a fold bifurcation its
   dominant eigenvalue goes to zero, so it recovers ever more slowly from

@@ -15,6 +15,7 @@ promote_when: >-
   More toy cases that meet the definition of understanding, or catalogues of
   known failures under distribution shift, cannot settle it.
 title: 'Deep nets'' understanding is real but fractured'
+short_label: "Fractured understanding"
 statement: >-
   The understanding deep networks reach is characteristically fractured: it
   can be real, by the test of stable tracking under structure-preserving

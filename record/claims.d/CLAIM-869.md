@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3twn6
 title: 'Block test misses the Life block'
+short_label: "Block test misses Life"
 statement: >-
   Read as sensitivity to one flipped cell, the coupling inside a Game of
   Life block is zero at every horizon while a single birth on its border

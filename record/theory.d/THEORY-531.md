@@ -18,6 +18,7 @@ promote_when: >-
   what fear can rationally follow, and Williams calls his own resolution
   "rather shaky".
 title: 'First vs third person: opposite identity verdicts'
+short_label: "Body swap: two verdicts"
 statement: >-
   Told in the third person, a transfer of memories and character between two
   bodies reads as the persons exchanging bodies; told in the first person,

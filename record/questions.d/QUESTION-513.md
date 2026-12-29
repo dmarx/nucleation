@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpss7dl
 title: "Does a pragmatic frame take part in determining which meaning becomes actual, or does it only select among descriptions of a meaning fixed without it?"
+short_label: "Do frames make meaning?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcef4k
 title: 'Does database cracking keep its measured costs against a scan and an upfront sort in another implementation, measured over a long sequence of random range queries?'
+short_label: "Database cracking holds?"
 version: 1
 tags:
 - databases

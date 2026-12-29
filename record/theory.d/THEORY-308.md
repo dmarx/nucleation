@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpapktz
 title: 'Neural DV estimator is consistent'
+short_label: "MINE is consistent"
 statement: >-
   The neural Donsker–Varadhan estimator of mutual information is strongly
   consistent as an extremum estimator over compact families of critics, and,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3lkep
 title: 'Why do some systems reach scale invariance without any parameter being tuned, while others show it only at a tuned critical point?'
+short_label: "Why scale-free untuned?"
 version: 3
 history:
 - version: 2

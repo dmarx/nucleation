@@ -13,6 +13,7 @@ promote_when: >-
   practitioners' defending work is acknowledged chiefly after accidents.
   Whether these are true is not asked.
 title: 'Complex-system accidents have no root cause'
+short_label: "Accidents: no root cause"
 statement: >-
   Cook holds that accidents in complex systems have several contributors and
   no isolable root cause, that attributing them to one reflects a social

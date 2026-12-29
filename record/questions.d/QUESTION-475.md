@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmp14i7s
 status: Open
 title: 'Can a party''s capacity to make remedies costly or unavailable change, over time, the standard those remedies are measured against, so that what correction is understood to require bends toward what correction can achieve?'
+short_label: "Can defiance bend norms?"
 version: 3
 history:
 - version: 2

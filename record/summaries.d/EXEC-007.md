@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmp7oe5w
 title: 'How an organization can know and fail to correct'
+short_label: "Knowing yet not fixing"
 version: 3
 date: '2026-12-02'
 history:

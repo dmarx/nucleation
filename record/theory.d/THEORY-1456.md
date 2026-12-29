@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzb4hv
 title: 'Scaffold and staples fold arbitrary DNA shapes'
+short_label: "Arbitrary DNA shapes"
 statement: >-
   Rothemund shows that a 7-kilobase single-stranded scaffold routed through
   a shape, with about 200 unpurified staple strands in excess designed to

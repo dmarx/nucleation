@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjfhcb
 title: 'Marginalizing unintervened variables is exact'
+short_label: "Exact marginalization"
 statement: >-
   In an acyclic structural equation model, marginalising a variable that no
   declared intervention sets is an exact transformation, provided the coarse

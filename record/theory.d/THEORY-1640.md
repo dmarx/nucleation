@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading confirms, from §§4–5 and §7, the parity with full fine-tuning on the reported benchmarks, the storage and latency claims, and the finding that the update correlates with and amplifies under-emphasized directions of the pretrained weights.
 title: 'Low-rank updates match full fine-tuning'
+short_label: "Low-rank tuning suffices"
 statement: >-
   Adapting a large pretrained Transformer by freezing its weights and
   training only a low-rank additive update to selected weight matrices

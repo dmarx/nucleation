@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7jyur
 title: 'Explanatory modes must be symmetry-invariant'
+short_label: "Modes must be invariant"
 statement: >-
   A mode can bear explanatory weight in a learned network only if it is
   defined invariantly under the network's function-preserving symmetries,

@@ -10,6 +10,7 @@ promote_when: >-
   counterexample to either. The paper's claim that some mutator cooperation
   is unavoidable is asked only as far as its counterexample shows it.
 title: 'A collector can reclaim concurrently with a program that rewires the graph only if the program cooperates and never revives garbage'
+short_label: "Concurrent collection"
 statement: >-
   Dijkstra, Lamport, Martin, Scholten and Steffens give a collector that
   marks and reclaims concurrently with a mutator that only redirects edges

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp48sm1
 title: 'Reading A: the redub''s circulation carried it'
+short_label: "Juggernaut: circulation"
 statement: >-
   Reading A of the Juggernaut testimony: the line reached the film through
   the redub's circulation, which carried it to the one person who decided,

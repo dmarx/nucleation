@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph9egz
 title: 'Bickhard gives debugging an endogenous norm'
+short_label: "Debugging by own norms"
 statement: >-
   On Bickhard's account the owner's debugging case has an endogenous form: a
   self-maintaining system that anticipates an interaction will sustain it

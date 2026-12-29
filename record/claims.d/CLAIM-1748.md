@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpe9nq3
 title: 'A context can change not only what a model outputs but how later inputs affect it, and the change is a contextually acquired developmental organization only if it is retained, generalizes and alters the cost or reliability of further learning'
+short_label: "Context sets sensitivity"
 statement: >-
   With persistent parameters fixed, adding an experience e to a context c
   can change not only the model's response to a later input x, f_θ(c ⊕ e,

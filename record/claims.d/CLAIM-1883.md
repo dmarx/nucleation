@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpa0ddh
 title: 'Verification passes supplied by the provider of what they verify are not independently governed'
+short_label: "Provider checks own work"
 statement: >-
   Where one provider supplies an implementation, its review, the
   interpretation of the review and the context needed to revise the

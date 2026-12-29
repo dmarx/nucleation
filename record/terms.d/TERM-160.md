@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpdk711
 title: 'joint inquiry frontier'
+short_label: "Joint inquiry frontier"
 statement: >-
   joint inquiry frontier, of an agent at a budget and horizon: the
   question–answer pairs it can bring about together, formulating the

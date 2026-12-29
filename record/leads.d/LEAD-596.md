@@ -3,8 +3,9 @@ number: 596
 status: Open
 formerly:
 - LEAD-tmpow070
-title: Decide whether the case the exchange names joins the grounds of the
-  claim on the burden of rightful power
+title: Decide whether the case the exchange names joins the grounds of the claim
+  that aligned components need not compose into an aligned whole
+short_label: "Add faithful-part case?"
 stage: specified
 delegation: human
 method:
@@ -27,7 +28,7 @@ summary: A46 §1.2 of the exchange "Branch · Branch · Propose Executive Summar
   the grounds as they are.
 ---
 
-# LEAD-596: Decide whether the case the exchange names joins the grounds of the claim on the burden of rightful power
+# LEAD-596: Decide whether the case the exchange names joins the grounds of the claim that aligned components need not compose into an aligned whole
 
 ## Why
 

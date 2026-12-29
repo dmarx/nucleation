@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp784do
 title: 'Signed entropy rate doesn''t detect cascades'
+short_label: "Signed entropy ≠ cascade"
 statement: >-
   Block entropies, and so every lag-τ entropy rate of a stationary signal,
   are unchanged by the reflection x → −x and by time reversal, so they

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpobng3
 title: 'Let directed tolerances and the conditions of a grant be learned from the history of interaction, extending the forager that learns its own warning signs, and test whether learned tolerances do anything a fixed threshold does not'
+short_label: "Test learned tolerances"
 version: 2
 history:
 - version: 2

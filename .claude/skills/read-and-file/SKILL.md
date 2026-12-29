@@ -88,6 +88,9 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 - **For every work the source names**, search `record/literature.d` by DOI,
   arXiv id, exact title and first author. Note what is held, its status and
   its NOTE.
+- **Search with the record server** (ADR-tmpq7m2k; QUERYING.md): `search`
+  with both engines, then `links` on the nearest entries. It answers for the
+  published record only, so do the next step as well.
 - **Search open pull requests too** (ADR-154). Fetch, then grep the
   heads of every remote branch as well as the tree:
   `git fetch origin` and

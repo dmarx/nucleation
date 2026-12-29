@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp1bef0
 title: 'geodesic and orbit'
+short_label: "Geodesic and orbit"
 statement: >-
   geodesic and orbit, of a route through the record's views: a geodesic
   takes a reader from an accessible problem to a deeper result in few

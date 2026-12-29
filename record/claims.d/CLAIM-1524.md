@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8cmnk
 title: 'Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it'
+short_label: "Evaluation is Q&A too"
 version: 3
 role: thesis
 warrant: interpretive

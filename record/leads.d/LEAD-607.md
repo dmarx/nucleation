@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpow081
 title: Decide whether the claim on fixed levels says what it does not fix
+short_label: "Bound fixed-level claim?"
 stage: specified
 delegation: human
 method:

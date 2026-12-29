@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpeicz2
 title: 'Human communication is cooperative at base'
+short_label: "Cooperation before words"
 statement: >-
   Tomasello argues that human communication is cooperative at base, pointing
   and pantomime working without conventions through an overt communicative

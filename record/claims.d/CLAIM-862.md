@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvq33w
 title: 'Protected couplings give scale-free phases'
+short_label: "Symmetry guards scaling"
 statement: >-
   In the KPZ interface, the ordered Toner–Tu flock and the two-dimensional
   XY phase, a symmetry or a conservation law protects a coupling or forbids

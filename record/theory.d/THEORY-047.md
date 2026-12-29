@@ -18,6 +18,7 @@ promote_when: >-
   studies linking parenting style to adolescents' current motives cannot
   settle it, since they cannot tell history from present structure.
 title: 'Controlled internalization yields introjection'
+short_label: "Introjection by control"
 statement: >-
   A regulation taken in under controlling conditions is introjected rather
   than integrated, so the social history of how a value was acquired shapes

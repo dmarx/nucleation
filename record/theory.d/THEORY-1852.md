@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpockqy
 title: 'Development is expanding substantive freedoms'
+short_label: "Freedom as end and means"
 statement: >-
   Sen argues that development should be evaluated as the expansion of the
   substantive freedoms people enjoy, not as growth of income,

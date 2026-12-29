@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpiwxla
 title: 'Response time is a property of the route'
+short_label: "Route sets response time"
 statement: >-
   Where a response runs through stages that do not compete for a shared
   resource, its time is a property of the route, stages in sequence adding

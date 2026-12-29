@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpx1n2e
 title: 'Near-decomposability separates fast and slow'
+short_label: "Near-decomposable rates"
 statement: >-
   In a nearly decomposable system, where interactions within subsystems are
   much stronger than interactions between them, each subsystem's short-run

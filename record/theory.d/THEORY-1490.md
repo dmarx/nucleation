@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsljm6
 title: 'Lottery wins postpone, not prevent, bankruptcy'
+short_label: "Wins postpone bankruptcy"
 statement: >-
   Hankins, Hoekstra and Skiba find that Florida lottery winners of 50,000 to
   150,000 dollars were about half as likely as winners of under 10,000

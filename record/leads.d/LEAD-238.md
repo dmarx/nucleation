@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2x04m
 title: 'Compare across interpretive methodologies the actual distribution of interpretive authority, evidential burdens and correction costs, to test whether recovering historical meaning relocates discretion rather than eliminating it'
+short_label: "Compare legal readings"
 version: 2
 history:
 - version: 2

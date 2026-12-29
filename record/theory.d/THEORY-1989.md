@@ -8,6 +8,7 @@ promote_when: >-
   delay-of-gratification performance does not reliably predict adult
   achievement, health or behavior once early background is controlled.
 title: 'Marshmallow test doesn''t predict age-26 outcomes'
+short_label: "Marshmallow null at 26"
 statement: >-
   In a preregistered analysis of a non-elite US cohort, preschool
   marshmallow-test performance does not reliably predict age-26 achievement,

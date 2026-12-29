@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxr3mv
 title: 'Promote the works and lines vocabularies to WORK and LINE schemes, keeping their pages, chains and slugs'
+short_label: "Add WORK, LINE schemes"
 version: 1
 stage: idea
 method:

@@ -8,6 +8,7 @@ promote_when: >-
   persistent and cumulative narratives) and Proposition 2.9 (snapshots
   alone do not determine a discrete narrative, snapshots with spans do).
 title: 'Snapshots don''t determine a temporal narrative'
+short_label: "Snapshots aren't a story"
 statement: >-
   Bumpus and colleagues define time-varying data as narratives, sheaves or
   cosheaves on posets of time intervals valued in any suitable category,

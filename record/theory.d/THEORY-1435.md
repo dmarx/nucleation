@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzax66
 title: 'Resource theories enrich in a quantale'
+short_label: "Quantale resource theory"
 statement: >-
   Marsden and Zwart propose that quantitative resource theories are
   categories enriched in a commutative quantale, whose monoid combines the

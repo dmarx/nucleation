@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp5rsen
 title: 'The attributed self'
+short_label: "The attributed self"
 statement: >-
   The attributed self: two people with similar dispositions hear the same
   negative characterization, one told it comes from a few critics and the

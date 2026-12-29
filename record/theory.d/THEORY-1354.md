@@ -11,6 +11,7 @@ promote_when: >-
   hierarchical account predicts, and the effect must be larger when the
   test belongs to the same kind of causal system as the training.
 title: 'People learn abstract causal functional forms'
+short_label: "Causal form transfers"
 statement: >-
   Lucas and Griffiths propose that people learn the functional form of
   causal relationships, such as whether causes act disjunctively or

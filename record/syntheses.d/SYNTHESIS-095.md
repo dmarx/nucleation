@@ -78,6 +78,7 @@ history:
     'Dependence-and-domination: six parts, no more', which the shared part
     made false.
 title: 'Dependence-and-domination: six parts and a bridge'
+short_label: "Dependence & domination"
 statement: >-
   The dependence-and-domination line is six accounts: what wholes and parts
   owe and claim; what those who govern an arrangement others depend on owe;

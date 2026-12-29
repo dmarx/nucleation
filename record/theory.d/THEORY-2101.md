@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8f4on
 title: 'Agency evolved in graded control tiers'
+short_label: "Agency evolved in tiers"
 statement: >-
   Tomasello proposes that agency is feedback-control organization built up
   in grades over the human lineage, goal-directed agency in the first

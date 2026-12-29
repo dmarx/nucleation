@@ -9,6 +9,7 @@ promote_when: >-
   under a probe that does not search over text inputs on SD 1.4, and the
   same for most of the seven methods.
 title: 'Erased diffusion concepts regenerate via probes'
+short_label: "Erased concepts return"
 statement: >-
   On Lu and colleagues, most of seven concept-erasure methods applied to
   Stable Diffusion 1.4 over 13 concepts can be made to regenerate the erased

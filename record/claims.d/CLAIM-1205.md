@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzo914
 title: 'Non-monotone island coverage does not transfer'
+short_label: "Island score won't carry"
 statement: >-
   A non-monotone generalisation of folding-island coverage, counting a
   component as covered only when the first seed front to reach it forces it,

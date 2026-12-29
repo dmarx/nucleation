@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpiiy3n
 title: 'moral standing'
+short_label: "Moral standing"
 statement: >-
   moral standing: being owed moral consideration directly, for one's own
   sake, and not only for one's effects on others

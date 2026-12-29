@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpmsyg7
 title: 'Dolly''s slip into ты in Anna Karenina'
+short_label: "Dolly's slip into ты"
 statement: >-
   Dolly's slip into ты in Anna Karenina I.4, and three English translations
   that carry it three ways

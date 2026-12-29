@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2eczh
 title: 'Controlled ventilation weakens the diaphragm'
+short_label: "Idle diaphragms weaken"
 statement: >-
   Jaber, Jung, Matecki and Petrof review evidence that fully controlled
   mechanical ventilation weakens, shrinks and injures the human diaphragm as

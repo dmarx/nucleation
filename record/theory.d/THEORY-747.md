@@ -12,6 +12,7 @@ promote_when: >-
   move as it varies. A comparison read off figures, or one whose memory
   length was tuned on the quantity scored, does not settle it.
 title: 'Finite-memory MZ closure rivals Smagorinsky'
+short_label: "Finite-memory MZ closure"
 statement: >-
   In Fourier–Galerkin large-eddy simulation, a first-order finite-memory
   Mori–Zwanzig closure tracks filtered-DNS energy decay and dissipation on

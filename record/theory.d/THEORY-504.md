@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdlewi
 title: 'SAE fidelity measures disagree by site'
+short_label: "SAE fidelity by site"
 statement: >-
   In the Gemma Scope sparse autoencoders on Gemma 2, the two fidelity
   measures disagree by site: residual-stream autoencoders cost more

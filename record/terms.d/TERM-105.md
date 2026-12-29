@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp26wo4
 title: 'resource constraint'
+short_label: "Resource constraint"
 statement: >-
   resource constraint, by type: a fixed stock, an instantaneous capacity, a
   rate limit, a cumulative expenditure, a replenishable reserve and a

@@ -16,6 +16,7 @@ promote_when: >-
   theory would predict. Conceptual argument about what friendship is
   cannot settle it, and neither can studies of large-scale groups.
 title: 'We-identity needs no depersonalization'
+short_label: "We as distinct persons"
 statement: >-
   A we-identity, being one of us, can arise through mutual
   individualization, in which members grasp one another as non-substitutable

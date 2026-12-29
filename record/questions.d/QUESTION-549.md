@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqba7g
 title: 'What kind of game is search engine optimization, and has it a stable point, or is its arms race permanent?'
+short_label: "Is search an arms race?"
 version: 1
 tags:
 - search-and-ranking

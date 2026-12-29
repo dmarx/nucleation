@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpysdwx
 title: 'A memory is judged by the capability trajectory it leaves its user, governing capability included'
+short_label: "Judge memory by its user"
 statement: >-
   A personal memory cannot be ranked by the service it gives now: two
   memories that serve a user equally well at present can leave the user

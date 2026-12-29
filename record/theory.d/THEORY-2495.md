@@ -9,6 +9,7 @@ promote_when: >-
   components which realize the network and its own boundary, and model
   it computationally. Whether the account is right is not asserted.
 title: 'Living systems are autopoietic, producing the network and the boundary that produce them'
+short_label: "Life as autopoiesis"
 statement: >-
   Varela, Maturana and Uribe propose that a living system is
   autopoietic: a network of processes of production of components which,

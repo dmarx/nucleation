@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfne5k
 title: 'A conversation''s persona can travel between instances as a meme'
+short_label: "LLM personas as memes"
 statement: >-
   The persona an extended conversation builds can be carried by users from
   one model instance to another, as a prompt or a description that

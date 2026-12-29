@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc36bo
 title: 'Lotka–Volterra is gradient flow on selection'
+short_label: "Lotka–Volterra descent"
 statement: >-
   In symmetric resource-mediated competition with interaction matrix A = UᵀU
   and growth rates r = Uᵀb − c, Lotka–Volterra population dynamics are

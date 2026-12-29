@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4mk0t
 title: 'Memes are characteristic values of perspectives'
+short_label: "Memes sample character"
 statement: >-
   Memes are characteristic values of perspectives: each records how a
   perspective responds to one kind of transformation of a situation, so a

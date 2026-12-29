@@ -21,6 +21,7 @@ status_note: >-
 formerly:
 - CLAIM-tmppevte
 title: 'Thesis moves with no one arguing it'
+short_label: "Theses move unargued"
 statement: >-
   A multi-session argument's thesis can move without any participant arguing
   for the move, which is a case of an organized whole's course coming apart

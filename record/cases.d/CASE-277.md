@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmplgw46
 title: 'Two hospitals, same AI and audit trail'
+short_label: "Two hospitals, one audit"
 statement: >-
   Two hospitals, stipulated, with the same AI diagnostic system and equally
   complete audit trails of the same approval before the same bad outcome: in

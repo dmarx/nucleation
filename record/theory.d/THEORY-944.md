@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxh6cj
 title: 'Population Nash value is equilibrium-independent'
+short_label: "Population game value"
 statement: >-
   The value of the zero-sum game between two populations' evaluation
   matrices does not depend on which Nash equilibrium is used, is unchanged

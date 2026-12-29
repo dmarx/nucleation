@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpi6kuu
 title: 'Translation reconstructs the situation of saying'
+short_label: "Translate the saying too"
 statement: >-
   A translation reconstructs not only what is said but the situation of its
   saying

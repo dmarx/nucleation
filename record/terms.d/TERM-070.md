@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpnjo1t
 title: 'organizational closure'
+short_label: "Organizational closure"
 statement: >-
   organizational closure, as closure of constraints: a set of constraints
   each of which depends directly on another in the set and has another

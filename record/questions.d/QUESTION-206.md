@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuuniu
 title: "Does stochastic gradient noise drive training into a mirror-symmetric subspace where it is a saddle, beyond the second-order, diagonal-Hessian argument, and does a trained network's distance to that subspace fall to zero past a threshold set by noise and curvature?"
+short_label: "Does SGD seek symmetry?"
 version: 1
 tags:
 - learning-theory

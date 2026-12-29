@@ -17,6 +17,7 @@ promote_when: >-
   the Resource ODE cannot settle it, since that model was fitted to the
   behaviour it would be confirming.
 title: 'Adam makes skills compete and emerge in sequence'
+short_label: "Skill rivalry under Adam"
 statement: >-
   In neural-network training, sign-descent-like optimizers such as Adam make
   independent skills of unequal frequency compete for coordinate signs, so

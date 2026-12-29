@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpo7t1g
 title: 'Pilot forecasting the developmental effects of a cohort of the record''s own leads before pursuing them, and compare the forecasts with what happened'
+short_label: "Forecast leads' effects"
 stage: idea
 delegation: agent
 urgency: medium

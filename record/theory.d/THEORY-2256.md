@@ -9,6 +9,7 @@ promote_when: >-
   sheaves are well defined as narratives with persistent and cumulative
   components.
 title: 'Switching agent networks form sheaf narratives'
+short_label: "Changing nets as sheaves"
 statement: >-
   Leal and colleagues model a multi-agent system with switching
   communication topology as a narrative valued in cellular sheaves, which

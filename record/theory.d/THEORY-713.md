@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp06heo
 title: 'No three-source PID satisfies all axioms'
+short_label: "Three sources break PID"
 statement: >-
   No redundancy measure on the Williams–Beer partial-information lattice can
   satisfy symmetry, self-redundancy, monotonicity, the identity axiom and

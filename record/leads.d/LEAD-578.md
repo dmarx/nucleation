@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the supply-decides-dependency claim takes a new version
   correcting the Burning Man principles source's standing and the "Gifts sit
   beside self-reliance" bullet
+short_label: "Fix Burning Man reading?"
 stage: specified
 delegation: human
 method:

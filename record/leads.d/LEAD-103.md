@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmphutjc
 title: 'State the operational equivalences among renderings a pragmatic experiment assumes and derive the noncontextual inequality they imply'
+short_label: "Set contextuality bound"
 version: 3
 history:
 - version: 2

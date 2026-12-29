@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmpm36b1
 title: "The stretch from the governance-of-possibility manuscript to the syntheses rule, 2026-11-23 to 2026-11-25: owner corrections were turned into decisions and skills within the hour, but the same error recurred in five forms, filing the wrong kind of object because the rules' letter was followed over their purpose"
+short_label: "Wrong kinds of filing"
 tags:
 - record
 date: '2026-11-25'

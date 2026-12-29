@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpe080o
 title: 'Compare centralized allocation, blocklists, publisher allowlists and shared advertiser pools on the same inventory'
+short_label: "Compare ad allocations"
 stage: idea
 method:
 - empirical

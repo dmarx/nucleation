@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbawi9
 title: 'At self-play checkpoints, clone the whole learner, train branches under different curricula for equal budgets, return all of them to ordinary self-play, and compare their later trajectories with predictions made beforehand'
+short_label: "Branch self-play runs"
 version: 2
 history:
 - version: 2

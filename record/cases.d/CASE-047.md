@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpcm951
 title: 'Gut microbes and the host''s hunger and mood'
+short_label: "Gut microbes and hunger"
 statement: >-
   Gut microbes and the host's hunger and mood: a lower-level collective that
   can drive the person

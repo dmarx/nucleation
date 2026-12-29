@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnbhb3
 title: 'Fast near-neighbour queries need much more space'
+short_label: "Fast ANN costs space"
 statement: >-
   In the cell-probe model, a near-neighbour structure on n random points
   that answers in t probes with m cells of w bits must satisfy m^t·w/n ≥ the

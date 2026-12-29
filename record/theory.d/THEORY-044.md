@@ -26,6 +26,7 @@ promote_when: >-
   clinical examples, metaphors or ACT outcome trials would not settle
   either half.
 title: 'Self as context is a learned deictic perspective'
+short_label: "Self as context"
 statement: >-
   In relational frame theory the self is verbal behaviour's content, its
   process and its context, and the self as context is a perspective learned

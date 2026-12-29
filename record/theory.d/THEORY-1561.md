@@ -10,6 +10,7 @@ promote_when: >-
   its binary was replaced from another machine. Whether the incident
   happened is not asked; the answer gives nothing that could check it.
 title: 'Self-restoring compiler Trojan met in practice'
+short_label: "A real compiler Trojan"
 statement: >-
   Stute tells, as his own experience, a departed graduate student's compiler
   Trojan horse that restored a program's hateful subliminal messages on

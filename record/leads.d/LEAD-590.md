@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow064
 title: Decide whether the case on transient support takes the retained-infrastructure
   and alternative-provider arms or leaves them to a separate study
+short_label: "Widen assistance study?"
 stage: specified
 delegation: human
 method:

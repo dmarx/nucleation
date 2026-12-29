@@ -9,6 +9,7 @@ promote_when: >-
   growth and division and distributes the DNA to the daughters. Whether
   the account is right is not asserted.
 title: 'Vesicle division can be coupled to the amplification of encapsulated DNA'
+short_label: "Vesicles divide with DNA"
 statement: >-
   Kurihara and colleagues report giant vesicles in which DNA amplified
   inside by the polymerase chain reaction, on addition of membrane

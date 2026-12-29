@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphf51l
 title: 'An addictive activity may be favoured because it offers cheap local coordination among competing concerns'
+short_label: "Addiction eases conflict"
 version: 1
 role: thesis
 warrant: interpretive

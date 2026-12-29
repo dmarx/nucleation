@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpb1wyc
 title: 'Over-reliable providers lower resilience'
+short_label: "Over-reliability harms"
 statement: >-
   A provider whose realized reliability exceeds its declared guarantee can
   lower the resilience of the organization built on it: those who depend on

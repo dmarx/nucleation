@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfoatc
 title: 'Integrated information tracks seam coupling'
+short_label: "Phi tracks seam coupling"
 statement: >-
   In linear models, integrated information with the exclusion rule separates
   an organized whole from its parts by how strongly its seams couple

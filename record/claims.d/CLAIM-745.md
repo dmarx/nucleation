@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpw7pli
 status: Active
 title: 'Categorical gates displace required reasons'
+short_label: "Blanket rules bar proof"
 statement: >-
   A categorical administrative gate can make evidence that a governing
   standard requires to count unable to change a decision: an authority that

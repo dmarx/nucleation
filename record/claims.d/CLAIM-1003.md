@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp11j0f
 title: 'Losing the ability to ask is harder to detect'
+short_label: "Lost questions go unseen"
 statement: >-
   An organization can lose adaptability by two routes, becoming less able to
   answer new questions or its institutions becoming less able to ask them;

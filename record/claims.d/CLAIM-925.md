@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplsu2m
 title: 'Kalman filter gives exact Markov augmentation'
+short_label: "Kalman filter as memory"
 statement: >-
   In a stable linear Gaussian VAR(1) with a linear coarse variable of any
   dimension m observed without noise, the Kalman filter of the eliminated

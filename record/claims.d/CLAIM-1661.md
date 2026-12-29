@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyogvn
 title: 'One status shared by two objects can express only their agreement'
+short_label: "One status hides discord"
 statement: >-
   Where two related objects are given one shared standing value drawn from
   a set S, the joint standings the representation can express are the

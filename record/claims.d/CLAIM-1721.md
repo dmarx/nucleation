@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4ycwy
 title: 'Preconditioned gradient descent on an underdetermined least-squares problem selects the solution a Gaussian prior with the preconditioner as covariance would'
+short_label: "Preconditioner as prior"
 statement: >-
   For an underdetermined linear system Aw = b with A of full row rank,
   gradient descent on the squared residual preconditioned by a fixed

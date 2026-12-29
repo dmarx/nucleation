@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpngeeb
 title: 'On a four-unit linear model coupled to a beam-like apparatus, does any evidence tell a partition the apparatus constitutes from the partition recovered from the dynamics the apparatus produces?'
+short_label: "Apparatus cuts testable?"
 version: 1
 history:
 - version: 1

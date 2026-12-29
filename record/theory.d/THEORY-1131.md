@@ -12,6 +12,7 @@ promote_when: >-
   literal reading beyond chance. A result on the same 578 items, or one
   whose gold answers come from the item authors alone, does not settle it.
 title: 'LLMs choose Indic pragmatic readings, lean literal'
+short_label: "LLM errors lean literal"
 statement: >-
   On native-authored pragmatic items in Hindi, Punjabi, Tamil and Malayalam,
   current multilingual LLMs pick the right reading from four options more

@@ -15,6 +15,7 @@ promote_when: >-
   a showing that SGD's stages and the Bayesian posterior's differ, which
   the title does not assert.
 title: 'Bayesian influence flips sign during training'
+short_label: "Training influence flips"
 statement: >-
   Lee, Smith, Adam and Hoogland find that the Bayesian influence of one
   training sample on another, estimated as a negative posterior covariance

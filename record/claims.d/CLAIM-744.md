@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpt091d
 status: Active
 title: 'Delivery discretion controls others'' patience'
+short_label: "Control through patience"
 statement: >-
   Where one party gives up something now for a benefit another controls
   later, whether waiting is good judgment depends on the controller's

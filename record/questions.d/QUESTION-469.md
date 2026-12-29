@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxe81d
 title: 'When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern''s identity then depend on the carrier''s?'
+short_label: "Pattern tied to carrier?"
 version: 3
 history:
 - version: 3

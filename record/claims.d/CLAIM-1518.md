@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpwrata
 title: "A feed's prospective encounters are an affective environment, not yet affect"
+short_label: "Feeds aren't yet affect"
 statement: >-
   The distribution of content a node is likely to meet from its feed is
   its affective environment, a distribution of circumstances able to

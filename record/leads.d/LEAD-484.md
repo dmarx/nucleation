@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpigzu8
 title: 'Read Kontonis, Ma and Tzamos on simple questions, with Hopkins, Kane and Lovett, Ben-Eliezer et al., Diakonikolas, Kane and Ma, and Hanneke''s star number, for how the query family fixes the cost of recovering a distinction'
+short_label: "Read on query families"
 stage: specified
 delegation: agent
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2hqgn
 title: 'KS obstruction lies in how contexts overlap'
+short_label: "Quantum context overlaps"
 statement: >-
   Every Boolean algebra is the clopen algebra of its Stone space of prime
   ideals, and a finite one is the power set of its atoms, so a single

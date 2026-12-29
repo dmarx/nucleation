@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow020
 title: Decide whether to file the unitary-agent position as a claim in Bostrom's
   voice so the record can counter it
+short_label: "File unitary-agent view?"
 stage: specified
 delegation: human
 method:

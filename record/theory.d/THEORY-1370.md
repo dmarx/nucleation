@@ -11,6 +11,7 @@ promote_when: >-
   failure of that prefactor at degenerate saddles; and the absence of a
   limiting prefactor for irreversible dynamics (cycling).
 title: 'Large deviations fix only exit time''s exponent'
+short_label: "Exit time exponent only"
 statement: >-
   Berglund holds that large-deviation theory fixes only the exponential
   order of the mean time for a small-noise diffusion to leave a potential

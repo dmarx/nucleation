@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpoun8b
 title: 'The absorbed writer'
+short_label: "The absorbed writer"
 version: 1
 standing: fictional
 kind: thought-experiment

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpg314i
 title: 'Define the cost of recovering a distinction as an upward-closed region of resource budgets, and show that it recovers the rule-class and the computational case'
+short_label: "Define recovery cost"
 version: 1
 stage: idea
 delegation: agent

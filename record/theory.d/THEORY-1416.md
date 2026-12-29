@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppfbrx
 title: 'Square-root staffing gives nontrivial waiting'
+short_label: "Square-root staffing"
 statement: >-
   van Leeuwaarden, Mathijsen and Zwart report that Halfin and Whitt showed
   that in a many-server queue with Poisson arrivals and exponential service

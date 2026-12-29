@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp390tl
 title: 'The sufficient posterior without its history'
+short_label: "Posterior, no history"
 statement: >-
   The sufficient posterior without its history: a Bayesian agent that keeps
   only its current posterior updates as well as one that keeps everything,

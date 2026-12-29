@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjl8xd
 title: 'A global kernel carries global extensions'
+short_label: "Global extension carried"
 statement: >-
   Transport induced by one global stochastic kernel carries a global
   extension of the source model to a global extension of the target model

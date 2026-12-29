@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1ua6u
 title: 'Add a relation registry and reusable field definitions to luria, and apply them to this record'
+short_label: "Add a relation registry"
 version: 3
 history:
 - version: 2

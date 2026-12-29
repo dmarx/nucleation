@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9jdpu
 title: 'When does a coherent family of local observations and constrained interactions correspond to an object the system can construct or sustain, that is, when is such a presheaf representable in a category of realizable systems, and when it is, is the object constructible within the available resources?'
+short_label: "Realizable presheaves?"
 version: 1
 tags:
 - mathematics

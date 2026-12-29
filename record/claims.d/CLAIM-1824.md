@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpx0l08
 title: 'Histories equated by a finite family of tests need not form a state space'
+short_label: "Tests may not fix states"
 statement: >-
   The partition of histories by equal predictions on a family of tests is
   a state space, one whose class after a further intervention and outcome

@@ -39,6 +39,7 @@ complements:
 grounds:
 - THEORY-857
 title: 'Legibility cheapens coercion too'
+short_label: "Legibility aids coercion"
 statement: >-
   Making a process legible to another lowers that other's cost of
   discriminating among the process's circumstances and intervening on it,

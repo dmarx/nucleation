@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpamojl
 title: 'Non-invertible translation, negotiated invariants'
+short_label: "Negotiated invariants"
 statement: >-
   Translation operations are generally not invertible, need not compose by a
   fixed rule, and preserve no structure given in advance; which

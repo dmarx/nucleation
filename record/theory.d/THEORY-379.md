@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpllt85
 title: 'FA top-k is sublinear for independent lists'
+short_label: "Fagin top-k is sublinear"
 statement: >-
   Fagin's Algorithm finds the top k of N objects held in m attribute-sorted
   lists under any monotone combining function, and when the lists' orderings

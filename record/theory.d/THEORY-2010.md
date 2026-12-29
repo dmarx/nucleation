@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5hurd
 title: 'Buckled beams ratchet bits one cell per cycle'
+short_label: "Buckled-beam bit ratchet"
 statement: >-
   Omidvar, Bestler, Zahedi Fard, Zilberberg and Serra-Garcia show, in a
   chain of buckled polymer beams under a standing and a cyclic compression,

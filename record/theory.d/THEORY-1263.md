@@ -13,6 +13,7 @@ promote_when: >-
   gain at scale would count against it; more single runs on the same
   benchmarks would not settle it.
 title: 'Self-distillation from verified trajectories helps'
+short_label: "Distilling own successes"
 statement: >-
   In on-policy self-distillation of language-model reasoning, a
   privileged-context teacher's advantage is concentrated on the student's

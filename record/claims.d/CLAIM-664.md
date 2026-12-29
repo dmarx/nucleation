@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8qsef
 title: 'The record computes no withdrawals'
+short_label: "Retraction by judgment"
 statement: >-
   The record computes no withdrawals: retiring an entry reports what rests
   on it and leaves whether each dependant falls to a judgment, and, since

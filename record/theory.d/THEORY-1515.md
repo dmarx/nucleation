@@ -6,6 +6,7 @@ formerly:
 bears_on:
 - QUESTION-398
 title: 'Breathing trials test readiness to wean'
+short_label: "Ventilator weaning test"
 statement: >-
   Shah, Hart and Kaltsakas, following the 2007 international consensus, hold
   that readiness to come off invasive ventilation is tested by withdrawing

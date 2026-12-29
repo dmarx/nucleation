@@ -16,6 +16,7 @@ promote_when: >-
   verbal analyses of single phenomena, or aphasia data cited as merely
   consistent, cannot settle it.
 title: 'Separate lemma stage fails polysynthesis, idioms'
+short_label: "Lemma stage fails idioms"
 statement: >-
   Lemma-based models of language production build in a lexicalist
   assumption, and the failure is algorithmic as well as representational: as

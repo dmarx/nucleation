@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprc3o9
 title: 'A faithful component raises an unjustified burden'
+short_label: "Faithful part, more harm"
 statement: >-
   A component realizes an organization's fixed direction x at intensity
   y = fx, where f is its fidelity; the realized activity yields the

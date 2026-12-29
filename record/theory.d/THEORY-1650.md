@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1w39g
 title: 'Mereology fit to a norm can''t support it'
+short_label: "Norm-fitted mereology"
 statement: >-
   Dranseika, granting Devanesan that a mereology of pregnancy shapes which
   analogies an argument about abortion can use without fixing its

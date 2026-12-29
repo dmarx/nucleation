@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp764wb
 title: 'Freeman–Pfenning annotations move nothing'
+short_label: "Annotations move no term"
 statement: >-
   In Freeman and Pfenning's refinement types, checking a term against a type
   given in advance moves nothing: an annotation is accepted only when the

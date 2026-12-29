@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpiopr6
 title: 'State one cost model for stored work and check whether it prices the cockpit''s speed bugs, a filed argument and a LEGO bin with the same terms'
+short_label: "Model stored-work costs"
 version: 1
 stage: idea
 delegation: human

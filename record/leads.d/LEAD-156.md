@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpshbxp
 title: 'Search for human studies that separate the germline route of intergenerational trauma from the uterine, parenting and cultural routes, and for studies of descendants'' distress against group identification'
+short_label: "Search trauma routes"
 stage: idea
 delegation: agent
 urgency: medium

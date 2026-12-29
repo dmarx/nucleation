@@ -25,6 +25,7 @@ promote_when: >-
   precommitment cannot settle it, since both accounts already say such
   self-management is not self-governance.
 title: 'Self-governance is intrapersonal shared intention'
+short_label: "Self-governing over time"
 statement: >-
   Diachronic self-governance is constituted by cross-temporal links of
   intention that are intrapersonal analogues of shared intention, not by

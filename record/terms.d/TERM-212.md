@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpiq223
 title: 'validated domain'
+short_label: "Validated domain"
 statement: >-
   Validated domain: for a criterion and the decision procedure that pursues
   it, the circumstances in which the procedure has been adequately shown to

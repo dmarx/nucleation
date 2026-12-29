@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpczld2
 title: 'Small DeGroot groups, wrong consensus'
+short_label: "Small DeGroot groups"
 statement: >-
   Many small closed groups of DeGroot averagers, each of size near the
   square root of log n, have a largest influence weight that vanishes while

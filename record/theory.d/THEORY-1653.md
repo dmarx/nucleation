@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp3h2ju
 title: 'Algorithmic X feed shifts users conservative'
+short_label: "X feed pushes right"
 statement: >-
   Gauthier, Hodler, Widmer and Zhuravskaya (2026) find in a seven-week field
   experiment on X in 2023 that switching active US users from a

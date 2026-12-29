@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphj1kw
 title: 'POMDP value is piecewise-linear and convex'
+short_label: "POMDP value is convex"
 statement: >-
   Kaelbling, Littman and Cassandra restate, citing Smallwood and Sondik
   among others, that for a finite-state Markov process controlled through

@@ -9,6 +9,7 @@ promote_when: >-
   conditions (Thm 4.1 needs d ≥ d*), and one of HaoChen et al.
   (NOTE-740) confirms Lemmas 3.1–3.2.
 title: 'Kernel PCA on the density ratio is minimax-optimal'
+short_label: "Kernel PCA is minimax"
 statement: >-
   Kernel PCA under the positive-pair density ratio recovers the
   eigenfunctions of the positive-pair Markov chain, and their top span is

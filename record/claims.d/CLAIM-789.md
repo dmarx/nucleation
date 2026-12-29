@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0kqq4
 title: 'Exact copying conserves staleness'
+short_label: "Exact copies go stale"
 statement: >-
   In any inquiry whose sources are revised, copying exactly anchors a copy
   to the version it was taken from, so the copy keeps what a later revision

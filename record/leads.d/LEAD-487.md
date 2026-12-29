@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpl9jpq
 title: 'Read Healey and Pepper, du Toit, Donaldson and Kymlicka, Tuan, Archer and Serpell on pet keeping, for whether a benevolent, mutually beneficial relation can still be domination'
+short_label: "Read pet-keeping ethics"
 stage: specified
 method:
 - reading

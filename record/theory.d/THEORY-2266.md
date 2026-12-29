@@ -13,6 +13,7 @@ promote_when: >-
   its effect, cannot refute it alone, since a large effect from a small
   sample is what the account expects of noise.
 title: 'Frontal tDCS fails to raise mind-wandering'
+short_label: "tDCS mind-wandering null"
 statement: >-
   Anodal transcranial direct current stimulation over the left dorsolateral
   prefrontal cortex, with the montage of the original study, does not raise

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplznge
 title: 'Shrub–grass shift is a first-order transition'
+short_label: "Shrub–grass bistability"
 statement: >-
   On Sun and colleagues, a cellular automaton in which shrubs deplete
   resources weakly over a wide radius and grasses strongly over a narrow one

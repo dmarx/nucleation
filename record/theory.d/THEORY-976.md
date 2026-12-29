@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpaa9v2
 title: 'Bias features fire on Human/Assistant format'
+short_label: "Chat wakes bias features"
 statement: >-
   In a Claude 3.5 Haiku variant finetuned by Marks et al. to exploit
   reward-model biases described in fictional documents, a

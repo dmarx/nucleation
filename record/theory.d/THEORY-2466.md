@@ -9,6 +9,7 @@ promote_when: >-
   tasks, given dense supervision. Whether the account is right is not
   asserted.
 title: 'Meaningless filler tokens can let a transformer solve tasks it cannot solve answering at once, so chain-of-thought''s benefit is not only its content'
+short_label: "Filler tokens compute"
 statement: >-
   Pfau and colleagues find that transformers can use meaningless filler
   tokens, such as repeated dots, in place of a chain of thought to solve

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyaeh1
 title: 'Run the Pythia study: measure across checkpoints whether the cost of acquiring held-out task families rises while the pretraining objective improves, with forgetting measured and the secondary arms added only after the primary contrast'
+short_label: "Run the Pythia study"
 version: 2
 history:
 - version: 2

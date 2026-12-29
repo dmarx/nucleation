@@ -13,6 +13,7 @@ promote_when: >-
   manipulation of attributes shows no such effect. Worked examples and
   ratings of interpretations already given do not settle it.
 title: 'Analogies map related systems, not attributes'
+short_label: "Analogies map relations"
 statement: >-
   People interpreting an analogy carry relations from base to target and
   drop the attributes of objects, and among the relations they prefer those

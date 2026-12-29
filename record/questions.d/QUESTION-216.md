@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpu5do1
 title: "Does the output Fisher–Rao geometry agreement across language models replicate with released code, and does it fall when models are fitted to different laws while their activation geometry stays as it was, with only a small part of the shared eigenvector structure exceeding a fair law-matched null?"
+short_label: "LM geometry replicates?"
 version: 1
 tags:
 - information-geometry

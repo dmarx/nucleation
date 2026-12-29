@@ -14,6 +14,7 @@ promote_when: >-
   aggregated statistics, with the knowledge held fixed. An argument from
   examples, however apt, does not meet it.
 title: 'Prices convey dispersed local knowledge'
+short_label: "Prices carry knowledge"
 statement: >-
   Knowledge of the particular circumstances of time and place is held
   dispersed among many people and cannot be conveyed to a central authority

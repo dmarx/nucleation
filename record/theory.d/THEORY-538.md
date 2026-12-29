@@ -18,6 +18,7 @@ promote_when: >-
   predicts, measured rather than imagined. More Martian-style thought
   experiments cannot settle it, since they assume what is at issue.
 title: 'Belief is intentional-stance predictability'
+short_label: "Belief as predictability"
 statement: >-
   A system believes and desires when its behaviour is reliably and
   voluminously predictable by treating it as a rational agent with the

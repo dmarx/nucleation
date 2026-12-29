@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdgxy5
 title: 'GA waste routes cheaper but bins costlier'
+short_label: "Waste GA: routes vs bins"
 statement: >-
   In weekly waste collection where each point's visit days are free and its
   bin capacity must cover the longest gap between visits, a genetic

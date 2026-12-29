@@ -15,6 +15,7 @@ promote_when: >-
   general theory cannot settle it, because the paper itself sets that aside
   as circular.
 title: 'Unitary and open QT can''t be ranked neutrally'
+short_label: "Open vs unitary QT: tie"
 statement: >-
   Standard unitary quantum theory and the general quantum theory of open
   systems are intertranslatable on their common domain, so neither

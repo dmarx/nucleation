@@ -12,6 +12,7 @@ promote_when: >-
   computed from the self-stress and compatible-stress basis without
   re-solving the network.
 title: 'Pruning ~1% of bonds tunes network response'
+short_label: "Tuning by pruning bonds"
 statement: >-
   Rocks and colleagues show that in disordered spring networks a chosen
   linear strain response between a distant pair of target nodes and a pair

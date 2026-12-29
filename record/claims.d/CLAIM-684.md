@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsmg1c
 title: 'Burden rises with durable narrowing'
+short_label: "Lock-in raises the bar"
 statement: >-
   When a choice about a technology or an institution could substantially and
   durably narrow the possibilities later open to those it affects, the

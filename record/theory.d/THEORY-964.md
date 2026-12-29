@@ -14,6 +14,7 @@ promote_when: >-
   Szepesvári's corrected adversarial analysis. A citation of the classification
   by others does not count.
 title: 'Partial monitoring has four regret rates'
+short_label: "Four regret rates (old)"
 statement: >-
   The minimax regret of a finite partial-monitoring game takes one of four
   rates, decided by its loss and signal matrices: 0 when only one action is

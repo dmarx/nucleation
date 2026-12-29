@@ -15,6 +15,7 @@ promote_when: >-
   reciprocity cannot settle it, since they say nothing about which emotions
   carry it.
 title: 'Reciprocal altruism can evolve between non-kin'
+short_label: "Reciprocal altruism"
 statement: >-
   Altruism between non-relatives can be selected when each act costs the
   giver less than it benefits the recipient, the same partners meet often

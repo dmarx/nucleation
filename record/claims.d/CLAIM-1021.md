@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp42aba
 title: 'Party resources act beyond first order'
+short_label: "Resources tip evaluators"
 statement: >-
   If an evaluated party's resources scale how strongly the evaluator's
   conferral answers agreement, rather than tilting it toward one side, they

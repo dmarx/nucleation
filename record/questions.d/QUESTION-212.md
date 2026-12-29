@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp4627m
 title: "Does a one-off random shock to a prediction-market price persist for weeks on other platforms and at real-money stakes, and do the traders come to believe the shocked price?"
+short_label: "Do price shocks persist?"
 version: 2
 history:
 - version: 2

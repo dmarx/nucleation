@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpi1bt1
 title: 'A fold in boundary maintenance'
+short_label: "Fold in boundary upkeep"
 statement: >-
   A fold in boundary maintenance: in ḃ = μb + κb² − b³ with cooperative
   repair (κ > 0), an unmaintained and a maintained state are both stable for

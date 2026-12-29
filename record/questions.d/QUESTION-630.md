@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa11wm
 title: 'Can an organization sustain itself through increasingly autonomous constituents, including ones able to leave or supersede it?'
+short_label: "Can groups free members?"
 version: 1
 tags:
 - society-and-governance

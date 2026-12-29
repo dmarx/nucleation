@@ -20,6 +20,7 @@ promote_when: >-
   the untouched similarities are unchanged after the repertoire changes.
   Argument about conceivability cannot settle it.
 title: 'Quality space fixes phenomenal character'
+short_label: "Quality space fixes feel"
 statement: >-
   The specific phenomenal character of an experience is fixed by its place
   in a quality space, the structure of all the discriminations a sensory

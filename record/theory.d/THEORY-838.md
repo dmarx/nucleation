@@ -11,6 +11,7 @@ promote_when: >-
   audience's ranking, with exposure measured per person. Further aggregate
   cross-sectional correlations, however high, do not settle it.
 title: 'Media set what people think about, not what'
+short_label: "Media set the agenda"
 statement: >-
   The emphasis the news media give to issues raises the importance their
   audiences assign those issues, independently of any change in the

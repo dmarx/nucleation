@@ -10,6 +10,7 @@ promote_when: >-
   conditions, in terms of prior structural knowledge, for
   reconstruction. Whether the account is right is not asserted.
 title: 'A network''s transfer function does not fix its internal structure without prior structural knowledge'
+short_label: "I/O hides network wiring"
 statement: >-
   Gonçalves and Warnick find that the input-output transfer function of
   a linear time-invariant network, even known exactly, does not in

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8xp3z
 title: 'Evolutionary niche isn''t Hutchinson''s niche'
+short_label: "Not Hutchinson's niche"
 statement: >-
   Because persistence (mean absolute fitness at least 1) and selection
   (fitness differences) are logically independent, niche construction

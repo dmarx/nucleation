@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpdnvzr
 title: 'Run the readiness simulator twice, with each period''s budget set to the last period''s peak spending and with carry-over'
+short_label: "Run readiness simulator"
 version: 3
 history:
 - version: 2

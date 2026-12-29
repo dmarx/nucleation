@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpr4sof
 title: 'Hard constraints cannot enlarge reach'
+short_label: "Hard limits add no reach"
 statement: >-
   Under a fixed dynamical model an added hard constraint cannot enlarge the
   set of admissible trajectories, so it cannot enlarge what some admissible

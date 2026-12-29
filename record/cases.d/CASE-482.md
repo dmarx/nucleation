@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpaokvl
 title: 'A social parasite that sustains the society it controls'
+short_label: "Caring social parasite"
 statement: >-
   An obligately social-parasitic species cannot survive without appropriating
   a host society's productive capacities, so it comes to protect that

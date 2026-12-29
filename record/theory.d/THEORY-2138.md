@@ -10,6 +10,7 @@ promote_when: >-
   least one reported architecture, and that Proposition 4's
   depth-independent sharpness holds for the 1/L residual construction.
 title: 'Modular norm lets learning rates transfer'
+short_label: "Learning rates transfer"
 statement: >-
   Large, Liu, Huh, Bahng, Isola and Bernstein define a modular norm on a
   network's weights, built recursively from per-module norms, masses and

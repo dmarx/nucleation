@@ -15,6 +15,7 @@ promote_when: >-
   steps. A further scaling argument does not settle it, since the claim at
   issue is what the numbers are.
 title: 'Decimation keeps only relevant Fisher directions'
+short_label: "Ising decimation filters"
 statement: >-
   In Monte Carlo on a 64×64 periodic square-lattice Ising model at its
   critical point, parametrized by a field and 13 nearby couplings and

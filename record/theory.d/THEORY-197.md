@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1hbbz
 title: 'RBM training is RG only at a perfect fit'
+short_label: "RBM as RG at perfect fit"
 statement: >-
   Mehta and Schwab's correspondence between Kadanoff's variational
   renormalization group and restricted Boltzmann machines is an identity of

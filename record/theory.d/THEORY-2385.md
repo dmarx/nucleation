@@ -10,6 +10,7 @@ promote_when: >-
   kept discussion on the issues and surfaced assumptions at a cost in
   classifying contributions. Whether the account is right is not asserted.
 title: 'Typed hypertext can capture exploratory design deliberation'
+short_label: "Hypertext deliberation"
 statement: >-
   Conklin and Begeman propose that the early, exploratory deliberation of
   design and policy can be captured as it happens in a shared graphical

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5zxkk
 title: 'Subreddit overlap graph reads nesting as forks'
+short_label: "Subreddit overlap graph"
 statement: >-
   Marx (2017) maps Reddit's subreddits by shared active users with each
   directed edge weighted by the share of the target subreddit's active users
