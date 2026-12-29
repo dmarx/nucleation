@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "nucleation": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "-p",
+        "github:dmarx/mantle",
+        "mantle-mcp",
+        "--source",
+        "https://dmarx.github.io/nucleation/"
+      ]
+    }
+  }
+}
