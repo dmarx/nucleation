@@ -3,6 +3,7 @@
 - Summaries of 79 Active entries (66 THEORY, 13 CLAIM) no longer call the entry Proposed ([ADR-188](record/decisions.d/ADR-188.md)), and [QUESTION-545](record/questions.d/QUESTION-545.md)'s no longer calls [CLAIM-1453](record/claims.d/CLAIM-1453.md) Proposed. The reservation each gave as its reason is kept as a statement about the evidence.
 - Fifteen of those accounts, first stated from prior knowledge, now say that the work has since been read and name the reading.
 - Five leads ([LEAD-596](record/leads.d/LEAD-596.md), [LEAD-597](record/leads.d/LEAD-597.md), [LEAD-598](record/leads.d/LEAD-598.md), [LEAD-609](record/leads.d/LEAD-609.md) and [LEAD-610](record/leads.d/LEAD-610.md)) are retitled to name the claim they are about.
+- LEAD-637 is superseded by LEAD-626, which puts the same choice and now carries what only LEAD-637 said.
 
 ### Fixed
 
