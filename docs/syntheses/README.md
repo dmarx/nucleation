@@ -90,7 +90,7 @@ What the status column means in this scheme — the words are luria's, the meani
 |---|---|---|
 | `Current` | The current account | The record's account of its scope, its mapping reviewed by the owner; it may integrate Proposed claims, since it vouches for the map, not for what is mapped |
 | `Proposed` | Offered | Drafted and offered; its mapping not yet reviewed |
-| `Superseded` | Replaced | A revised account covers the same scope, or its content was a claim and returned to CLAIM (the decision making SYNTHESIS an account); it names its successor |
+| `Superseded` | Replaced | A revised account covers the same scope, or its content was a claim and returned to CLAIM (ADR-084); it names its successor |
 
 | # | Title | Summary | Status |
 |---|---|---|---|

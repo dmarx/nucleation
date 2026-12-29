@@ -14,8 +14,8 @@ how an argument developed across stateless sessions settles into stable, address
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 31 | 29 | 1 | 0 | 61 |
-| QUESTION | 18 | 0 | 0 | 3 | 21 |
+| CLAIM | 31 | 30 | 1 | 0 | 62 |
+| QUESTION | 19 | 0 | 0 | 3 | 22 |
 | TERM | 6 | 0 | 0 | 0 | 6 |
 | CASE | 7 | 2 | 0 | 0 | 9 |
 | ARG | 1 | 4 | 1 | 0 | 6 |
@@ -60,6 +60,8 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-397](../../record/questions.d/QUESTION-397.md) — Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state? *(Open)*: bearing on it: [CLAIM-596](../../record/claims.d/CLAIM-596.md)
 
 - [QUESTION-541](../../record/questions.d/QUESTION-541.md) — What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? *(Open)*: bearing on it: [CLAIM-2041](../../record/claims.d/CLAIM-2041.md), [CLAIM-2042](../../record/claims.d/CLAIM-2042.md)
+
+- [QUESTION-641](../../record/questions.d/QUESTION-641.md) — When is a nonequivalent recombination necessary to get past an obstruction to consolidation, and when only cheaper? *(Open)*: bearing on it: [CLAIM-2055](../../record/claims.d/CLAIM-2055.md)
 
 ## Load-bearing members
 
@@ -362,6 +364,7 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-085.md) keeps on the line are not listed.
 
 - [CLAIM-1239](../../record/claims.d/CLAIM-1239.md): 1 relation(s) inside, 17 outside; also on will-organization, distributed-agency: Contract-like relations govern deviation
+- [CLAIM-2055](../../record/claims.d/CLAIM-2055.md): 1 relation(s) inside, 6 outside; also on learning-and-inquiry: An obstructed consolidation may need a split and a nonequivalent regluing first
 - [CLAIM-190](../../record/claims.d/CLAIM-190.md): 1 relation(s) inside, 4 outside: Anchoring measures cannot certify drift fell
 - [CLAIM-1724](../../record/claims.d/CLAIM-1724.md): 0 relation(s) inside, 2 outside; also on records-of-inquiry: Explanatory, normative, architectural and synthetic work differ in standards, audiences and conditions of defeat, so a result of one kind can stand when one of another kind falls
 - [LEAD-293](../../record/leads.d/LEAD-293.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn
@@ -437,6 +440,7 @@ lines.
 - [CLAIM-1724](../../record/claims.d/CLAIM-1724.md), Proposed (interpretive, thesis), 0 rest on it: Explanatory, normative, architectural and synthetic work differ in standards, audiences and conditions of defeat, so a result of one kind can stand when one of another kind falls (also: records-of-inquiry)
 - [CLAIM-1772](../../record/claims.d/CLAIM-1772.md), Proposed (interpretive, thesis), 0 rest on it: The program's remaining difficulties lie at the bridges between its developed theories, so consolidation and discrimination are now worth more than further expansion (also: records-of-inquiry)
 - [CLAIM-2048](../../record/claims.d/CLAIM-2048.md), Proposed (empirical, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Cited claims are touched more, not revised more per touch [grounds [CASE-509](../../record/cases.d/CASE-509.md); corroborates [CLAIM-863](../../record/claims.d/CLAIM-863.md); objects_to [CLAIM-864](../../record/claims.d/CLAIM-864.md)] (also: record-as-apparatus)
+- [CLAIM-2055](../../record/claims.d/CLAIM-2055.md), Proposed (interpretive, thesis), 0 rest on it: An obstructed consolidation may need a split and a nonequivalent regluing first [bears_on [QUESTION-641](../../record/questions.d/QUESTION-641.md)] (also: learning-and-inquiry)
 
 ### QUESTION
 
@@ -458,6 +462,7 @@ lines.
 - [QUESTION-352](../../record/questions.d/QUESTION-352.md), Open, 0 rest on it: Once Qualified Competitors have used the index snapshot, the Glue and RankEmbed data and the syndication licence ordered in United States v. Google, do their results close the gap on long-tail queries, and does their search share move, compared with rivals or periods without the data? (also: distributed-agency)
 - [QUESTION-397](../../record/questions.d/QUESTION-397.md), Open, 0 rest on it: Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state? (also: realizability)
 - [QUESTION-541](../../record/questions.d/QUESTION-541.md), Open, 0 rest on it: What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? (also: record-as-apparatus)
+- [QUESTION-641](../../record/questions.d/QUESTION-641.md), Open, 0 rest on it: When is a nonequivalent recombination necessary to get past an obstruction to consolidation, and when only cheaper? (also: learning-and-inquiry)
 - [QUESTION-037](../../record/questions.d/QUESTION-037.md), Answered, 0 rest on it: When an argument is developed across sessions with collaborators who keep no memory, what makes it settle into a stable structure, and what can a project memory contribute?
 - [QUESTION-038](../../record/questions.d/QUESTION-038.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: What turns a structure that persists into an anchor that later structure can be built on? [refines [QUESTION-037](../../record/questions.d/QUESTION-037.md)]
 - [QUESTION-489](../../record/questions.d/QUESTION-489.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Setting staleness aside, under fixed known costs, when is an inferential structure worth filing? [refines [QUESTION-098](../../record/questions.d/QUESTION-098.md)]

@@ -14,10 +14,10 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 54 | 117 | 1 | 0 | 172 |
-| QUESTION | 16 | 0 | 0 | 2 | 18 |
+| CLAIM | 55 | 119 | 1 | 0 | 175 |
+| QUESTION | 17 | 0 | 0 | 2 | 19 |
 | TERM | 4 | 11 | 0 | 1 | 16 |
-| CASE | 6 | 6 | 0 | 0 | 12 |
+| CASE | 7 | 6 | 0 | 0 | 13 |
 | ARG | 0 | 7 | 3 | 0 | 10 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 51 | 0 | 0 | 0 | 51 |
@@ -57,6 +57,8 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-582](../../record/questions.d/QUESTION-582.md) — How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work? *(Open)*: no answer offered, no claim bearing on it
 
 - [QUESTION-611](../../record/questions.d/QUESTION-611.md) — Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? *(Open)*: bearing on it: [CLAIM-2002](../../record/claims.d/CLAIM-2002.md)
+
+- [QUESTION-641](../../record/questions.d/QUESTION-641.md) — When is a nonequivalent recombination necessary to get past an obstruction to consolidation, and when only cheaper? *(Open)*: bearing on it: [CLAIM-2055](../../record/claims.d/CLAIM-2055.md)
 
 ## Load-bearing members
 
@@ -397,6 +399,7 @@ lines.
 - [CLAIM-1625](../../record/claims.d/CLAIM-1625.md), Active (interpretive, thesis), 1 rest on it: A service should help its consumers acquire capabilities whose value they could not specify beforehand, without treating that advantage as a warrant for sovereignty [rests_on [CLAIM-1575](../../record/claims.d/CLAIM-1575.md), [CLAIM-1580](../../record/claims.d/CLAIM-1580.md); complements [CLAIM-1541](../../record/claims.d/CLAIM-1541.md), [CLAIM-1820](../../record/claims.d/CLAIM-1820.md)] (also: dependence-and-domination)
 - [CLAIM-1637](../../record/claims.d/CLAIM-1637.md), Active (demonstrated, thesis), 1 rest on it: The apparatus can move the joint frontier with the model fixed [rests_on [CLAIM-1115](../../record/claims.d/CLAIM-1115.md), [CLAIM-1190](../../record/claims.d/CLAIM-1190.md); uses [TERM-160](../../record/terms.d/TERM-160.md)] (also: realizability)
 - [CLAIM-1639](../../record/claims.d/CLAIM-1639.md), Active (demonstrated, thesis), 1 rest on it: A memory schema can be operationally adequate and developmentally inadequate [grounds [CASE-438](../../record/cases.d/CASE-438.md); complements [CLAIM-1820](../../record/claims.d/CLAIM-1820.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md)] (also: record-as-apparatus)
+- [CLAIM-2053](../../record/claims.d/CLAIM-2053.md), Active (empirical, thesis), 1 rest on it: Individuated parts can be reglued into similar, nonequivalent wholes [grounds [CASE-511](../../record/cases.d/CASE-511.md)] (also: record-as-apparatus)
 - [CLAIM-794](../../record/claims.d/CLAIM-794.md), Active (empirical, thesis), 0 rest on it: Refining a category exposes misfits [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md), [CLAIM-475](../../record/claims.d/CLAIM-475.md); grounds [THEORY-2096](../../record/theory.d/THEORY-2096.md)] (also: record-as-apparatus)
 - [CLAIM-1009](../../record/claims.d/CLAIM-1009.md), Active (interpretive, thesis), 0 rest on it: The inquiry frontier needs an answer frontier [uses [TERM-092](../../record/terms.d/TERM-092.md), [TERM-095](../../record/terms.d/TERM-095.md)] (also: record-as-apparatus)
 - [CLAIM-1016](../../record/claims.d/CLAIM-1016.md), Active (interpretive, thesis), 0 rest on it: Standing grants change the unit of authorization [rests_on [CLAIM-1140](../../record/claims.d/CLAIM-1140.md), [CLAIM-996](../../record/claims.d/CLAIM-996.md); complements [CLAIM-1115](../../record/claims.d/CLAIM-1115.md)] (also: distributed-agency)
@@ -525,12 +528,14 @@ lines.
 - [CLAIM-1851](../../record/claims.d/CLAIM-1851.md), Proposed (interpretive, thesis), 0 rest on it: The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them [rests_on [CLAIM-1801](../../record/claims.d/CLAIM-1801.md)] (also: gamed-evaluators)
 - [CLAIM-1852](../../record/claims.d/CLAIM-1852.md), Proposed (interpretive, thesis), 0 rest on it: Intelligence is in part the capacity to anticipate and coordinate the development of the resolutions through which later possibilities become accessible [rests_on [CLAIM-1853](../../record/claims.d/CLAIM-1853.md); complements [CLAIM-1580](../../record/claims.d/CLAIM-1580.md), [CLAIM-1770](../../record/claims.d/CLAIM-1770.md), [CLAIM-1831](../../record/claims.d/CLAIM-1831.md), [CLAIM-1842](../../record/claims.d/CLAIM-1842.md)] (also: readiness)
 - [CLAIM-1856](../../record/claims.d/CLAIM-1856.md), Proposed (interpretive, thesis), 0 rest on it: The nonuniversality of memory schemas belongs with the results on histogram bin widths, kernel bandwidths and adaptive optimization [rests_on [CLAIM-1611](../../record/claims.d/CLAIM-1611.md); grounds [THEORY-2538](../../record/theory.d/THEORY-2538.md)] (also: record-as-apparatus)
-- [CLAIM-1857](../../record/claims.d/CLAIM-1857.md), Proposed (interpretive, thesis), 0 rest on it: Representational development is the selective reallocation of resolution, refining in some places and coarsening in others, not monotone consolidation [grounds [LIT-3586](../../record/literature.d/LIT-3586.md), [THEORY-2526](../../record/theory.d/THEORY-2526.md)] (also: learned-structure)
+- [CLAIM-1857](../../record/claims.d/CLAIM-1857.md), Proposed (interpretive, thesis), 0 rest on it: Representational development is the selective reallocation of resolution, refining in some places and coarsening in others, not monotone consolidation [grounds [LIT-3586](../../record/literature.d/LIT-3586.md), [THEORY-2526](../../record/theory.d/THEORY-2526.md); complements [CLAIM-2055](../../record/claims.d/CLAIM-2055.md)] (also: learned-structure)
 - [CLAIM-1858](../../record/claims.d/CLAIM-1858.md), Proposed (interpretive, thesis), 0 rest on it: No allocation of representational or computational resolution is optimal independently of the activities, resources, acquired organization and trajectory of the system that uses it [rests_on [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: learned-structure)
 - [CLAIM-1865](../../record/claims.d/CLAIM-1865.md), Proposed (interpretive, thesis), 0 rest on it: Commercial selection favors questions with purchasable answers [rests_on [CLAIM-1500](../../record/claims.d/CLAIM-1500.md); complements [CLAIM-1003](../../record/claims.d/CLAIM-1003.md)] (also: distributed-agency)
 - [CLAIM-1977](../../record/claims.d/CLAIM-1977.md), Proposed (interpretive, thesis), 0 rest on it: Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable (also: realizability)
 - [CLAIM-2002](../../record/claims.d/CLAIM-2002.md), Proposed (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: A lossless compression under label queries alone keeps the version space and so answers exactly after any insertions; with comparisons the definition does not ensure it, since the queries joining dropped points to new ones are lost [grounds [THEORY-2660](../../record/theory.d/THEORY-2660.md); bears_on [QUESTION-611](../../record/questions.d/QUESTION-611.md)] (also: records-of-inquiry, formal-apparatus)
 - [CLAIM-2052](../../record/claims.d/CLAIM-2052.md), Proposed (interpretive, thesis), 0 rest on it: A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use [grounds [LIT-756](../../record/literature.d/LIT-756.md); complements [CLAIM-1820](../../record/claims.d/CLAIM-1820.md)] (also: record-as-apparatus)
+- [CLAIM-2054](../../record/claims.d/CLAIM-2054.md), Proposed (interpretive, thesis), 0 rest on it: Locality facilitates consolidation (also: record-as-apparatus)
+- [CLAIM-2055](../../record/claims.d/CLAIM-2055.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: An obstructed consolidation may need a split and a nonequivalent regluing first [rests_on [CLAIM-2053](../../record/claims.d/CLAIM-2053.md); bears_on [QUESTION-641](../../record/questions.d/QUESTION-641.md); complements [CLAIM-1857](../../record/claims.d/CLAIM-1857.md)] (also: nucleating-argument)
 
 ### QUESTION
 
@@ -550,6 +555,7 @@ lines.
 - [QUESTION-581](../../record/questions.d/QUESTION-581.md), Open, 0 rest on it: Does supplying a composite as a primitive erode a system's capacity to compose it, as supplied work erodes learned capacity? (also: learned-structure)
 - [QUESTION-582](../../record/questions.d/QUESTION-582.md), Open, 0 rest on it: How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work? (also: learned-structure)
 - [QUESTION-611](../../record/questions.d/QUESTION-611.md), Open, 0 rest on it: Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable? (also: records-of-inquiry)
+- [QUESTION-641](../../record/questions.d/QUESTION-641.md), Open, 0 rest on it: When is a nonequivalent recombination necessary to get past an obstruction to consolidation, and when only cheaper? (also: nucleating-argument)
 - [QUESTION-520](../../record/questions.d/QUESTION-520.md), Answered, 0 rest on it: Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown? (also: readiness)
 - [QUESTION-600](../../record/questions.d/QUESTION-600.md), Answered ([ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Can the analysis of the record's question–answer game be applied to the production–consumption relationship, as a coupling of resource-bounded processes that specify and realize each other? [refines [QUESTION-555](../../record/questions.d/QUESTION-555.md)] (also: distributed-agency)
 
@@ -575,6 +581,7 @@ lines.
 ### CASE
 
 - [CASE-438](../../record/cases.d/CASE-438.md), Active, 2 rest on it: A schema adequate for a user's requirements fails when they change, and keeping service while migrating needs a class of slack [illustrates [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: record-as-apparatus)
+- [CASE-511](../../record/cases.d/CASE-511.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: A graph viewer, cut up and reglued [bears_on [QUESTION-641](../../record/questions.d/QUESTION-641.md); illustrates [CLAIM-2054](../../record/claims.d/CLAIM-2054.md), [CLAIM-2055](../../record/claims.d/CLAIM-2055.md)] (also: record-as-apparatus)
 - [CASE-439](../../record/cases.d/CASE-439.md), Active, 1 rest on it: One retained bit of two fair bits: the best memory reverses with the workload [illustrates [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: record-as-apparatus)
 - [CASE-388](../../record/cases.d/CASE-388.md), Active, 0 rest on it: Proposal review regimes compared [illustrates [CLAIM-1140](../../record/claims.d/CLAIM-1140.md)] (also: distributed-agency)
 - [CASE-395](../../record/cases.d/CASE-395.md), Active, 0 rest on it: Research organizations facing novel inquiries [illustrates [CLAIM-1025](../../record/claims.d/CLAIM-1025.md), [CLAIM-1190](../../record/claims.d/CLAIM-1190.md)] (also: distributed-agency)

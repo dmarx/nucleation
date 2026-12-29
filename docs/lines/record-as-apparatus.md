@@ -14,10 +14,10 @@ what an apparatus of record-keeping makes determinate and how its grammar is fix
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 55 | 98 | 3 | 0 | 156 |
+| CLAIM | 56 | 99 | 3 | 0 | 158 |
 | QUESTION | 16 | 0 | 0 | 2 | 18 |
 | TERM | 12 | 10 | 0 | 1 | 23 |
-| CASE | 19 | 11 | 0 | 0 | 30 |
+| CASE | 20 | 11 | 0 | 0 | 31 |
 | ARG | 0 | 27 | 7 | 0 | 34 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
 | LEAD | 66 | 0 | 0 | 2 | 68 |
@@ -56,7 +56,7 @@ Most relied on first; the roots are usually at the top.
 
 - [QUESTION-572](../../record/questions.d/QUESTION-572.md) — When does a compiled procedure embody earlier intellectual work without preserving the developmental intelligence that produced it, and how would one tell? *(Open)*: no answer offered, no claim bearing on it
 
-- [QUESTION-579](../../record/questions.d/QUESTION-579.md) — Which of the record's configuration is knowledge about the record that belongs in entries of its own, and how should the rest be factored so that each declaration is made once? *(Open)*: bearing on it: [CLAIM-1833](../../record/claims.d/CLAIM-1833.md), [CLAIM-1834](../../record/claims.d/CLAIM-1834.md), [CLAIM-1835](../../record/claims.d/CLAIM-1835.md), [CLAIM-1836](../../record/claims.d/CLAIM-1836.md), [CLAIM-1837](../../record/claims.d/CLAIM-1837.md)
+- [QUESTION-579](../../record/questions.d/QUESTION-579.md) — Which of the record's configuration is knowledge about the record that belongs in entries of its own, and how should the rest be factored so that each declaration is made once? *(Open)*: bearing on it: [CLAIM-1833](../../record/claims.d/CLAIM-1833.md), [CLAIM-1834](../../record/claims.d/CLAIM-1834.md), [CLAIM-1835](../../record/claims.d/CLAIM-1835.md), [CLAIM-1836](../../record/claims.d/CLAIM-1836.md), [CLAIM-1837](../../record/claims.d/CLAIM-1837.md), [CLAIM-2054](../../record/claims.d/CLAIM-2054.md)
 
 ## Load-bearing members
 
@@ -439,6 +439,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1703](../../record/claims.d/CLAIM-1703.md): 1 relation(s) inside, 4 outside; also on will-organization: Retaining a question durably with its context separates its persisting significance from its claim on present attention, so curiosity need not capture activity to survive
 - [CLAIM-1337](../../record/claims.d/CLAIM-1337.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Stable classes are one way inquiry progresses
 - [CLAIM-1738](../../record/claims.d/CLAIM-1738.md): 1 relation(s) inside, 3 outside; also on will-organization: A motivated change to a Luria configuration is a candidate instance of organizational self-formation when the change arose from the project's own work on a recurring discrepancy, is maintained, and serves a class of later ones
+- [CLAIM-2053](../../record/claims.d/CLAIM-2053.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Individuated parts can be reglued into similar, nonequivalent wholes
 - [TERM-091](../../record/terms.d/TERM-091.md): 1 relation(s) inside, 3 outside: relational vocabulary
 - [TERM-196](../../record/terms.d/TERM-196.md): 1 relation(s) inside, 3 outside; also on records-of-inquiry: record (structured memory)
 - [CASE-242](../../record/cases.d/CASE-242.md): 1 relation(s) inside, 3 outside; also on formal-apparatus, distributed-agency: Fire-alarm chain probed at four points
@@ -497,6 +498,7 @@ lines.
 - [CLAIM-1595](../../record/claims.d/CLAIM-1595.md), Active (interpretive, thesis), 1 rest on it: An organization can learn while its model stays fixed (also: learning-and-inquiry)
 - [CLAIM-1639](../../record/claims.d/CLAIM-1639.md), Active (demonstrated, thesis), 1 rest on it: A memory schema can be operationally adequate and developmentally inadequate [grounds [CASE-438](../../record/cases.d/CASE-438.md); complements [CLAIM-475](../../record/claims.d/CLAIM-475.md)] (also: learning-and-inquiry)
 - [CLAIM-1654](../../record/claims.d/CLAIM-1654.md), Active (interpretive, thesis), 1 rest on it: A model of the user is not a memory governed with the user [rests_on [CLAIM-1605](../../record/claims.d/CLAIM-1605.md); complements [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: rightful-power)
+- [CLAIM-2053](../../record/claims.d/CLAIM-2053.md), Active (empirical, thesis), 1 rest on it: Individuated parts can be reglued into similar, nonequivalent wholes [grounds [CASE-511](../../record/cases.d/CASE-511.md)] (also: learning-and-inquiry)
 - [CLAIM-665](../../record/claims.d/CLAIM-665.md), Active (empirical, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: On routine tasks governance only adds cost [bears_on [QUESTION-458](../../record/questions.d/QUESTION-458.md)]
 - [CLAIM-666](../../record/claims.d/CLAIM-666.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Faithful migration preserves accountability [grounds [CASE-131](../../record/cases.d/CASE-131.md); bears_on [QUESTION-458](../../record/questions.d/QUESTION-458.md)] (also: records-of-inquiry)
 - [CLAIM-786](../../record/claims.d/CLAIM-786.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Building is a method of inquiry [rests_on [CLAIM-470](../../record/claims.d/CLAIM-470.md); grounds [CASE-299](../../record/cases.d/CASE-299.md), [THEORY-1797](../../record/theory.d/THEORY-1797.md); uses [TERM-095](../../record/terms.d/TERM-095.md); bears_on [QUESTION-503](../../record/questions.d/QUESTION-503.md); complements [CLAIM-784](../../record/claims.d/CLAIM-784.md)]
@@ -626,6 +628,7 @@ lines.
 - [CLAIM-2042](../../record/claims.d/CLAIM-2042.md), Proposed (interpretive, thesis), 0 rest on it: Where an invariant of identity is undecidable, a stronger decidable condition stands in for it [bears_on [QUESTION-541](../../record/questions.d/QUESTION-541.md)]
 - [CLAIM-2048](../../record/claims.d/CLAIM-2048.md), Proposed (empirical, counter), 0 rest on it: Cited claims are touched more, not revised more per touch [grounds [CASE-509](../../record/cases.d/CASE-509.md); corroborates [CLAIM-863](../../record/claims.d/CLAIM-863.md); objects_to [CLAIM-864](../../record/claims.d/CLAIM-864.md)] (also: nucleating-argument)
 - [CLAIM-2052](../../record/claims.d/CLAIM-2052.md), Proposed (interpretive, thesis), 0 rest on it: A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use [grounds [CASE-300](../../record/cases.d/CASE-300.md), [LIT-756](../../record/literature.d/LIT-756.md); complements [CLAIM-181](../../record/claims.d/CLAIM-181.md)] (also: learning-and-inquiry)
+- [CLAIM-2054](../../record/claims.d/CLAIM-2054.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Locality facilitates consolidation [bears_on [QUESTION-579](../../record/questions.d/QUESTION-579.md)] (also: learning-and-inquiry)
 
 ### QUESTION
 
@@ -685,6 +688,7 @@ lines.
 - [CASE-421](../../record/cases.d/CASE-421.md), Active, 3 rest on it: Sensor-channel ladder and a learning forager [illustrates [CLAIM-651](../../record/claims.d/CLAIM-651.md); draws_on [THEORY-1646](../../record/theory.d/THEORY-1646.md), [THEORY-220](../../record/theory.d/THEORY-220.md)] (also: distributed-agency, organizational-normativity)
 - [CASE-348](../../record/cases.d/CASE-348.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: A collective improving its own improver [bears_on [QUESTION-457](../../record/questions.d/QUESTION-457.md); draws_on [THEORY-1754](../../record/theory.d/THEORY-1754.md), [THEORY-1784](../../record/theory.d/THEORY-1784.md), [THEORY-1799](../../record/theory.d/THEORY-1799.md)] (also: distributed-agency, realizability)
 - [CASE-438](../../record/cases.d/CASE-438.md), Active, 2 rest on it: A schema adequate for a user's requirements fails when they change, and keeping service while migrating needs a class of slack [illustrates [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: learning-and-inquiry)
+- [CASE-511](../../record/cases.d/CASE-511.md), Active ([ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: A graph viewer, cut up and reglued [bears_on [QUESTION-579](../../record/questions.d/QUESTION-579.md); illustrates [CLAIM-2054](../../record/claims.d/CLAIM-2054.md)] (also: learning-and-inquiry)
 - [CASE-439](../../record/cases.d/CASE-439.md), Active, 1 rest on it: One retained bit of two fair bits: the best memory reverses with the workload [illustrates [CLAIM-1611](../../record/claims.d/CLAIM-1611.md)] (also: learning-and-inquiry)
 - [CASE-180](../../record/cases.d/CASE-180.md), Active, 0 rest on it: The record's own rates [illustrates [CLAIM-479](../../record/claims.d/CLAIM-479.md)]
 - [CASE-239](../../record/cases.d/CASE-239.md), Active, 0 rest on it: Forager learning its own failure criteria [draws_on [THEORY-1646](../../record/theory.d/THEORY-1646.md), [THEORY-220](../../record/theory.d/THEORY-220.md)] (also: organizational-normativity, distributed-agency)

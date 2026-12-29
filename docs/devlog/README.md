@@ -2,7 +2,7 @@
 
 # Development log
 
-Notes taken during the work, to revisit at the next retrospective (RETRO) - what seems to be going right and why, what is going wrong, the wrong theories and how they were found out. Each retrospective reads the entries filed since the last (the decision adding the RETRO scheme).
+Notes taken during the work, to revisit at the next retrospective (RETRO) - what seems to be going right and why, what is going wrong, the wrong theories and how they were found out. Each retrospective reads the entries filed since the last (ADR-115).
 
 ## Currently — [December 2026](2026-12.md)
 
