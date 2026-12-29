@@ -31,6 +31,7 @@ KINDS = ("LIT", "NOTE", "THEORY", "ADR", "DP", "QUESTION", "CLAIM", "CASE", "TER
 CODE = re.compile(rf"(?<![\w-])(?:{'|'.join(KINDS)})-(?:tmp\w+|\d+)\b")
 NOT_LINKS = ("line", "works", "formerly")  # views.yaml `graph.hide_relations`
 STATEMENT, SUMMARY = 600, 250  # characters: beside a statement, a summary is mostly provenance
+WORK = 350  # and of a work's summary: its title and author say most of it
 NEIGHBOUR = 110  # characters of a linked document's title
 MOST_LINKS = 10  # what the graph draws (`graph.max_nodes`)
 
@@ -129,7 +130,7 @@ def _short(text, most: int) -> str:
 def _body(doc: Doc) -> list[str]:
     statement, summary = doc.meta.get("statement"), doc.meta.get("summary")
     if not statement:
-        return [f"summary: {_short(summary, STATEMENT)}"] if summary else []
+        return [f"summary: {_short(summary, WORK if doc.code.startswith('LIT-') else STATEMENT)}"] if summary else []
     return [f"statement: {_short(statement, STATEMENT)}"] + (
         [f"summary: {_short(summary, SUMMARY)}"] if summary else [])
 
@@ -155,6 +156,8 @@ def worksheet(codes: list[str], docs: dict[str, Doc]) -> str:
             if target in docs:
                 linked.setdefault(target, []).append(relation)
         for relation, other in into.get(code, []):
+            if other.code.startswith(f"{DERIVED}-") and relation == "paper":
+                continue  # a reading says its work's title again
             linked.setdefault(other.code, []).append(f"its {relation}")
         out += [f"- {docs[c].shown}: {_short(docs[c].meta.get('title'), NEIGHBOUR)} ({', '.join(how)})" for c, how in list(linked.items())[:MOST_LINKS]]
         if len(linked) > MOST_LINKS:

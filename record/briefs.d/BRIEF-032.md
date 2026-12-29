@@ -5,7 +5,7 @@ title: Give documents a short label
 short_label: "Write short labels"
 slug: short-labels
 summary: naming each document in 24 characters or fewer, for its dot in the graph
-revision: 2
+revision: 3
 date: '2026-12-29'
 preface:
 - SEC-008
@@ -59,8 +59,9 @@ paper), so a label need not. Give every document on the sheet a label.
   title.** Most terms and many papers are like this.
 - Sentence case, no full stop, no document code. A title in lower case, as a
   TERM's is, gets a capital. A question may end in "?".
-- Abbreviate only AI, LM, LLM, RL, RLHF, SEO, and what the document's own title
-  abbreviates. A symbol only where the title or the field uses one ("x²").
+- Abbreviate AI, LM, LLM, RL, US, what the document's own title abbreviates, and
+  what readers of the field write in place of the full name (HMM, SGD, IIT, PTSD,
+  RLHF, SEO). Spell out the rest: a reader from the next field has to follow it. A symbol only where the title or the field uses one ("x²").
 - No two documents of one kind share a label. Two of different kinds may, but not
   if they are linked.
 
@@ -129,6 +130,8 @@ From the pilot here, 367 documents:
 
 ## Changes
 
+- v3 (2026-12-29): any acronym the field uses is allowed, not a closed list. Six of
+  the first 14 workers of the full run asked, and each had met a different one.
 - v2 (2026-12-29): after the pilot. A decision lead is a question; an argument's
   route says its subject; a hedge may be dropped, at the owner's word; terms get
   a capital; RLHF and SEO are allowed; labels are saved with each part read,

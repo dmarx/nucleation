@@ -120,3 +120,7 @@ def test_the_most_linked_document_does_not_fill_the_sheet(root):
         docs[f"CLAIM-{n}"] = sl.Doc(f"CLAIM-{n}", None, {"title": "c", "grounds": ["LIT-002"]})
     sheet = sl.worksheet(["LIT-002"], docs)
     assert sheet.count("- CLAIM-") <= sl.MOST_LINKS and "more" in sheet
+
+
+def test_a_works_sheet_leaves_out_its_own_reading(root):
+    assert "NOTE-001" not in sl.worksheet(["LIT-001"], sl.load(root))
