@@ -23,7 +23,7 @@ statement: >-
   another by constraint only while their rates stay separated: when the
   cycling rates converge, the control asymmetry and the distinction between
   the levels are lost, whatever the signal amplitude
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-11-06'
@@ -36,6 +36,11 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - complex-systems
 - philosophy-of-science
@@ -45,11 +50,12 @@ source:
 extends:
 - THEORY-1306
 summary: >-
-  Juarrero (2023), [LIT-1995](../literature.d/LIT-1995.md), ch. 12, read in [NOTE-1532](../notes.d/NOTE-1532.md); the thesis the book
-  asserts and [THEORY-1306](THEORY-1306.md) reports. The book asserts it: a lack of asymmetry
-  in cycling rates "reflects the absence of control constraint by one on the
-  other, regardless of signal amplitude" (p. 190). Proposed: the book has no
-  model, and the loss of control when rates converge is asserted with
+  Juarrero (2023), [LIT-1995](../literature.d/LIT-1995.md), ch. 12, read in
+  [NOTE-1532](../notes.d/NOTE-1532.md); the thesis the book asserts and
+  [THEORY-1306](THEORY-1306.md) reports. The book asserts it: a lack of
+  asymmetry in cycling rates "reflects the absence of control constraint by
+  one on the other, regardless of signal amplitude" (p. 190). The book has
+  no model, and the loss of control when rates converge is asserted with
   institutional and oncological examples, not shown.
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->

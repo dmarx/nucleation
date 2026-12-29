@@ -20,11 +20,16 @@ statement: >-
   singular value, and singular vectors correlated with the perturbation's,
   only for perturbation singular values above the fourth root of the aspect
   ratio, with closed forms for both above it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - mathematics
 - mathematical-statistics
@@ -34,12 +39,14 @@ source:
 corroborates:
 - CLAIM-799
 summary: >-
-  Benaych-Georges and Nadakuditi (2012), [LIT-2964](../literature.d/LIT-2964.md), read in [NOTE-2246](../notes.d/NOTE-2246.md)
-  (§3.1 only). The additive, signal-plus-noise form of the spiked
-  transition: the model the record's two-class mixture ([CASE-301](../cases.d/CASE-301.md)) and
-  mean-shift step ([CLAIM-827](../claims.d/CLAIM-827.md)) actually use, with the same formulas as
-  the spiked covariance model ([ARG-135](../arguments.d/ARG-135.md)). Proposed until §3.1 and the
-  theorems behind it are confirmed.
+  Benaych-Georges and Nadakuditi (2012),
+  [LIT-2964](../literature.d/LIT-2964.md), read in
+  [NOTE-2246](../notes.d/NOTE-2246.md) (§3.1 only). The additive,
+  signal-plus-noise form of the spiked transition: the model the record's
+  two-class mixture ([CASE-301](../cases.d/CASE-301.md)) and mean-shift step
+  ([CLAIM-827](../claims.d/CLAIM-827.md)) actually use, with the same
+  formulas as the spiked covariance model
+  ([ARG-135](../arguments.d/ARG-135.md)).
 ---
 <!-- pattern-ok-file: retired-citations ARG-135 — Proposed; the entries that use this reading, and the argument of 2026-11-21 -->
 

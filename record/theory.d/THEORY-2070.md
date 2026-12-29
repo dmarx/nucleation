@@ -14,11 +14,16 @@ statement: >-
   report all of it as correlation, not cause; links to existing subreddits
   come with a small, short-lived rise in activity, about as often after a
   rise as before
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 source:
 - LIT-2860
 tags:
@@ -32,9 +37,10 @@ promote_when: >-
   control matched on context, and the small, partly reactive activity
   pattern around links to existing subreddits.
 summary: >-
-  From the reading of [LIT-2860](../literature.d/LIT-2860.md) in [NOTE-2140](../notes.d/NOTE-2140.md). Cited by ChatGPT for
-  the owner's Reddit case as natural-experiment evidence; the authors
-  report correlation. Proposed until its promote_when is met.
+  From the reading of [LIT-2860](../literature.d/LIT-2860.md) in
+  [NOTE-2140](../notes.d/NOTE-2140.md). Cited by ChatGPT for the owner's
+  Reddit case as natural-experiment evidence; the authors report
+  correlation.
 ---
 
 # THEORY-2070: Links to missing subreddits precede creation

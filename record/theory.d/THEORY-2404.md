@@ -20,7 +20,13 @@ statement: >-
   insert backdoors, they find that protocols such as trusted editing and
   untrusted monitoring with safeguards against collusion improve on simple
   baselines in the trade between safety and usefulness
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2528), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - philosophy-of-technology
 - game-theory
@@ -34,14 +40,12 @@ bears_on:
 - QUESTION-568
 summary: >-
   Greenblatt, Shlegeris, Sachan and Roger, AI Control (2024). The account
-  the record expects to draw from the work, attributed at the owner's
+  the record expected to draw from the work, attributed at the owner's
   direction of 2026-12-02 ("and yes, go ahead and write expected readings
-  where they're still needed"). It is stated from the assistant's prior
-  knowledge of the work. The work is unread, so the statement is
-  unverified until read, and the record may build on it meanwhile: a claim
-  resting on it carries its Proposed standing, and is a reason to read the
-  work sooner (the owner, 2026-12-02). The wording is the assistant's
-  (Claude, in this session); adopting it is the owner's call.
+  where they're still needed"). It was first stated from the assistant's
+  prior knowledge, before the work was read; the reading of 2026-12-08
+  ([NOTE-2528](../notes.d/NOTE-2528.md)) confirms it. The wording is the assistant's (Claude, in this
+  session).
 ---
 
 # THEORY-2404: Safety can be sought from protocols around a model that may be subverting them
@@ -61,8 +65,8 @@ protocols such as trusted editing and untrusted monitoring with safeguards
 against collusion improve on simple baselines in the trade between safety
 and usefulness.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2528](../notes.d/NOTE-2528.md).
 
 ## Bearing on the record
 
@@ -73,8 +77,8 @@ for one of the functions that claim distributes, oversight kept outside the
 model. It bears on [QUESTION-568](../questions.d/QUESTION-568.md): it meets strategic behaviour, one of
 the families [CLAIM-1635](../claims.d/CLAIM-1635.md) calls new in kind, with an organizational
 remedy, which [CLAIM-1701](../claims.d/CLAIM-1701.md), filed beside it, rests on. [CLAIM-1630](../claims.d/CLAIM-1630.md) has
-no `grounds`; this reading is a candidate for them, with its Proposed
-standing (lead's call, at [LEAD-343](../leads.d/LEAD-343.md)).
+no `grounds`; this reading is a candidate for them
+(lead's call, at [LEAD-343](../leads.d/LEAD-343.md)).
 
 ## What it does not show
 

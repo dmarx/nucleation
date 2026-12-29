@@ -20,11 +20,16 @@ statement: >-
   while the monitor is on site, and not after the agreement ends, and that a
   measure of ethics and compliance norms in managers' speech rises and falls
   with it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - society-and-governance
 - social-science
@@ -35,14 +40,15 @@ source:
 bears_on:
 - QUESTION-265
 summary: >-
-  Gallo, Lynch and Tomy (2023), [LIT-3157](../literature.d/LIT-3157.md), read in [NOTE-2390](../notes.d/NOTE-2390.md): a
-  difference-in-differences study of 193 deferred and non-prosecution
-  agreements with listed US firms, 2001–2019. A monitor's effect on
-  penalised violations lasts while it is on site; violations return to
-  their pre-agreement level after, and an earnings-call measure of ethics
-  and compliance norms moves with them. Mandated board changes are
-  associated with fewer violations after the agreement ends. Used in
-  [CASE-405](../cases.d/CASE-405.md) for [LEAD-101](../leads.d/LEAD-101.md). Proposed until replicated.
+  Gallo, Lynch and Tomy (2023), [LIT-3157](../literature.d/LIT-3157.md),
+  read in [NOTE-2390](../notes.d/NOTE-2390.md): a difference-in-differences
+  study of 193 deferred and non-prosecution agreements with listed US firms,
+  2001–2019. A monitor's effect on penalised violations lasts while it is on
+  site; violations return to their pre-agreement level after, and an
+  earnings-call measure of ethics and compliance norms moves with them.
+  Mandated board changes are associated with fewer violations after the
+  agreement ends. Used in [CASE-405](../cases.d/CASE-405.md) for
+  [LEAD-101](../leads.d/LEAD-101.md).
 ---
 
 # THEORY-2304: On-site monitors cut corporate violations

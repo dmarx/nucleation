@@ -17,11 +17,16 @@ statement: >-
   its prior over the hazard, so that an exponential prior gives exactly the
   hyperbola 1/(1 + kt), a gamma prior 1/(1 + bt)^c and a uniform prior (1 −
   e^(−kt))/(kt)
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - motivation
 - probabilistic-modeling
@@ -30,9 +35,9 @@ date: '2026-11-21'
 source:
 - LIT-2944
 summary: >-
-  Hyperbolic discounting as an average of exponentials over uncertain
-  hazard rates, read through Fedus and colleagues because Sozou could not
-  be fetched. Proposed until Sozou is read.
+  Hyperbolic discounting as an average of exponentials over uncertain hazard
+  rates, read through Fedus and colleagues because Sozou could not be
+  fetched.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2150 — Proposed; the reading of Mitzenmacher, 2026-11-21 -->
 <!-- pattern-ok-file: retired-citations THEORY-067, CLAIM-198 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->

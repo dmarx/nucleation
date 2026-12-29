@@ -12,11 +12,16 @@ statement: >-
   held as matters of degree, and the choice of a linguistic framework is a
   practical question judged by how well the framework serves its purposes
   rather than by truth
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - philosophy-of-science
 - epistemology
@@ -33,8 +38,8 @@ bears_on:
 corroborates:
 - CLAIM-472
 summary: >-
-  The central account of [LIT-2322](../literature.d/LIT-2322.md), skimmed in [NOTE-1827](../notes.d/NOTE-1827.md). Proposed until
-  its promote_when is met.
+  The central account of [LIT-2322](../literature.d/LIT-2322.md), skimmed in
+  [NOTE-1827](../notes.d/NOTE-1827.md).
 ---
 
 # THEORY-1797: Carnap's explication is conceptual engineering

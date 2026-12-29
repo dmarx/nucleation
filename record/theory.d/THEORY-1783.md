@@ -6,14 +6,20 @@ formerly:
 title: 'Authors will describe contributions structurally'
 short_label: "Structured contributions"
 statement: >-
-  - **Sentence**: Jaradeh et al. (2019) present the Open Research Knowledge
-  Graph, which represents a paper's research contribution as a graph
-  relating its research problem, method and results with unconstrained
-  user-chosen properties so that contributions can be compared across
-  papers, and report from twelve authors' sessions that authors are willing
-  to describe their contributions in structured form, leaving versioning,
-  discussion and the representation of knowledge evolution to future work. -
-version: 1
+  Jaradeh et al. (2019) present the Open Research Knowledge Graph, which
+  represents a paper's research contribution as a graph relating its
+  research problem, method and results with unconstrained user-chosen
+  properties so that contributions can be compared across papers, and report
+  from twelve authors' sessions that authors are willing to describe their
+  contributions in structured form, leaving versioning, discussion and the
+  representation of knowledge evolution to future work.
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    Stray markup removed from the statement and the account; the wording is
+    unchanged.
 tags:
 - information-retrieval
 - databases
@@ -36,5 +42,4 @@ summary: >-
 
 ## The account
 
-- **Sentence**: Jaradeh et al. (2019) present the Open Research Knowledge Graph, which represents a paper's research contribution as a graph relating its research problem, method and results with unconstrained user-chosen properties so that contributions can be compared across papers, and report from twelve authors' sessions that authors are willing to describe their contributions in structured form, leaving versioning, discussion and the representation of knowledge evolution to future work.
--
+Jaradeh et al. (2019) present the Open Research Knowledge Graph, which represents a paper's research contribution as a graph relating its research problem, method and results with unconstrained user-chosen properties so that contributions can be compared across papers, and report from twelve authors' sessions that authors are willing to describe their contributions in structured form, leaving versioning, discussion and the representation of knowledge evolution to future work.

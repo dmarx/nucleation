@@ -19,11 +19,16 @@ statement: >-
   pitchfork bifurcations are such points while supercritical ones are not,
   and that the slowing down before them scales with the distance to the
   bifurcation with exponent ½ for the fold and 1 for the others
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - complex-systems
 - mathematics
@@ -32,12 +37,13 @@ date: '2026-11-04'
 source:
 - LIT-2048
 summary: >-
-  Kuehn (2011), [LIT-2048](../literature.d/LIT-2048.md), read in [NOTE-1598](../notes.d/NOTE-1598.md) from the arXiv v2.
-  Proposed: the propositions' proofs are short normal-form computations
-  that were read but not redone here. It is about one slow variable and
-  one-dimensional (planar for Hopf) fast normal forms; it does not say
-  when the jump comes, which drift delays and noise can advance, nor that
-  observed indicators reliably reveal the exponent.
+  Kuehn (2011), [LIT-2048](../literature.d/LIT-2048.md), read in
+  [NOTE-1598](../notes.d/NOTE-1598.md) from the arXiv v2. The propositions'
+  proofs are short normal-form computations that were read but not redone
+  here. It is about one slow variable and one-dimensional (planar for Hopf)
+  fast normal forms; it does not say when the jump comes, which drift delays
+  and noise can advance, nor that observed indicators reliably reveal the
+  exponent.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
 

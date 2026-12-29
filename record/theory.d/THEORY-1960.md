@@ -18,11 +18,16 @@ statement: >-
   it that pushes it in a direction they find acceptable, realized by
   individual contestation, a resistive citizenry and channels of influence
   insulated from electoral pressures and private lobbies
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - society-and-governance
 - ethics
@@ -34,13 +39,15 @@ bears_on:
 bounds:
 - CLAIM-739
 summary: >-
-  Pettit, On the People's Terms (2012), [LIT-2760](../literature.d/LIT-2760.md), skimmed in [NOTE-2047](../notes.d/NOTE-2047.md)
-  from the publisher's openings of three parts: people control the state
-  "just insofar as they have an individualized, unconditioned and
-  efficacious influence that pushes it in a direction that they find
-  acceptable". It bears on [QUESTION-482](../questions.d/QUESTION-482.md) (insulation of influence as a
-  condition of independence). Proposed: the argument is unread. The wording
-  is the reader's; adopting it is the owner's call.
+  Pettit, On the People's Terms (2012),
+  [LIT-2760](../literature.d/LIT-2760.md), skimmed in
+  [NOTE-2047](../notes.d/NOTE-2047.md) from the publisher's openings of
+  three parts: people control the state "just insofar as they have an
+  individualized, unconditioned and efficacious influence that pushes it in
+  a direction that they find acceptable". It bears on
+  [QUESTION-482](../questions.d/QUESTION-482.md) (insulation of influence as
+  a condition of independence). The argument is unread. The wording is the
+  reader's.
 ---
 
 # THEORY-1960: Legitimacy requires popular control of the state

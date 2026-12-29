@@ -6,13 +6,19 @@ formerly:
 title: 'WebProtégé logs every change for ICD-11'
 short_label: "WebProtégé logs changes"
 statement: >-
-  - **Sentence**: Tudorache, Nyulas, Noy and Musen (2013) describe
-  WebProtégé, a web ontology editor that records every authoring change with
-  author and time in a change-and-annotation ontology, attaches threaded
-  discussions to ontology entities, and controls who may edit what down to
-  single properties, and report its production use for WHO's ICD-11 revision
-  with over 105,000 changes and 19,000 notes recorded. -
-version: 1
+  Tudorache, Nyulas, Noy and Musen (2013) describe WebProtégé, a web
+  ontology editor that records every authoring change with author and time
+  in a change-and-annotation ontology, attaches threaded discussions to
+  ontology entities, and controls who may edit what down to single
+  properties, and report its production use for WHO's ICD-11 revision with
+  over 105,000 changes and 19,000 notes recorded.
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    Stray markup removed from the statement and the account; the wording is
+    unchanged.
 tags:
 - databases
 - design-rationale
@@ -34,5 +40,4 @@ summary: >-
 
 ## The account
 
-- **Sentence**: Tudorache, Nyulas, Noy and Musen (2013) describe WebProtégé, a web ontology editor that records every authoring change with author and time in a change-and-annotation ontology, attaches threaded discussions to ontology entities, and controls who may edit what down to single properties, and report its production use for WHO's ICD-11 revision with over 105,000 changes and 19,000 notes recorded.
--
+Tudorache, Nyulas, Noy and Musen (2013) describe WebProtégé, a web ontology editor that records every authoring change with author and time in a change-and-annotation ontology, attaches threaded discussions to ontology entities, and controls who may edit what down to single properties, and report its production use for WHO's ICD-11 revision with over 105,000 changes and 19,000 notes recorded.

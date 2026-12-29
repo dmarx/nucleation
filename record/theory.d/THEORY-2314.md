@@ -16,7 +16,7 @@ statement: >-
   boundaries, roles and status and helping meet shared goals; and in
   the culture, marking identity, teaching norms and perpetuating
   cultural ideologies and power structures
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-08'
@@ -25,6 +25,11 @@ history:
     statement is corrected: coordinating action moved to the dyad, the
     group given helping meet shared goals, and ideology and power
     structures added to the culture, as NOTE-2539 reads the paper.
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2539), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - emotion-and-affect
 - social-science
@@ -34,14 +39,13 @@ source:
 bears_on:
 - QUESTION-544
 summary: >-
-  Keltner and Haidt, social functions of emotions (1999). The account the record expects to draw from the work,
-  attributed at the owner's direction of 2026-11-26 ("even deferred, you
-  can still attribute to those works the theories we expect to draw from
-  them"). It is stated from the assistant's prior knowledge of the work.
-  The work is unread, so the statement is unverified until read, and the record may build on it
-  meanwhile: a claim resting on it carries its Proposed standing, and is a
-  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in
-  this session); adopting it is the owner's call.
+  Keltner and Haidt, social functions of emotions (1999). The account the
+  record expected to draw from the work, attributed at the owner's direction
+  of 2026-11-26 ("even deferred, you can still attribute to those works the
+  theories we expect to draw from them"). It was first stated from the
+  assistant's prior knowledge, before the work was read; the reading of
+  2026-12-08 ([NOTE-2539](../notes.d/NOTE-2539.md)) confirms it with corrections, which the statement
+  carries. The wording is the assistant's (Claude, in this session).
 ---
 
 <!-- pattern-ok-file: retired-citations THEORY-2621 — new, filed by the lead's run of 2026-12-08 from the reading -->
@@ -54,8 +58,8 @@ Keltner and Haidt, social functions of emotions (1999).
 
 Keltner and Haidt propose that emotions serve social functions at four levels of analysis: for the individual, informing about social events; in the dyad, communicating states and intentions and evoking responses in others; in the group, defining boundaries, roles and status and coordinating action; and in the culture, marking identity and teaching norms.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2539](../notes.d/NOTE-2539.md).
 
 ## Bearing on the record
 

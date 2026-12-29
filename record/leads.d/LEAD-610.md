@@ -3,7 +3,8 @@ number: 610
 status: Open
 formerly:
 - LEAD-tmpow084
-title: Decide whether the claim on grounds of domination gains a sixth ground
+title: Decide whether the claim that answerability is directed and role-specific
+  gains a sixth ground
 short_label: "Sixth ground to answer?"
 stage: specified
 delegation: human
@@ -29,7 +30,7 @@ summary: A4 §2 of the exchange "Philosophical Discourse on Care Transfer"
   and sharpens its tension with [CLAIM-749](../claims.d/CLAIM-749.md) (Active); declining keeps five grounds.
 ---
 
-# LEAD-610: Decide whether the claim on grounds of domination gains a sixth ground
+# LEAD-610: Decide whether the claim that answerability is directed and role-specific gains a sixth ground
 
 ## Why
 

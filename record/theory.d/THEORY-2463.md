@@ -20,7 +20,13 @@ statement: >-
   adaptively chosen queries growing roughly quadratically in the sample
   size, where returning the empirical values directly can overfit after a
   number of queries roughly linear in it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2512), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - mathematical-statistics
 - learning-theory
@@ -31,15 +37,12 @@ source:
 - LIT-3528
 summary: >-
   Dwork and colleagues, preserving statistical validity in adaptive data
-  analysis (2015). The account the record expects to draw from the work,
+  analysis (2015). The account the record expected to draw from the work,
   attributed at the owner's direction of 2026-12-04 ("file anticipated
-  readings from here forward. register the LITs deferred."). It is stated
-  from the assistant's prior knowledge of the work. The work is unread, so
-  the statement is unverified until read, and the record may build on it
-  meanwhile: a claim resting on it carries its Proposed standing, and is a
-  reason to read the work sooner (the owner, 2026-12-02). The wording is
-  the assistant's (Claude, in this session); adopting it is the owner's
-  call.
+  readings from here forward. register the LITs deferred."). It was first
+  stated from the assistant's prior knowledge, before the work was read; the
+  reading of 2026-12-08 ([NOTE-2512](../notes.d/NOTE-2512.md)) confirms it. The wording is the
+  assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1736 — Proposed, Rejected or new; entries this filing cites as open -->
 
@@ -51,8 +54,8 @@ Dwork and colleagues, preserving statistical validity in adaptive data analysis 
 
 Dwork, Feldman, Hardt, Pitassi, Reingold and Roth show that when each answer to a statistical query on a sample is computed by a differentially private mechanism, an analyst who chooses later queries using earlier answers still receives answers close to the population values with high probability, a transfer from privacy to generalization; with it, computationally efficient mechanisms answer a number of adaptively chosen queries growing roughly quadratically in the sample size, where returning the empirical values directly can overfit after a number of queries roughly linear in it.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2512](../notes.d/NOTE-2512.md).
 
 ## Bearing on the record
 

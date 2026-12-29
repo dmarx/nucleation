@@ -12,11 +12,16 @@ statement: >-
   of mutual expectations on conspicuous terms such as equal splits, round
   numbers, precedent and natural boundaries settles where explicit bargains
   and tacit limits in war come to rest, even against one party's interest
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 source:
 - LIT-2894
 bears_on:
@@ -33,9 +38,9 @@ promote_when: >-
   where explicit bargains settle independently of fairness judgements and
   bargaining power.
 summary: >-
-  From the reading of [LIT-2894](../literature.d/LIT-2894.md) in [NOTE-2193](../notes.d/NOTE-2193.md), a stand-in for
-  chapter 3 of [LIT-2897](../literature.d/LIT-2897.md). Informal evidence. Proposed until its
-  promote_when is met.
+  From the reading of [LIT-2894](../literature.d/LIT-2894.md) in
+  [NOTE-2193](../notes.d/NOTE-2193.md), a stand-in for chapter 3 of
+  [LIT-2897](../literature.d/LIT-2897.md). Informal evidence.
 ---
 
 # THEORY-2120: Focal points let people coordinate tacitly

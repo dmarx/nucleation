@@ -10,11 +10,16 @@ statement: >-
   science depends on convergent thinking as much as on divergent, because
   training that commits a scientist firmly to a tradition is what lets
   research recognize where the tradition fails and break with it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 source:
 - LIT-2885
 tags:
@@ -28,9 +33,9 @@ promote_when: >-
   argues convergent training is a precondition of breaking with a
   tradition, not merely compatible with it.
 summary: >-
-  From the reading of [LIT-2885](../literature.d/LIT-2885.md) in [NOTE-2177](../notes.d/NOTE-2177.md). Through a stand-in;
-  it carries the thesis and two sentences of Kuhn's essay. Proposed until
-  its promote_when is met.
+  From the reading of [LIT-2885](../literature.d/LIT-2885.md) in
+  [NOTE-2177](../notes.d/NOTE-2177.md). Through a stand-in; it carries the
+  thesis and two sentences of Kuhn's essay.
 ---
 
 # THEORY-2096: Convergent training enables innovation

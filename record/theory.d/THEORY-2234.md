@@ -22,11 +22,16 @@ statement: >-
   content is the affair it must map onto, by a rule, for the consumer to
   perform its functions in the way that explains that shaping, and it can be
   true or false only by reference to that history, which natural signs lack
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - philosophy-of-language
 - philosophy-of-biology
@@ -40,13 +45,16 @@ corroborates:
 - CLAIM-650
 - CLAIM-1520
 summary: >-
-  Millikan (2009), "Biosemantics", [LIT-3103](../literature.d/LIT-3103.md), read in [NOTE-2324](../notes.d/NOTE-2324.md)
-  from her pre-print. Her own short statement of the selection-based
-  teleosemantics the record said it owed ([LEAD-018](../leads.d/LEAD-018.md)). Teleology explains
-  how a representation can be false; a mapping theory with producer and
-  consumer explains what it represents. Corroborates [CLAIM-650](../claims.d/CLAIM-650.md) on its
-  question (a), with a qualification argued in [ARG-204](../arguments.d/ARG-204.md); grounds the
-  objection [CLAIM-920](../claims.d/CLAIM-920.md) to [CLAIM-648](../claims.d/CLAIM-648.md). Proposed: one reading, of a
+  Millikan (2009), "Biosemantics", [LIT-3103](../literature.d/LIT-3103.md),
+  read in [NOTE-2324](../notes.d/NOTE-2324.md) from her pre-print. Her own
+  short statement of the selection-based teleosemantics the record said it
+  owed ([LEAD-018](../leads.d/LEAD-018.md)). Teleology explains how a
+  representation can be false; a mapping theory with producer and consumer
+  explains what it represents. Corroborates
+  [CLAIM-650](../claims.d/CLAIM-650.md) on its question (a), with a
+  qualification argued in [ARG-204](../arguments.d/ARG-204.md); grounds the
+  objection [CLAIM-920](../claims.d/CLAIM-920.md) to
+  [CLAIM-648](../claims.d/CLAIM-648.md). It rests on one reading, of a
   compressed statement whose account of function is cited, not given.
 ---
 <!-- pattern-ok-file: retired-citations ARG-204, CLAIM-920 — Proposed; filed for LEAD-018 in this batch -->

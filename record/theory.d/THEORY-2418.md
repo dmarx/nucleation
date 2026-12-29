@@ -18,7 +18,13 @@ statement: >-
   moral principles but fair principles for alignment that people of
   different views could reflectively endorse, by such routes as an
   overlapping consensus, a veil of ignorance or social choice
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2534), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - ethics
 - philosophy-of-technology
@@ -30,14 +36,12 @@ corroborates:
 - CLAIM-1630
 summary: >-
   Gabriel, Artificial Intelligence, Values, and Alignment (2020). The
-  account the record expects to draw from the work, attributed at the
+  account the record expected to draw from the work, attributed at the
   owner's direction of 2026-12-02 ("and yes, go ahead and write expected
-  readings where they're still needed"). It is stated from the assistant's
-  prior knowledge of the work. The work is unread, so the statement is
-  unverified until read, and the record may build on it meanwhile: a claim
-  resting on it carries its Proposed standing, and is a reason to read the
-  work sooner (the owner, 2026-12-02). The wording is the assistant's
-  (Claude, in this session); adopting it is the owner's call.
+  readings where they're still needed"). It was first stated from the
+  assistant's prior knowledge, before the work was read; the reading of
+  2026-12-08 ([NOTE-2534](../notes.d/NOTE-2534.md)) confirms it. The wording is the assistant's
+  (Claude, in this session).
 ---
 
 # THEORY-2418: Alignment's target is a question of fair principles, not only of technique
@@ -56,8 +60,8 @@ principles but fair principles for alignment that people of different views
 could reflectively endorse, by such routes as an overlapping consensus, a
 veil of ignorance or social choice.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2534](../notes.d/NOTE-2534.md).
 
 ## Bearing on the record
 

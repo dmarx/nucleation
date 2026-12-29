@@ -11,11 +11,16 @@ statement: >-
   independent judgments of fairness coexist with group-minded cooperation
   and let children oppose group norms that treat others unequally, and peer
   conflict, not collaboration alone, drives moral change
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 source:
 - LIT-2927
 tags:
@@ -29,8 +34,8 @@ promote_when: >-
   negotiation predicts later fairness judgments independently of
   collaborative experience.
 summary: >-
-  From the reading of [LIT-2927](../literature.d/LIT-2927.md) in [NOTE-2203](../notes.d/NOTE-2203.md). Proposed until its
-  promote_when is met.
+  From the reading of [LIT-2927](../literature.d/LIT-2927.md) in
+  [NOTE-2203](../notes.d/NOTE-2203.md).
 ---
 
 # THEORY-2110: Cooperation is needed but not enough for morality

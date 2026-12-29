@@ -18,7 +18,13 @@ statement: >-
   conservative network in which every siphon, a set of species that once
   absent cannot be produced again, contains the support of a
   conservation law is persistent, whatever its rate constants
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2536), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - mathematics
 - natural-sciences
@@ -28,15 +34,12 @@ source:
 - LIT-3567
 summary: >-
   Angeli, De Leenheer and Sontag, A Petri net approach to persistence in
-  chemical reaction networks (2007). The account the record expects to
-  draw from the work, attributed at the owner's direction of 2026-12-04
-  ("file anticipated readings from here forward. register the LITs
-  deferred."). It is stated from the assistant's prior knowledge of the
-  work. The work is unread, so the statement is unverified until read,
-  and the record may build on it meanwhile: a claim resting on it
-  carries its Proposed standing, and is a reason to read the work sooner
-  (the owner, 2026-12-02). The wording is the assistant's (Claude, in
-  this session); adopting it is the owner's call.
+  chemical reaction networks (2007). The account the record expected to draw
+  from the work, attributed at the owner's direction of 2026-12-04 ("file
+  anticipated readings from here forward. register the LITs deferred."). It
+  was first stated from the assistant's prior knowledge, before the work was
+  read; the reading of 2026-12-08 ([NOTE-2536](../notes.d/NOTE-2536.md)) confirms it. The wording is
+  the assistant's (Claude, in this session).
 ---
 
 # THEORY-2507: A reaction network whose every siphon contains a conserved set is persistent
@@ -55,8 +58,8 @@ trajectories). If every siphon contains the support of a positive conservation l
 a weighted sum of species that the reactions leave unchanged, then no siphon
 can be emptied, and the network is persistent for all positive kinetics in a
 broad class. The condition is checked on the network's graph, not by solving
-its dynamics. This is the account the record expects to find. It is not
-quoted from the work, which is unread.
+its dynamics. This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2536](../notes.d/NOTE-2536.md).
 
 ## Bearing on the record
 

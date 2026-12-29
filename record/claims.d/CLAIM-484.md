@@ -8,7 +8,7 @@ short_label: "Inner conflict as a gap"
 statement: >-
   Internal conflict is the gap between the precedence a motive claims over
   action and the authority the rest of the organization grants it
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-04'
@@ -29,6 +29,11 @@ history:
 - version: 4
   date: '2026-12-07'
   note: status
+- version: 5
+  date: '2026-12-29'
+  note: >-
+    The summary and a heading no longer say the entry is Proposed (ADR-188);
+    it is Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -52,15 +57,17 @@ rests_on:
 uses:
 - TERM-094
 summary: >-
-  The second half of [CLAIM-283](CLAIM-283.md) version 1, split off by the status review of
-  2026-10-27 ([ADR-057](../decisions.d/ADR-057.md)) and kept Proposed. Each of [CLAIM-283](CLAIM-283.md)'s four
-  dependents ([CLAIM-368](CLAIM-368.md), [CLAIM-440](CLAIM-440.md), [CLAIM-442](CLAIM-442.md), [CLAIM-446](CLAIM-446.md)) uses only the
-  first half, the distinction between claimed precedence and granted
-  authority, which is now [CLAIM-283](CLAIM-283.md) and is Active. That internal conflict is
-  this gap is a further identification, and no case in the record shows
-  it. [CASE-151](../cases.d/CASE-151.md) and [CASE-127](../cases.d/CASE-127.md) illustrate the separation of access from
-  authority, and their notes say they do not show that a motive claimed
-  precedence.
+  The second half of [CLAIM-283](CLAIM-283.md) version 1, split off by the
+  status review of 2026-10-27 ([ADR-057](../decisions.d/ADR-057.md)). Each
+  of [CLAIM-283](CLAIM-283.md)'s four dependents ([CLAIM-368](CLAIM-368.md),
+  [CLAIM-440](CLAIM-440.md), [CLAIM-442](CLAIM-442.md),
+  [CLAIM-446](CLAIM-446.md)) uses only the first half, the distinction
+  between claimed precedence and granted authority, which is now
+  [CLAIM-283](CLAIM-283.md) and is Active. That internal conflict is this
+  gap is a further identification, and no case in the record shows it.
+  [CASE-151](../cases.d/CASE-151.md) and [CASE-127](../cases.d/CASE-127.md)
+  illustrate the separation of access from authority, and their notes say
+  they do not show that a motive claimed precedence.
 bears_on:
 - QUESTION-365
 ---
@@ -90,7 +97,7 @@ have been defined on comparable scales".
   granted precedence on one scale. Where they are only ordered, the gap is
   ordinal, as [CLAIM-347](CLAIM-347.md) treats frustration.
 
-## Why it is Proposed
+## What would settle it
 
 Nothing in the record shows a gap and conflict varying together. What
 would settle it is an episode, documented with how the actors evaluated

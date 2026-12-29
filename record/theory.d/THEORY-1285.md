@@ -23,11 +23,16 @@ statement: >-
   action then has as many significations as the individuations it takes part
   in, and a person whose action is refused a collective's recognition
   experiences that as disindividuation
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - individuation
 - agency
@@ -40,13 +45,14 @@ bears_on:
 - QUESTION-011
 - QUESTION-365
 summary: >-
-  Bencherki (2017), [LIT-1901](../literature.d/LIT-1901.md), read in [NOTE-1482](../notes.d/NOTE-1482.md), with Bencherki &
-  Iliadis (2021), [LIT-1922](../literature.d/LIT-1922.md). The proposal of which Bencherki,
-  Brummans & Vézy's "agency without agents" ([LIT-1902](../literature.d/LIT-1902.md)) is a
-  development. Proposed: argued, and illustrated by three excerpts from
-  one documentary. Nothing identifies disindividuation apart from the
-  affect it is inferred from, and the account needs, but disclaims, a
-  standard of whose action it rightly was.
+  Bencherki (2017), [LIT-1901](../literature.d/LIT-1901.md), read in
+  [NOTE-1482](../notes.d/NOTE-1482.md), with Bencherki & Iliadis (2021),
+  [LIT-1922](../literature.d/LIT-1922.md). The proposal of which Bencherki,
+  Brummans & Vézy's "agency without agents"
+  ([LIT-1902](../literature.d/LIT-1902.md)) is a development. It is argued,
+  and illustrated by three excerpts from one documentary. Nothing identifies
+  disindividuation apart from the affect it is inferred from, and the
+  account needs, but disclaims, a standard of whose action it rightly was.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1280 — Proposed; the record's own claim and the parent paper's theory, set beside this reading -->
 

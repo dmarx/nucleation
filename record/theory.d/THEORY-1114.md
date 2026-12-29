@@ -36,7 +36,7 @@ statement: >-
   relative to the differences between it and the rest of the frame
   (metacontrast) and as those differences match expectations about the
   category, and as it does, self-perception is depersonalized
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -54,6 +54,11 @@ history:
     self is circular. Self-categorization theory's salience by fit, for
     instance, is fixed by the comparative context". First application of the
     bounds relation (ADR-094). No other change.
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - social-identity
 - social-science
@@ -64,17 +69,17 @@ source:
 - LIT-1742
 summary: >-
   Self-categorization theory as restated by Turner, Oakes, Haslam and
-  McGarty (1994), [LIT-1794](../literature.d/LIT-1794.md), and reviewed by Hornsey (2008),
-  [LIT-1742](../literature.d/LIT-1742.md). Personal and social identity are levels of
-  self-categorization. Salience is perceiver readiness times fit,
-  comparative fit being the metacontrast ratio. The level, kind, content
-  and prototype structure of self-categories shift with the comparison
-  set: Americans read as less aggressive beside Iraq than beside the
-  Soviet Union, and a group's extreme members become more prototypical in
-  an intergroup context. Proposed: every result in the record comes
+  McGarty (1994), [LIT-1794](../literature.d/LIT-1794.md), and reviewed by
+  Hornsey (2008), [LIT-1742](../literature.d/LIT-1742.md). Personal and
+  social identity are levels of self-categorization. Salience is perceiver
+  readiness times fit, comparative fit being the metacontrast ratio. The
+  level, kind, content and prototype structure of self-categories shift with
+  the comparison set: Americans read as less aggressive beside Iraq than
+  beside the Soviet Union, and a group's extreme members become more
+  prototypical in an intergroup context. Every result in the record comes
   through the theory's authors, reported without data, and the account's
-  stronger claim, that the self is generated rather than stored, is not
-  part of it.
+  stronger claim, that the self is generated rather than stored, is not part
+  of it.
 corroborates:
 - CLAIM-491
 bounds:
