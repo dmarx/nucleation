@@ -46,7 +46,7 @@ summary: >-
   owner's direction of 2026-12-02 ("and yes, go ahead and write expected
   readings where they're still needed"). It was first stated from the
   assistant's prior knowledge, before the work was read; the reading of
-  2026-12-08 (NOTE-2498) confirms it. The wording is the assistant's
+  2026-12-08 ([NOTE-2498](../notes.d/NOTE-2498.md)) confirms it. The wording is the assistant's
   (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-511 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
@@ -69,7 +69,7 @@ pressed, each fail at least one desideratum, leaving corrigibility an open
 problem.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2498.
+It is not quoted from the work; the reading is [NOTE-2498](../notes.d/NOTE-2498.md).
 
 ## Bearing on the record
 

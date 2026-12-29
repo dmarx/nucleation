@@ -43,7 +43,7 @@ summary: >-
   at the owner's direction of 2026-12-02 ("and yes, go ahead and write
   expected readings where they're still needed"). It was first stated from
   the assistant's prior knowledge, before the work was read; the reading of
-  2026-12-08 (NOTE-2467) confirms it. The wording is the assistant's
+  2026-12-08 ([NOTE-2467](../notes.d/NOTE-2467.md)) confirms it. The wording is the assistant's
   (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-728 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
@@ -69,7 +69,7 @@ analogue of that external structure, systems that can read and respond to
 the normative order around them, is what alignment needs.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2467.
+It is not quoted from the work; the reading is [NOTE-2467](../notes.d/NOTE-2467.md).
 
 ## Bearing on the record
 

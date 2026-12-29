@@ -40,7 +40,7 @@ summary: >-
   from the work, attributed at the owner's direction of 2026-12-02 ("and
   yes, go ahead and write expected readings where they're still needed"). It
   was first stated from the assistant's prior knowledge, before the work was
-  read; the reading of 2026-12-08 (NOTE-2540) confirms it. The wording is
+  read; the reading of 2026-12-08 ([NOTE-2540](../notes.d/NOTE-2540.md)) confirms it. The wording is
   the assistant's (Claude, in this session).
 ---
 
@@ -62,7 +62,7 @@ single-agent POMDP, and that a human demonstrating as if alone, as inverse
 reinforcement learning assumes, can be suboptimal in the game.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2540.
+It is not quoted from the work; the reading is [NOTE-2540](../notes.d/NOTE-2540.md).
 
 ## Bearing on the record
 

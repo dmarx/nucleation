@@ -32,7 +32,7 @@ summary: >-
   owner's direction of 2026-11-26 ("even deferred, you can still attribute
   to those works the theories we expect to draw from them"). It was first
   stated from the assistant's prior knowledge, before the work was read; the
-  reading of 2026-12-08 (NOTE-2497) confirms it. The wording is the
+  reading of 2026-12-08 ([NOTE-2497](../notes.d/NOTE-2497.md)) confirms it. The wording is the
   assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
@@ -47,7 +47,7 @@ Van Kleef, the emotions as social information (EASI) model (2009).
 Van Kleef proposes that one person's emotional expressions regulate another's behaviour by two routes, inferential processes, in which the observer infers the expresser's feelings, appraisals and intentions, and affective reactions, in which the expression evokes emotion or liking in the observer; which route prevails depends on the observer's motivation and ability to process the information and on the perceived appropriateness of the expression.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2497.
+It is not quoted from the work; the reading is [NOTE-2497](../notes.d/NOTE-2497.md).
 
 ## Bearing on the record
 

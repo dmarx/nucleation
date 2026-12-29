@@ -39,7 +39,7 @@ summary: >-
   owner's direction of 2026-12-02 ("and yes, go ahead and write expected
   readings where they're still needed"). It was first stated from the
   assistant's prior knowledge, before the work was read; the reading of
-  2026-12-08 (NOTE-2534) confirms it. The wording is the assistant's
+  2026-12-08 ([NOTE-2534](../notes.d/NOTE-2534.md)) confirms it. The wording is the assistant's
   (Claude, in this session).
 ---
 
@@ -60,7 +60,7 @@ could reflectively endorse, by such routes as an overlapping consensus, a
 veil of ignorance or social choice.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2534.
+It is not quoted from the work; the reading is [NOTE-2534](../notes.d/NOTE-2534.md).
 
 ## Bearing on the record
 

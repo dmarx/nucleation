@@ -50,7 +50,7 @@ summary: >-
   attributed at the owner's direction of 2026-12-04 ("file anticipated
   readings from here forward. register the LITs deferred."). It was first
   stated from the assistant's prior knowledge, before the work was read; the
-  reading of 2026-12-08 (NOTE-2519) confirms it with corrections, which the
+  reading of 2026-12-08 ([NOTE-2519](../notes.d/NOTE-2519.md)) confirms it with corrections, which the
   statement carries. The wording is the assistant's (Claude, in this
   session).
 ---
@@ -65,7 +65,7 @@ Dwork and colleagues, generalization in adaptive data analysis and holdout reuse
 Dwork, Feldman, Hardt, Pitassi, Reingold and Roth define the max-information between a dataset and the output of an analysis, show that bounding it bounds the probability that an adaptively chosen analysis behaves on the data as it would not on fresh data, that differential privacy and short description length both bound it and that the bounds compose; their Thresholdout mechanism consults the holdout only when the training and holdout estimates differ by more than a noisy threshold, then returns a noised holdout value, so that many adaptive queries can be checked with a holdout whose size grows only logarithmically in the number of queries, given a budget of detected overfitting events.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2519.
+It is not quoted from the work; the reading is [NOTE-2519](../notes.d/NOTE-2519.md).
 
 ## Bearing on the record
 

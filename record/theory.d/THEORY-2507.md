@@ -37,7 +37,7 @@ summary: >-
   from the work, attributed at the owner's direction of 2026-12-04 ("file
   anticipated readings from here forward. register the LITs deferred."). It
   was first stated from the assistant's prior knowledge, before the work was
-  read; the reading of 2026-12-08 (NOTE-2536) confirms it. The wording is
+  read; the reading of 2026-12-08 ([NOTE-2536](../notes.d/NOTE-2536.md)) confirms it. The wording is
   the assistant's (Claude, in this session).
 ---
 
@@ -58,7 +58,7 @@ a weighted sum of species that the reactions leave unchanged, then no siphon
 can be emptied, and the network is persistent for all positive kinetics in a
 broad class. The condition is checked on the network's graph, not by solving
 its dynamics. This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2536.
+It is not quoted from the work; the reading is [NOTE-2536](../notes.d/NOTE-2536.md).
 
 ## Bearing on the record
 

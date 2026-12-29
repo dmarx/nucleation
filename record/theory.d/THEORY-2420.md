@@ -47,7 +47,7 @@ summary: >-
   at the owner's direction of 2026-12-04 ("file anticipated readings from
   here forward. register the LITs deferred."). It was first stated from the
   assistant's prior knowledge, before the work was read; the reading of
-  2026-12-08 (NOTE-2532) confirms it with corrections, which the statement
+  2026-12-08 ([NOTE-2532](../notes.d/NOTE-2532.md)) confirms it with corrections, which the statement
   carries. The wording is the assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2619, ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
@@ -62,7 +62,7 @@ Recht and colleagues, do ImageNet classifiers generalize to ImageNet? (2019).
 Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10 and ImageNet by following the original data-collection procedures and evaluated many published models on them; accuracy fell by several to more than ten percentage points, yet the models' order was largely kept and accuracy on the new sets was close to a linear function of accuracy on the old, so gains on the original test sets mostly transferred; they attribute the drop to the new sets' slightly harder distribution rather than to adaptive overfitting from years of reuse.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2532.
+It is not quoted from the work; the reading is [NOTE-2532](../notes.d/NOTE-2532.md).
 
 ## Bearing on the record
 

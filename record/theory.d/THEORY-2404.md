@@ -43,7 +43,7 @@ summary: >-
   direction of 2026-12-02 ("and yes, go ahead and write expected readings
   where they're still needed"). It was first stated from the assistant's
   prior knowledge, before the work was read; the reading of 2026-12-08
-  (NOTE-2528) confirms it. The wording is the assistant's (Claude, in this
+  ([NOTE-2528](../notes.d/NOTE-2528.md)) confirms it. The wording is the assistant's (Claude, in this
   session).
 ---
 
@@ -65,7 +65,7 @@ against collusion improve on simple baselines in the trade between safety
 and usefulness.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2528.
+It is not quoted from the work; the reading is [NOTE-2528](../notes.d/NOTE-2528.md).
 
 ## Bearing on the record
 

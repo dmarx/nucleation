@@ -30,7 +30,7 @@ summary: >-
   of 2026-11-26 ("even deferred, you can still attribute to those works the
   theories we expect to draw from them"). It was first stated from the
   assistant's prior knowledge, before the work was read; the reading of
-  2026-12-08 (NOTE-2471) confirms it. The wording is the assistant's
+  2026-12-08 ([NOTE-2471](../notes.d/NOTE-2471.md)) confirms it. The wording is the assistant's
   (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
@@ -45,7 +45,7 @@ Scarantino, the theory of affective pragmatics (2017).
 Scarantino proposes that emotional expressions, like utterances, do more than express: beside expressing an emotion, an expression can direct others to act, represent how things are, and commit the expresser to a future course, so that expressions are means of social influence whose functions a pragmatics of emotion should classify, as speech-act theory classifies utterances.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2471.
+It is not quoted from the work; the reading is [NOTE-2471](../notes.d/NOTE-2471.md).
 
 ## Bearing on the record
 

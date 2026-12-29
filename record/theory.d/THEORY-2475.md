@@ -47,7 +47,7 @@ summary: >-
   to draw from the work, attributed at the owner's direction of 2026-12-04
   ("file anticipated readings from here forward. register the LITs
   deferred."). It was first stated from the assistant's prior knowledge,
-  before the work was read; the reading of 2026-12-08 (NOTE-2489) confirms
+  before the work was read; the reading of 2026-12-08 ([NOTE-2489](../notes.d/NOTE-2489.md)) confirms
   it with corrections, which the statement carries. Filed from A's survey of
   research on organizational autonomy, which the owner pasted on 2026-12-05.
   The wording is the assistant's (Claude, in this session).
@@ -70,7 +70,7 @@ produces and that, triggered by perturbations, modulate which of its
 constitutive constraints operate and so steer it among viable regimes.
 
 This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2489.
+It is not quoted from the work; the reading is [NOTE-2489](../notes.d/NOTE-2489.md).
 
 ## Bearing on the record
 

@@ -44,7 +44,7 @@ summary: >-
   the work, attributed at the owner's direction of 2026-12-04 ("file
   anticipated readings from here forward. register the LITs deferred."). It
   was first stated from the assistant's prior knowledge, before the work was
-  read; the reading of 2026-12-08 (NOTE-2480) confirms it with corrections,
+  read; the reading of 2026-12-08 ([NOTE-2480](../notes.d/NOTE-2480.md)) confirms it with corrections,
   which the statement carries. The wording is the assistant's (Claude, in
   this session).
 ---
@@ -66,7 +66,7 @@ and returns two; the others are cycles of several reactions. The authors
 argue that the type of core shapes how autocatalytic systems grow and
 compete, so that the diversity of autocatalytic chemistry is organized by a
 few motifs. This is the account as the record expected it before the work was read.
-It is not quoted from the work; the reading is NOTE-2480.
+It is not quoted from the work; the reading is [NOTE-2480](../notes.d/NOTE-2480.md).
 
 ## Bearing on the record
 
