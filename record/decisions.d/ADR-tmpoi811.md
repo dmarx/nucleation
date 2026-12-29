@@ -9,7 +9,7 @@ date: '2026-12-29'
 summary: >-
   At the owner's word, a `short_label` field, 24 characters at most, names a
   document where its title is too long. The graph on a document's page shows it in
-  place of the code. Delegated workers write it under BRIEF-032, and a close
+  place of the code. Delegated workers write it under [BRIEF-032](../briefs.d/BRIEF-032.md), and a close
   reading takes its paper's. It is optional until every document has one, and then
   required, as in the anthology. Rejected: cutting titles, and requiring the field
   from the start.
@@ -25,7 +25,7 @@ kind, and nothing about what they were. Titles here are statements, and few fit
 under a dot.
 
 The anthology met the same problem and now has a label on every document (its
-ANTH-ADR-076). The owner asked for the same here on 2026-12-29.
+[ANTH-ADR-076](https://github.com/dmarx/anthology-of-the-sota/blob/main/record/decisions.d/ADR-076.md)). The owner asked for the same here on 2026-12-29.
 
 ## Decision
 
@@ -34,7 +34,7 @@ ANTH-ADR-076). The owner asked for the same here on 2026-12-29.
   cuts, and unique within a kind. LINE and WORK documents have none: the graph
   does not draw `line` or `works`.
 - **A close reading's label is its paper's**, derived, as its tags are.
-- **BRIEF-032 says how to write one.** A worker reads a worksheet of titles,
+- **[BRIEF-032](../briefs.d/BRIEF-032.md) says how to write one.** A worker reads a worksheet of titles,
   statements and links and proposes labels; it changes no document.
   `scratch/tools/short_labels.py` prints the worksheet, checks the labels and
   writes them.
