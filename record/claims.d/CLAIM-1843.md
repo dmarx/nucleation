@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpky5oa
 title: 'Allocating a primitive is not integrating it: a new token, relation or abstraction is stored work only once its consumer can use it and its consequences are kept'
+short_label: "New concepts need uptake"
 statement: >-
   Establishing a representational primitive (allocating a token to a
   sequence, introducing a relation type, naming an abstraction), acquiring its

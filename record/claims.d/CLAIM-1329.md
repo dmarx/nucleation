@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpupcws
 title: 'Productive misunderstanding detects a distinction'
+short_label: "Useful misunderstanding"
 statement: >-
   A misunderstanding is productive when identifying and clarifying the
   ambiguity it exposes is the detection of, and a reorganization around, a

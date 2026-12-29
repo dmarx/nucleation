@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt8x7l
 title: 'When frustration forces operative thwarting'
+short_label: "When frustration thwarts"
 statement: >-
   Structural frustration of a set of demands forces, under every attainable
   arrangement, some member whose demand is unmet while it acts toward it,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpko4rw
 title: 'group entity'
+short_label: "Group entity"
 statement: >-
   group entity, as distinct from a category of members
 version: 2

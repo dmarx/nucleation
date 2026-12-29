@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp9h08b
 title: 'On one dynamical model, compare a fixed preexisting partition, one recovered from measured dynamics, and one produced by coupling to an apparatus, and ask whether they make different counterfactual predictions'
+short_label: "Compare unit partitions"
 version: 3
 history:
 - version: 3

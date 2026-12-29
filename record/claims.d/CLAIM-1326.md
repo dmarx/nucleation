@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu77ve
 title: 'Reliance holds obligation past original reasons'
+short_label: "Reliance sustains duties"
 statement: >-
   An implicit contract's operative obligation, once normalized by the
   recipient's reliance, can be held by that reliance past the provider's

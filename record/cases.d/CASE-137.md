@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpsp3d4
 title: 'Clive Wearing'
+short_label: "Clive Wearing"
 statement: >-
   Clive Wearing: a musician left by encephalitis with almost no memory of
   his past and none of the last minutes, who still plays, sight-reads and

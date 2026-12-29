@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpkaje4
 title: 'Inquiry is specification that can revise answers'
+short_label: "Inquiry as specification"
 statement: >-
   Inquiry in the record is a form of specification that can revise what an
   answer could be, reflexive when its language, answer space, interventions,

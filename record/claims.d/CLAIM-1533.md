@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjzkiw
 title: 'A producer charged only for its own verification verifies less than the organization needs'
+short_label: "Verification externality"
 version: 2
 history:
 - version: 2

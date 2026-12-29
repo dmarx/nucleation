@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4zii5
 title: 'Normative capture is self-sealing'
+short_label: "Normative capture"
 statement: >-
   An asymmetric arrangement can come to supply the standard by which
   complaints against it are judged, so that a party objecting to its terms

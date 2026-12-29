@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph131t
 title: 'Performative stability is the Campbell effect with the Goodhart effect retrained away'
+short_label: "Stability keeps Campbell"
 statement: >-
   A ranking retrained on the web its last version induced removes, at a
   performatively stable point, its Goodhart effect, since a stable ranking is

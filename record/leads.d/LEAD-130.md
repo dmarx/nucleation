@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpnbtdx
 title: 'Read the works on epistemic oppression and exploitation'
+short_label: "Read on epistemic harms"
 version: 1
 stage: idea
 delegation: agent

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0i6c0
 title: 'Reliance alone does not make something owed'
+short_label: "Relied on is not owed"
 statement: >-
   Repetition and reliance can turn a discretionary contribution into an
   operative obligation, whose withdrawal is treated as a breach, with no

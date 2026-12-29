@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp54sd0
 title: "Thresholdout's second branch stands: Nissim and Stemmer's transfer holds as Dwork and colleagues use it, with one constant of Lemma 24 short"
+short_label: "Nissim-Stemmer holds"
 statement: >-
   Nissim and Stemmer's transfer theorem, on which the second branch of
   Thresholdout's guarantee rests (Lemma 24's n1 and the √B term of

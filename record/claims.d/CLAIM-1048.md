@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp812ex
 title: 'Best pseudo-self is an integrated organization'
+short_label: "Integrated pseudo-selves"
 statement: >-
   A stronger candidate for a pseudo-self than a crowd answering questions or
   an ensemble run by an external controller is an organization with

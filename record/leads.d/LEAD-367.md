@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmppd6ho
 title: 'Build a synthetic environment with informational and formative experiences under a shared budget, crossed by interaction, question distribution and representational organization, and test whether learners predict formative benefits that non-myopic design over beliefs does not'
+short_label: "Build a learning testbed"
 version: 2
 history:
 - version: 2

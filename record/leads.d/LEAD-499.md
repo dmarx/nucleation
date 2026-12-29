@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpwfk03
 title: 'Read Bouyer et al. on the tsetse fly, with Kaebnick et al., Callies and Rohwer, Koplow and Preston, for whether eliminating a harmful species may go beyond where it harms, and who may decide an irreversible extinction'
+short_label: "Read on eradication"
 version: 1
 stage: specified
 method:

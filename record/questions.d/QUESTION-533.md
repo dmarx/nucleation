@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpg48pb
 title: "What is a transactive capacity of an organization, a competence usable only through what its members know of who can do what, of what is legible to whom and of who may authorize its use, and can the same competences be differently usable under different governance arrangements while the members' own capabilities are unchanged?"
+short_label: "Transactive capacity?"
 version: 1
 tags:
 - social-ontology

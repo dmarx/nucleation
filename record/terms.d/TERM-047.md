@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpl89dv
 title: 'jurisdiction'
+short_label: "Jurisdiction (of a will)"
 statement: >-
   jurisdiction of a will-organization
 version: 2

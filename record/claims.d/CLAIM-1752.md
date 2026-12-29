@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfb5hi
 title: 'The same research activity can build a community''s productive capacity while depleting its evaluative capacity'
+short_label: "Progress depletes tests"
 statement: >-
   One body of research activity can increase a community's productive
   capacity while depleting the evaluative capacity of the instruments

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpu0tg2
 title: 'ordinal potential'
+short_label: "Ordinal potential"
 statement: >-
   ordinal potential: of a negotiation over a finite set of options in a
   window of time, an ordering of the options that every move winning one of

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpg35rg
 title: 'Curation is a consumption that drives further consumption of a selection of what is available, and the producer''s filtering is quality assurance'
+short_label: "Curation as consumption"
 version: 1
 role: thesis
 warrant: interpretive

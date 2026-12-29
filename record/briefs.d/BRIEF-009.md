@@ -2,6 +2,7 @@
 number: 9
 status: Active
 title: Judge whether a lead can be delegated to an agent
+short_label: "Judge lead delegability"
 slug: judge-delegation
 summary: judging, for each of a list of LEADs, whether an agent could carry it out
   alone, and writing the `delegation` field

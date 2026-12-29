@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpwnh9a
 title: 'Two strings and one spare token: the tokenizer that minimizes expected token count reverses with the workload'
+short_label: "Two strings, one token"
 statement: >-
   Over the alphabet {a, b, c, d} with a vocabulary budget of five tokens,
   so that one composite token is spare, and a workload that asks for the

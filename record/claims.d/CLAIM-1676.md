@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgfqi6
 title: 'The duty of intelligibility binds the receiver and the institution as well as the producer'
+short_label: "Clarity is a shared duty"
 statement: >-
   A duty to keep one's work intelligible to those who must act on it runs
   both ways: the acting agent owes reasonable efforts to render the work

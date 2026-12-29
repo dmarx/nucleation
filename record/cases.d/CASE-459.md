@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpbhs6f
 title: 'K-Tokeniser: clinical ontologies built into a tokenizer'
+short_label: "Ontologies in tokenizers"
 statement: >-
   Hasan and colleagues (2024 preprint, published 2025 under a revised
   title), as A reports them, build knowledge from clinical ontologies into

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp8lbdb
 title: 'Distributed agency: ten parts, no further claim'
+short_label: "Distributed agency"
 statement: >-
   The distributed-agency line is ten part accounts, of conferral and
   authority, of availability before a deadline, of partners coming to depend

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprbieu
 title: 'Linear tests see only the mean representation'
+short_label: "Linear tests see means"
 statement: >-
   Linear tests of a representation see a distribution only through its mean
   representation: their largest disagreement is the dual norm of the

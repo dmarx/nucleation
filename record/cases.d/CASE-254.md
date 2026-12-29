@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpvq90k
 title: 'One surface failure, several hidden causes'
+short_label: "One failure, many causes"
 statement: >-
   A proposed study: one surface failure, a valid objection that leaves an
   accepted conclusion unchanged, generated with different hidden causes, for

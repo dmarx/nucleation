@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpo4pxh
 title: 'shared perspective (restorative)'
+short_label: "Restorative shared view"
 statement: >-
   shared perspective, of a population, as against correlated responses and
   socially learned norms, restorative reading: members whose interpretive

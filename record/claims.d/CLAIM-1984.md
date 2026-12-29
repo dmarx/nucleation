@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppbia4
 title: 'Innocence of constitution, harm in existence and no entitlement to the means of survival can hold together'
+short_label: "Innocent yet unentitled"
 statement: >-
   A being whose survival requires taking from others can at once be
   innocent of its constitution, which it did not choose, harmful in its

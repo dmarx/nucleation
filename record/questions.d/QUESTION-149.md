@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpogcb0
 title: 'In released language models, do the relational linear properties reported so far lie in the subspaces that enter the logits, with Γ ⊆ N and Γ_q ⊆ M, so that they are properties of the distribution and not of one fitted model?'
+short_label: "Is LM linearity shared?"
 version: 1
 tags:
 - representation-learning

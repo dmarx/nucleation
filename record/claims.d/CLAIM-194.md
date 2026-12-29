@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprrjrd
 title: 'Gap test cannot tell made from imposed boundaries'
+short_label: "Gap test blind to origin"
 statement: >-
   A gap or coupling criterion cannot tell a boundary a system produces from
   one imposed on it: a membrane the cell makes and a beam joining two

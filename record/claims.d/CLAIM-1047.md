@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7z7si
 title: 'Nationals are not counted as the old Senators'
+short_label: "Nationals seen as Expos"
 statement: >-
   No public statement found by the league's reported count, the club or its
   supporters counts the 2005 Washington Nationals as the original Washington

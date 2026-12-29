@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxmcgr
 title: "Does Landauer's bound hold without assuming reversible microdynamics, and does any logically reversible operation have a positive entropy floor?"
+short_label: "Is Landauer circular?"
 version: 1
 tags:
 - thermodynamics

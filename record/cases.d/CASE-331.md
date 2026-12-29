@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpb4hg0
 title: 'Modular-addition checkpoints, Fourier triads'
+short_label: "Modular addition triads"
 statement: >-
   A modular-addition checkpoint study run on CPU: in 25 small attention-free
   networks trained on addition mod 37, the share of the logits' Fourier

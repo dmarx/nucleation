@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2k0r2
 title: 'Rich-get-richer and criticality: opposite routes'
+short_label: "Two routes to power laws"
 statement: >-
   Rich-get-richer processes and criticality reach power laws by almost
   opposite routes, the first by reinforcing differences and the second by

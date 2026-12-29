@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpshzxc
 title: 'Sufficiency deficiency is monotone, closure isn''t'
+short_label: "Closure isn't monotone"
 statement: >-
   For one state law, one intervention distribution and one outcome, a
   deficiency of sufficiency cannot increase under refinement: if T₁ = g∘T₂

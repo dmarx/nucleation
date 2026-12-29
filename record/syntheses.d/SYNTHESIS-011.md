@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmprnoj1
 title: 'Transport and will-organization are one model'
+short_label: "Transport-will mapping"
 statement: >-
   The pragmatic-transport and will-organization lines describe one model, an
   organization of operators that act on a shared interpretive state under a

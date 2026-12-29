@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpmmql8
 title: 'Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowers the capacity to contest it, and what builds that capacity instead'
+short_label: "Read prison and politics"
 version: 2
 history:
 - version: 2

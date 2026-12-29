@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp5i0v5
 title: 'Does keeping a maintained organization precise cost dissipation in proportion to the precision, so that how exactly a self-maintaining structure holds its state is bounded by what it spends, and does that bound separate organizations that persist from structures that merely last?'
+short_label: "Price of precise upkeep?"
 version: 2
 history:
 - version: 2

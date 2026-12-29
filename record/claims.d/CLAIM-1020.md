@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp41bjo
 title: 'Final-layer-norm bias fixes a common component'
+short_label: "Layer-norm bias offset"
 statement: >-
   When a language model's logit representation is the output of a final
   layer norm with a bias, every context representation has the same

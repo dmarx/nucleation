@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpz762n
 title: 'Sensor-channel ladder and a learning forager'
+short_label: "Sensor ladder to forager"
 statement: >-
   A simulated ladder on one sensor channel and a forager that learns its own
   warning signs: a fail-safe relay acts on an absence and keeps nothing, a

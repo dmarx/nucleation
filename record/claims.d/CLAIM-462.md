@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbf8uv
 title: 'Effectiveness can grow as correctability decays'
+short_label: "Effective, uncorrectable"
 statement: >-
   An arrangement of institutions can keep, or increase, its capacity for
   effective action while its capacity to be effectively corrected by others

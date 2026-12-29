@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwl8y8
 title: 'Scale-free correlations without heavy tails'
+short_label: "Scale-free without tails"
 statement: >-
   Scale-free correlations do not need heavy-tailed marginals: a Gaussian
   field with a power-law spectrum has Gaussian values at every point, so

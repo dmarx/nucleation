@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpb8gee
 title: 'Compare two arrangements whose overseer has the same authority and resources and that differ only in how fast the acting institution can act'
+short_label: "Test oversight vs speed"
 version: 3
 stage: specified
 delegation: agent

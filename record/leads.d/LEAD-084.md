@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpein2j
 title: 'Find conditions under which a reduced process has a finite-dimensional Markovian augmentation beyond the scalar linear Gaussian case'
+short_label: "Make processes Markovian"
 version: 3
 history:
 - version: 2

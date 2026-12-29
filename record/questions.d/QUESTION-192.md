@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpx46z2
 title: 'Does lazy-regime training leave the within-class variability of a network''s features at its initial value beyond one-dimensional, zero-bias, two-class data, where the tangent and initialization kernels are not proportional?'
+short_label: "Do lazy nets keep NC1?"
 version: 1
 tags:
 - learning-theory

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk92i9
 title: 'Part of developmental intelligence is anticipating the inductive biases an acquisition introduces, so that an organization selects some of the conditions under which it will later select hypotheses'
+short_label: "Foresee acquired biases"
 statement: >-
   If intelligence is a model of how acquiring a capability transforms the
   distribution of questions an inquiry reaches, part of it is anticipating

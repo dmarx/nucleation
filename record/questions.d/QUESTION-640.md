@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpkj4cf
 title: 'Where does merge interference live: in coordinates, in subspaces of the updates, or in activations, and which test separates sign, magnitude along shared directions and function-space leakage?'
+short_label: "Where merges interfere?"
 version: 1
 tags:
 - loss-landscapes

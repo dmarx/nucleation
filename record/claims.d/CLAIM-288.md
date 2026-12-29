@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzn7l2
 title: 'Modeller-fixed objectives set the norms'
+short_label: "Modeller sets the norms"
 statement: >-
   In a population whose operators each maximize an objective the modeller
   fixed, the norms the organization appears to maintain are set by the

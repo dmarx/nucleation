@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9vzzs
 title: 'A simple service becomes complex over a long enough horizon'
+short_label: "Services grow complex"
 statement: >-
   How complex a service is depends on the horizon over which it must
   operate and on the portfolio of consumers with competing demands it

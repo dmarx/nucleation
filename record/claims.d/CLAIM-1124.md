@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk8zw2
 title: 'Cheapest memory keeps the interventional partition'
+short_label: "Cheap memory is causal"
 statement: >-
   In a percept–action loop whose context matters only to what the action
   does and whose sticky nuisance matters only to prediction, the cheapest

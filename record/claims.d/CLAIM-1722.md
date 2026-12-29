@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp576hi
 title: 'Where another party can generate demands on a person''s regulation more cheaply than the person can meet them, the person can keep the ability to resist each one and still lose effective autonomy, so an opportunity to decline is not a guarantee'
+short_label: "Refusing can exhaust you"
 statement: >-
   When another party can generate demands on a person's regulatory
   resources at lower marginal cost than the person bears to meet each, the

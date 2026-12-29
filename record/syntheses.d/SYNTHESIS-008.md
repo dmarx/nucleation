@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmpxwffr
 title: 'Structural frustration forces an unmet actor'
+short_label: "Frustration to thwarting"
 statement: >-
   Structural frustration of a set of demands forces, under every attainable
   arrangement, some member whose demand is unmet while it acts toward it,

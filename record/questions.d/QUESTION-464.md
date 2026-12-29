@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuby8o
 title: 'When an organized whole''s trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted?'
+short_label: "Purpose drift from what?"
 version: 3
 history:
 - version: 2

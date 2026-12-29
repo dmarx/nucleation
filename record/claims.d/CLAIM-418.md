@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9jg87
 title: 'A perspective does not make an agent'
+short_label: "Perspective isn't agency"
 statement: >-
   Possessing, enacting or being shaped by an organizational perspective does
   not establish an independent agent, and perspectival, agential and

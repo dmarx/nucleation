@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpo59pd
 title: 'Intervention discriminates only within its scope'
+short_label: "Interventions need scope"
 statement: >-
   A targeted intervention discriminates implementations matched in behaviour
   only relative to its declared scope: in a small gridworld, writing a

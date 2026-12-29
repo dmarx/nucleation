@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2udg5
 title: 'The emergence of intelligence is observable as the acquisition of increasingly fine, reliable and usable distinctions about the consequences of formative activity'
+short_label: "Intelligence grows finer"
 statement: >-
   The development of intelligence in a learner can be observed, through
   the longitudinal growth of the resolution with which it predicts the

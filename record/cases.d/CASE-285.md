@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpdn372
 status: Active
 title: 'Oversight against speed of irreversibility'
+short_label: "Two speeds, one overseer"
 statement: >-
   A proposed study: two arrangements whose overseer has the same authority
   and resources differ only in how fast the acting institution can make its

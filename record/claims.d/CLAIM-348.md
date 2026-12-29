@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp679hm
 title: 'No coarse-graining is normatively adequate per se'
+short_label: "No neutral aggregation"
 statement: >-
   No coarse-graining is normatively adequate in general because it preserves
   stability, prediction or aggregate performance: a description adequate for

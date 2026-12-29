@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmp0p4qy
 title: 'The night of 2026-11-21 after the first retrospective: staging and its first promotion, the dialectic regime and the conventions it grew, a local reading of First Contact and an adoption review that adopted 34 decisions; what went right was fitting the tooling to the work and the owner steering by interjection, and what went wrong was a few errors of the assistant''s that the regime let travel further before the owner caught them'
+short_label: "First night of staging"
 version: 1
 tags:
 - record

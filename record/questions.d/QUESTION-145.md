@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpm0s0z
 title: 'In trained models, do the features'' dimensionality-weighted projectors sum to the identity on their span, as they do in the exact polytope and tegum configurations of uniform superposition?'
+short_label: "Trained features a POVM?"
 version: 1
 tags:
 - representation-learning

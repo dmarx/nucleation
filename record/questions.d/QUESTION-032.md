@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp540a1
 title: 'Relative to a level of description and a target, what makes a factor of a system an agent, and what further makes it a willed agent?'
+short_label: "What makes an agent?"
 version: 4
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnd4u4
 title: 'Verbalizing an intermediate achievement in thinking tokens can make it available to computational consumers that could not use its earlier encoding, a coordination surface the model builds for itself'
+short_label: "Verbalizing shares state"
 statement: >-
   A model can hold an intermediate achievement in an activation pattern
   that only specialized computations use; verbalizing it in thinking

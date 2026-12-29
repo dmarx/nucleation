@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8dhf2
 title: 'An arrangement can keep the observable consequences of an endorsement while removing the evaluative act that would warrant reading them as one'
+short_label: "Taking part isn't assent"
 statement: >-
   An institutional arrangement can preserve the observable consequences of
   an endorsement while removing the evaluative act that would ordinarily

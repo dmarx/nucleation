@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppwlf2
 title: 'Dependence can fix what a duty requires without grounding the duty'
+short_label: "Dependence shapes duties"
 statement: >-
   Epistemic dependence of one agent on another need not ground an
   obligation of its own; where an obligation is independently warranted,

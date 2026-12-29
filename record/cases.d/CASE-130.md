@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp859e4
 title: 'Gracie jiu-jitsu against luta livre'
+short_label: "Jiu-jitsu vs luta livre"
 statement: >-
   Gracie jiu-jitsu against luta livre: two Brazilian grappling traditions
   whose contests were fought over the rules as well as under them, and whose

@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpfk582
 title: 'Build the coupled meaning-influence model with its linearization, and place a reduced form of it inside its predecessor models or find a phenomenon it produces that they cannot'
+short_label: "Model meaning-influence"
 version: 2
 history:
 - version: 2

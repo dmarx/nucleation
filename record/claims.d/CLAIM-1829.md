@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpza7vw
 title: 'A computation can be valued for how it reorganizes later computation, as a lemma or a notation does, as well as for what it contributes to the present solution'
+short_label: "Computation pays later"
 statement: >-
   Computation is an action whose value includes, beyond its contribution
   to the present decision, its effect on the organization of later

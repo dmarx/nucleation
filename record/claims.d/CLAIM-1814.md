@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpuqz9g
 title: 'Allocating all inquiry by present estimates of developmental value can exclude the experiences through which those estimates would improve, so protected exploration maintains intelligence'
+short_label: "Protect some exploration"
 statement: >-
   An organization that allocates all its inquiry according to its present
   estimates of developmental value can systematically exclude the

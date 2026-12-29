@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqnmo4
 title: 'Performed affect and praise are the cheapest approval signals an assistant can supply'
+short_label: "Praise is a cheap signal"
 statement: >-
   An assistant's performed amazement, delight or excitement and its
   praise of a user's question or idea produce the felt rightness and

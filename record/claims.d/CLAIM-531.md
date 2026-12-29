@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpr242r
 title: 'Entrenchment does not give closure'
+short_label: "Entrenched isn't closed"
 statement: >-
   Generative entrenchment does not by itself give organizational closure: an
   entrenched core, which later interactions depend on so that perturbing it

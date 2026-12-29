@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpy1k4c
 title: 'Simulate the population comparisons the authority-grant claims name: role-indexed against scalar grants, and operators bound by the two grant conditions'
+short_label: "Simulate role grants"
 version: 2
 history:
 - version: 2

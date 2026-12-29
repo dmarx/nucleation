@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu2dsm
 title: 'Positive-pair operator is Hilbert–Schmidt iff χ²'
+short_label: "Pair operator needs χ²"
 statement: >-
   For a symmetric positive-pair distribution with marginal p, the
   conditional-expectation operator on L²(p) has the density ratio K⁺ as its

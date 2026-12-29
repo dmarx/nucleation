@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpw48ey
 title: 'Read the robustness and insider-threat sources for the governance trade-off'
+short_label: "Read on insider threats"
 version: 1
 stage: idea
 delegation: agent

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphnxf0
 title: 'Leave-one-out delegation ignores own grants'
+short_label: "Leave-one-out delegation"
 statement: >-
   Multi-hop delegation can keep an operator's authority exactly independent
   of its own grants: under leave-one-out damped delegation, which counts the

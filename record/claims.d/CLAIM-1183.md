@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvqmwc
 title: 'Only unrewritable beacons improve accuracy'
+short_label: "Only fixed beacons help"
 statement: >-
   In a simulated sensor network whose correspondences drift, revision
   improves prediction on positions the network did not choose only when it

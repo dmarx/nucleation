@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpoxhqq
 title: 'Parasite control is not intentional agency'
+short_label: "Parasites aren't agents"
 statement: >-
   Behaviour-manipulating parasites show one organism's selected adaptations
   controlling another's behaviour through the host's own machinery, not

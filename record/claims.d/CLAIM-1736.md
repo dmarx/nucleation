@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpaj5a7
 title: 'Protecting an evaluation channel from revision does not preserve its corrective capacity, since repeated disclosure can deplete its validity without changing it'
+short_label: "Protected tests wear out"
 statement: >-
   Protecting an evaluation channel from revision by the process it
   evaluates is insufficient to preserve its corrective capacity: the

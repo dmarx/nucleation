@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5yg8i
 title: 'Compare contract forms within one jurisdiction, for whether how a contractor is paid steers which way it distorts the conduct record it writes'
+short_label: "Compare prison contracts"
 version: 1
 stage: idea
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4uj40
 title: 'Virality and generativity come apart'
+short_label: "Viral memes may not seed"
 statement: >-
   A meme's virality and its generativity come apart: how often and how
   faithfully it is copied does not fix how much organization forms around

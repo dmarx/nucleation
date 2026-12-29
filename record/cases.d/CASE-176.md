@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmps5qp3
 title: 'The US Institute of Peace, 2025–2026'
+short_label: "US Institute of Peace"
 statement: >-
   The United States Institute of Peace, 2025–2026: its board removed and its
   building entered by DOGE staff with police assistance before any court

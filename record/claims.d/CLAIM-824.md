@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpiervv
 title: 'Growth with a floor gives a power-law tail'
+short_label: "Growth floor, power tail"
 statement: >-
   Multiplicative growth with independent, identically distributed returns
   gives a lognormal cross-section, not a power law, but the same growth with

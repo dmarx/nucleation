@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn78rt
 title: 'When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence?'
+short_label: "Same group, new members?"
 version: 9
 history:
 - version: 4

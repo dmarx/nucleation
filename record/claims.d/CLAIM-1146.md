@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpo7kx7
 title: 'Physical phenomena witness the regress of anchors'
+short_label: "Physics checks anchors"
 statement: >-
   Mechanics is grounded in physical phenomena, so the regress of anchors has
   an independent witness to certify from

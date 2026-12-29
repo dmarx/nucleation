@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpwmg3h
 title: 'Public theatres of colonial Saint-Domingue'
+short_label: "Saint-Domingue theatres"
 statement: >-
   The public theatres of colonial Saint-Domingue, 1764 to the Revolution, as
   reported: an institution of French cultural prestige to which enslaved

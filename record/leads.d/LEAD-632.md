@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow114
 title: Decide whether a sequence layer that is defined as a learner counts
   as an exact train-then-predict identity
+short_label: "Built-in learner counts?"
 stage: specified
 delegation: human
 method:

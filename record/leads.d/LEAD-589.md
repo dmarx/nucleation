@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the instrumental-convergence theory's `rivals` edge
   to the persistent-maximizer theory narrows, now that Bostrom read first-hand
   conditions convergence more than credited
+short_label: "Narrow Bostrom rivalry?"
 stage: specified
 delegation: human
 method:

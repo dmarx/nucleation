@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpkr27f
 title: 'Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate'
+short_label: "Read on extended contact"
 version: 2
 stage: idea
 delegation: agent

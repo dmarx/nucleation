@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpi9mte
 title: 'Run the crossed intervention on a conventionally trained network: change the optimizer with the network fixed, and disrupt a learned state with the optimizer fixed'
+short_label: "Cross optimizer and net"
 version: 3
 history:
 - version: 2

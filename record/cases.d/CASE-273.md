@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp86zrj
 title: 'Orthogonal task updates that interact'
+short_label: "Orthogonal task updates"
 statement: >-
   Orthogonal task updates can interact: for f_w(x) = (w·x)², the updates (1,
   0) and (0, 1) from w = 0 are orthogonal, yet at x = (1, 1) their joint

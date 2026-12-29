@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpd12oz
 title: 'American party realignment'
+short_label: "US party realignment"
 statement: >-
   American party realignment: each major party kept its name and
   organizational continuity across the twentieth century while its coalition

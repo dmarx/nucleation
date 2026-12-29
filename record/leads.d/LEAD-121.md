@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpkvazx
 title: 'Decide whether share-dependent advantage counts as independent scoring, and close the term of the reinforcing-authority claim'
+short_label: "Share edge independent?"
 version: 1
 stage: idea
 delegation: human

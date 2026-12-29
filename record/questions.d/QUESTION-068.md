@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - QUESTION-tmpvu7vk
 title: 'Would settling whose a will-organization is settle the agent''s accountability for what it does, or does accountability need conditions, such as normative competence and avoidability, that ownership does not supply?'
+short_label: "Is own will accountable?"
 version: 4
 history:
 - version: 2

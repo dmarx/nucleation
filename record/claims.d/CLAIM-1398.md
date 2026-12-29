@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpe432a
 title: 'Paperclip maximizing is already here, in which objectives may steer behaviour'
+short_label: "Paperclippers are here"
 version: 1
 role: thesis
 warrant: interpretive

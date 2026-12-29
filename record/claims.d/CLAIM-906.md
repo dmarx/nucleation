@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdmn0v
 title: 'Best router matches audited governance'
+short_label: "Routers match governance"
 statement: >-
   Among specialist denoisers after a reversal of expertise, the best router
   given the same audits, delay and cost as audited governance matches or

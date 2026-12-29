@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmped4x9
 title: 'In an independent replication of the 2 × 2 removal of shared music and of visual contact in dancing dyads, or a reanalysis of the public data under another movement decomposition, do the music-driven and partner-driven components stay distinct with an equivalence test bounding their interaction near zero, and does a temporal measure other than periodicity (phase lags, directional measures) still fail to tell them apart while a spatial one succeeds?'
+short_label: "Dance sync replicates?"
 version: 1
 tags:
 - complex-systems

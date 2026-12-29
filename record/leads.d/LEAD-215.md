@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3xevc
 title: 'Read the type-theoretic sources for the account of specification, propositions as problems, realizability, refinement types and bidirectional typing, to test the correspondences the record states from memory'
+short_label: "Read type-theory sources"
 version: 5
 history:
 - version: 4

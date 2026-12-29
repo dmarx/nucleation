@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpszhd7
 title: 'Life constructions meet the individuation half'
+short_label: "Game of Life has units"
 statement: >-
   Taken in the descriptive and dynamical senses of individuation, relative
   to stated perturbations, the record individuates the Game of Life block

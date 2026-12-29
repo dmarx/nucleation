@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc47v8
 title: 'Verdicts cannot be timed apart from migration'
+short_label: "Can't time fork verdicts"
 statement: >-
   In the public records of contested open-source successions, a verdict by
   an independent party on which line continues the project appears only as

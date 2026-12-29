@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6bxtr
 title: 'Perspectives compete over their tests'
+short_label: "Rivals contest the test"
 statement: >-
   Competing perspectives compete over the tests that measure them as well as
   under them: success under an evaluative regime is evidence of competence

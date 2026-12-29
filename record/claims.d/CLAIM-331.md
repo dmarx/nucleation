@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpufacs
 title: 'Levels have a temporal facet'
+short_label: "Higher levels are slower"
 statement: >-
   A level of organization has a temporal facet as well as a compositional
   one: higher-level variables are characteristically slower and longer-lived

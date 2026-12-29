@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp938z6
 title: 'Unsearched claims of novelty or mission counterfeit the need for competence'
+short_label: "Unchecked novelty claims"
 statement: >-
   Since a sycophantic chatbot counterfeits the felt satisfaction of
   competence by praising a user's ideas as breakthroughs, and a mission

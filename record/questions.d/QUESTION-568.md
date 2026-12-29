@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmv6tk
 title: 'What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem?'
+short_label: "Is AI risk new in kind?"
 version: 1
 tags:
 - philosophy-of-technology

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbumel
 title: 'When does a cache replacement value based on distance from the current query beat recency-based eviction: does a competitive analysis, or an analysis under a stated distribution of query paths, say so, and do experiments in another system that vary cycle length relative to cache size recover the crossover with MRU?'
+short_label: "Evict cache by distance?"
 version: 2
 history:
 - version: 2

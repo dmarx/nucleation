@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp79lxm
 title: 'Paid producers outlast lost legitimacy'
+short_label: "Pay outlasts legitimacy"
 statement: >-
   In contested open-source successions an original line that loses
   recognized legitimacy keeps its productive capability as long as its

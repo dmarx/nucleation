@@ -6,6 +6,7 @@ formerly:
 complements:
 - TERM-092
 title: 'legibility'
+short_label: "Legibility"
 statement: >-
   legibility, of a distinction to an observer for a task: whether the
   observer, with the rules, categories and resources it actually has, can

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpq0ms2
 title: 'Granger causality'
+short_label: "Granger causality"
 statement: >-
   Granger causality: the past of one series improving the prediction of
   another's next value beyond the past of everything else in a stated

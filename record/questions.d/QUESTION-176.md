@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpygew3
 title: "Do networks trained by gradient descent on a mixture of random facts and a second domain reach the capacity-optimal allocation, so that their threshold size and mixing ratio are the optimal learner's?"
+short_label: "Fact threshold optimal?"
 version: 1
 tags:
 - learning-theory

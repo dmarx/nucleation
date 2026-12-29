@@ -2,6 +2,7 @@
 number: 27
 status: Active
 title: Write a section of a manuscript
+short_label: "Write manuscript section"
 slug: manuscript-section
 summary: writing one section of a manuscript as finished prose, with its bookkeeping in a separate file (write-manuscript step 5)
 revision: 9

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9xo66
 title: 'Own-future target leaves three conditions'
+short_label: "Closure on own future"
 statement: >-
   If the declared target of an effective description is the coarse
   variable's own future, then for a linear coarse-graining of a stationary

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprsqvj
 title: 'Priced lagged block test on three populations'
+short_label: "Priced lagged block test"
 statement: >-
   Three simulated populations with matched turnover and aggregate
   statistics, run through a priced lagged block test and an information

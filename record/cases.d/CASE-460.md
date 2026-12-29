@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmplu66e
 title: 'Vocabulary transfer for biomedical texts in place of more data'
+short_label: "Vocabulary transfer"
 statement: >-
   Singh, Mosin and Yamshchikov (first posted 2022), as A reports them, give
   a pretrained model a vocabulary built for its downstream biomedical

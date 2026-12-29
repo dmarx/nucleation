@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpexetd
 title: 'value-constituting limit'
+short_label: "Value-constituting limit"
 statement: >-
   value-constituting limit: a limit on what an agent can control in a
   person, practice or thing that is part of what makes the agent's relation

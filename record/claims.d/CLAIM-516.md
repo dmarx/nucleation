@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpczfpk
 title: 'Persistent capacities need a production cycle'
+short_label: "Persisting needs a cycle"
 statement: >-
   Where every constraint capacity turns over at a positive rate and is
   produced only by others, with no basal production and production vanishing

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpb9tjb
 title: 'Manipulate tokenizer, model capacity and training budget separately, to tell which is the binding resolution bottleneck where adapting the tokenizer does or does not help'
+short_label: "Test tokenizer limits"
 stage: idea
 delegation: agent
 urgency: medium

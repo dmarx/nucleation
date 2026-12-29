@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpk32cm
 title: 'A readout separates exactly what its kernel does'
+short_label: "What readouts separate"
 statement: >-
   A regularized linear readout separates exactly what the kernel separates:
   equal centred Gram matrices mean a translation and an orthogonal map, for

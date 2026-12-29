@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3yjeb
 title: 'In controlled settings vary an assistant''s commercial objective with user requirements held fixed, and assess omissions, dependency graphs, portability and independently judged suitability'
+short_label: "Test sponsored AI advice"
 version: 1
 stage: idea
 delegation: agent

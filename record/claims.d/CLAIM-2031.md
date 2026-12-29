@@ -9,6 +9,7 @@ status_note: >-
   [QUESTION-086](../questions.d/QUESTION-086.md) asks whether systems matching in persistence can still
   differ in kind; either may tell against it.
 title: 'Kinds of individual organization correspond to combinations of the kinds of persistence an organization has'
+short_label: "Kinds by persistence"
 statement: >-
   The kinds of individual an organization can be are distinguished by
   which of the kinds of persistence of TERM-071 (state, dynamical,

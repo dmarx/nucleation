@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpz9ct6
 title: 'Read Fulda, Parise and Dawkins on the manipulated host, for in what sense a parasite sets the ends its host''s own machinery pursues'
+short_label: "Read on parasite goals"
 stage: specified
 method:
 - reading

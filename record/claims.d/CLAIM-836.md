@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpq8q9t
 title: 'Critical Fisher sensitivity lies along the field'
+short_label: "Ising field sensitivity"
 statement: >-
   At the critical point of a lattice model the Fisher information about a
   relevant coupling of renormalization-group eigenvalue y grows with linear

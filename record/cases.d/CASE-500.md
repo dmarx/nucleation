@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpxzjhu
 title: 'Pre-registration: necessity and sufficiency of the block test, with noise'
+short_label: "Noisy block-test design"
 version: 1
 standing: stipulated
 kind: proposed-study

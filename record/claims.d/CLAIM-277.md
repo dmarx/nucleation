@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf1063
 title: 'Trust as a regularity of earned grants'
+short_label: "Trust from earned grants"
 statement: >-
   Durable authority among an organization's processes need not be a
   primitive: trust can be the temporal regularity of grants that policies

@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - QUESTION-tmp8u8km
 title: 'What grounds normativity across agents that share an environment and a level of organization?'
+short_label: "What binds peer agents?"
 version: 2
 history:
 - version: 2

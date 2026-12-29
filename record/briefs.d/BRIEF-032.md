@@ -40,7 +40,7 @@ paper), so a label need not. Give every document on the sheet a label.
    conclusion, sit side by side: their labels must not read as the same thing.
 2. **Say its subject on its own.** The same document is also drawn beside others
    that share none of that context. "The confirming direction fails" could be
-   about anything; "Locked-in loops untestable" could not.
+   about anything; "Locked loops untestable" could not.
 3. **Use the name a reader of the field would**, where there is one ("Frege-Geach
    problem", "Discursive dilemma"). Do not coin a term or an acronym. Take a name
    only from the sheet, the document or a close reading of it.

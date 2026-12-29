@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpptcox
 title: 'reproduction of an organization through its members'
+short_label: "Reproduction by members"
 statement: >-
   reproduction of an organization through its members, and which route:
   by recruitment (the organization finds and admits members who already

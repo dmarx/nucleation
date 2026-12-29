@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnkam0
 title: "simple-substrate's verification CI, with its run record still missing"
+short_label: "CI without run records"
 version: 1
 standing: documented
 kind: specimen

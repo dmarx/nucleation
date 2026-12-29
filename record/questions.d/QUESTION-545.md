@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp5jhwd
 title: "What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model?"
+short_label: "Alignment platform spec?"
 version: 1
 tags:
 - design-rationale

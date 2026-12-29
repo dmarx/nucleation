@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe8qb2
 title: 'The coupled relations compose into one ecology; they are not reducible to one fundamental dyad'
+short_label: "Exchange is an ecology"
 version: 2
 role: counter
 warrant: interpretive

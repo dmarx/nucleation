@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6odrj
 title: 'Inverse covariance moves energy to the tail'
+short_label: "Inverse covariance tail"
 statement: >-
   Multiplying a vector by the inverse of a covariance moves its energy
   toward that covariance's spectral tail: in the eigenbasis the energy

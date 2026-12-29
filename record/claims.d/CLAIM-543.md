@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwh2jo
 title: 'Hierarchy is not what sets personas apart'
+short_label: "Personas have levels too"
 statement: >-
   What separates a language model's distribution over personas from a
   distribution over organizational perspectives is not whether the latent

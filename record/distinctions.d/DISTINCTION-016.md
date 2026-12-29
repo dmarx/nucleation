@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp9htzc
 title: 'An acquisition can answer a question under the learner''s organization or transform the organization through which questions become answerable'
+short_label: "Epistemic vs formative"
 between:
 - TERM-221
 - TERM-247

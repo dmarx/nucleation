@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp05a1l
 title: 'Reliance exposes the party who relies'
+short_label: "Reliance invites abuse"
 statement: >-
   Reliance exposes the party who relies: the expectations that implicit
   contracts and norms build up are relied upon, and relied-upon expectations

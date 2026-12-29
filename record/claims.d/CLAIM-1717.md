@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp43wd7
 title: 'An acquisition can be worth making for what it reveals about how the learner develops'
+short_label: "Learning reveals learner"
 statement: >-
   Beside improving competence and opening further inquiry, an acquisition
   can be valuable as evidence that distinguishes candidate models of the

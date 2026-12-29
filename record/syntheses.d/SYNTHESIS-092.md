@@ -26,6 +26,7 @@ history:
     the body, its per-component list included, is unchanged and waits for
     the line's rewrite under ADR-151. The title is unchanged.
 title: 'Control of terms sorts dependence into domination'
+short_label: "Terms and domination"
 statement: >-
   What a whole and its parts can owe and claim: the ground of an obligation
   is kept apart from its bearer, vulnerability and control from integration;

@@ -7,6 +7,7 @@ status_note: >-
   Rests on Gould 1999 and 2000 as A17 summarizes them. The record has not
   read either, and A17's summary is from abstracts.
 title: 'Intergroup hostility does not of itself make a group cohesive; retaliation follows where cohesion is in doubt, and displays it'
+short_label: "Revenge displays unity"
 statement: >-
   Intergroup hostility does not of itself produce a group's internal
   solidarity: collective retaliation is more likely where a group's earlier

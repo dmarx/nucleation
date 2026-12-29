@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwlrc2
 title: 'Endogenous governance adds self-revision'
+short_label: "Self-rule adds revision"
 statement: >-
   In the self-governing sense, what endogenous governance adds over a
   behaviourally equivalent system with an external scheduler is not that it

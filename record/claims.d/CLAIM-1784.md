@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn7d0s
 title: 'A sequence of recursively improving systems need not constitute a persisting self whose interests the improvement serves'
+short_label: "Improving isn't selfhood"
 statement: >-
   A sequence of recursively related, increasingly capable computational
   systems need not constitute a persisting individual whose interests the

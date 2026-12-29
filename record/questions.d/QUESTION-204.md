@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3zal3
 title: "Does a macro description's effective-information advantage survive when the same intervention distribution over micro states is used at both levels, and does the EI-optimal level agree with an independent interventionist test of which level the effects track?"
+short_label: "Does macro EI gain hold?"
 version: 5
 history:
 - version: 5

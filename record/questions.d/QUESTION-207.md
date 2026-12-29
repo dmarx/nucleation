@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn5l6x
 title: 'Without choosing checkpoints on the unseen pairs, does coverage of combinations still beat volume for compositional generalization, in a second architecture or with more than two concepts?'
+short_label: "Coverage beats volume?"
 version: 1
 tags:
 - compositionality

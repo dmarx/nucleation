@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp15t0v
 title: 'Simulate an interpretation loop that does not lock in with action held fixed, and show which candidate''s removal makes it lock in'
+short_label: "Simulate lock-in escape"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm3bml
 title: 'Interventions change the loop''s state or coupling'
+short_label: "Exception or rule change"
 statement: >-
   Where interpretation decides the occasions for cooperation and
   cooperation's outcomes revise interpretation, an intervention can change

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpptr3w
 title: 'Pseudo-self or ecosystem is regime-relative'
+short_label: "Pseudo-self is relative"
 statement: >-
   Whether a plurality of collectives is a pseudo-self or an ecosystem of
   pseudo-selves is relative to the regime it is analyzed under: the

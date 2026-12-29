@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyw0kz
 title: 'Read Czechowski and Godzińska, Wheeler, Okasha and Godfrey-Smith on slave-making ants, for whether the captive workers resist and whom the parasite exploits'
+short_label: "Read on captive ants"
 stage: specified
 method:
 - reading

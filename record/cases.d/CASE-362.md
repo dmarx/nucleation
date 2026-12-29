@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpez9id
 title: 'Shared perspective in five trained populations'
+short_label: "Five trained populations"
 statement: >-
   Five simulated populations trained on one structured schema, independent,
   socially trained then separated, conforming, enforcing by referee, and

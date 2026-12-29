@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd7v8w
 title: 'Mixture quality is not discriminability'
+short_label: "Mix quality isn't d′"
 statement: >-
   How good a mixture is and how discriminable it is from its diluent come
   apart: under linear mixing a smoothie's distance from milk only shrinks as

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp2l6id
 title: 'Block aggregates in nearly decomposable VAR'
+short_label: "Block sums in VAR models"
 statement: >-
   Dynamical dependence of block aggregates in nearly decomposable linear
   Gaussian VAR(1) models, computed exactly: the two-sided bound held on 600

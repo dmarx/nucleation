@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpjylq8
 title: 'No action is selfless'
+short_label: "No action is selfless"
 statement: >-
   No action is selfless in the sense of aiming at a good that is no self's:
   what is called selflessness, collectivist or altruistic, is concern for

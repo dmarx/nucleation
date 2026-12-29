@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpvo4ci
 title: 'Construct systems with identical sensory correlations but different memory persistence, downstream use and adaptive capacity, starting with a forager that learns its own failure criteria'
+short_label: "Vary memory, not sensing"
 version: 2
 history:
 - version: 2

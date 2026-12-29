@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcljke
 title: 'Integration is a regenerated whole-level variable'
+short_label: "Unity as a slow variable"
 statement: >-
   A plurality of pseudo-selves can be ecologically unified without being a
   pseudo-self, and what marks the difference is whether some whole-level

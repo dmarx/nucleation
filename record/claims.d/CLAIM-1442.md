@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu99qr
 title: 'Coercive control works partly as a standing load on the target''s capacity to govern itself'
+short_label: "Coercive control as load"
 statement: >-
   Coercive control, which Stark and Hester describe as a condition of
   unfreedom experienced as entrapment (THEORY-1943), consumes the target's

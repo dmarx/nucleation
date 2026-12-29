@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmptd6s2
 title: 'Agents are factorizations relative to a target'
+short_label: "Agents as factorizations"
 statement: >-
   The agents in a system are a factorization of it relative to a level of
   description and a target; agents in general are identified by adaptation,

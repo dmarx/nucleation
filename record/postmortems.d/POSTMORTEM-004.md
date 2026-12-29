@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - POSTMORTEM-tmpynplw
 title: 'A code in an argument''s title failed docs-check on pull request 558, and the failure went unread while five more pull requests were stacked on it'
+short_label: "Unread CI failure"
 version: 1
 tags:
 - process

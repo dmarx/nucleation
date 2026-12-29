@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqkdqg
 title: 'Read the psychology of persuasion, and of influence under load'
+short_label: "Read persuasion research"
 stage: idea
 delegation: agent
 urgency: medium

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgjngk
 title: 'Can two systems with matching behaviour and persistence be told apart by whether their own processes generate and revise the constraints that keep them going, and by what intervention?'
+short_label: "Is self-upkeep testable?"
 version: 3
 history:
 - version: 3

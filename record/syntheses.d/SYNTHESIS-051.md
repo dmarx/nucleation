@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmplr2wo
 title: 'Frustration is ordinal; relief enlarges it'
+short_label: "Frustration and relief"
 statement: >-
   Frustration among an organization's demands is an ordinal fact about which
   sets of them can be jointly met, and relief is the enlargement of that

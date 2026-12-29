@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2nu09
 title: 'Governing functions draw on the resources production needs, so governance is not free'
+short_label: "Governance isn't free"
 statement: >-
   Governing functions, assurance, coordination, correction, representation
   and contestation among them, are themselves resource-bounded services

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppmx4w
 title: 'Physics as a quotient of mathematics'
+short_label: "Physics as math quotient"
 statement: >-
   Physics is better read as a quotient of mathematics with a coordination
   than as a subset of it: mathematically distinct models that no observation

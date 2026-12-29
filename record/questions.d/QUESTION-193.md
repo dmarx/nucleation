@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpihczu
 title: 'Does sign descent provably delay each weaker skill until the stronger one is learned when a loss''s eigendirections are misaligned with the coordinates, and does changing only the optimizer turn a trained network''s simultaneous skill onsets into a sequence?'
+short_label: "Sign GD staggers skills?"
 version: 2
 history:
 - version: 2

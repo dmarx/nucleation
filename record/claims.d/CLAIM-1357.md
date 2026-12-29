@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3dn8p
 title: 'Aligning each component does not align what they compose'
+short_label: "Aligned parts, bad whole"
 version: 3
 history:
 - version: 3

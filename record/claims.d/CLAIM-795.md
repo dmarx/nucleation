@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1dlyp
 title: 'Power laws without positive feedback'
+short_label: "Feedback-free power laws"
 statement: >-
   Power laws arise from many mechanisms with no positive feedback: a
   branching process balanced between extinction and growth, a tuned critical

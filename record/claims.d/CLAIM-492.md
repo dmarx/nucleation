@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprudek
 title: 'Self-interest by definition rules nothing out'
+short_label: "Defined egoism is empty"
 statement: >-
   If the self is defined to include whatever an agent cares about, the claim
   that all motivation serves the self is true by definition and rules

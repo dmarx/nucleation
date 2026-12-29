@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp08c21
 title: 'grant'
+short_label: "Grant"
 statement: >-
   grant, between an organization's processes: a conferral that runs through
   a maintained relation of granting, delegation, eligibility or support, so

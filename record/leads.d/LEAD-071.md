@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbwj2z
 title: 'Read the inputs to the loot-box study'
+short_label: "Read on loot boxes"
 version: 1
 stage: idea
 delegation: agent

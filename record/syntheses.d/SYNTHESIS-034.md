@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmptiwlg
 title: 'When networks acquire structure is still open'
+short_label: "When nets gain structure"
 statement: >-
   What sets when a network acquires a structure, and whether acquisition is
   one kind of event or several, is open: the record holds partial answers

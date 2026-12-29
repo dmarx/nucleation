@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcvdv0
 title: 'Do language models show the data-limited exponent γ/(2β) because data limits the usable horizon: does the exponent track γ/(2β) when one corpus statistic is moved and the other held, and does the match survive at horizons of thousands of tokens with γ estimated outside the model class?'
+short_label: "Data limits LM horizon?"
 version: 1
 tags:
 - learning-theory

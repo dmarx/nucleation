@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpruhu4
 title: "Is acting for one's legacy, for how one is remembered or for people who will live after one's death, self-interest on a self extended in time, as collectivism on the owner's thesis is self-interest on a self extended across people?"
+short_label: "Is legacy self-interest?"
 version: 2
 history:
 - version: 2

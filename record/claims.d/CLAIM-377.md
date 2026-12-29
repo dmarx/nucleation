@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2qr6a
 title: 'Fisher equals Gauss–Newton and empirical NTK'
+short_label: "Fisher = Gauss–Newton"
 statement: >-
   For any differentiable model under squared loss with Gaussian noise of
   precision β, the model's Fisher on n inputs is the Gauss–Newton matrix

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpywecm
 title: 'Coupling alone does not separate time scales'
+short_label: "Coupled, same time scale"
 statement: >-
   Coupling does not by itself separate time scales: two identical undamped
   oscillators coupled with stiffness k have normal modes at ω₀ and √(ω₀² +

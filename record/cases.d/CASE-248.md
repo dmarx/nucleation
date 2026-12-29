@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpmw3hc
 title: 'Loot-box economies and minority spending'
+short_label: "Loot-box economies"
 statement: >-
   A proposed study: loot-box economies as a measurable test of whether a
   minority's spending selects the design of a shared product, tracking the

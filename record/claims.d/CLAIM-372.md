@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp496tl
 title: 'Contextual fraction is Lipschitz in the table'
+short_label: "Lipschitz contextuality"
 statement: >-
   Within a fixed measurement scenario, the contextual fraction is a
   piecewise-linear and Lipschitz-continuous function of the empirical

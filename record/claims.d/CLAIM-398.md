@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5fx5d
 title: 'A scalar coarse variable is ARMA(n, n − 1)'
+short_label: "Coarse variable is ARMA"
 statement: >-
   In a stable linear Gaussian VAR(1) on ℝⁿ, a scalar linear coarse variable
   Y = LX is, in its own law, an ARMA process of orders at most (n, n − 1);

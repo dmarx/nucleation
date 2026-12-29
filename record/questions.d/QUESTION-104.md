@@ -6,6 +6,7 @@ formerly:
 title: Which partitions of a system remain sufficient, exactly or approximately,
   when prediction is restricted to a computational budget, and does the budget change
   which units are worth naming?
+short_label: "Does compute pick units?"
 version: 1
 tags:
 - individuation

@@ -7,6 +7,7 @@ status_note: >-
   The details are A's general reports, with no work registered; to be
   checked on reading.
 title: 'Domestication transforms which capacities the domesticated have'
+short_label: "Animal domestication"
 version: 1
 standing: documented
 kind: specimen

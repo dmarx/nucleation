@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3e6nd
 title: 'Influence that depends on the target''s load bypasses evaluation, and restoring capacity tells it apart'
+short_label: "Overload evades judgment"
 statement: >-
   Influence divides by whether it needs the target to be short of capacity:
   persuasion by information design moves even a receiver with unlimited

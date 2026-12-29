@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphw13u
 title: "Governing feed dynamics governs affective organization without governing anyone's affect"
+short_label: "Feeds steer group affect"
 statement: >-
   A platform that sets network delivery, retention, the encounter policy
   over cached items, the prompts that drive interaction rates, the cost of

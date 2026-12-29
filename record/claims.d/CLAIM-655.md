@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphgjbz
 title: 'Measured demand can move with no taste changing'
+short_label: "Demand shifts by exit"
 statement: >-
   The preference an optimizer reads from its remaining users can move with
   no one's preferences changing: the change in a weighted average splits

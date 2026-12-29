@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow015
 title: Choose between a term for the senses of Gibrat's law and a note recording
   the clash without a term
+short_label: "Need a Gibrat term?"
 stage: specified
 delegation: human
 method:

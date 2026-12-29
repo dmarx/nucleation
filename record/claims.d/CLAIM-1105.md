@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph783a
 title: 'Fundamental symmetries defeat relata–realization'
+short_label: "Symmetry before things"
 statement: >-
   A symmetry of the current fundamental theories meets the
   relata–realization frame's second defeater: in Wigner's classification the

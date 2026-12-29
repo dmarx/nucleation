@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk2xsa
 title: 'Alignment names six questions, and the first three do not settle the rest'
+short_label: "Six alignment questions"
 statement: >-
   What is called the alignment of an AI system bundles six separable
   questions, objective fidelity, generalization, principal fidelity,

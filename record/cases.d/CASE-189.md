@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpwxags
 title: 'Two constructions of a maintained organization'
+short_label: "Two self-producing loops"
 statement: >-
   Two constructions of a maintained organization: two constraints producing
   each other with saturating production and turnover hold a three-unit

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmppyfkv
 title: 'Random-map thresholds: shared sufficiency only'
+short_label: "Random-map thresholds"
 statement: >-
   The thresholds for random maps that keep distances and sparse supports
   share one sufficiency argument and not a necessity argument, while whether

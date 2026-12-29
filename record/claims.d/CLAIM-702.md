@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7zzbd
 title: 'Hidden compensation splits credit from blame'
+short_label: "Hidden fixes skew blame"
 statement: >-
   Where members' compensating effort prevents failures that an
   organization's conditions would otherwise produce, the prevention leaves

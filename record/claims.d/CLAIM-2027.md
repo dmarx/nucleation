@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw80nr
 title: 'Competitive victimhood can reproduce both parties'' identities and the conflict between them'
+short_label: "Victimhood feeds feuds"
 statement: >-
   Where two groups each organize an identity around their own suffering and
   compete for its recognition, each group's acts against the other supply

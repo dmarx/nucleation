@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu8s7a
 title: Intelligence outruns predictions of its own inquiry
+short_label: "Intelligence surprises"
 statement: >-
   Intelligence varies inversely with how far the momentum of its inquiry
   can be inferred in advance: the more intelligent an inquiry, the less

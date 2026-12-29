@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp230me
 title: 'Seeing splits categories, acting merges them'
+short_label: "Categories under budgets"
 statement: >-
   Growth in observing resource splits what can be told apart, growth in
   acting resource merges what can be turned into one another, and optimal

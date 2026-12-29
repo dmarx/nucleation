@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzk2fj
 title: 'Recoverable in principle, infeasible in practice'
+short_label: "Recoverable, infeasibly"
 statement: >-
   A rendering can keep a distinction recoverable in principle and make it
   infeasible to recover: if pseudorandom generators exist, a uniformly

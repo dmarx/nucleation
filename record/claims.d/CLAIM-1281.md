@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj4pw3
 title: 'Responses split under attribution reversal'
+short_label: "Attribution reversal"
 statement: >-
   Under reversal of a social attribution with its grounds held fixed, every
   response splits uniquely into a part that reverses with the attribution

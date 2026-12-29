@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmps5yc5
 title: 'Regenerated variables defeat the structural answer'
+short_label: "Prey cycles look unified"
 statement: >-
   Slow collective variables that govern an ecosystem divide into common
   drivers its members read and condition on but do not regenerate, such as

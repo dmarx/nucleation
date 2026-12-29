@@ -4,6 +4,7 @@ status: 'Open'
 formerly:
 - QUESTION-tmp7nyvd
 title: "Does gradient descent on a two-layer network, without a spectral initialization or a data split, recover direction k of a scale-free hierarchical multi-index target at n = Θ(a_k^(−2) d) samples and attain the optimal weighted error, and do the same thresholds hold for an input law that is not isotropic Gaussian?"
+short_label: "GD reach optimal rates?"
 version: 1
 tags:
 - learning-theory

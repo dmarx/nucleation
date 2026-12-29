@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprr9yy
 title: 'Can composing systems create an effective structure whose adequate specification needs a richer relational vocabulary than the parts needed separately (relations of higher arity, history, or a new kind) and, if so, under what conditions, and is the new vocabulary forced by the composite or only by the restricted class of descriptions in use?'
+short_label: "New relations in wholes?"
 version: 1
 tags:
 - compositionality

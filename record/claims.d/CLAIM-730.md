@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpgh3v2
 status: Proposed
 title: 'Slow rules can dominate fast processes'
+short_label: "Slow rules can dominate"
 statement: >-
   Where a slowly revised governing level (a statute, an objective, a
   classification) constrains a fast process, the fast process can change the

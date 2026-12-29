@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpolpir
 title: 'Read the endosymbiosis primaries behind the integration question and its cases'
+short_label: "Read on endosymbiosis"
 version: 1
 stage: idea
 delegation: agent

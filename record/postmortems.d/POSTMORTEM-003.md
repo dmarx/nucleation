@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - POSTMORTEM-tmpe7ifr
 title: 'The batch of 2026-11-19 and 20: pull requests 541 to 545, parallel pull requests appending notes to the same entries'
+short_label: "Parallel PRs (refiled)"
 version: 2
 history:
 - version: 2

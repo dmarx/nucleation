@@ -10,6 +10,7 @@ status_note: >-
   whether the feud side is an organization of its own is
   [CLAIM-2017](CLAIM-2017.md)'s open question.
 title: 'A feud and a peaceful trading community are alternative organizations of interdependence, each able to reproduce its enabling conditions and neither able to establish its own legitimacy'
+short_label: "Feud and trade both last"
 statement: >-
   Interdependence that makes two parties consequential to each other can be
   organized antagonistically, as in a feud, where each makes the other's

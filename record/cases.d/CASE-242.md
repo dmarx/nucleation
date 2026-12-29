@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpl4kyp
 title: 'Fire-alarm chain probed at four points'
+short_label: "Fire-alarm chain"
 statement: >-
   A fire-alarm chain probed at four points: one silent test detects a fault
   without locating it, four probes locate any single fault, and matched

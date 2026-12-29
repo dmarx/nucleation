@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - CLAIM-tmps8d1r
 title: 'Interacting wills are a normative object'
+short_label: "Norms where wills meet"
 statement: >-
   Where several agents share an environment, the realization of one agent's
   will changes the conditions under which others can realize theirs, and

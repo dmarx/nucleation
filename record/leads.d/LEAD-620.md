@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow097
 title: Decide whether to narrow the reading on SGD transitions now that the
   sampled antecedents do not rise in training's order
+short_label: "Narrow SGD transitions?"
 stage: specified
 delegation: human
 method:

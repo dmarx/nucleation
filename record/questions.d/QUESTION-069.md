@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzj6fs
 title: 'Is the connectedness of trained solutions a property of the solutions, or of the path family searched, the shared history that produced them and the regime they were trained in?'
+short_label: "Are minima connected?"
 version: 1
 tags:
 - loss-landscapes

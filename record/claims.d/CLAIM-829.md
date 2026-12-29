@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplb1ow
 title: 'Bulk-and-tail as vanishing separating scale'
+short_label: "Tail as scale separation"
 statement: >-
   Read as a separation of scales, a bulk separated from a sparse tail is
   what a continuous transition shows from below: the bulk keeps a fixed

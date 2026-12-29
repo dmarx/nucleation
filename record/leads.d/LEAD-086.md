@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeqq2o
 title: 'Reanalyse the released r/place placement logs: recruitment after visible growth or damage, retention as a function of the survival of one''s own pixels, and the population of overwrites and repairs'
+short_label: "Reanalyse r/place logs"
 version: 2
 history:
 - version: 2

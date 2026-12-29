@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpm0h9k
 title: 'Benchmark succession is a candidate instance of requirements developing through a community''s own activity'
+short_label: "Benchmark succession"
 statement: >-
   The replacement of an exhausted benchmark by a successor that resolves
   capabilities the old one cannot is a candidate instance of requirements

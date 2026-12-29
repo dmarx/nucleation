@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9pgdu
 title: 'A self is better modelled as measure-valued'
+short_label: "Self as a measure"
 statement: >-
   A self may be better modelled as a historically evolving, measure-valued
   organization of dispositions than as a discrete collection of

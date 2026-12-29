@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmprxn12
 title: 'A gap-isolated block is proposed as one system'
+short_label: "Parts as one system"
 statement: >-
   Relative to a stated target, a combined form is proposed to be one system
   while it is a gap-isolated block whose gap beats the cost of naming it, a

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow019
 title: Decide whether to supersede the expected reading of the Kaggle meta-analysis
   by the reading as read, rather than promote it
+short_label: "Replace Kaggle reading?"
 stage: specified
 delegation: human
 method:

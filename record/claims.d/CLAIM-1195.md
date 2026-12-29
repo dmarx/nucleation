@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy25jo
 title: 'Holding a nucleus costs decay times level'
+short_label: "Idle nuclei cost upkeep"
 statement: >-
   In a linear model of maintained nuclei, holding a nucleus at a usable
   level costs its decay rate times that level over the efficiency of

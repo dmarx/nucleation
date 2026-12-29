@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp60fme
 title: 'Both crossed interventions move relearning'
+short_label: "Two levers on relearning"
 statement: >-
   In a small two-layer ReLU network trained conventionally on two tasks,
   both crossed interventions move its response to a conflicting learning

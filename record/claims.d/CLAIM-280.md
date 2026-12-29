@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjhd7t
 title: 'Product and producer persist separately'
+short_label: "Product isn't producer"
 statement: >-
   A pattern can persist while every constituent is replaced and some
   constituents work against it, as a high-turnover regime of damage and

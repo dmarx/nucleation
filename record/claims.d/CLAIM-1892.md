@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpderlu
 title: 'Delegating to the better informed can remove independent information from the aggregate'
+short_label: "Delegation loses insight"
 statement: >-
   Delegating one's vote or evaluation to someone better informed raises
   the weight of that person's judgment and removes the delegator's

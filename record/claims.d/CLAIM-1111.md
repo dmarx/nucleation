@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphsmbq
 title: 'Regress of anchors resembles Gödel'
+short_label: "Gödelian anchor regress"
 statement: >-
   The regress of anchors, in which a protected anchor's own error needs a
   further anchor to correct it, resembles Gödel's incompleteness

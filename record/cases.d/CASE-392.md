@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp44mzc
 title: 'The 2005 Washington Nationals'' lineage'
+short_label: "2005 Nationals' lineage"
 statement: >-
   How the league's reported count, the club and its supporters count the
   2005 Washington Nationals, coded from fourteen public statements: the

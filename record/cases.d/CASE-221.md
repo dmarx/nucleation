@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3l0hh
 title: 'Majority cycle and the chair''s agenda'
+short_label: "Chair hides a vote cycle"
 statement: >-
   Three perspectives whose majority preferences cycle, x over y, y over z
   and z over x: a chair who admits only the contests x against y and y

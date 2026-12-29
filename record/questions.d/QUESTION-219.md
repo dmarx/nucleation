@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmz64i
 title: 'Can a persistent pattern of transfer through a system, kept while its constituents are replaced, pick out a unit that neither a block test nor a closed collective mode finds, and what separates such organized throughput from mere transport?'
+short_label: "Can a flux be a unit?"
 version: 1
 tags:
 - complex-systems

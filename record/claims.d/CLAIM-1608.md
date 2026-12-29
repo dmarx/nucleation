@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsh027
 title: 'Specification capture: a producer can acquire authority over developing the requirements it serves'
+short_label: "Specification capture"
 statement: >-
   Because an intelligent producer takes part in specifying what its
   consumers require, it can come to organize their developing requirements

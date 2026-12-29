@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3qyzh
 title: 'Sufficiency-based boundaries are target-relative'
+short_label: "Boundaries need a target"
 statement: >-
   Any individuation built on sufficiency is relative to the target it is
   sufficient for: fix the outcomes differently and a different partition

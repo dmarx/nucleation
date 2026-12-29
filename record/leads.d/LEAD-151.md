@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprf41f
 title: 'Test whether protective authority declines when an independently measured threat declines, in documented emergency regimes'
+short_label: "Test emergency regimes"
 version: 2
 history:
 - version: 2

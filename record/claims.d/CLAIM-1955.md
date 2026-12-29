@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd0wxl
 title: 'Memetic nucleation needs no order among the properties of memetic success'
+short_label: "Memetics needs no ladder"
 statement: >-
   The partial order of organizational achievements (CLAIM-474) orders
   relations a whole can come to have, from interconnection to

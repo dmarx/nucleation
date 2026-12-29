@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2h0e1
 title: 'A process can supply the capacities through which an organization''s demands become effective without being the individual whose demands they are'
+short_label: "Executing isn't willing"
 statement: >-
   A process can supply capacities through which an organization's demands
   become effective without constituting the individual whose demands they

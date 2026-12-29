@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpmy9oq
 title: 'organization'
+short_label: "Organization"
 statement: >-
   organization, and which sense: relational arrangement, organizational
   maintenance, collective institution or organizational closure

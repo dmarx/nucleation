@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfwwrf
 title: 'BTW sandpile avalanches follow a power law'
+short_label: "Sandpile power law"
 statement: >-
   In the two-dimensional Bak–Tang–Wiesenfeld sandpile, driven one grain at a
   time with open boundaries and nothing tuned, the avalanche-size

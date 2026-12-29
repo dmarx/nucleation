@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp943kt
 title: 'Judgement–observation loop with five anchors'
+short_label: "Five-anchor lock-in loop"
 statement: >-
   A simulated single-mind judgement–observation loop with action held fixed,
   built so that it locks in without anchors and given the five candidate

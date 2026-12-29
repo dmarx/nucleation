@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprg4fj
 title: 'Can the target that a sufficiency-based boundary is relative to be supplied by the system''s own locality, as informativeness about its far environment across a buffer, so that the coarse variables kept no longer depend on the analyst, and is the partition that wins for a given target unique?'
+short_label: "Analyst-free boundaries?"
 version: 1
 tags:
 - natural-sciences

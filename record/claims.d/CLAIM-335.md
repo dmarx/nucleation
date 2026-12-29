@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu9ivq
 title: 'Transfer entropy is not information flow'
+short_label: "TE predicts, isn't flow"
 statement: >-
   Transfer entropy measures directed predictive improvement, not information
   flow: as a conditional mutual information it is the source's unique

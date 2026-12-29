@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpgustv
 title: 'Coupled meaning–influence model run'
+short_label: "Meaning–influence run"
 statement: >-
   The coupled meaning–influence model built with three declared demands and
   a feasible-update oracle: changing only the conferral rule, with search

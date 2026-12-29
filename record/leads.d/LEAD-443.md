@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpd5uvb
 title: 'Find a self-like organization unified by harmonious integration without a single perspective'
+short_label: "Find a harmonious self"
 version: 1
 stage: idea
 delegation: agent

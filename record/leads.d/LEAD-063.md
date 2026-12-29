@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpat49k
 title: 'Apply an integration or dynamic-core measure, or a justified anti-nesting rule, to a modular-mind model and to a group model'
+short_label: "Measure mind and group"
 version: 3
 history:
 - version: 2

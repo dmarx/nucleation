@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpufbx6
 title: 'Spectral floor may be estimator noise'
+short_label: "Spectral floor is noise"
 statement: >-
   An alternative to the floor and band of the owner's truncated-band
   account: the fine end of a learned spectrum may be damped for smoothness

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptsdgt
 title: 'Mutual entrainment marks a combined form of peers'
+short_label: "Entrainment joins peers"
 statement: >-
   Mutual entrainment is a sufficient mark of a combined form, and marks it
   as one of peers: when each side adjusts the other's timing the pair

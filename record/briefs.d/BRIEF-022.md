@@ -2,6 +2,7 @@
 number: 22
 status: Active
 title: Take upkeep notes off their entries
+short_label: "Remove upkeep notes"
 slug: upkeep-notes-sweep
 summary: taking status-change notes and no-relation reading notes off the entries
   they are written on, their reason to status_note and their judgement to the reading

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpu1jj5
 title: 'Test formation and maintenance provenance for a maintained object richer than a scalar capacity, first in artificial agents, with interventions on the maintaining mechanism inside a declared boundary and dispositional models as the rival'
+short_label: "Test perspective upkeep"
 version: 4
 stage: specified
 delegation: agent

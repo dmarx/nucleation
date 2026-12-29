@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpm9pls
 title: 'Run tolerance-based balanced colouring on relational-rule MLPs and test whether the rule direction lies in the synchrony subspace as flip rate rises'
+short_label: "Test balanced colouring"
 version: 2
 history:
 - version: 2

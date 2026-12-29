@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn0ytb
 title: 'Microchimerism: separation unfinished at birth'
+short_label: "Cells mix beyond birth"
 statement: >-
   Microchimerism, cells of mother and offspring persisting in each other for
   decades and some of them taking part in the host's regulation, bears on

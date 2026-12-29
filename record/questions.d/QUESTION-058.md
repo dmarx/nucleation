@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpli6go
 title: 'When a trained network''s representation carries a group''s structure, how much of it comes from the task, the architecture, the training set''s relations and the symmetry of the update, and how much can be read off the network without supplying the group?'
+short_label: "Why group-like features?"
 version: 1
 tags:
 - representation-learning

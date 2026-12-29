@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpx4tix
 title: 'Hodgkinia in cicadas'
+short_label: "Hodgkinia in cicadas"
 statement: >-
   Hodgkinia in cicadas: one endosymbiont splitting into two to dozens of
   interdependent lineages, with near-complementary gene sets, idiosyncratic

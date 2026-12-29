@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp9sjbd
 title: 'Run HiddenBench hidden-profile tasks under conversation, the published structured protocol and a governed record, tracing each clue through admission, interpretation, credit and use'
+short_label: "Run HiddenBench"
 version: 2
 history:
 - version: 2

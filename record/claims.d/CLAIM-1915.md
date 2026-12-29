@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpp1jdh
 title: 'Delegating regulatory work to an intermediary can leave it the surplus and the delegator without the capability to renegotiate'
+short_label: "Middlemen take surplus"
 statement: >-
   When a party delegates to an intermediary the regulatory work a
   relationship needs (finding and evaluating counterparties, negotiating,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0v3wu
 title: 'Round-trip gain above one breaks symmetry'
+short_label: "Round-trip gain above 1"
 statement: >-
   In two coupled meaning–influence institutions, each stable alone, with
   nonnegative channels by which each one's meaning moves the other's

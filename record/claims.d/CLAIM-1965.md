@@ -11,6 +11,7 @@ status_note: >-
   ([ARG-308](../arguments.d/ARG-308.md), Rejected). The objection's own premise, outcome
   equivalence, cannot alone tell the two apart, as [LEAD-448](../leads.d/LEAD-448.md) notes.
 title: 'Coordination and cooperation do not need a transformed unit of agency, so equivalent outcomes defeat strong distributed agency'
+short_label: "Teams need no new agent"
 statement: >-
   The advantages of cooperation and coordination do not require
   transforming the unit of agency: where individually organized agents can

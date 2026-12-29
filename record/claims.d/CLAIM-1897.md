@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph5bn0
 title: 'Autonomy protection examines how accumulated transactions transform capabilities, which consumer protection does not'
+short_label: "Autonomy needs own law"
 statement: >-
   Consumer protection examines the terms and consequences of transactions,
   while autonomy protection would examine as well whether accumulated

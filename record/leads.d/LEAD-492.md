@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpsbkn8
 title: 'Read Rollin, Sandøe, Rossi, Korsgaard and Haraway on breeding and domestication, for whether a relation that remakes its parties removes a wrong or only the capacity to register it'
+short_label: "Read on breeding ethics"
 stage: specified
 method:
 - reading

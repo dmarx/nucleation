@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg57ci
 title: 'Where maintenance is realized turns on parthood'
+short_label: "Parthood locates upkeep"
 statement: >-
   Where maintenance is realized is a question of constitutive relevance only
   through its parthood condition: an internal producer and an outside

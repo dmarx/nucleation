@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcwl5o
 title: 'Restoring conditions need not restore capacity'
+short_label: "Capacity loss can stick"
 statement: >-
   Restoring the conditions under which a capacity was lost need not restore
   the capacity: where the activity that maintains it reinforces itself, the

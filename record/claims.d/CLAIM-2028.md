@@ -8,6 +8,7 @@ status_note: >-
   whose integrating relation is opposition. The dancing couple ([CLAIM-175](CLAIM-175.md))
   meets them by cooperation, and the feud ([CLAIM-2017](CLAIM-2017.md)) is untested.
 title: 'Integration of a combined form does not require shared ends among its constituents'
+short_label: "Foes can form one system"
 statement: >-
   The relation that integrates a combined form need not be cooperation
   toward a shared end: constituents whose ends are incompatible can be

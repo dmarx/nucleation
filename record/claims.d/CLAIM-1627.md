@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpalgym
 title: 'A cycle class is an individuated obstruction while its offsets persist'
+short_label: "Cycles as obstructions"
 statement: >-
   On a graph of contexts whose overlaps carry preferred offsets, the class
   of the offsets in H¹ meets the criterion for an individuated obstruction

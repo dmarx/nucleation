@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpts51k
 title: 'The collapse of the northern cod fishery'
+short_label: "Northern cod collapse"
 statement: >-
   The northern cod fishery off Newfoundland, 1960s to 1992: harvesting
   capacity grew and communities organized around the fishery while stock

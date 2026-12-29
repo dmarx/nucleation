@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp2e2a5
 title: 'Walls in Z2-symmetric lattices'
+short_label: "Walls in Z2 lattices"
 statement: >-
   Small Z2-symmetric recurrent lattices trained to report a quantity set by
   where the walls in their input are: walls, coherent structures and

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpixgs8
 title: 'How can overlapping higher-level perspectives be identified from the activity of the members who realize them, without being inserted into the model and without their number being fixed in advance, and told apart from coactivity that a common cause produces; and does a structure so inferred, such as a feature allocation under an Indian buffet prior or a nested topic hierarchy, predict an organization''s responses to interventions on its records, membership and authority better than its communication and authorization relations alone?'
+short_label: "Perspectives inferable?"
 version: 1
 history:
 - version: 1

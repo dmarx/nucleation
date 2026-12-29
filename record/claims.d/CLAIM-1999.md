@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpktvg0
 title: 'A gap-isolated block is not sufficient for a combined form'
+short_label: "Gap isolation not enough"
 version: 1
 role: thesis
 warrant: interpretive

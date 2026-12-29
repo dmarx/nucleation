@@ -9,6 +9,7 @@ status_note: >-
   exercises its powers) presupposes; A does not say what makes a
   non-linguistic animal such a party, and the record holds nothing on it.
 title: 'The perfect pet keeper'
+short_label: "The perfect pet keeper"
 statement: >-
   The perfect pet keeper: an animal kept in excellent health, with its
   social and psychological needs met, affectionately protected, strongly

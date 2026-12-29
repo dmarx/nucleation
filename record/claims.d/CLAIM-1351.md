@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0o2mp
 title: 'Senses of purpose come apart'
+short_label: "Senses of purpose differ"
 statement: >-
   An organization's purpose in one sense does not establish its purpose in
   another: an end can be attributed by an observer, served functionally by

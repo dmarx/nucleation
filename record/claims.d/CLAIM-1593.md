@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj75l2
 title: 'Securing reach does not secure what a system can become'
+short_label: "Reach isn't becoming"
 statement: >-
   What a system can still become is not secured by securing its reach:
   beyond the configurations it can attain and hold within its resources,

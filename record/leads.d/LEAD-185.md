@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxhlvi
 title: 'Study contested and accepted open-source successions, timing the community''s verdicts against the move'
+short_label: "Time succession verdicts"
 version: 3
 stage: specified
 delegation: human

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr9au6
 title: 'Criticality shows a bulk separated from a tail'
+short_label: "Critical bulk and tail"
 statement: >-
   Where criticality and power laws go together, the distribution often
   shows, below the transition, a bulk of probability mass separated from a

@@ -2,6 +2,7 @@
 number: 20
 status: Active
 title: Restatement proposals
+short_label: "Propose restatements"
 slug: restatement-proposals
 summary: drafting rewordings, for the owner to choose, of entries a note found overstated
 revision: 4

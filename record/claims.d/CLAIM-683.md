@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpplibk
 title: 'Targeting measured meaning displaces it'
+short_label: "Meaning targets backfire"
 statement: >-
   When an institution makes measured meaningfulness a target that shapes
   participants' incentives or self-understanding, it can induce proxy

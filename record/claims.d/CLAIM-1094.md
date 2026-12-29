@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpfbofs
 title: 'Fundamental symmetries are maintained by nothing'
+short_label: "Symmetry kept by nothing"
 statement: >-
   An effective symmetry or conservation law meets the relata–realization
   frame's definition of a constraint, realized by the organization of the

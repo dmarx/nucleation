@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptak5p
 title: 'Epistemic richness, epistemic coordination and developmental intelligence are three properties, which may reconcile the record''s three accounts of intelligence'
+short_label: "Three intelligences"
 statement: >-
   Epistemic richness, the diversity of viable ways of asking and
   answering, epistemic coordination, the capacity to mobilize and combine

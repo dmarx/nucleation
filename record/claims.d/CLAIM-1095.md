@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfc364
 title: 'Observe the post-state only through responses'
+short_label: "Post-state via responses"
 statement: >-
   A response kernel that includes the organization's state after answering
   is not an observational quantity: compared directly, it separates any two

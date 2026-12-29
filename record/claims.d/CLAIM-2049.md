@@ -10,6 +10,7 @@ status_note: >-
   assistant's alone: A73 assumes the provider holds the control and does
   not say who should.
 title: "Where a user's memory schema must keep changing, residual control over its changes belongs in part with the user"
+short_label: "User say over AI memory"
 statement: >-
   Where no memory schema is right for every user and the right one changes
   with the user's needs, deciding when and how a user's schema is

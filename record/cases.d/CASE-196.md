@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpqzzui
 title: 'Three species with a three-way term'
+short_label: "Three-way species model"
 statement: >-
   Three species whose every pair coexists identically for every strength b
   of a three-way term that vanishes on pairs: above b = 0.96 a missing

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsegz4
 title: "Misalignment can be the uneven development of an organization's functions, none of them defective"
+short_label: "Uneven growth misaligns"
 statement: >-
   The functions an organization needs, producing, assuring, coordinating,
   representing, correcting and governing, develop at different rates, and

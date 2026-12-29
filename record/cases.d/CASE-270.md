@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp1owyk
 title: 'Permutation moves a weight spectrum'
+short_label: "Permuted weight spectrum"
 statement: >-
   A spectrum taken over a weight matrix's unit order is not a property of
   the network: permuting the hidden units of a two-layer network leaves its

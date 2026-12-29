@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7pe33
 title: 'A self is coupled dispositions, not perspectives'
+short_label: "Self as dispositions"
 statement: >-
   A self is not necessarily a singular perspective, nor a collection of
   independently identifiable perspectives, but a historically sustained

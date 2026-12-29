@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp6phbn
 title: 'A shared canvas sets its own cooling schedule'
+short_label: "Canvas cools itself"
 statement: >-
   Participation on a shared canvas thins selectively: people keep coming
   back while art they invested in survives, so unaffiliated corruption falls

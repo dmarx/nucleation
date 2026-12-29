@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptsimb
 title: 'Find a held case that checks a measured correspondence against evidence the measurement did not itself produce'
+short_label: "Find checked measurement"
 version: 2
 history:
 - version: 2

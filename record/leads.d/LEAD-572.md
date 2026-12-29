@@ -6,6 +6,7 @@ formerly:
 title: Decide whether to write a relation between the self-evaluating-service
   claim and the claim that a service shapes how its alternatives are judged,
   and which
+short_label: "Link two service claims?"
 stage: specified
 delegation: human
 method:

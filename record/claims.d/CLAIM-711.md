@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpwpvbz
 title: 'Frictionless processes can be interruptible'
+short_label: "Smooth yet interruptible"
 statement: >-
   A process with no procedural friction can still be interruptible: standing
   constraints set slowly in advance and enforced by mechanisms faster than

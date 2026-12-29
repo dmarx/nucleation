@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk1015
 title: 'Arnold tongues are compatibility regions'
+short_label: "Beyond Arnold tongues"
 statement: >-
   Indexed by a system's control parameters, the compatibility complex of its
   synchronization demands gives each set of demands a region where they can

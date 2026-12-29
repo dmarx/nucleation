@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp3mop8
 title: 'certificate'
+short_label: "Certificate"
 statement: >-
   certificate, of a realization against a specification: a checkable record
   that it passes each test, carried with it, so relying on the realization

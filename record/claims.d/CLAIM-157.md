@@ -38,6 +38,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp8tsw5
 title: 'A combined form is a gap-isolated block'
+short_label: "Combined form as block"
 statement: >-
   Relative to a stated target, a combined form is one system while its joint
   dynamics are nearly decomposable with the form as a block whose gap beats

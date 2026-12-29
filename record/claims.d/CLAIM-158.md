@@ -22,6 +22,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp99nuu
 title: '"Who drives?" answers form a spectrum'
+short_label: "Who drives: a spectrum"
 statement: >-
   Systems differ in whether "who drives?" has an answer at a given level of
   description, and the kinds form a spectrum: fully top-down, bidirectional,

@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpasghi
 title: 'In two optically trapped beads with a symmetric hydrodynamic coupling and a recorded noise drive on one trap, do directional information measures between the beads follow the symmetry of the coupling?'
+short_label: "Bead info by coupling?"
 version: 1
 tags:
 - information-theory

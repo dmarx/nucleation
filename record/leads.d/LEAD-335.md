@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmplrmzp
 title: Read the arguments that future knowledge cannot be predicted
+short_label: "Read on unpredictability"
 version: 1
 stage: idea
 delegation: agent

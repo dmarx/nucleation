@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpbv3ts
 title: 'A partner-dancing couple'
+short_label: "A partner-dancing couple"
 statement: >-
   A partner-dancing couple, lindy hop, tango or salsa, while they dance
 version: 2

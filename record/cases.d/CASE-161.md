@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpfmdj6
 title: 'Reciprocal, reset and feedback-only rules'
+short_label: "Rule upkeep, three ways"
 statement: >-
   Reciprocally produced, externally reset and feedback-only governing rules
   in a 32-member population: with ordinary trajectories identical,

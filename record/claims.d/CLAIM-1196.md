@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpy4mba
 title: 'A self as a sloppy mess of perspectives'
+short_label: "Self with no clean parts"
 statement: >-
   A self may be considered as a sloppy mess of connected perspectives:
   overlapping, partly coordinated and interfering perspectives with no clean

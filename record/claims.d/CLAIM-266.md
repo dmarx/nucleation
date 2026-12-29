@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbcck8
 title: 'Optimization games the probes that train it'
+short_label: "Training games probes"
 statement: >-
   A family of probes that supplies an optimized system's training signal
   cannot also certify what the system preserves: optimization pushes toward

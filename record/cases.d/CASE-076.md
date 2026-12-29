@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp2rlgl
 title: 'Twin pattern-keepers'
+short_label: "Twin pattern-keepers"
 statement: >-
   Twin pattern-keepers: two systems keep the same pattern, one by its own
   responses and one through an external controller, and only removing the

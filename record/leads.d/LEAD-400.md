@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpatqtg
 title: 'Compare parametric, representational and combined adaptation of one pretrained model at matched budgets, with a size control, by what each costs to reach a declared target'
+short_label: "Compare LM adaptations"
 version: 1
 stage: idea
 delegation: agent

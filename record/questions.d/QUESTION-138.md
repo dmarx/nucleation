@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3bfqc
 title: 'When does the truncated n × n matrix of a functional map stay nearly orthogonal and nearly block-diagonal by eigenspace under a near-isometry, and how does the bound depend on the spectral gap at n?'
+short_label: "Truncated shape maps?"
 version: 1
 tags:
 - mathematics

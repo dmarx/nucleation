@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp43hv9
 title: 'Reproducing an organization need not maintain its conditions'
+short_label: "Reproduction can deplete"
 statement: >-
   An organization can keep reproducing its own constitutive constraints
   while degrading capacities it does not produce and on which its continued

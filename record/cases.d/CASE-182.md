@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpasrij
 title: 'Two operators under one grant rule'
+short_label: "Two-operator grant rule"
 statement: >-
   Two operators under one update rule, grants moving toward observed
   outcomes: scored every round, the more accurate one holds the lead durably

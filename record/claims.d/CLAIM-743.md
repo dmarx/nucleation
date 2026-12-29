@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpssfc1
 status: Active
 title: 'Valid release needs a normative power'
+short_label: "Release needs authority"
 statement: >-
   A demand owed to a party can cease to apply legitimately only by the
   exercise of a valid normative power over it, the holder's release or

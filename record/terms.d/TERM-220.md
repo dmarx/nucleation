@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp98vx1
 title: 'relinquishing necessity'
+short_label: "Relinquishing necessity"
 statement: >-
   relinquishing necessity: transforming a relationship whose continuation
   is compelled by avoidable dependence into one whose continuation can be

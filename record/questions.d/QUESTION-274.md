@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpidxeb
 title: 'Do two dictionaries of equal fidelity, trained on the same model with different seeds or widths, give the same validated circuit for the same prompt and behaviour, or is a feature circuit fixed only relative to the dictionary that supplies its units?'
+short_label: "Circuits vary by SAE?"
 version: 3
 history:
 - version: 1

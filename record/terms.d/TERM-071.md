@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpzdpdt
 title: 'persistence'
+short_label: "Persistence"
 statement: >-
   persistence, of an organization, and which sense: state, dynamical,
   historical, viable and reinstatable

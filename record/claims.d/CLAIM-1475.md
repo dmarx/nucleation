@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3i4vb
 title: 'No function of adequacy verdicts recovers an ordering within an adequacy class'
+short_label: "Adequacy can't rank"
 statement: >-
   If an organization observes its encounters only through an adequacy
   assessment Q, binary or graded only outside the acceptable region, then

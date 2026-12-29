@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5vitv
 title: 'The record answers the Luddite objection only through reciprocity and control of terms'
+short_label: "Luddite objection reply"
 version: 1
 role: thesis
 warrant: interpretive

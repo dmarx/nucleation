@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmrm3n
 title: 'Does the allocation of influence among an organization''s processes regulate how far cascades of activity propagate, holding different subsystems at different distances from criticality, as a branching ratio would show?'
+short_label: "Influence sets cascades?"
 version: 1
 tags:
 - complex-systems

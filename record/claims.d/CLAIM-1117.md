@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjg4h2
 title: 'Legibility cost steers which questions are pursued'
+short_label: "Proposal legibility tax"
 statement: >-
   The cost of making a proposal legible to the authority that controls its
   resources is not a property of the idea but of how an institution

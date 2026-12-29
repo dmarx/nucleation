@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp68daz
 title: 'Joint satisfiability needs a declared comparison'
+short_label: "Joint satisfiability"
 statement: >-
   Whether demands or local descriptions can be met or agree together is
   decided only against a declared structure of comparison, and where it

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpi6o6x
 title: 'An experience can teach an answer, a method, or what is worth investigating, so the dispositions of curiosity are themselves learned'
+short_label: "Curiosity is learned"
 statement: >-
   An inquiry can leave behind an answer, a method for later inquiry, or a
   changed disposition about what is worth investigating, so what an

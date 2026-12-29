@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp5sk3q
 title: 'Recoverable-specialists theorem checked'
+short_label: "Specialists theorem test"
 statement: >-
   Checking a restricted theorem on differentiated, recoverable specialists
   numerically: the recovery bound holds in 7,981 random removals, with

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6u639
 title: 'Retrieval pressure and evidence pull apart'
+short_label: "Retrieval vs evidence"
 statement: >-
   Retrieval pressure and evidence are different criteria for carving a
   category, and they move in opposite directions with copy count: evidence

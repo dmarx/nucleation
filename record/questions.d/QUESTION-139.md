@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpg2gry
 title: 'Does the one-hidden-layer lower bound of ∏(rᵢ+1) neurons for the monomial x₁^r₁⋯xₙ^rₙ hold for uniform approximation on a box, and not only for Taylor matching at the origin, and what replaces it when hidden units have biases?'
+short_label: "Uniform monomial bound?"
 version: 1
 tags:
 - mathematics

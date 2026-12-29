@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxi826
 title: 'Log commute time converges to the budget tree'
+short_label: "Commute-time budget tree"
 statement: >-
   For a chain with symmetric rates ε to the power U on a connected graph of
   n states and E edges, the log commute time between two states lies within

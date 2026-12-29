@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0dyx8
 title: 'Nested enrichment cannot erase a distinction'
+short_label: "More probes lose nothing"
 statement: >-
   A distinction among a self's perspectives cannot disappear as a probe
   regime is enriched along a nested family: it can disappear only when the

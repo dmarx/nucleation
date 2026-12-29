@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpywziu
 title: 'Under what conditions does developmental predictive sufficiency imply a resource-efficient, compositionally usable, internally realized causal model, rather than a merely behaviourally recoverable one?'
+short_label: "Causal model realized?"
 version: 1
 tags:
 - cognition
