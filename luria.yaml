@@ -326,7 +326,7 @@ vocabularies:
         blurb: a later account covers the same ground better, and this one names it
   synthesis-statuses:
     label: Synthesis statuses
-    blurb: Where an account stands as the record's map of its scope, which is a different question from whether each component is believed. A component's own standing is its own status, derived, never copied here (the decision making SYNTHESIS an account).
+    blurb: Where an account stands as the record's map of its scope, which is a different question from whether each component is believed. A component's own standing is its own status, derived, never copied here (ADR-084).
     alert: Closed. An account asserts nothing, so it has no credence; an unfaithful one is revised, not disbelieved.
     terms:
       Current:
@@ -337,7 +337,7 @@ vocabularies:
         blurb: drafted and offered; its mapping not yet reviewed
       Superseded:
         label: Replaced
-        blurb: a revised account covers the same scope, or its content was a claim and returned to CLAIM (the decision making SYNTHESIS an account); it names its successor
+        blurb: a revised account covers the same scope, or its content was a claim and returned to CLAIM (ADR-084); it names its successor
   statuses:
     Active:
       blurb: in force — the current answer, and what a citation should normally point at
@@ -496,7 +496,7 @@ vocabularies:
         blurb: replaced by a better-framed lead, named in `superseded_by`
   lead-stages:
     label: Lead stages
-    blurb: How far a LEAD has been worked out, beside whether it is still worth following (ADR-109; the decision revising the LEAD scheme).
+    blurb: How far a LEAD has been worked out, beside whether it is still worth following (ADR-109, ADR-111).
     alert: Closed.
     terms:
       idea:
@@ -513,7 +513,7 @@ vocabularies:
         blurb: being done
   lead-urgencies:
     label: Lead urgencies
-    blurb: How much a LEAD would move the record if done, a coarse tier for triage; set by the owner or by an audit and revised freely (the decision revising the LEAD scheme). Called `priority` until ADR-172, which gave that name to the number that orders the backlog.
+    blurb: How much a LEAD would move the record if done, a coarse tier for triage; set by the owner or by an audit and revised freely (ADR-111). Called `priority` until ADR-172, which gave that name to the number that orders the backlog.
     alert: Closed.
     terms:
       high:
@@ -564,7 +564,7 @@ vocabularies:
         blurb: write up what the record already holds as a bounded work for readers outside it, such as a paper or a standalone note, with the write-manuscript skill (ADR-174)
   postmortem-statuses:
     label: Postmortem and retrospective statuses
-    blurb: Where a POSTMORTEM or a RETRO stands. Neither is ever deleted; each is accepted, or replaced by a fuller review of the same change or period (the decision adding the POSTMORTEM scheme; the decision adding the RETRO scheme).
+    blurb: Where a POSTMORTEM or a RETRO stands. Neither is ever deleted; each is accepted, or replaced by a fuller review of the same change or period (ADR-112, ADR-115).
     alert: Closed.
     terms:
       Draft:
@@ -599,15 +599,15 @@ vocabularies:
   lines:
     alert: Closed, so that a line is one somebody named.
     # Read off the LINE documents, one per line, and described by the LINE scheme: its title and
-    # blurb are this vocabulary's label and blurb (the decision making lines documents).
+    # blurb are this vocabulary's label and blurb (ADR-201).
     source: LINE
   works:
     alert: Closed. A new manuscript is added here when one starts.
     # Read off the WORK documents, one per work, and described by the WORK scheme: its title and
-    # blurb are this vocabulary's label and blurb (the decision making works documents).
+    # blurb are this vocabulary's label and blurb (ADR-205).
     source: WORK
   # The briefs delegated workers are given: read off the BRIEF documents, one per brief, and
-  # described by the BRIEF scheme (the decision making briefs documents mantle publishes).
+  # described by the BRIEF scheme (ADR-211).
   briefs:
     alert: Closed. A brief is added here when its document is.
     source: BRIEF
@@ -1580,8 +1580,7 @@ schemes:
       A concept the record characterizes and uses, versioned by supersession: the home for saying
       what one concept is. A term says what job its definition does (ADR-056). Where the record
       uses a concept in its own sense, it cites the term by code (ADR-038). What holds two terms
-      apart is not stated on either: it is a DISTINCTION, which binds them (the decision adding
-      the DISTINCTION scheme).
+      apart is not stated on either: it is a DISTINCTION, which binds them (ADR-153).
     dir: record/terms.d
     allocate: merge
     references:
@@ -1745,7 +1744,7 @@ schemes:
         required: false
       blocked_on:
         label: Blocked on
-        blurb: what the lead waits on that the record cannot do itself, in words, such as a copy the owner must supply, a host to allow, or an owner's ruling; removed when it clears (the decision revising the LEAD scheme)
+        blurb: what the lead waits on that the record cannot do itself, in words, such as a copy the owner must supply, a host to allow, or an owner's ruling; removed when it clears (ADR-111)
         many: true
         required: false
       method:
@@ -1764,8 +1763,7 @@ schemes:
       one concept; a DISTINCTION is where the record says how two differ, and so where its
       operationalization meets its theory. A distinction is defeated when no observation the
       record can make separates its sides, and a claim that relies on it `uses` it, so that its
-      collapse finds the claims that kept the sides apart (the decision adding the DISTINCTION
-      scheme).
+      collapse finds the claims that kept the sides apart (ADR-153).
     dir: record/distinctions.d
     allocate: merge
     references:
@@ -1823,8 +1821,7 @@ schemes:
       changes. It reviews the decisions (ADR) whose procedure was in play and links the pull
       requests involved; its recommendations become decisions of their own, which it names in
       `prompted`. Rarer than a RETRO, which reviews how a change or a stretch of work went,
-      including what went right (the decision adding the POSTMORTEM scheme; the decision adding the
-      RETRO scheme).
+      including what went right (ADR-112, ADR-115).
     dir: record/postmortems.d
     allocate: merge
     references:
@@ -1877,7 +1874,7 @@ schemes:
       procedures it assesses, link the pull requests and discussions, and name in `prompted` the
       decisions its recommendations become. A retrospective says how the work went, not what the
       record believes about its subject; something that went wrong and needs its own account is a
-      POSTMORTEM (the decision adding the RETRO scheme).
+      POSTMORTEM (ADR-115).
     dir: record/retrospectives.d
     allocate: merge
     references:
@@ -1976,7 +1973,7 @@ schemes:
       summary are the line's label and blurb wherever a view names it, and this title and blurb
       describe the `lines` vocabulary, which is read off these documents. A new line is a new LINE,
       filed by decision. A line set aside is Deferred, never deleted: retracting a line is a status
-      change on its members (the decision making lines documents; ADR-032).
+      change on its members (ADR-201, ADR-032).
     dir: record/lines.d
     # Numbered when filed, not at promotion: the vocabulary reads its terms in number order, which is
     # the order every view lists lines in, so a line keeps its place from the moment it is filed.
@@ -2013,7 +2010,7 @@ schemes:
       its slug in `works`; its title and summary are the work's label and blurb wherever a view
       names it, and this title and blurb describe the `works` vocabulary, which is read off these
       documents. A new work is a new WORK, filed when a manuscript starts; a work set aside is
-      Deferred, never deleted (the decision making works documents).
+      Deferred, never deleted (ADR-205).
     dir: record/works.d
     # docs/works/README.md is the index of the works' maps, which mantle writes (views.yaml).
     # Numbered when filed: the vocabulary reads its terms in number order, which is the order every
@@ -2053,8 +2050,7 @@ schemes:
       members that do not belong to the line's story; where an account (SYNTHESIS) exists it may
       summarize it, and a line needs none. A gap that writing it finds is filled on the record, as
       an entry it cites, never in its prose alone. It is the nearest thing the record has to a
-      manuscript's abstract (the decision adding the EXEC scheme; the decision making the line view
-      the map of a line).
+      manuscript's abstract (ADR-156, ADR-162).
     dir: record/summaries.d
     allocate: merge
     use:
@@ -2099,7 +2095,7 @@ schemes:
       A passage of prose a page mantle composes carries: the style guide's, a brief's, an argument
       page's. A composite passage lists its parts in order; a derived passage names the query, in
       views.yaml, whose result follows its body. Their text is read only on the pages that compose
-      them; the index here lists them (the decision moving the record's pages to mantle).
+      them; the index here lists them (ADR-210).
     dir: record/passages.d
     allocate: merge
     use:
@@ -2130,8 +2126,8 @@ schemes:
       The brief a delegated worker is given (a reader, a filer, a writer, a checker), one
       document per brief, kept so that it is reused and improved, not written afresh (ADR-163).
       Its `preface` is the standing instructions of its kind of worker, and mantle publishes it
-      with them to docs/briefs/<slug>.md, the page a worker is pointed at (ADR-189; the decision
-      making briefs documents mantle publishes). Its slug is the brief's value in `briefs`; its
+      with them to docs/briefs/<slug>.md, the page a worker is pointed at (ADR-189, ADR-211).
+      Its slug is the brief's value in `briefs`; its
       `used:` list records each run. A brief is changed by editing its document and bumping its
       `revision`, with the change in its Changes section.
     dir: record/briefs.d
@@ -2247,7 +2243,7 @@ journals:
     output: docs/devlog
     granularity: month
     title: Development log
-    blurb: Notes taken during the work, to revisit at the next retrospective (RETRO) - what seems to be going right and why, what is going wrong, the wrong theories and how they were found out. Each retrospective reads the entries filed since the last (the decision adding the RETRO scheme).
+    blurb: Notes taken during the work, to revisit at the next retrospective (RETRO) - what seems to be going right and why, what is going wrong, the wrong theories and how they were found out. Each retrospective reads the entries filed since the last (ADR-115).
 code:
   # Files outside the record that cite its codes, rewritten when promotion
   # concretizes temporary codes. Views and briefs joined at the owner's
@@ -2282,8 +2278,7 @@ lint:
   # `pattern-ok:` in the first node's document says why it is deliberate.
   - inverted_premise
   - inverted_ground
-  # An account in force follows its components' revisions (the decision
-  # making SYNTHESIS an account).
+  # An account in force follows its components' revisions (ADR-084).
   - current_account_on_superseded_claim
   - current_account_on_superseded_account
   - answered_but_open
@@ -2308,9 +2303,8 @@ lint:
     # claim on a Proposed premise is ordinary work.
     retired-premises: 36
 patterns:
-  # What an account in force promises and its fields cannot say (the
-  # decision making SYNTHESIS an account): it maps its components as they now
-  # stand, so it follows a component's revision.
+  # What an account in force promises and its fields cannot say (ADR-084):
+  # it maps its components as they now stand, so it follows a component's revision.
   current_account_on_superseded_claim:
     match: "(s:SYNTHESIS {status: 'Current'})-[:integrates]->(c:CLAIM {status: 'Superseded'})"
     report: true
@@ -2358,7 +2352,7 @@ patterns:
   # the account that holds what it only mapped, and a synthesis by the claim
   # its content returned to, so `supersedes` crosses schemes; a chain stays
   # within one, so the `revisions` chain walks the claim-to-claim steps
-  # (the decision making SYNTHESIS an account).
+  # (ADR-084).
   supersedes_claim:
     match: >-
       (c:CLAIM)-[:supersedes]->(p:CLAIM)
