@@ -1,6 +1,7 @@
 ---
 status: Proposed
 title: 'An agent queries the published record before relying on it, through the record server or a downloaded build'
+short_label: "Query the record first"
 version: 1
 tags:
 - record
