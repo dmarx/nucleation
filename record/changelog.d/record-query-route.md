@@ -1,6 +1,6 @@
 ### Added
 
-- The repository registers mantle's record server for Claude Code, and [QUERYING.md](QUERYING.md) says which tool answers which question. It also covers agents that can't reach the site: they can download the Pages build and query that ([ADR-tmpq7m2k](record/decisions.d/ADR-tmpq7m2k.md)).
+- The repository registers mantle's record server for Claude Code, and [QUERYING.md](QUERYING.md) says which tool answers which question. It also covers agents that can't reach the site: they can download the Pages build and query that ([ADR-214](record/decisions.d/ADR-214.md)).
 
 ### Changed
 

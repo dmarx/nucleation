@@ -29,7 +29,7 @@ purpose: Give each document on a worksheet the short name a graph node shows, so
 ## The brief
 
 A document's page on the site draws it among up to ten documents it is linked
-to ([ADR-tmpoi811](../decisions.d/ADR-tmpoi811.md)). Each is a dot with a label under it, and the label is all a reader sees
+to ([ADR-213](../decisions.d/ADR-213.md)). Each is a dot with a label under it, and the label is all a reader sees
 without pointing at it. The dot's colour says its kind (claim, question, case,
 paper), so a label need not. Give every document on the sheet a label.
 

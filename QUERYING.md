@@ -3,7 +3,7 @@
 The published site is more than the Markdown: it carries two search indexes
 (by meaning and by keyword) and every typed link from both ends. A link is
 usually written on one entry only, so the other entry's file doesn't show it.
-Grep finds neither meaning nor those links. The rule is [ADR-tmpq7m2k](record/decisions.d/ADR-tmpq7m2k.md).
+Grep finds neither meaning nor those links. The rule is [ADR-214](record/decisions.d/ADR-214.md).
 
 ## Which tool for which question
 
@@ -61,7 +61,7 @@ rebuild the record just to read it, and don't start a deployment yourself.
    the Pages workflow on `main` and then each run's artifacts. Most successful
    runs have none: they skipped the build because the last deploy was recent
    or the commit was already published. An artifact lasts one day, to save
-   storage ([ADR-tmpq7m2k](record/decisions.d/ADR-tmpq7m2k.md)), so after a day without a deploy there is none. Then
+   storage ([ADR-214](record/decisions.d/ADR-214.md)), so after a day without a deploy there is none. Then
    ask the owner to run the Pages workflow by hand, which always builds, or
    say that the published record couldn't be reached.
 2. **Download it** as a ZIP, with the connector's artifact download or:

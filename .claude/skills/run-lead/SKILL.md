@@ -23,7 +23,7 @@ it.
   cases, claims and questions it cites. Read docs/record.md for the
   required fields of any kind you file.
 - Before filing what the lead asks for, check that the record does not
-  already hold it: `search` the record server for it (ADR-tmpq7m2k;
+  already hold it: `search` the record server for it (ADR-214;
   QUERYING.md), read the `links` of the claims and questions the lead cites,
   and grep them and the entry that named it for a later filing. A lead can outlive its target
   (LEAD-059's corollary was already CLAIM-629). If it is held, file no
