@@ -28,6 +28,11 @@ title: The principle, stated as a claim you can disagree with
 # claim changes, and add a `history:` entry saying what changed. A principle
 # stated about one artifact is a principle nobody applies to the next one, and
 # the version is how the next reader can tell that already happened once.
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-032 says how to write one.
+short_label: ''
+
 version: 1
 
 # Browsing categories, shared with the decisions (see decisions/tags.yaml).

@@ -25,6 +25,7 @@ import yaml
 
 MOST = 24  # mantle cuts a longer one (`graph.label_length`)
 DERIVED = "NOTE"  # takes its paper's label (luria.yaml)
+UNLABELLED = (DERIVED, "LINE", "WORK")  # no `short_label` of their own to write
 # This record's own kinds only: `EAGLE-2` is a model.
 KINDS = ("LIT", "NOTE", "THEORY", "ADR", "DP", "QUESTION", "CLAIM", "CASE", "TERM", "ARG", "LEAD",
          "DISTINCTION", "POSTMORTEM", "RETRO", "SYNTHESIS", "LINE", "WORK", "EXEC", "SEC", "BRIEF")
@@ -173,9 +174,9 @@ def _rows(file: str) -> list[tuple[str, str]]:
 
 class Cli:
     def missing(self, *schemes: str) -> None:
-        """The codes with no label, of these kinds or of all."""
+        """The codes with no label where one is required, of these kinds or of all."""
         for doc in load(Path.cwd()).values():
-            if not doc.label and doc.scheme != DERIVED and (not schemes or doc.scheme in schemes):
+            if not doc.label and doc.scheme not in UNLABELLED and (not schemes or doc.scheme in schemes):
                 print(doc.code)
 
     def sheet(self, codes_file: str) -> None:

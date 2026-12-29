@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt7fwq
 title: Integration is assembly, not co-location
+short_label: "Integration is assembly"
 statement: >-
   Assembling ideas into a cohesive whole is different from restating them
   in the same span of text, and the record's syntheses mostly do the

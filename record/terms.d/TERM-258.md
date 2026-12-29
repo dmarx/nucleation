@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpr1bu8
 title: 'Organizationally induced collective akrasia'
+short_label: "Collective akrasia"
 statement: >-
   organizationally induced collective akrasia: a collective's realized
   activity systematically fails to realize the commitments it maintains

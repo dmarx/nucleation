@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpn6vim
 title: 'Dark curation'
+short_label: "Dark curation"
 version: 1
 tags:
 - persuasion-and-influence

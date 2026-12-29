@@ -10,6 +10,7 @@ promote_when: >-
   self-production is to realize. Whether the account is right is not
   asserted.
 title: 'The first computational model of autopoiesis depended on an unreported mechanism'
+short_label: "Autopoiesis model's gap"
 statement: >-
   McMullin reviews three decades of computational models of autopoiesis
   and reports that the 1974 model of Varela, Maturana and Uribe produced

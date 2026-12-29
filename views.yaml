@@ -73,7 +73,7 @@ hover: "{title}"
 # two documents stand to each other. A kind not listed under `colors` takes
 # the site's link colour. mantle/neighbourhood.py gives every key; a kind may
 # have its own under `schemes`, or `graph: false`. A node shows its document's
-# `short_label`, or its code until it has one; `controls` puts a gear on the
+# `short_label`; `controls` puts a gear on the
 # graph, where a reader changes how long the labels are.
 graph:
   max_nodes: 10

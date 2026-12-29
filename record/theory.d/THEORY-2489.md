@@ -11,6 +11,7 @@ promote_when: >-
   perturbations comes with fragility to others. Whether the account is
   right is not asserted.
 title: 'Biological robustness is achieved by control, redundancy, modularity and buffering, and trades off with fragility'
+short_label: "Robustness trade-offs"
 statement: >-
   Kitano argues that robustness, the maintenance of a system's functions
   against internal and external perturbations, is a ubiquitous and

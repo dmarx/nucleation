@@ -10,6 +10,7 @@ promote_when: >-
   to the input distribution and sample size. Whether the account is right
   is not asserted.
 title: 'Linear transformers trained on random linear regression implement preconditioned gradient descent in context, with the preconditioner adapted to the input distribution and sample size'
+short_label: "ICL as preconditioned GD"
 statement: >-
   Ahn and colleagues prove that for linear transformers trained on random
   instances of linear regression, the global minimizer of the training

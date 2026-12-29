@@ -1050,8 +1050,8 @@ fields:
       dot among the documents it is linked to. This is the only text under the dot, so it has
       to say what the document is about to a reader who has not opened it, and tell it from
       its neighbours. The dot's colour gives the kind, and pointing at it shows the title. 24
-      characters at most: a longer one is cut. Without one, the dot shows the code (the
-      decision giving documents short labels). A close reading's is its paper's
+      characters at most: a longer one is cut. A close reading's is its paper's
+    required: true
     unique: true
   status:
     vocabulary: theory-statuses

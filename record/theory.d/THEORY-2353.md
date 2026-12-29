@@ -10,6 +10,7 @@ promote_when: >-
   integration and task stewardship. Whether the account is right is not
   asserted.
 title: 'Confidence in generative AI goes with less critical thinking, which shifts to verification and stewardship'
+short_label: "AI trust, less scrutiny"
 statement: >-
   Lee and colleagues find, in a survey of several hundred knowledge
   workers reporting examples of their use of generative AI at work, that

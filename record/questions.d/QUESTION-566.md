@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpe2wvr
 title: 'What orders an organization''s constitutional layers: which layer may amend which, which prevails in conflict, and must the two orders coincide?'
+short_label: "Which rules amend which?"
 version: 1
 tags:
 - self-governance

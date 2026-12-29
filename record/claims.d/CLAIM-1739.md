@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb3bx1
 title: 'Gradient descent after a linear change of representation x = Az is gradient descent in the original coordinates preconditioned by AAᵀ'
+short_label: "x = Az preconditions GD"
 statement: >-
   If x = Az for an invertible linear A, gradient descent on L in the
   coordinates z, z_(t+1) = z_t − ηAᵀ∇_x L, carried back to x, is x_(t+1) =

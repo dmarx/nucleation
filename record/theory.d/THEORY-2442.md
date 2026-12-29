@@ -10,6 +10,7 @@ promote_when: >-
   grandmasters learn from them. Whether the account is right is not
   asserted.
 title: 'Novel concepts can be extracted from AlphaZero''s representations, filtered for teachability and novelty, and taught to grandmasters'
+short_label: "Teaching AlphaZero ideas"
 statement: >-
   Schut and colleagues extract concept vectors from AlphaZero's
   representations for strategic ideas absent from human games, keep those

@@ -10,7 +10,7 @@ summary: >-
   At the owner's word, a `short_label` field, 24 characters at most, names a
   document where its title is too long. The graph on a document's page shows it in
   place of the code. Delegated workers write it under [BRIEF-032](../briefs.d/BRIEF-032.md), and a close
-  reading takes its paper's. It is optional until every document has one, and then
+  reading takes its paper's. It was optional until every document had one, and is now
   required, as in the anthology. Rejected: cutting titles, and requiring the field
   from the start.
 ---
@@ -41,17 +41,18 @@ The anthology met the same problem and now has a label on every document (its
 - **A label is a name, not the claim.** It must not suggest the opposite of what the
   document says, nor assert what the record has retired. It may drop a hedge, which
   the title keeps.
-- **It is optional until every document has one**, and then required. The graph shows
-  the code of a document without one, so labels can arrive in batches.
+- **It is required.** It was optional while the documents were being labelled, so
+  that labels could arrive in batches. The templates and the rules for writers ask
+  for it.
 
 ## Alternatives considered
 
 - **Cut the title at 24 characters.** Titles here begin with their subject or their
   condition, so neighbours in one line of argument would share a cut title.
-- **Require it from the start.** Every pull request would fail until some 12,000
-  documents were labelled, and many are open at any time.
+- **Require it from the start.** Every pull request would have failed until some
+  12,000 documents were labelled.
 - **Label only what a graph draws.** About 1,600 works are linked to nothing but
-  their reading and appear in no graph. They can come last; a link added later puts
+  their reading and appear in no graph. They came last; a link added later puts
   them in one.
 
 ## Consequences
@@ -62,6 +63,9 @@ The anthology met the same problem and now has a label on every document (its
   the others named the same subject in other words. So a label is one good name among
   several, and is reviewed for what misleads, not for agreement.
 
+- The other 11,680 documents followed in five waves. The lead read about 2,600 of
+  those labels, all that the workers were least sure of or that name a retired document
+  among them, and changed 13.
 - A dot no longer says its code. Pointing at it shows the title, and the lists beside
   the graph give every code.
 - A document retired later may need a new label, since the graph does not show status.

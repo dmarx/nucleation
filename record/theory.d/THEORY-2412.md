@@ -12,6 +12,7 @@ promote_when: >-
   the group approximately well. Whether the account is right is not
   asserted.
 title: 'With several principals an assistance game becomes preference aggregation, which principals have reason to bend'
+short_label: "Multi-human assistance"
 statement: >-
   Fickinger, Zhuang, Critch, Hadfield-Menell and Russell propose that when
   an assistant must infer and serve the preferences of several humans, the

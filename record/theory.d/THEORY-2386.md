@@ -9,6 +9,7 @@ promote_when: >-
   becomes harmless and less evasive without human harm labels. Whether the
   account is right is not asserted.
 title: 'A written list of principles can stand in for human labels of harmlessness'
+short_label: "AI trained on principles"
 statement: >-
   Bai and colleagues propose Constitutional AI, training a harmless
   assistant from a short list of natural-language principles instead of

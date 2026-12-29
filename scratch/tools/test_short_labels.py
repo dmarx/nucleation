@@ -124,3 +124,13 @@ def test_the_most_linked_document_does_not_fill_the_sheet(root):
 
 def test_a_works_sheet_leaves_out_its_own_reading(root):
     assert "NOTE-001" not in sl.worksheet(["LIT-001"], sl.load(root))
+
+
+def test_missing_skips_the_kinds_that_take_no_label(root, monkeypatch, capsys):
+    path = root / "record/lines.d/LINE-001.md"
+    path.parent.mkdir(parents=True)
+    path.write_text("---\nnumber: 1\ntitle: A line\n---\n")
+    monkeypatch.chdir(root)
+    sl.Cli().missing()
+    out = capsys.readouterr().out.split()
+    assert "LIT-002" in out and "LINE-001" not in out

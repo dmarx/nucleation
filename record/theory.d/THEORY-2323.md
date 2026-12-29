@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Goffman describes audience segregation as keeping those who witness one performance from witnessing another, together with front and back regions, and treats audiences meeting as a source of disruption. Whether the account is right
   is not asserted.
 title: 'Performers segregate audiences to sustain their performances'
+short_label: "Audience segregation"
 statement: >-
   Goffman proposes that people present themselves to others as performances sustained by teams, in front regions observed by an audience and back regions closed to it, and that they maintain distinct performances for distinct audiences by audience segregation, keeping those who see one performance from seeing another, so that a disruption follows when audiences meet
 version: 1

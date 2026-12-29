@@ -9,6 +9,7 @@ promote_when: >-
   demonstrations which, added to other contexts, makes the model perform
   the task. Whether the account is right is not asserted.
 title: 'A small set of attention heads carries a compact vector of an in-context task that, added to other contexts, triggers the task'
+short_label: "Vectors trigger LM tasks"
 statement: >-
   Todd and colleagues find that when a language model performs a task from
   few-shot demonstrations, a small number of attention heads transport a

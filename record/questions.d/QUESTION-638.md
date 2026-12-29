@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmptv9yj
 title: 'Is a habit an organization nested in its bearer, and does that change what governing it takes?'
+short_label: "Habits as organizations?"
 version: 1
 tags:
 - self-governance

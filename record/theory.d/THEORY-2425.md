@@ -9,6 +9,7 @@ promote_when: >-
   they bring to predicting the following text. Whether the account is
   right is not asserted.
 title: 'A language model can learn to generate rationales at every token, rewarded by how much they improve its prediction of the following text'
+short_label: "Rationale at every token"
 statement: >-
   Zelikman and colleagues propose that a language model can be trained to
   generate a short internal rationale after each token of ordinary text,

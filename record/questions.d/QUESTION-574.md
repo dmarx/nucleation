@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbg5hc
 title: 'When does deliberately seeking an externally mediated transformation of oneself constitute participation in one''s own formation, and what must be kept of the formation''s provenance for it to count?'
+short_label: "Self-making via others?"
 version: 1
 tags:
 - agency

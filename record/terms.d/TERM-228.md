@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpbm7dk
 title: 'distinction'
+short_label: "Distinction"
 statement: >-
   distinction, drawn by a representation: a difference among states that
   the representation preserves, adequate for a requirement, relative to a
