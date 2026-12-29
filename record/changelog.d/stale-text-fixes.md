@@ -8,4 +8,4 @@
 
 - Five LIT summaries that were cut off when filed ([LIT-2674](record/literature.d/LIT-2674.md), [LIT-2680](record/literature.d/LIT-2680.md), [LIT-2715](record/literature.d/LIT-2715.md), [LIT-2716](record/literature.d/LIT-2716.md) and [LIT-2719](record/literature.d/LIT-2719.md)) are complete.
 - Stray markup is gone from nine accounts' statements, and remarks from six accounts' `source` fields.
-- LIT-2559 is titled as Gardner's critical notice of Sen's book, not as the book (LIT-2587), and LIT-1600 as Fiss's Foreword, not as the rubric it is printed under.
+- [LIT-2559](record/literature.d/LIT-2559.md) is titled as Gardner's critical notice of Sen's book, not as the book ([LIT-2587](record/literature.d/LIT-2587.md)), and [LIT-1600](record/literature.d/LIT-1600.md) as Fiss's Foreword, not as the rubric it is printed under.
