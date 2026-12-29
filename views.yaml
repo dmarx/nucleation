@@ -76,7 +76,8 @@ hover: "{title}"
 # `short_label`; `controls` puts a gear on the
 # graph, where a reader changes how long the labels are. `shape_by` adds a
 # choice of field there: each of the field's values has a mark, and a node
-# wears one for every value its document holds.
+# wears one for every value its document holds. A key below says what the
+# colours and marks mean; `legend` would turn it off or reword it.
 graph:
   max_nodes: 10
   hide_relations: [line, works]
