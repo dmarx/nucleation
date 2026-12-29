@@ -1,5 +1,8 @@
 ---
+number: 2054
 status: Proposed
+formerly:
+- CLAIM-tmpr6xm2
 title: 'Locality facilitates consolidation'
 short_label: "Locality helps merging"
 statement: >-
@@ -27,7 +30,7 @@ line:
 bears_on:
 - QUESTION-579
 summary: >-
-  The owner's, 2026-12-29, on the work in [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md): "locality
+  The owner's, 2026-12-29, on the work in [CASE-511](../cases.d/CASE-511.md): "locality
   facilitates consolidation". The owner's words are the title. The statement
   is the assistant's reading of them (Claude, in this session), and adopting
   it is the owner's call. Proposed because one case, chosen after the fact,
@@ -35,7 +38,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-1857, TERM-182 — Proposed; the neighbouring claim, and the record's narrower sense of consolidation -->
 
-# CLAIM-tmpr6xm2: Locality facilitates consolidation
+# CLAIM-2054: Locality facilitates consolidation
 
 ## The claim
 
@@ -43,7 +46,7 @@ To replace several versions of a thing by one, someone has to find them all, see
 what they share, and check that nothing else relied on the differences. All three
 are cheaper when what bears on the thing is in one place.
 
-In [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md), the wording of this record's relations could be merged
+In [CASE-511](../cases.d/CASE-511.md), the wording of this record's relations could be merged
 once there was a single place in the configuration for it, and the result could
 be checked by comparing the configuration before and after. The key under the
 graph could serve a second use once it no longer sat inside the code for the
@@ -55,7 +58,7 @@ first.
 
 - **All of one thing in one place.** This is the sense the claim uses.
 - **Self-contained, needing nothing from outside.** This can work against
-  consolidation. The graph viewer in [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) is a single file that
+  consolidation. The graph viewer in [CASE-511](../cases.d/CASE-511.md) is a single file that
   imports nothing, and has to hold a second copy of code the application also
   has.
 

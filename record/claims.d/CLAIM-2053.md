@@ -1,5 +1,8 @@
 ---
+number: 2053
 status: Active
+formerly:
+- CLAIM-tmpgsrzp
 title: 'Individuated parts can be reglued into similar, nonequivalent wholes'
 short_label: "Reglued, not restored"
 statement: >-
@@ -26,19 +29,19 @@ line:
 - learning-and-inquiry
 - record-as-apparatus
 grounds:
-- CASE-tmpz1wd2
+- CASE-511
 complements:
 - CLAIM-583
 summary: >-
   The owner's, 2026-12-29: "slicing things up into small parts (e.g.
   excising and individuating the legend component) makes it possible to glue
   them back together again in similar but nonequivalent ways." Active as a
-  claim of possibility, which [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) witnesses. The wording of the
+  claim of possibility, which [CASE-511](../cases.d/CASE-511.md) witnesses. The wording of the
   statement is the assistant's (Claude, in this session), and adopting it is
   the owner's call.
 ---
 
-# CLAIM-tmpgsrzp: Individuated parts can be reglued into similar, nonequivalent wholes
+# CLAIM-2053: Individuated parts can be reglued into similar, nonequivalent wholes
 
 ## The claim
 
@@ -47,7 +50,7 @@ parts are individuated, so that each can be picked out, left out or altered
 without the rest, there are more things to do with it, and one is to put the
 parts together differently.
 
-[CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) has three instances. The clearest is the key to a graph. A
+[CASE-511](../cases.d/CASE-511.md) has three instances. The clearest is the key to a graph. A
 legend for links, fixed in a side panel, has a counterpart that sits under the
 drawing, explains nodes, follows what the reader picks and picks out the nodes
 an entry is about. The two are alike in what they are for, and neither can

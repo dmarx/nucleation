@@ -1,5 +1,8 @@
 ---
+number: 641
 status: Open
+formerly:
+- QUESTION-tmpk6iho
 title: 'When is a nonequivalent recombination necessary to get past an obstruction to consolidation, and when only cheaper?'
 short_label: "Must it be split first?"
 version: 1
@@ -14,17 +17,17 @@ line:
 summary: >-
   Raised by the assistant (Claude, in this session) in filing the owner's
   observation of 2026-12-29 that such reconfigurations "may be necessary to
-  progress an inquiry". [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) shows one working and not that it was
+  progress an inquiry". [CASE-511](../cases.d/CASE-511.md) shows one working and not that it was
   needed.
 ---
 
-# QUESTION-tmpk6iho: When is a nonequivalent recombination necessary to get past an obstruction to consolidation, and when only cheaper?
+# QUESTION-641: When is a nonequivalent recombination necessary to get past an obstruction to consolidation, and when only cheaper?
 
 ## Why it is a question
 
-[CLAIM-tmpxqkw6](../claims.d/CLAIM-tmpxqkw6.md) says that splitting a thing and assembling its parts
+[CLAIM-2055](../claims.d/CLAIM-2055.md) says that splitting a thing and assembling its parts
 differently can open a way to a consolidation that was blocked. "Can" is
-supported by one case. "Must" is not: in [CASE-tmpz1wd2](../cases.d/CASE-tmpz1wd2.md) other routes were
+supported by one case. "Must" is not: in [CASE-511](../cases.d/CASE-511.md) other routes were
 open, and nobody compared them.
 
 ## What would count as an answer
