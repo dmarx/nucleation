@@ -619,7 +619,7 @@ relations:
     derived: converse
     many: true
     label: Advances
-    blurb: the questions, claims, readings and terms this lead would move, by answering, narrowing, testing, grounding, replicating, operationalizing or objecting (ADR-109). A distinction is advanced by finding or running the observation that tells its sides apart
+    blurb: the questions, claims, readings and terms this lead would move, by answering, narrowing, testing, grounding, replicating, operationalizing or objecting (ADR-109, ADR-111). A distinction is advanced by finding or running the observation that tells its sides apart (ADR-153)
     converse_label: Leads on it
     converse_blurb: the leads that would advance this entry (ADR-109)
     between:
@@ -668,7 +668,7 @@ relations:
     label: Between
     blurb: the entries this distinction binds, two or more. TERMs, where a term has senses to disambiguate or neighbours it must not be confused with; CLAIMs, where a claim was split or two claims are easily run together. A side drawn from a reading gets a TERM that `draws_on` it before it is distinguished
     converse_label: Distinguished in
-    converse_blurb: the distinctions that hold this entry apart from another
+    converse_blurb: the distinctions that hold this entry apart from another (ADR-153)
     between:
       DISTINCTION:
       - CLAIM
@@ -881,7 +881,7 @@ relations:
     required: false
     label: Prompted
     converse_label: Prompted by
-    converse_blurb: the postmortems and retrospectives whose recommendations this decision carries out
+    converse_blurb: the postmortems and retrospectives whose recommendations this decision carries out (ADR-112, ADR-115)
     blurb: the decisions that carry out this review's recommendations, added once they are filed
     between:
       POSTMORTEM: ADR
@@ -933,7 +933,7 @@ relations:
     many: true
     label: Reviews
     converse_label: Reviewed by
-    converse_blurb: the postmortems and retrospectives that review how this decision has worked
+    converse_blurb: the postmortems and retrospectives that review how this decision has worked (ADR-112, ADR-115)
     blurb: the decisions whose changes or procedures this review assesses
     between:
       POSTMORTEM: ADR
@@ -967,7 +967,7 @@ relations:
     many: true
     required: false
     label: Summarizes
-    blurb: the SYNTHESIS this summary is the reading of, where the line or part has one; a summary written from the line view alone names none
+    blurb: the SYNTHESIS this summary is the reading of, where the line or part has one; a summary written from the line view alone names none (ADR-162)
     converse_label: Summarized in
     converse_blurb: the executive summary (EXEC) that reads this account for a person, one per account
     between:
@@ -1057,7 +1057,7 @@ relations:
     label: Told apart in
     blurb: the cases in which one side holds and the other does not, the dissociations that show the distinction is more than a difference of words
     converse_label: Tells apart
-    converse_blurb: the distinctions this case witnesses, a case in which one side holds and the other does not
+    converse_blurb: the distinctions this case witnesses, a case in which one side holds and the other does not (ADR-153)
     between:
       DISTINCTION: CASE
 fields:
@@ -1245,7 +1245,7 @@ schemes:
     references:
       advanced_by:
         label: Advanced by
-        blurb: the leads that would advance this reading, as a replication that would meet its `promote_when`
+        blurb: the leads that would advance this reading, as a replication that would meet its `promote_when` (ADR-111)
       source:
         label: Evidence
         blurb: 'the work this account comes from. Same test as a practice''s: what the explanation could not survive losing.'
@@ -1477,12 +1477,12 @@ schemes:
       argued_by:
         blurb: the arguments concluding this claim. Two of them is two independent lines of support
       superseded_by:
-        blurb: the claim that replaced this one, the ARG a claim about support moved to (ADR-061), or the account that holds what a claim only mapped.
+        blurb: the claim that replaced this one, the ARG a claim about support moved to (ADR-061), or the account that holds what a claim only mapped (ADR-084)
         required_when:
           status:
           - Superseded
       supersedes:
-        blurb: the claim this one replaced, or the synthesis whose content returned to CLAIM as this claim
+        blurb: the claim this one replaced, or the synthesis whose content returned to CLAIM as this claim (ADR-084)
       complements:
         blurb: answers a different part of the same question, so the two belong together rather than competing. The relation the record had no word for when three accounts were wrongly set up as rivals (ADR-032).
       corroborates:
@@ -1586,7 +1586,7 @@ schemes:
     references:
       advanced_by:
         label: Advanced by
-        blurb: the leads that would advance this term, as the operationalization or measure it waits on
+        blurb: the leads that would advance this term, as the operationalization or measure it waits on (ADR-111)
       argued_by:
         blurb: the explications concluding that this definition does its job. The verdict is the argument's; adopting the term is its status (ADR-107)
       superseded_by:
@@ -1960,7 +1960,7 @@ schemes:
       supersedes:
         blurb: the account this one revised, or a claim that only mapped its components
       superseded_by:
-        blurb: the account that revised this one, or the claim its content returned to
+        blurb: the account that revised this one, or the claim its content returned to (ADR-084)
         required_when:
           status:
           - Superseded
