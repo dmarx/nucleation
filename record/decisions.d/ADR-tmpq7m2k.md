@@ -36,21 +36,21 @@ reliable mantle mcp". It had no reason but habit. Nothing in this repository
 registered the server or mentioned it.
 
 The devlog of 2026-12-23 had already found that checking gaps against the
-site's indexes overturned many absences reported from grep. CLAIM-1611 has 17
+site's indexes overturned many absences reported from grep. [CLAIM-1611](../claims.d/CLAIM-1611.md) has 17
 inbound links, and 15 of the entries that make them appear nowhere in its own
 file.
 
 ## Decision
 
 1. **The record server is registered in the repository**, in `.mcp.json`,
-   from mantle's `main`, as the site is built (ADR-198).
+   from mantle's `main`, as the site is built ([ADR-198](ADR-198.md)).
 2. **An agent queries the published record before saying what it holds or
    lacks.** Grep stays the tool for prose, for exact text to edit, and for
-   what isn't published yet: `staging` and open pull requests (ADR-154).
-3. **The route is tried, not assumed** (DP-004): one search and one inbound
+   what isn't published yet: `staging` and open pull requests ([ADR-154](ADR-154.md)).
+3. **The route is tried, not assumed** ([DP-004](../../docs/design-principles.md#dp-4)): one search and one inbound
    `links` call, the first time a session relies on it.
 4. **Where the site can't be reached, the Pages artifact is the fallback.**
-   It is the same build, not a second record (DP-002), and is queried with
+   It is the same build, not a second record ([DP-002](../../docs/design-principles.md#dp-2)), and is queried with
    mantle's own code. An agent that still lacks a capability names it, and
    doesn't report an absence it couldn't check.
 5. **The artifact is kept seven days.** The default is one. Pages skips a
@@ -74,13 +74,13 @@ file.
 Run on 2026-12-29 from the artifact of commit b01f772b, 14,000-odd documents.
 Its digest matched. Mantle's server answered both searches from it with
 nothing installed; `links` needed DuckDB, and PyArrow gave the same 17 inbound
-links to CLAIM-1611. Three things in the draft changed as a result: the script
+links to [CLAIM-1611](../claims.d/CLAIM-1611.md). Three things in the draft changed as a result: the script
 it wrote around mantle's search was dropped, because the server runs as it is;
-its check used CLAIM-1631, whose one inbound link is also in its file, so grep
+its check used [CLAIM-1631](../claims.d/CLAIM-1631.md), whose one inbound link is also in its file, so grep
 would have passed it; and the artifact's one-day life was found.
 
 The two steps of the `read-and-file` and `run-lead` skills that check whether
-something is already held now use the server, as do BRIEF-004 and BRIEF-017.
+something is already held now use the server, as do [BRIEF-004](../briefs.d/BRIEF-004.md) and [BRIEF-017](../briefs.d/BRIEF-017.md).
 
 ## Alternatives considered
 
@@ -92,5 +92,5 @@ something is already held now use the server, as do BRIEF-004 and BRIEF-017.
   same network access, and the index would drift from the site.
 - **Write a small search for the offline case.** It would rank differently
   from the site, and need keeping up with it.
-- **Pin mantle.** ADR-198 dropped the pin, because each change then took two
+- **Pin mantle.** [ADR-198](ADR-198.md) dropped the pin, because each change then took two
   pull requests here.

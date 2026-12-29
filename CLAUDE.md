@@ -9,7 +9,7 @@ session. It says what each scheme's fields and relations may hold. Do not
 fill one in from memory.
 
 **Query the published record before saying what it holds or lacks**
-(ADR-tmpq7m2k). Use the `nucleation` record server's `search`, both engines,
+([ADR-tmpq7m2k](record/decisions.d/ADR-tmpq7m2k.md)). Use the `nucleation` record server's `search`, both engines,
 and `links`; grep misses meaning, and the links other entries make to an
 entry. Grep is for prose, exact text, `staging` and open pull requests.
 [QUERYING.md](QUERYING.md) has the details, and what to do when the server or

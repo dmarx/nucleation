@@ -3,7 +3,7 @@
 The published site is more than the Markdown: it carries two search indexes
 (by meaning and by keyword) and every typed link from both ends. A link is
 usually written on one entry only, so the other entry's file doesn't show it.
-Grep finds neither meaning nor those links. The rule is ADR-tmpq7m2k.
+Grep finds neither meaning nor those links. The rule is [ADR-tmpq7m2k](record/decisions.d/ADR-tmpq7m2k.md).
 
 ## Which tool for which question
 
@@ -13,7 +13,7 @@ Grep finds neither meaning nor those links. The rule is ADR-tmpq7m2k.
 | What rests on, answers or objects to this entry? | `links` |
 | Which entries have this status, tag or line? | `list`, `terms` |
 | Where is this phrase or code mentioned in prose? | grep the checkout |
-| What is on `staging` or in an open pull request? | grep the branches (ADR-154) |
+| What is on `staging` or in an open pull request? | grep the branches ([ADR-154](record/decisions.d/ADR-154.md)) |
 | What exactly does the source file say, before I edit it? | the file |
 
 The site is a snapshot of `main`, published at most every two hours, so it
@@ -30,7 +30,7 @@ npx -y -p github:dmarx/mantle mantle-mcp --source https://dmarx.github.io/nuclea
 ```
 
 **Check it once before relying on it.** `search` for something, then
-`links` for CLAIM-1611 with `direction: "in"`. Most of what comes back is not
+`links` for [CLAIM-1611](record/claims.d/CLAIM-1611.md) with `direction: "in"`. Most of what comes back is not
 in that entry's own file. A registered server can still fail to reach its
 source, so a listed tool proves nothing.
 
@@ -92,7 +92,7 @@ rebuild the record just to read it, and don't start a deployment to get one.
 
 Use the same server with `--source site`. From a checkout of
 [mantle](https://github.com/dmarx/mantle)'s `main`, which is what builds the
-site (ADR-198):
+site ([ADR-198](record/decisions.d/ADR-198.md)):
 
 ```sh
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search","arguments":{"query":"power authority morality","engine":"bm25","scheme":"CLAIM"}}}' |
@@ -130,7 +130,7 @@ PY
   and a look at the nearest entries' links and at open pull requests. A
   search that couldn't run is not an empty result.
 - **Open the entry before saying anything about it**: its voice, status and
-  source (ADR-181). A Proposed claim isn't held, and a THEORY is another
+  source ([ADR-181](record/decisions.d/ADR-181.md)). A Proposed claim isn't held, and a THEORY is another
   author's account, not the record's own argument.
 - **Say what you couldn't reach.** If only some of this worked, name the
   build, the method and what was missing.
