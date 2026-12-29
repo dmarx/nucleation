@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6l5jj
 title: 'Cracking beats sort-then-search to ~10^5 queries'
+short_label: "Cracking beats sorting"
 statement: >-
   Database cracking, which partitions a copy of a column in place as a side
   effect of each range query, measured in memory on 10^7 integers under

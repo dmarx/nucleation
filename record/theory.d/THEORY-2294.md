@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm653d
 title: 'Leaders keep postmortems blameless'
+short_label: "Leaders curb blame"
 statement: >-
   Rogers, Suriar, Lueder, Deo and Sudhakar present Google's blameless
   postmortem as aimed at what failed and not who, with action items that

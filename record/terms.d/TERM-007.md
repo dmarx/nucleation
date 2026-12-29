@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp6p5t2
 title: 'fidelity (interpretive dynamics)'
+short_label: "Fidelity (dynamics)"
 statement: >-
   fidelity, as preserving the dynamics of interpretation
 version: 1

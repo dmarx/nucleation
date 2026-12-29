@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphr8rn
 title: 'Self-governability is not legitimate governability: an organization can govern its own development well while disregarding others'' claims'
+short_label: "Self-rule can be unjust"
 statement: >-
   An organization's capacity to investigate and revise its own governing
   relations, self-governability, is distinct from legitimate

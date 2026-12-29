@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpjzvh4
 title: 'Mutual information as one fairness template'
+short_label: "Mutual info for fairness"
 statement: >-
   Monnier and colleagues (2026) propose mutual information between
   predictions and sensitive attributes as a single template for

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpwevyr
 title: 'Saussure''s value argues against transport'
+short_label: "Saussure vs transport"
 statement: >-
   Read as the Saussure correction has it, the structuralist premise argues
   against transport: value is internal to one language state, so what can

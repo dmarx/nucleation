@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpixkwj
 title: 'Bohr doesn''t support agential realism'
+short_label: "Bohr no agential realist"
 statement: >-
   For Bohr a phenomenon is the observation obtained under a specified
   experimental arrangement, epistemic and derivative, with atomic object and

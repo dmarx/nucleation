@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpvb0eg
 title: 'relational profiles'
+short_label: "Relational profiles"
 statement: >-
   relational profiles of a configuration, and which: incoming, the cost of
   producing it from each other configuration; outgoing, the cost of turning

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpant34
 title: "Is obtaining a grant of authority itself a costed transition, with a path, a peak and failure modes of its own, so that authorization is at once a cost on the budget an inquiry shares and a condition on which transitions count as reachable, and the two readings are one?"
+short_label: "Is authorization a cost?"
 version: 1
 tags:
 - society-and-governance

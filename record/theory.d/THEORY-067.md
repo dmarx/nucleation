@@ -47,6 +47,7 @@ promote_when: >-
   account is coherent and not that it is true; and more demonstrations
   of preference reversal, which every rival also accepts.
 title: 'Self-control needs no faculty of will'
+short_label: "Will-free self-control"
 statement: >-
   Self-control over time needs no faculty of will: interests that dominate
   at different delays bargain, and resolve is the recursive staking of

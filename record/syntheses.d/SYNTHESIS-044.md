@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpoihy8
 title: 'Regulatory difficulty is frustration of demands'
+short_label: "Frustration of demands"
 statement: >-
   An organization's regulatory difficulty is frustration among its
   maintained demands, an ordinal fact about which sets of them can be

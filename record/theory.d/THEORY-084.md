@@ -22,6 +22,7 @@ promote_when: >-
   Spectra of classifiers trained with cross-entropy (LIT-613) cannot
   settle it, since that is a different matrix in a different regime.
 title: 'Lazy Fisher inherits NTK harmonic blocks'
+short_label: "Lazy Fisher's NTK blocks"
 statement: >-
   Because the Gauss–Newton Fisher JᵀJ and the NTK Gram matrix JJᵀ share
   their non-zero spectrum, the lazy-regime Fisher of a ReLU network on

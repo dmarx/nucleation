@@ -13,6 +13,7 @@ promote_when: >-
   state. Outcome trials of IFS as a package cannot settle it, because a
   therapy can work for reasons other than its theory of change.
 title: 'Mind is protective parts led by a Self'
+short_label: "Self leads inner parts"
 statement: >-
   A person's mind is normally a system of parts that take protective roles,
   managers, exiles and firefighters, forced on them by experience and not

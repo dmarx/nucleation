@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpcz1jq
 title: 'The reappointed chief executive'
+short_label: "Reappointed executive"
 statement: >-
   A model trained while one chief executive held office answers with that
   name after a successor has left and the first is reappointed: a true

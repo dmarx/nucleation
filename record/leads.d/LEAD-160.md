@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpt6mca
 title: 'Run the world-model achievements study under matched competence'
+short_label: "Run world-model study"
 version: 2
 history:
 - version: 2

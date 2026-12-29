@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmm6v3
 title: 'Can a relationship progressively transform its participants into beings for whom its continuation is necessary while weakening their capacity to govern its terms?'
+short_label: "Can ties become needs?"
 version: 1
 tags:
 - society-and-governance

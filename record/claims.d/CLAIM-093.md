@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprdod5
 title: 'Not every invariance gives a Noether law'
+short_label: "No automatic Noether law"
 statement: >-
   Not every invariance of a stochastic or communicative process implies a
   Noether conservation law: the symmetry principle can be borrowed, a

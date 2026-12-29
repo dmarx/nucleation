@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt8pvt
 title: 'New queries cannot change existing implications'
+short_label: "New queries, same logic"
 statement: >-
   In a time-indexed incidence of queries and answers with fixed meanings, a
   new query cannot change the implications or the compatibility among the

@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmpvoufs
 status: Open
 title: 'What lets those who act for an organization hold the principals who direct them accountable for the conditions under which they are required to act, and does any principal–agent account carry accountability in that reverse direction?'
+short_label: "Can staff check bosses?"
 version: 2
 history:
 - version: 2

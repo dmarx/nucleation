@@ -14,6 +14,7 @@ promote_when: >-
   settle it, since the account's own step from introspective
   indistinguishability is stipulated in the same way.
 title: 'Nothing has all the marks of qualia'
+short_label: "Nothing has qualia marks"
 statement: >-
   Nothing has all four marks that qualia are said to have, being ineffable,
   intrinsic, private and directly apprehensible, because neither the subject

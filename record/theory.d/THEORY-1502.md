@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6zy9r
 title: 'Only sine-Gordon breathers are exactly periodic'
+short_label: "Sine-Gordon breathers"
 statement: >-
   For a real scalar field with a potential analytic at its minimum, the only
   one-parameter family of exactly time-periodic localized solutions that

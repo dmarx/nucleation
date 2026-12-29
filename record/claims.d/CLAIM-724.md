@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpbqunx
 status: Active
 title: 'Correctability is robust against opposition'
+short_label: "Correction vs opposition"
 statement: >-
   Against a challenged party who can act on the means of correction,
   correctability is a robust quantity, the chance that a corrective policy

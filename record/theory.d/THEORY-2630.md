@@ -25,6 +25,7 @@ defeated_if: >-
   which quenching persists when the coupling is removed, which the account
   does not cover, since its units are stable oscillators when uncoupled.
 title: 'Amplitude death and oscillation death are distinct quenchings, both held by coupling'
+short_label: "Two oscillator deaths"
 statement: >-
   Koseska, Volkov and Kurths hold that coupling quenches oscillation in two
   structurally distinct ways: amplitude death, in which the units are

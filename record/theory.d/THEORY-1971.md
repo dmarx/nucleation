@@ -10,6 +10,7 @@ promote_when: >-
   reports of Scanlon's 1998 view, not that the view is right or that
   Scanlon still holds it in this form.
 title: 'Wrongness is what unrejectable principles forbid'
+short_label: "Reasonable rejection"
 statement: >-
   Ashford and Mulgan report Scanlon's contractualism as holding an act wrong
   when it would be disallowed by any set of principles that no one could

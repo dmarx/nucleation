@@ -11,6 +11,7 @@ formerly:
 
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: 'Does fixed-feature transfer to new classes fall as penultimate class separation rises outside ImageNet-trained ResNet-50s, and does it move with within-class spread when the loss is held fixed?'
+short_label: "Separation vs transfer?"
 
 version: 1
 tags:

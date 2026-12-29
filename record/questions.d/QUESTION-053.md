@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpc59zj
 title: 'Does organizational affect need a group subject, a state of the group not reducible to its members'' states, or only the synchronized convergence of members'' affect?'
+short_label: "Group mood or synchrony?"
 version: 2
 history:
 - version: 2

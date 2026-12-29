@@ -22,6 +22,7 @@ defeated_if: >-
   siphon whose zero face a trajectory leaves. Not defeated by a model with
   basal inflow or time-varying rates, which the paper does not treat.
 title: 'The species that vanish together at a limit of a reaction network form a siphon, which once emptied stays empty'
+short_label: "Extinct sets are siphons"
 statement: >-
   Angeli, De Leenheer and Sontag prove that in a chemical reaction network
   whose rates are real-analytic, depend only on their reactants, rise with

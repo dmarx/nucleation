@@ -10,6 +10,7 @@ promote_when: >-
   evaluative perspectives (pp. 463–67). The title asserts Bovens's
   framework, not that it is the right account of accountability.
 title: 'Accountability is answering to a judging forum'
+short_label: "Answering to a forum"
 statement: >-
   Bovens proposes that accountability, in a narrow analytical sense, is a
   social relation in which an actor is obliged to explain and justify its

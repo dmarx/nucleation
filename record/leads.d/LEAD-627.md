@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow109
 title: Choose which declaration of target the five closure conditions question
   means, an external target or the coarse variable's own future
+short_label: "Which closure target?"
 stage: specified
 delegation: human
 method:

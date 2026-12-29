@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcxzxx
 title: 'Defects classified by symmetry class and d − D'
+short_label: "Symmetry sorts defects"
 statement: >-
   Teo and Kane show that a defect in a non-interacting gapped insulator or
   superconductor can be classified by the homotopy class of the Bloch or

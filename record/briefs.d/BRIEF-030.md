@@ -2,6 +2,7 @@
 number: 30
 status: Active
 title: Check that a manuscript argues what its outline says
+short_label: "Check text vs outline"
 slug: manuscript-argument-check
 summary: 'comparing what a finished text argues with what its outline fixed (write-manuscript step 7)'
 revision: 4

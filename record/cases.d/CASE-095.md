@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjgubn
 title: 'Two builders sorting one LEGO collection'
+short_label: "Two LEGO builders"
 statement: >-
   Two builders sorting one collection: the brick that one bins as red and
   two-wide and the other as a curved connector has a bin that respects both,

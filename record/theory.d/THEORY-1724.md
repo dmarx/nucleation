@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0twjb
 title: 'Agent hypotheses predict far worse than truth'
+short_label: "AI hypotheses fall short"
 statement: >-
   Xie et al. (2026) report that on 300 tasks pairing paper-derived
   mechanisms with real datasets, AI agents' open-form mechanistic hypotheses

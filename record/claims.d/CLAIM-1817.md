@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpw0ijy
 title: 'A learner that prices every capability to within ε cannot merge histories whose prices differ by more than 2ε, and need keep no other distinction'
+short_label: "Merge equal-priced pasts"
 statement: >-
   If a learner's estimates of each capability's utility are functions of
   its retained representation and each is within ε of the true utility,

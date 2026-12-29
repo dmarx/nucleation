@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvoer4
 title: 'Social precedes visual perspective-taking'
+short_label: "Social view comes first"
 statement: >-
   Moll and Kadipasaoglu argue that social perspective-taking, tracking what
   a partner has desired, witnessed or said, emerges at least a year before

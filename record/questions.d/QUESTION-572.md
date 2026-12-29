@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp1irgc
 title: 'When does a compiled procedure embody earlier intellectual work without preserving the developmental intelligence that produced it, and how would one tell?'
+short_label: "Do routines still think?"
 version: 1
 tags:
 - epistemology

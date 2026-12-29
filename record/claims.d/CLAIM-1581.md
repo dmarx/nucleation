@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpeb87d
 title: A deletion test separates assembly from co-location
+short_label: "Deletion tests assembly"
 statement: >-
   An account assembles its components, rather than co-locating them, when
   each of its steps is needed by a later one, so that deleting the step

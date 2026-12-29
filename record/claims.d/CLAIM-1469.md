@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpe8c0w
 title: 'Maladaptation can lie in how perspectives are organized'
+short_label: "Relational maladaptation"
 statement: >-
   Maladaptation need not be located in any motivational perspective: each
   of a composite's perspectives can be functioning in accordance with its

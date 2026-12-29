@@ -11,6 +11,7 @@ promote_when: >-
   in α, and reduces to a linear program for linear losses on finitely many
   scenarios.
 title: 'CVaR minimization is convex and yields VaR'
+short_label: "Convex CVaR minimization"
 statement: >-
   Rockafellar and Uryasev show that the conditional value-at-risk of a loss
   at level β equals the minimum over α of α + (1−β)⁻¹E[loss − α]⁺, so

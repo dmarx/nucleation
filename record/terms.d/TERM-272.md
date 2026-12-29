@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp3x6d4
 title: 'reorganization viability kernel under the policy followed'
+short_label: "Kept-policy kernel"
 statement: >-
   V_π, the reorganization viability kernel taken when the augmented dynamics
   admit only the closed loop under the policy the arrangement actually

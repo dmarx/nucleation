@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprfgwn
 title: 'Three standards for a distinction come apart'
+short_label: "Detectable isn't usable"
 statement: >-
   Three standards for a communicative distinction come apart: statistical
   distinguishability of an interpreter's response profiles, measured locally

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6l5uw
 title: 'Media capture leaves rational voters uninformed'
+short_label: "Price of media silence"
 statement: >-
   In Besley and Prat's model of an incumbent who can pay n identical outlets
   to suppress verifiable bad news, where one outlet's report informs every

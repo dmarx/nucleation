@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv0azx
 title: 'Shrunk reserve loses transitions in (θ′, θ]'
+short_label: "Cut reserve loses routes"
 statement: >-
   With one capacity that can be brought to bear at every configuration, a
   reserve held at budget B keeps every transition whose threshold is at most

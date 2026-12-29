@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuhx4v
 title: 'On another database and web stack with native materialized views and queries of graded cost, does a stored query result kept current on every update lose to recomputation exactly when reading it costs about as much as recomputing it and its refresh runs on the resource that serves requests, and win otherwise?'
+short_label: "Stored views worth it?"
 version: 2
 history:
 - version: 2

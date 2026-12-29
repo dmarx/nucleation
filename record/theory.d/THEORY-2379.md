@@ -9,6 +9,7 @@ promote_when: >-
   not exercised, distinct from non-interference in both directions. Whether
   the account is right is not asserted.
 title: 'Freedom is non-domination, not non-interference'
+short_label: "Republican freedom"
 statement: >-
   Pettit argues that republican freedom is non-domination, the absence of
   anyone's capacity to interfere on an arbitrary basis in one's choices,

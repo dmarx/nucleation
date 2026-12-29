@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppkvwa
 title: 'Feedback can''t raise memoryless capacity'
+short_label: "Feedback capacity limit"
 statement: >-
   Directed information from an input sequence to an output sequence, the sum
   over time of the information the inputs up to now carry about the current

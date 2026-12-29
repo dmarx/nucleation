@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp85a21
 title: 'Rivalry grows from a history of even contests'
+short_label: "Even games breed rivalry"
 statement: >-
   Kilduff, Elfenbein and Staw report that rivalry among NCAA men's
   basketball teams, rated by student sportswriters, varied mostly with the

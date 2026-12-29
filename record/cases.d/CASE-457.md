@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp1meve
 title: 'Adaptive tokenization recovers most of the gain of domain-adaptive pretraining'
+short_label: "RoBERTa plus new tokens"
 statement: >-
   Sachidananda, Kessler and Lai (2021), as A reports them, adapt a
   pretrained RoBERTa to a domain by adding about 10,000 domain-specific

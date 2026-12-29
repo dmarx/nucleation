@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp6e444
 title: 'If-then plans beat when-where scheduling'
+short_label: "If-then beats scheduling"
 statement: >-
   Between tests, implementation intentions in the contingent if-then format
   had larger effects than plans that schedule when, where and what without

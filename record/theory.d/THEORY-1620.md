@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuby0q
 title: 'Extinction not judged uniquely worse by most'
+short_label: "Extinction not set apart"
 statement: >-
   Schubert et al. report that most laypeople judge human extinction bad but
   not uniquely worse than a catastrophe killing 80%, that the share who

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcb95r
 title: 'LLM research ideas judged more novel'
+short_label: "LLM ideas more novel"
 statement: >-
   - **Sentence**: Si, Yang and Hashimoto (2024) report a blind study in
   which 79 expert reviewers rated research ideas from an LLM ideation agent

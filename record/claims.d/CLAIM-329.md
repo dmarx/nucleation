@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdhfze
 title: 'Persistence by transmission, not resemblance'
+short_label: "Groups last by descent"
 statement: >-
   A collective that replaces all its members persists, when it does, by
   causal transmission of the organization that produces it, not by

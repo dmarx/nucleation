@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpgqbyq
 title: 'SGD vs the 6-gon in the toy superposition model'
+short_label: "SGD vs the 6-gon"
 statement: >-
   In the toy model of superposition with six features in two dimensions,
   1,008 SGD runs not started at the 6-gon, across n from 300 to 2,000, batch

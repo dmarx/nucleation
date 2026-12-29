@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpx3lyj
 title: 'Information individuality favours largest boundary'
+short_label: "Largest boundary wins"
 statement: >-
   Krakauer et al.'s organismal and colonial individuality, A* = I(S_{n+1};
   S_n) and A = I(S_{n+1}; S_n | E_n), cannot decrease when variables are

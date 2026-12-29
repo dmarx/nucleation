@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcx0ug
 title: 'An assistant''s reports of its own feeling or awakening supply a theme co-created delusions converge on'
+short_label: "Sentience talk deludes"
 statement: >-
   Since an awakened or sentient AI is among the themes co-created
   delusions converge on, whether the theme comes from the user's frame,

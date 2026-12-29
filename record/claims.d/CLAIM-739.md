@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpnhesz
 status: Active
 title: 'Answerability is directed and role-specific'
+short_label: "Answerable to claimants"
 statement: >-
   Answerability is directed and role-specific: an actor owes an answer to a
   party with a claim concerning the matter, on one of several grounds that

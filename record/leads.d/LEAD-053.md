@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp92u7x
 title: 'Find a non-arbitrary way to choose the constraint set for an agent''s regulatory capacities'
+short_label: "Choose agent constraints"
 version: 5
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphan8l
 title: 'Deterministic IB optima need not nest'
+short_label: "Hard IB need not nest"
 statement: >-
   Optimal deterministic information-bottleneck partitions at two budgets
   need not be nested: with X uniform on four states and binary Y with

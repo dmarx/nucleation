@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp7s2aa
 title: 'witness'
+short_label: "Witness"
 statement: >-
   witness, to a specification: a realization exhibited that passes it,
   showing by example that what it admits is not empty; the existence half of

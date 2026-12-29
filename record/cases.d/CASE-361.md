@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmphabte
 title: 'Receiver-restricted order on finite experiments'
+short_label: "Receiver-order checks"
 statement: >-
   Exact computation on small finite experiments checks the
   receiver-restricted order's results: the exclusive-or rendering and a

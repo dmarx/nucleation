@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpx3yeq
 title: 'Why does the availability of proportionate relief bear on whether the burdens of a present incompatibility are justified?'
+short_label: "Why relieve burdens?"
 version: 1
 tags:
 - ethics

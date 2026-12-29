@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpjy9qg
 title: 'Retry the Unfetched works whose fetch stopped at a PMC or Europe PMC check, through the Europe PMC REST route'
+short_label: "Retry blocked PMC papers"
 version: 2
 history:
 - version: 2

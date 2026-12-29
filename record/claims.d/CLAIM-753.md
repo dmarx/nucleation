@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpq1p1x
 title: 'Formation alone cannot ground want critique'
+short_label: "Origins can't damn wants"
 statement: >-
   A critique of produced wants cannot rest on how they were formed, by
   whatever process, without appeal to the worth of their objects or to their

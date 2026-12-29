@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1xkp8
 title: 'Manipulation can act on present decisions or on the conditions of future influence, and an adaptive platform that learns a user''s susceptibility while changing it couples its own learning to the user''s development'
+short_label: "Manipulation reshapes us"
 statement: >-
   Interventions on a person's susceptibility can exploit it for one
   decision, strengthen it, organize the exposure through which new

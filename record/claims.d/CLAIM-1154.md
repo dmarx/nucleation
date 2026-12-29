@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppui4z
 title: 'In forks, a verdict is given by moving'
+short_label: "Fork verdicts are moves"
 statement: >-
   In contested open-source successions an outside party's verdict on which
   line continues the project is given by moving to it: the statement of

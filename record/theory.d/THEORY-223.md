@@ -19,6 +19,7 @@ promote_when: >-
   configuration files are writable, which is the premise, not the
   finding.
 title: 'In-system rules rest on the system''s restraint'
+short_label: "Rules agents can rewrite"
 statement: >-
   When the rules that govern a system lie within its own action space, the
   governor's authority rests on the system leaving them alone, and further

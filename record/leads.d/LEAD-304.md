@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpl9fm6
 title: 'Test institutional architectures matched on ordinary performance against a battery of deliberate disturbances'
+short_label: "Stress-test institutions"
 version: 2
 history:
 - version: 2

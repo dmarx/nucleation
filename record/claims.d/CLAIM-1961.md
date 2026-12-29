@@ -8,6 +8,7 @@ status_note: >-
   of the terms it uses ([TERM-229](../terms.d/TERM-229.md), [TERM-237](../terms.d/TERM-237.md)) are themselves Proposed, and no
   case yet shows each pair apart.
 title: 'Available, salient and practically effective possibilities need not coincide'
+short_label: "Possibilities come apart"
 statement: >-
   For an organization, the actions its environment and form of life afford,
   the actions that become significant from its perspective, the actions its

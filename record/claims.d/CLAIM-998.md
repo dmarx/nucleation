@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0doyo
 title: 'Effortless action has a direction'
+short_label: "Effortless directions"
 statement: >-
   Effortless action has a direction as well as a timing: the least quadratic
   effort to move a controlled system by Δx is ΔxᵀW⁻¹Δx with W its

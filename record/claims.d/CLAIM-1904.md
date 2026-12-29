@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkr5za
 title: 'A reform is constitutionally promising when it keeps or enlarges the set of viable reorganizations reachable within budget and deadline'
+short_label: "Reform must keep options"
 statement: >-
   With an institutional state described by its productive organization,
   its governing relations and the capabilities available for

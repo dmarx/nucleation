@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpa44ce
 title: 'Design automation that lowers the cost of establishing justified trust rather than raising the rate of production'
+short_label: "Automate trust-building"
 version: 2
 history:
 - version: 2

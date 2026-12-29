@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpl6kgr
 title: 'Helping to specify a request can be part of the service'
+short_label: "Help framing the request"
 statement: >-
   Where a consumer seeks the realization of a purpose for which its initial
   request is an inadequate specification, a producer's help in specifying

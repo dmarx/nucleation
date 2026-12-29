@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpc4j7p
 title: 'What separates an interpretive organization that constitutes an experiential perspective from one that only processes information, or only represents a perspective, when the separation must not require an episode''s current contents to be veridically constrained by their referents, must not be drawn from the verdict it gives on groups and machines, and must justify the queries, interventions and timescales by which it individuates a perspective without appeal to the phenomenal unity it is meant to explain?'
+short_label: "What makes a viewpoint?"
 version: 6
 history:
 - version: 3

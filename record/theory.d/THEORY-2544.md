@@ -10,6 +10,7 @@ promote_when: >-
   deterministic optimal encoders, found by an iterative algorithm.
   Whether the account is right is not asserted.
 title: 'Replacing the information bottleneck''s compression term with the entropy of the representation makes its optimal encoders deterministic'
+short_label: "Bottleneck by entropy"
 statement: >-
   Strouse and Schwab propose the deterministic information bottleneck,
   which charges a representation its entropy rather than its mutual

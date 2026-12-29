@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc6q27
 title: 'Equal entropy, unequal relational structure'
+short_label: "Entropy misses structure"
 statement: >-
   Equal entropy does not entail equal relational structure, and a collection
   of local entropies need not characterize global compatibility

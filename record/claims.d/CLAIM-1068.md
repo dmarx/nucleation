@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpc5mmp
 title: 'Codes did not bypass retrieval by content'
+short_label: "Codes still need recall"
 statement: >-
   In the record's exchanges a code did not bypass retrieval by content:
   content the record held under codes was re-derived without them in 20 of

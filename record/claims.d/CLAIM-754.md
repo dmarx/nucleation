@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1l2s7
 title: 'Three separately moving learner frontiers'
+short_label: "Three learner frontiers"
 statement: >-
   A learner's acquired organization fixes three resource-indexed frontiers
   that move separately: the operational (what it can reliably do now within

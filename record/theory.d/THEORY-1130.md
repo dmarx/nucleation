@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7hiz9
 title: 'GW distance is zero only for weak isomorphs'
+short_label: "Zero Gromov–Wasserstein"
 statement: >-
   The Gromov–Wasserstein distance, half the least Lp distortion of a
   coupling, is a pseudometric on all networks with a probability measure on

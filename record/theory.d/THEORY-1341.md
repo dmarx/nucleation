@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptunid
 title: 'Attention is prioritizing by one''s interests'
+short_label: "Attention by interests"
 statement: >-
   In Jennings's hybrid account, attention is prioritization of processing by
   a subject that is the whole collection of an organism's fixed, formed and

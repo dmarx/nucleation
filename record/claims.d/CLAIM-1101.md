@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgnozg
 title: 'Linear tests are not closed under min and max'
+short_label: "Linear tests lose joins"
 statement: >-
   Linear tests are not closed under pointwise minimum or maximum, so a
   lattice whose concepts each have a linear test cannot in general give its

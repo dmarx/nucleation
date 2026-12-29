@@ -12,6 +12,7 @@ promote_when: >-
   lim n^(−1) log E‖Π_n‖^κ = 0 and lim t^κ P(xR > t) = K(x) with K
   positive and continuous, and that Kesten stated such a result in 1973.
 title: 'Matrix random recursions have power-law tails'
+short_label: "Matrix Kesten tails"
 statement: >-
   Alsmeyer and Mentemeier prove that the stationary solution of a random
   difference equation with invertible random matrices and a negative

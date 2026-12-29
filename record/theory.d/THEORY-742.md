@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1bqec
 title: 'Coarse-graining keeps the metric''s singular part'
+short_label: "Singular metric survives"
 statement: >-
   For a Boltzmann distribution linear in its couplings, observed through any
   coarse-graining map, the Fisher information the coarse data lose about the

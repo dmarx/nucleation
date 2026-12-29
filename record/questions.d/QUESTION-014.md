@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphs0xr
 title: 'Does a stable speaker footing measurably reduce pragmatic drift relative to shifting frames, even when both drift lexically?'
+short_label: "Does footing curb drift?"
 version: 1
 tags:
 - philosophy-of-language

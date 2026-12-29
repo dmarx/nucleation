@@ -9,6 +9,11 @@ status: Open
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: What is the question?
 
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-032 says how to write one.
+short_label: ''
+
 version: 1
 tags:
 - agency

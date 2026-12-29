@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpysr2s
 title: 'Ophiocordyceps manipulates the biting ant without entering its brain'
+short_label: "Ant fungus skips brain"
 statement: >-
   Fredericksen and colleagues (2017) report that at the manipulated bite
   Ophiocordyceps cells fill the carpenter ant's head, thorax, gaster and

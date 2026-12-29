@@ -9,6 +9,7 @@ promote_when: >-
   policies of social rule-guidance, without new fundamental elements.
   Whether the account is right is not asserted.
 title: 'Shared policies of rule-guidance extend the planning theory to institutions'
+short_label: "Institutions by planning"
 statement: >-
   Bratman proposes that the planning theory of shared intention, built
   from interlocking intentions, meshing subplans and mutual responsiveness

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppjw67
 title: 'A ranking trained on clicks under itself locks in unless some evidence bypasses it'
+short_label: "Click rankings lock in"
 statement: >-
   A ranking trained on users' clicks on results it chose to show selects its
   own evidence, since what is clicked depends on what was ranked high, so

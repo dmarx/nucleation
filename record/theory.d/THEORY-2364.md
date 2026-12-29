@@ -11,6 +11,7 @@ promote_when: >-
   good and are known best from within relations of care. Whether the account
   is right is not asserted.
 title: 'The moral standing of people with severe cognitive disabilities does not rest on their cognitive capacities'
+short_label: "Kittay on moral status"
 statement: >-
   Kittay argues, against philosophers such as McMahan and Singer who rank
   moral status by intrinsic psychological capacities and so place some

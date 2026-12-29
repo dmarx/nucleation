@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx60mo
 title: 'Social origin does not discredit a want'
+short_label: "Social wants not suspect"
 statement: >-
   Whether a desire was formed by social influence and whether its object is
   worth desiring are separate questions; since every preference is socially

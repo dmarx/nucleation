@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo2ib0
 title: 'Safely tight sets fix Boolean connectivity'
+short_label: "Boolean dichotomy repair"
 statement: >-
   Schwerdtfeger shows that Gopalan, Kolaitis, Maneva and Papadimitriou's
   connectivity dichotomies for Boolean constraint languages overlooked

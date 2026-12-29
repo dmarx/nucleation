@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxbuz6
 title: 'Hierarchy-pruned IB is solved exactly bottom-up'
+short_label: "Exact hierarchy pruning"
 statement: >-
   When the encoder is restricted to prunings of one fixed hierarchy of
   nested partitions, any non-negatively weighted sum of relevant

@@ -15,6 +15,7 @@ promote_when: >-
   yields MLPs that do not transfer. Probe results in released language
   models cannot settle it: the entry is about the toy.
 title: 'Facts memorized as superposed embeddings'
+short_label: "Facts in superposition"
 statement: >-
   In a one-layer transformer trained to recall R random bijections from N
   subjects onto a shared set of N attributes, learnable embeddings let all

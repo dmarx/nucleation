@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphkb1w
 title: 'What do decreases of the local learning coefficient during training correspond to, in the model''s structure and in the singular-learning account of stages?'
+short_label: "What do LLC drops mean?"
 version: 1
 tags:
 - learning-theory

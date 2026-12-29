@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp04pr7
 title: 'Permission to inquire is a second-order query'
+short_label: "Permission is a query"
 statement: >-
   Permission to pursue an inquiry is a second-order query, formulated by the
   proponent and evaluated by the authority within their own budgets, so the

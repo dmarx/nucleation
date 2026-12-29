@@ -24,6 +24,7 @@ promote_when: >-
   demonstrations that a spare slot gets filled cannot settle it, since
   expansion was never in doubt; the open part is reduction.
 title: 'Model can grow its own structure, unreliably'
+short_label: "Shaky structure learning"
 statement: >-
   A bounded generative model can learn its own structure with no machinery
   beyond inference and learning: spare hidden-state slots with flat

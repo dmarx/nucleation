@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp867uz
 title: 'Two theses that answer what survives'
+short_label: "Fidelity theses conflict"
 statement: >-
   Read as worded, the manuscript's thesis and the October thesis give rival
   answers to what survives, which come apart in both directions on the cases

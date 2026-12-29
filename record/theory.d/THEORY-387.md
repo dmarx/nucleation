@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptzp8y
 title: 'Delete-and-rederive maintains recursive views'
+short_label: "Delete-and-rederive"
 statement: >-
   For positive recursive Datalog views under set semantics, deleting every
   derived tuple that has any derivation through a deleted base fact, then

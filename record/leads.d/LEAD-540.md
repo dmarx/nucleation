@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow014
 title: Decide whether the qualifications of the learner-frontiers claim's
   last clause stand as objections or as complements
+short_label: "Narrow learner rankings?"
 stage: specified
 delegation: human
 method:

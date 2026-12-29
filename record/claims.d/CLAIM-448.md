@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd6q2w
 title: 'An acyclic record can be legibility''s artifact'
+short_label: "Legibility fakes accord"
 statement: >-
   An ordinal potential describes only the winning-move relation it is
   computed on; where an organization's legibility regime selects which

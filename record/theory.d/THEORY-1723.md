@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0t4ni
 title: 'Hermeneutical injustice needn''t be a gap'
+short_label: "Apt concepts crowded out"
 statement: >-
   Falbo (2022) argues that hermeneutical injustice need not come from a gap
   in shared interpretive resources: a needed concept can be available and

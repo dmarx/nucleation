@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7oo4d
 title: 'Quiescence is not compatibility'
+short_label: "Quiet isn't satisfied"
 statement: >-
   The quiescent complex, the sets of perspectives that some attainable
   arrangement keeps below their activation thresholds, is not the

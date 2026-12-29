@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprnrd7
 title: 'Read the works on procedural friction'
+short_label: "Read procedural friction"
 version: 3
 history:
 - version: 3

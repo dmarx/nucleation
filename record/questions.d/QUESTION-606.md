@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpha4q4
 title: 'Does interpretation need a condition of correctness, beyond its organization, to constitute meaning?'
+short_label: "Does meaning need norms?"
 version: 1
 tags:
 - epistemology

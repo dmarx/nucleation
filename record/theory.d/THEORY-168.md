@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjdnxt
 title: 'Contextuality depends on the representation'
+short_label: "CbD depends on encoding"
 statement: >-
   In Contextuality-by-Default, whether a fixed set of measurements is
   contextual depends on how the system is represented: which couplings are

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3w42f
 title: 'Put a claimant''s runway and a capacity learned by doing in one model, so that the cost of contesting and the cost of exit move together as substitutive supply erodes the claimant''s capacity'
+short_label: "Model contest and exit"
 version: 2
 history:
 - version: 2

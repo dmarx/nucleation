@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpxe1ih
 title: 'Jurisdiction partly settles concept compatibility'
+short_label: "Authority over concepts"
 statement: >-
   Whether a contested concept's uses are compatible is partly settled by who
   has jurisdiction over its contexts: which contexts count as relevant to a

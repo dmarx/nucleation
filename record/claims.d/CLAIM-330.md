@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgnqqb
 title: 'Only the meaning–influence loop breaks symmetry'
+short_label: "Symmetry breaks by loop"
 statement: >-
   In the coupled meaning–influence model linearized at its symmetric state,
   with each field stable alone and nonnegative couplings, the coupling

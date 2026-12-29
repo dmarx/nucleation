@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplh6oa
 title: 'Sustained currents need emergent-cycle affinity'
+short_label: "Currents need cycles"
 statement: >-
   In an open reaction network of reversible elementary mass-action
   reactions, sustained currents need an emergent cycle with nonzero

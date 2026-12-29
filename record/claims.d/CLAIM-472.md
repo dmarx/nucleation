@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpdr90u
 title: 'Apparatus choice is evaluable, not just verifiable'
+short_label: "Apparatus can be judged"
 statement: >-
   Because an apparatus makes some distinctions determinate and leaves others
   unstatable, choosing and maintaining one is open to evaluation and not

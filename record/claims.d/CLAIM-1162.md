@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpraadt
 title: 'Sampled posterior misses predicted critical sizes'
+short_label: "Critical n mispredicted"
 statement: >-
   Sampling the toy model of superposition's tempered posterior exp(−nL)
   under Chen et al.'s N(0, 1) prior does not confirm the critical sample

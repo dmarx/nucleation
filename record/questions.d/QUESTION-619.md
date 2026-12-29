@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjtcy2
 title: "Can a caring disposition, or an organization's moral commitments, be kept effective while made resistant to arrangements that exploit them, or does any protection weaken what it protects?"
+short_label: "Exploit-proof caring?"
 version: 1
 tags:
 - ethics

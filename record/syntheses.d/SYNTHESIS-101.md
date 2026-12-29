@@ -20,6 +20,7 @@ history:
     reconciliation. Arm B is run again with the readings; no candidate
     passes. Version 1's text is otherwise kept.
 title: 'Grounds for a restriction are not authority'
+short_label: "Restriction vs authority"
 statement: >-
   Restricting capabilities, and who controls the terms of waiting and
   contracting: the grounds of a restriction are kept apart from the

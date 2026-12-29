@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpofhrc
 title: 'Affective communication can be consequential without phenomenal uptake'
+short_label: "Unfelt emotion can act"
 statement: >-
   A communication within an organization can be received, integrated and
   acted on, and can obtain precedence and reorganize behaviour, without

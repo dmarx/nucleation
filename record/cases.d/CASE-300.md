@@ -4,6 +4,7 @@ status: 'Active'
 formerly:
 - CASE-tmpnkuie
 title: 'Who changes the record''s grammar'
+short_label: "Record's grammar census"
 statement: >-
   Who changes the record's grammar, how, and with what result: of its 114
   decisions to 2026-11-20, 88 changed the grammar, 62 by refinement, 25 by

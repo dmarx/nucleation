@@ -10,6 +10,7 @@ promote_when: >-
   designed from their measured responses, with the pattern held to within
   the stated phase error.
 title: 'One input entrains oscillators into patterns'
+short_label: "One input sets phases"
 statement: >-
   Ocampo-Espindola and colleagues show, in a kinetic model and in nickel
   electrodissolution experiments, that one common open-loop periodic input

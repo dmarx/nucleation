@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2yj4t
 title: 'Residual depth is a restatement chain'
+short_label: "Residual depth restates"
 statement: >-
   A residual network's depth is a restatement chain whose skip connection
   copies the state and whose branches add to it, so the drift kinds of the

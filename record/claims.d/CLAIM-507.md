@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp2um57
 title: 'xCOMET heads agree with each other, not experts'
+short_label: "xCOMET heads self-agree"
 statement: >-
   On WMT22 News MQM, xCOMET's error spans are more coherent with its own
   regression scores than either is with expert judgement: the agreement

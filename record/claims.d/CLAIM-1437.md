@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmps1h34
 title: 'Emotion communicates affect to the grantor'
+short_label: "Emotion signals affect"
 statement: >-
   In an organization, affect is a perspective's concern-relative state, its
   ranking of circumstances by their significance for concerns it maintains

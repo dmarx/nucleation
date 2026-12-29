@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmplg5zc
 title: 'organizational empathy'
+short_label: "Organizational empathy"
 statement: >-
   organizational empathy: a receiving perspective's capacity to reconstruct
   and use some of the significance a circumstance has within another

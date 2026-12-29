@@ -10,6 +10,7 @@ promote_when: >-
   reverse. One author's experience of review, and three cited studies,
   cannot settle it either way.
 title: 'Conversation-analytic focus limits ventriloquism'
+short_label: "Ventriloquism held back"
 statement: >-
   Montréal School CCO's commitment to interaction as the basis of organizing
   makes conversation analysis its method of choice, and that commitment

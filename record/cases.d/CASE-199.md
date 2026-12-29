@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0d5si
 title: 'Three configurations with one-way costs'
+short_label: "One-way cost toy"
 statement: >-
   Three configurations, all mutually reachable and so isomorphic in the path
   groupoid, with one-way costs U to L 1, L to U 3, U to R 3 and R to U 1:

@@ -11,6 +11,7 @@ promote_when: >-
   with both gone two weeks later. The title asserts the authors'
   attribution to acceptance joined with monitoring only as theirs.
 title: 'Brief mindfulness speeds responses briefly'
+short_label: "Mindful speedup fades"
 statement: >-
   Ge, Xie, Sun, Fan, Zhang and Liu find in a randomized trial that a week of
   brief smartphone mindfulness training combining monitoring and acceptance

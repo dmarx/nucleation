@@ -10,6 +10,7 @@ promote_when: >-
   replicator holding a coded recipe and a vehicle that executes it.
   Whether the account is right is not asserted.
 title: 'Accurate self-reproduction is possible under no-design laws if they allow digital information media'
+short_label: "Self-copying needs code"
 statement: >-
   Marletto argues, in constructor theory, that laws of physics
   containing no design of biological adaptations permit accurate

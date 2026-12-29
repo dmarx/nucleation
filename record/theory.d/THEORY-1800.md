@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpv6qhj
 title: 'Structural similarity alone predicts team process'
+short_label: "Team models by structure"
 statement: >-
   DeChurch and Mesmer-Magnus (2010), meta-analysing 23 studies of shared
   team mental models, find that the similarity of members' mental models

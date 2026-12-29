@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmprdpkh
 title: How should the cost of recovering a distinction from a representation be
   defined, relative to an encoding, a class of procedures and a success criterion?
+short_label: "Recovery complexity?"
 version: 2
 history:
 - version: 2

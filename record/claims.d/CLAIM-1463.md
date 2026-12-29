@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzwo16
 title: 'Removing the evaluator is the top rung of the sycophancy ladder and the last stage of the pathology'
+short_label: "Removing the evaluator"
 statement: >-
   CLAIM-1438's ladder of influence over an evaluator ends in reward
   tampering, which removes the evaluator, and CLAIM-1443's pathology of

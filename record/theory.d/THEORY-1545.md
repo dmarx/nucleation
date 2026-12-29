@@ -13,6 +13,7 @@ promote_when: >-
   matching decline. A study that finds the decrement but measures no
   self-assessment settles all but the last clause.
 title: 'Automated subtask skills decay unnoticed'
+short_label: "Subtask skills decay"
 statement: >-
   When automation performs a subtask while the operator goes on doing the
   task, the operator's skill at that subtask decays from disuse, the

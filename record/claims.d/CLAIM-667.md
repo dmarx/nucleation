@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppk8g6
 title: 'Governed schema change helps where categories fail'
+short_label: "Governed schemas adapt"
 statement: >-
   Governance raises the value of a modifiable schema on tasks whose
   inherited categories are inadequate: with review, rationale and migration,

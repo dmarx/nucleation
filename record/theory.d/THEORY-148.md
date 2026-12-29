@@ -11,6 +11,7 @@ promote_when: >-
   the model, such as the peptic-ulcer case, cannot settle it, because the
   model is what makes them evidence.
 title: 'Transient diversity lets groups learn'
+short_label: "Fading diversity helps"
 statement: >-
   A group learning by trying needs diversity in what its members pursue that
   lasts long enough to survive misleading early evidence and then gives way

@@ -14,6 +14,7 @@ status_note: >-
 formerly:
 - TERM-tmpzgft9
 title: 'organizational achievement'
+short_label: "Organization achievement"
 statement: >-
   organizational achievement, of a specified target: its attainment or
   maintenance, under declared conditions, where an identifiable arrangement

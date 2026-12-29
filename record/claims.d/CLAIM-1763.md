@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpixu5f
 title: 'Intelligence can be read as an adequate model of an inquiry''s developmental response operators, how each encounter changes the questions it will reach, and of their composition over time'
+short_label: "Modelling susceptibility"
 statement: >-
   If an inquiry's retained organization z_t is transformed by encounters,
   z_(t+1) = F(z_t, e_t), and fixes the questions it reaches, μ_t = M(z_t),

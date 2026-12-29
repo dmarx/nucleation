@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxorvn
 title: 'TIT FOR TAT is stable when w is high enough'
+short_label: "TIT FOR TAT stability"
 statement: >-
   In the iterated Prisoner's Dilemma with a probability w of meeting again,
   no strategy does better against an established TIT FOR TAT than TIT FOR

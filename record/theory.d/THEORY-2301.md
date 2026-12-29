@@ -11,6 +11,7 @@ promote_when: >-
   between fast and slow rates is wide, and basin residences that are
   broad-tailed.
 title: 'Multiscale posture reveals slow behaviour states'
+short_label: "Slow states from posture"
 statement: >-
   Kaur, Jain and Berman report that representing animal posture across many
   time resolutions at once lets a transfer operator recover slow metastable

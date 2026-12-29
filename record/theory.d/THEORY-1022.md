@@ -18,6 +18,7 @@ promote_when: >-
   visualizations, top-activating examples or synthetic curves cannot settle
   it: they are the evidence it already rests on.
 title: 'Curve units detect curves as such'
+short_label: "Curve units see curves"
 statement: >-
   The curve units of InceptionV1's mixed3b detect curves as such: curves,
   not correlated stimuli, cause their firing, they respond to curves in

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp99a8m
 title: 'Cognitive dysregulation follows emotion''s'
+short_label: "Emotion clouds cognition"
 statement: >-
   Read in DBT's sense, cognitive dysregulation is a consequence of emotion
   dysregulation, not a failure to allocate attention: a perspective with

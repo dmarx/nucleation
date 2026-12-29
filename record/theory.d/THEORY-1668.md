@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpakn1l
 title: 'Loot boxes can be optimal without screening'
+short_label: "Optimal loot boxes"
 statement: >-
   Gan shows that a seller facing one buyer of known value who weights
   probabilities as prospect theory says maximizes revenue with a stationary

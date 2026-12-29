@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpukxgj
 title: 'Does an independent study using randomly sized windfalls, in another lottery, state or period, find that large winners'' lower rate of bankruptcy in the first two years or so after winning is offset by a higher rate later, leaving no detectable difference over about five years, and that large winners who file have net assets and unsecured debt like small winners who file?'
+short_label: "Wins delay bankruptcy?"
 version: 2
 history:
 - version: 2

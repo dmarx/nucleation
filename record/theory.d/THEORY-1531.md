@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbp1q1
 title: 'Communication as transduction dissolves scaling'
+short_label: "Agency scaling dissolves"
 statement: >-
   Bencherki, Brummans and Vézy propose that communication be treated as
   transduction, the continuity of an action through processes that it

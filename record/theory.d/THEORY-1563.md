@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0j4uq
 title: 'High existential risk lowers mitigation''s value'
+short_label: "Existential risk payoffs"
 statement: >-
   Thorstad argues that on simple models of existential risk higher risk does
   not raise, and in most variants lowers, the value of reducing it, so that

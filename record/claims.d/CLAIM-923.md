@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmcrb7
 title: 'Frustration and thwarting are independent'
+short_label: "Frustrated, not thwarted"
 statement: >-
   With operative thwarting identified by silencing a process, structural
   frustration and thwarting are independent in both directions: under a

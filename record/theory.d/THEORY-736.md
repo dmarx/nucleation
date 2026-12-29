@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnp4vw
 title: 'Dropout-stable solutions are mode connected'
+short_label: "Dropout-stable nets link"
 statement: >-
   Two ε-dropout-stable solutions of a multilayer ReLU net, under a loss
   convex in the output, are joined by a piecewise-linear path whose loss

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpu2krj
 title: 'Minimal groups yield favouritism with fairness'
+short_label: "Fairness tempers bias"
 statement: >-
   Otten reports that minimal-group categorization, with no personal stake in
   the allocations, reliably produces in-group favouritism alongside a strong

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9tvpg
 title: 'Structure info gain speeds rule discovery'
+short_label: "Info gain finds rules"
 statement: >-
   Friston and colleagues show, in simulations of a three-ball rule-discovery
   task, that adding to expected free energy the expected information gain

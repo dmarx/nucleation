@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxduwv
 title: 'A duty to a common beneficiary can ground a duty to a co-provider'
+short_label: "Duty to a co-provider"
 statement: >-
   Where two agents each owe an independently justified obligation to the
   same beneficiary, and the first agent's exercise of judgment foreseeably

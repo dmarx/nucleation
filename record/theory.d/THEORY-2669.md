@@ -12,6 +12,7 @@ promote_when: >-
   boundary; or that finds an error in either. Whether every high-performance
   collector is a hybrid, and the cost model's numbers, are not asked.
 title: 'Tracing and reference counting solve one fix-point equation from opposite ends, and every collector of a subset counts at its boundary'
+short_label: "Tracing mirrors counting"
 statement: >-
   Bacon, Cheng and Rajan formulate garbage collection as a fix-point
   equation in which an object's count sums the roots that point to it and

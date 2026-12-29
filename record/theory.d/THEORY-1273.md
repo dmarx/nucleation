@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwystk
 title: 'Bistable chemical states are metastable'
+short_label: "Bistable is metastable"
 statement: >-
   In a driven chemical system with two stable states and a finite number of
   molecules, each maintained state is metastable: it is left by fluctuation

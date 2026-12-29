@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpqc85l
 title: 'Org-aware recommender cuts workshop imbalance'
+short_label: "Recommending to capacity"
 statement: >-
   Davoudabadi, Makui and Rasouli (2026) propose a recommender that combines
   a user score built on a peak-end reference point and prospect-theory gains

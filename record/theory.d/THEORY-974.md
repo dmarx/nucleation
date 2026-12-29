@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9ii0y
 title: 'Transcoder feature edges are input-invariant'
+short_label: "Fixed transcoder edges"
 statement: >-
   When a transformer's MLP sublayers are replaced by transcoders and the
   attention patterns and LayerNorm scales on a prompt are held fixed, the

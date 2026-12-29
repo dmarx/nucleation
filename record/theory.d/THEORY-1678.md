@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpd4kon
 title: 'Markets underprovide investigative journalism'
+short_label: "Reporting as public good"
 statement: >-
   Næss argues, from a public-goods model and survey experiments in Norway,
   the US and the UK, that investigative journalism is underprovided by

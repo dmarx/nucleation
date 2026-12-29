@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj5z7a
 title: 'Cheapest memory keeps neither partition'
+short_label: "Cheap memory coarsens"
 statement: >-
   In the same percept–action loop, if the interventional partition is taken
   relative to the whole next percept, the cheapest memory that does the task

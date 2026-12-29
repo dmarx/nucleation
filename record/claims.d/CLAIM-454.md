@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwr001
 title: 'A recovered mode is not a perspective'
+short_label: "Mode isn't a perspective"
 statement: >-
   A latent feature or mode recovered from an organization's members'
   activity is at most a constituent of an organizational perspective, not

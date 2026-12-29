@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpww4yk
 title: 'Evaluative influence gained by delegation should not convert into constitutional authority'
+short_label: "Delegates aren't rulers"
 statement: >-
   Liquid delegation can concentrate influence in a few representatives, so
   a liquid-democratic arrangement must keep the evaluative influence a

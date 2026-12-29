@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp1uzfn
 title: 'The discriminating fidelity study'
+short_label: "Fidelity study (planned)"
 statement: >-
   The discriminating fidelity study: renderings built to dissociate wording,
   proposition, static stance and transport structure, judged by named

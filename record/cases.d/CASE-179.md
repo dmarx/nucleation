@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpl995z
 title: 'Coupling, correspondence maps and revision'
+short_label: "Coupling, maps, revision"
 statement: >-
   A proposed study: one network of locally described units in which physical
   coupling, the correspondence maps that say which local states agree, and

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8onwv
 title: 'Wide reading: outside supply belongs to K'
+short_label: "Outside supply counts"
 statement: >-
   On the wide reading of the dependence rule, every constraint the capacity
   depends on belongs to K wherever it is produced, so a capacity supplied

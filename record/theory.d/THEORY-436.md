@@ -27,6 +27,7 @@ promote_when: >-
   settle the hypothesis, since they test condition (3), not pain's
   identity.
 title: 'Pain is a functional state, not a brain state'
+short_label: "Pain as functional state"
 statement: >-
   Pain is a functional state of a whole organism, possessing a certain
   functional organisation as a probabilistic automaton, rather than a brain

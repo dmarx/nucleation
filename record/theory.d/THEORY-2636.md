@@ -11,6 +11,7 @@ promote_when: >-
   continuity with future people or with one's legacy neither confirms nor
   defeats the title, which concerns one's own future self.
 title: 'Concern for future generations precedes future-self continuity, not the reverse'
+short_label: "Posterity concern leads"
 statement: >-
   Law, Young and Syropoulos report from a four-wave panel over a year that,
   within persons, concern for future generations predicts later continuity

@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading confirms, from §§1–4 and Figs. 5–6, the architecture, the single-image tuning-free use, the figure-only comparison with character LoRAs, and the same-base compatibility claim.
 title: 'Face embedding plug-in keeps identity untuned'
+short_label: "Face plug-in, no tuning"
 statement: >-
   A plug-in for a frozen SDXL, trained once by its makers, that injects a
   face-recognition embedding by decoupled cross-attention and adds a

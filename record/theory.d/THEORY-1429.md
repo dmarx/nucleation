@@ -11,6 +11,7 @@ promote_when: >-
   Kuehn's companion paper (arXiv 1101.2908) or his Multiple Time Scale
   Dynamics.
 title: 'Critical transitions leave slow manifolds'
+short_label: "Tipping as manifold exit"
 statement: >-
   Kuehn holds that a critical transition is the point where a slowly
   drifting system leaves an attracting, normally hyperbolic slow manifold

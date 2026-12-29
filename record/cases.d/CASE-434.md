@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpl7s4k
 title: 'The withdrawal reflex and the baroreflex act on signals no one feels'
+short_label: "Unfelt reflexes"
 statement: >-
   A hand touching something painfully hot withdraws through a spinal arc
   before pain is perceived, and the baroreceptor reflex corrects falls and

@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmphmweu
 title: 'Can an intervention on what an interpreter is told about a communicative situation tell the relations that constitute the act from those that only accompany it?'
+short_label: "Can vignettes show acts?"
 version: 1
 tags:
 - causality

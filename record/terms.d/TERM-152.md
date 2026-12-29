@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp94y6v
 title: 'specification'
+short_label: "Specification"
 statement: >-
   specification: a set of tests that fixes which realizations count as
   admissible, the realizations being whatever passes them all; partial when

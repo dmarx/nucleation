@@ -29,6 +29,7 @@ promote_when: >-
   ACT outcome trials, more defusion studies, or AAQ correlations, none of
   which isolates this process.
 title: 'Self as context is how ACT reduces suffering'
+short_label: "Self-as-context in ACT"
 statement: >-
   Strengthening the self as context, a perspective from which thoughts about
   oneself are held as thoughts, is a process by which acceptance and

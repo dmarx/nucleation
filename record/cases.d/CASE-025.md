@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpp4tri
 title: 'Verdant Compute'
+short_label: "Verdant Compute"
 version: 1
 standing: fictional
 kind: thought-experiment

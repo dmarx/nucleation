@@ -15,6 +15,7 @@ promote_when: >-
   More endorsements of the reading, the gesture's spread, or further
   Confucian passages licensing remonstrance of rulers cannot settle it.
 title: 'Ritual protest can be harmonizing incivility'
+short_label: "Protest can harmonize"
 statement: >-
   A protest performed bodily inside a civic ritual can contest the ritual in
   its own grammar, keeping the ritual's reverence for its ideal while

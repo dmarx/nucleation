@@ -36,6 +36,7 @@ promote_when: >-
   between "autonomous motivation" composites and well-being cannot settle
   it.
 title: 'Autonomy is graded integration, not order'
+short_label: "Autonomy is integration"
 statement: >-
   A regulation is autonomous to the degree it is integrated with one's other
   values and needs: autonomy is graded, and is not set by the order of the

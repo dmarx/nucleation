@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6p3ki
 title: 'Control of terms sorts dependence, not magnitude'
+short_label: "Control sorts dependence"
 statement: >-
   Whichever way a whole and its part depend on each other, the same
   magnitude of dependence can run either way, and what sorts it is who

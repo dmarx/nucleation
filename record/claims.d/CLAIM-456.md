@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2jayx
 title: 'Internal rule maintenance can be more fragile'
+short_label: "Self-kept rules fragile"
 statement: >-
   Maintaining a governing rule internally, by the organization's own
   reciprocal production, can be more fragile than having it reset from

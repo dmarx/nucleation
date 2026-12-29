@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmps9wa1
 title: 'Independent of founders, never of feeders'
+short_label: "Never free of supply"
 statement: >-
   Where every replacement part is supplied from outside, an organization can
   become independent of what founded it but never of what feeds it: with

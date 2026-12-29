@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvvxcf
 title: 'Causal order learned at equilibrium can mispredict manipulation'
+short_label: "Equilibrium graphs err"
 statement: >-
   Dash (2005) shows, for a simulated bathtub, that where a variable
   settles through a feedback loop by way of other variables, the causal

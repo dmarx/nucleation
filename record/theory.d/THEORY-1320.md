@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdzmer
 title: 'SDT health interventions help, health gain fades'
+short_label: "SDT health gains fade"
 statement: >-
   In Ntoumanis et al.'s meta-analysis of 73 SDT-informed health
   interventions, mostly randomized, the interventions raised perceived need

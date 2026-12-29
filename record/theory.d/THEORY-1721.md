@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzgklq
 title: 'Adaptive DBS raises autonomy concerns'
+short_label: "Adaptive DBS vs autonomy"
 statement: >-
   Muñoz and colleagues (2020) report that researchers running adaptive deep
   brain stimulation trials most often raise data privacy, safety and

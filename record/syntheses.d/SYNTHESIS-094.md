@@ -47,6 +47,7 @@ history:
     unchanged and waits for the line's rewrite under ADR-151. The title
     is unchanged.
 title: 'The wrong beyond harm and losing sight of it'
+short_label: "Wrongs beyond harm"
 statement: >-
   The wrong beyond harm and how an organization becomes normatively less
   informed: reproducing what keeps a justified standard from constraining it

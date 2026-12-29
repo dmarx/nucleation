@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpn9k0p
 title: 'If a map of a representation X of finite support keeps no information about a categorical concept A, how much information about X can it keep, and when does it keep that much?'
+short_label: "What can erasure keep?"
 version: 1
 tags:
 - information-theory

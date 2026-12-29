@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7bxc0
 title: 'Budget b closes under composition iff b∘b ≤ b'
+short_label: "When budgets compose"
 statement: >-
   When process costs compose by a monotone operation, the processes costing
   at most b are closed under composition whenever b composed with itself is

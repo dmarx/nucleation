@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphwy4d
 title: 'A reform introduced without its complements can raise legibility without raising autonomy'
+short_label: "Reforms need complements"
 statement: >-
   The capabilities a reform targets are complementary: transparency
   without authority to change what it reveals, data portability without

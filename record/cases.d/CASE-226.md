@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmphkso5
 title: 'Two communities shown a conflated category'
+short_label: "Conflated category study"
 statement: >-
   A proposed study: two communities that agree in their present use of a
   category are shown evidence that it conflates two phenomena, and one

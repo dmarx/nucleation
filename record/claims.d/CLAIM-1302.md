@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpmq8lk
 title: 'A feed''s memory is provenance, not cache'
+short_label: "Feed memory as history"
 statement: >-
   A feed's memory is the durable provenance of the decisions and events that
   shaped it and not a cache of what it displayed, since a cache says what

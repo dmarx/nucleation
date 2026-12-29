@@ -19,6 +19,7 @@ promote_when: >-
   fit (Dworkin's community, the judiciary), or whether such groups are
   morally responsible, which the account does not claim.
 title: 'Groups bound by their own precedent are minimal agents'
+short_label: "Precedent-bound groups"
 statement: >-
   Rust argues that a human group can be a minimal agent in the enactivist
   sense without being an intentional or morally responsible agent. It

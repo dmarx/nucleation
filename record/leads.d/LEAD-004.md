@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpadknn
 title: 'Test whether acquired organization changes which probes a learner can afford or chooses to make: random, uncertainty, information-gain, expected-free-energy and cost-aware probe selection after the environment changes, with a forced-probe condition separating inquiry failure from inference failure'
+short_label: "Test probe selection"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprfta8
 title: 'Does a learned translation metric trained on synthetic hallucinations and perturbations detect errors and hallucinations from real systems, in pairs and kinds its training did not synthesise, as well as its synthetic tests report?'
+short_label: "xCOMET on real errors?"
 version: 1
 tags:
 - translation

@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpolqas
 status: Proposed
 title: 'Identical harm, different histories of incapacity'
+short_label: "Same harm, two histories"
 statement: >-
   Identical harm, different histories of incapacity: two officials make the
   same wrongful decision in good faith, both lacking the distinction that

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp37b40
 title: 'Read the literature on concepts revised under counterexample and on cooperation without shared meaning, to test whether misunderstanding detects or creates distinctions and when leaving it unresolved is productive'
+short_label: "Read on misunderstanding"
 version: 1
 stage: idea
 delegation: agent

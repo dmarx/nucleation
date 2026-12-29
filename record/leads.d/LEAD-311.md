@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpruvpw
 title: 'Read Goodhart, Strathern, Campbell, and Manheim and Garrabrant on what governing by an indicator does'
+short_label: "Read Goodhart, Campbell"
 stage: idea
 delegation: agent
 urgency: medium

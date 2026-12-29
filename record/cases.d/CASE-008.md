@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CASE-tmp8ayjc
 title: 'Solidarity, condemnation, humour: probabilistic'
+short_label: "Solidarity-humour odds"
 statement: >-
   Solidarity, condemnation and humour judged in pairs: the probabilistic
   version

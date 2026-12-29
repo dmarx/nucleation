@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpoexcl
 title: 'Maintained nuclei shorten time to response'
+short_label: "Nuclei speed response"
 statement: >-
   A perspective kept as a maintained nucleus, with usable methods, knowledge
   and relationships, differs from an archived alternative, which keeps only

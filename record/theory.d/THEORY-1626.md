@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxeims
 title: 'Advancing progress rarely rivals risk reduction'
+short_label: "Safety beats progress"
 statement: >-
   Ord argues that, with value summed over time and no pure time preference,
   advancing progress is worth an amount that does not grow with the future's

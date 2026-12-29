@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1vsf5
 title: 'Passing tests can hide unresolved dependencies'
+short_label: "Tests miss dependencies"
 statement: >-
   Zhang and colleagues (2026) report that when coding tasks are split among
   specialist LLM agents, task-level test pass rates can be high while the

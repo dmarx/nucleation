@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9p5na
 title: 'Published CIRL fixes the reward parameter, and extending it does not say which changes are warranted'
+short_label: "CIRL fixes the reward"
 statement: >-
   Cooperative inverse reinforcement learning as published treats assistance
   as reducing the assistant's uncertainty about a reward parameter that is

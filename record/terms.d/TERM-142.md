@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpyi882
 title: 'scale-free'
+short_label: "Scale-free"
 statement: >-
   scale-free, said of an observable: a heavy-tailed marginal, a
   scale-covariant law of correlation or dynamics, or a power-law spectrum

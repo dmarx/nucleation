@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpow078
 title: Decide whether the fidelity claim and the traceability claim conflict
+short_label: "Fidelity claims clash?"
 stage: specified
 delegation: human
 method:

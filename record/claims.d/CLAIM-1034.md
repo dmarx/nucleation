@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6ik2v
 title: 'Diversity accurately measures richness'
+short_label: "Diversity as a measure"
 statement: >-
   Diversity is generally an accurate measure of an ecosystem's richness, and
   the account of querying and answering as resource-bounded, jointly

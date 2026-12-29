@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp3gd3i
 title: 'Information direction follows drive, not coupling'
+short_label: "Information tracks drive"
 statement: >-
   Directional information measures between reciprocally coupled units follow
   the path of a one-sided drive rather than the symmetry of the coupling, so

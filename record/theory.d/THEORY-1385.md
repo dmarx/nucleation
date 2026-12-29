@@ -10,6 +10,7 @@ promote_when: >-
   independent synthesis of trials finds spaced online education improves
   clinical behaviour more than massed education or none.
 title: 'Spaced digital education modestly beats massed'
+short_label: "Spaced e-learning helps"
 statement: >-
   Martinengo and colleagues find that spaced digital education for health
   professionals improves post-intervention knowledge more than massed

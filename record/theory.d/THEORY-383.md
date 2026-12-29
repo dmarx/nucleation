@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprwm4f
 title: 'Stored DB results can be slower than recomputing'
+short_label: "Stored views can be slow"
 statement: >-
   On one Apache and Informix server answering cheap indexed selections over
   1000 pages, a page whose query result was stored in the DBMS and refreshed

@@ -19,6 +19,7 @@ promote_when: >-
   because there the detection threshold and the counting of the grammar
   are the same expression.
 title: 'Training size sets the depth of learned hierarchy'
+short_label: "Data deepens hierarchies"
 statement: >-
   In next-token prediction on hierarchically generated sequences, the
   correlation between two tokens falls by about a factor m per level of

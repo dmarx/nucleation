@@ -14,6 +14,7 @@ promote_when: >-
   discrepancy-attribution hypothesis predicted them before any
   active-inference reading.
 title: 'Fluency is inferred processing precision'
+short_label: "Fluency as precision"
 statement: >-
   The feeling of fluency is an inference about the precision of one's own
   processing, triggered by a change in precision against expectation;

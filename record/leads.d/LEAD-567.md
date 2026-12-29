@@ -6,6 +6,7 @@ formerly:
 title: 'Choose what the regime-relative pseudo-self claim rests on now that
   the gap-isolated-block claim is superseded: the necessary-condition claim,
   the not-sufficient claim, or neither'
+short_label: "Base for pseudo-self?"
 stage: specified
 delegation: human
 method:

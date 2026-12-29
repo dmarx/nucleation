@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpym9ng
 title: 'The record''s checks are conservative'
+short_label: "Checks can wrongly fail"
 statement: >-
   The record's own checks, lint, docs-check and review, are conservative:
   each passes only what it can show passes, so a failed check does not by

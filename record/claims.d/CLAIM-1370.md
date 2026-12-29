@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6u4yn
 title: 'Consequentiality can need jointly acquired capacities'
+short_label: "Capacities count jointly"
 statement: >-
   A distinction can become consequential to an organization only through
   several capacities held together, to detect a phenomenon, to interpret

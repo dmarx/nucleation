@@ -14,6 +14,7 @@ promote_when: >-
   diversity varies without any effect on reliability. More illustrative
   cases, or policy documents read as the sharing view, cannot settle it.
 title: 'Unlimited sharing can harm open science'
+short_label: "Openness beyond sharing"
 statement: >-
   Treating openness in science as the unlimited sharing of research objects,
   with transparency ranked before reproducibility and inclusion, can narrow

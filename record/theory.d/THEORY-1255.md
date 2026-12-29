@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7gcht
 title: 'Constant SGD''s stationary law can match posterior'
+short_label: "SGD noise as posterior"
 statement: >-
   Near a non-degenerate minimum, constant-rate SGD's stationary distribution
   is a Gaussian set by learning rate, batch size and preconditioner, which

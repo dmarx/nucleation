@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpl246t
 title: 'Adjoint kernel is the conjugate transpose'
+short_label: "Adjoint kernel transpose"
 statement: >-
   The adjoint of a square-integrable integral operator is the integral
   operator with the conjugate-transposed kernel

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpitywd
 title: 'Fairness signatures emerge in a set order'
+short_label: "Fairness grows in stages"
 statement: >-
   McAuliffe, Blake, Steinbeis and Warneken argue that children show the
   signatures of fairness in order, refusing to get less than a peer by about

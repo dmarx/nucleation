@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpo4vs4
 title: 'Agent memory fails to propagate premise changes'
+short_label: "Agent memory goes stale"
 statement: >-
   Jung and colleagues (2026) find that LLM agent memory systems which store
   a dependency rule and a later change to its premise still answer with the

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmprmcy0
 title: 'Meaning and individuation condition each other'
+short_label: "Meaning & individuation"
 statement: >-
   Concepts are individuated over time by the transmission criterion that
   governs organized individuals, so in reflexive social systems the coupling

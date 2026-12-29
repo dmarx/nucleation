@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpl3nl5
 title: 'Contrastive loss splits into alignment, uniformity'
+short_label: "InfoNCE splits in two"
 statement: >-
   Wang and Isola show that, as the number of negative samples grows, the
   normalized InfoNCE loss on the unit hypersphere converges to an alignment

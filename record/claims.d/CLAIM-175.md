@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpygda8
 title: 'A dancing couple is one combined cognitive form'
+short_label: "Dancing pair is one form"
 statement: >-
   A partner-dancing couple, while dancing, is one combined cognitive form on
   the extended-mind thesis's own terms, more clearly than Otto and his

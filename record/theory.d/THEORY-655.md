@@ -22,6 +22,7 @@ promote_when: >-
   common at low measured r as at high. More natural-history cases that fit
   cannot settle it, since §7 explains contrary cases away one by one.
 title: 'Behaviour weighs kin fitness by relatedness'
+short_label: "Relatedness weighs kin"
 statement: >-
   Social behaviour evolves as if each individual valued a neighbour's
   fitness against its own by their coefficient of relationship, and its

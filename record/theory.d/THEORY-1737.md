@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5vepa
 title: 'Memory agents fail multi-hop conflict updates'
+short_label: "Multi-hop updates fail"
 statement: >-
   Hu, Wang and McAuley (2025) find that LLM memory agents fed information
   incrementally do well at retrieving stored snippets but all fail to act on

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp8p4i
 title: 'Wu-wei as well-placed control'
+short_label: "Wu-wei as timed control"
 statement: >-
   Wu-wei is better read as control placed and timed where a system's own
   dynamics do most of the work than as the absence of control:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpeli2w
 title: 'Simondonian information changes the interpreter'
+short_label: "Simondon's information"
 statement: >-
   Information in the sense the Simondonian readings give it, a disparity
   whose resolution reorders the system that takes it up, is in the line's

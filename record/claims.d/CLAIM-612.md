@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7cpzx
 title: 'Survivor statistics settle while failure is sure'
+short_label: "Survivor stats mislead"
 statement: >-
   Statistics conditioned on survival can be stationary and quickly reached
   while absorption is certain: in a finite chain whose viable states all

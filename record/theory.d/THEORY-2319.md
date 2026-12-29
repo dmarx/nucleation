@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Laslier treats the top cycle, the uncovered set and the Banks set among other tournament solutions, gives their properties, and shows the finer ones contained in the top cycle; and whether it treats dynamics on the majority relation. Whether the account is
   right is not asserted.
 title: 'Tournament solutions refine the top cycle'
+short_label: "Top cycle refinements"
 statement: >-
   Laslier surveys the solutions that select from a tournament's alternatives when no Condorcet winner exists, among them the top cycle, the uncovered set and the Banks set, sets out their axiomatic properties, and shows how the finer solutions sit inside the top cycle
 version: 1

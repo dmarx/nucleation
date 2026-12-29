@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmprgpvb
 title: 'Advertiser pools as views over a shared evaluative commons'
+short_label: "Shared advertiser pools"
 version: 1
 standing: stipulated
 kind: construction

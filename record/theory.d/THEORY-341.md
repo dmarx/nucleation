@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpd0cwf
 title: 'Negation as failure deduces only in two cases'
+short_label: "When failure is negation"
 statement: >-
   Inferring not-P from failure to prove P is a deduction only under two
   separate conditions: Clark shows that when every branch of the search for

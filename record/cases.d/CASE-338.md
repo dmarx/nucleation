@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpkghqb
 title: 'Audited governance vs a matched router'
+short_label: "Audits vs matched router"
 statement: >-
   Audited governance against a router matched on audits, delay and cost,
   built in numpy: frozen low-rank specialist denoisers after a reversal of

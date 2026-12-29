@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkh2wh
 title: 'Organizational self-perception has three kinds of access that come apart'
+short_label: "Group interoception"
 statement: >-
   An organization's means of sensing the condition of its own constituent
   processes, such as complaints, operational metrics, internal audits,

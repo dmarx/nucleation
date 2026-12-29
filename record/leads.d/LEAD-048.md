@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7x1yb
 title: 'Run maintained inquiry under damage: a second correction after the diagnostic and copying machinery is injured, in a world that leaves its hypothesis family, with evidence generation, admission and scoring separately lesionable'
+short_label: "Test damaged inquiry"
 version: 2
 history:
 - version: 2

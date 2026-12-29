@@ -16,6 +16,7 @@ promote_when: >-
   including the English and Spanish colonies it was built on, cannot
   settle it.
 title: 'Institutions shape growth and are path dependent'
+short_label: "Institutions and growth"
 statement: >-
   Institutions are the humanly devised formal and informal constraints on
   interaction; with technology they fix the costs of transacting,

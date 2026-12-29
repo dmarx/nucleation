@@ -11,6 +11,7 @@ promote_when: >-
   realizer of a true atomic sentence is 0, and the soundness theorem for
   Heyting arithmetic. A second survey repeating van Oosten does not count.
 title: 'Realizers carry information, not proofs'
+short_label: "Realizers aren't proofs"
 statement: >-
   In Kleene's 1945 realizability a realizer of an arithmetical sentence is
   information about how it holds, not a proof of it: for an existential, a

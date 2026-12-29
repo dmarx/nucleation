@@ -16,6 +16,7 @@ promote_when: >-
   attendance levels. Results in other problems neither promote nor refute
   the experimental clause.
 title: 'Factored private utilities align agents'
+short_label: "Factored utilities align"
 statement: >-
   In a multi-agent system run against a world utility, a private utility is
   factored, ranking each agent's own alternatives with the others fixed as

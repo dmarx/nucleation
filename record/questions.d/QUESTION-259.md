@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjr6om
 title: 'How do populations of heterogeneous processes generate, reproduce and transform organizational perspectives, and what further conditions let such a perspective become the object of its own effective governance?'
+short_label: "What makes perspectives?"
 version: 3
 history:
 - version: 3

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvm90n
 title: 'An entry''s local freedoms narrow like a prior'
+short_label: "Entries narrow with age"
 statement: >-
   An entry's local degrees of freedom are the features a restatement copies
   with error, neither pulled onto a convention nor copied exactly, and over

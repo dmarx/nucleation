@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgc8vi
 title: 'Agnotology is set by position, not content'
+short_label: "Memes blind by position"
 statement: >-
   A meme's agnotological effect is set by its position in an organization of
   interpretation and authority, not by its propositional content:

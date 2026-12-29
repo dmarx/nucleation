@@ -24,6 +24,7 @@ promote_when: >-
   later silent-alignment analysis that supplies one would serve. Further
   simulations of small hand-built datasets cannot settle it.
 title: 'Deep linear nets learn modes stage by stage'
+short_label: "Stagewise linear nets"
 statement: >-
   A deep linear network trained from small weights learns the singular modes
   of its input–output correlations one at a time in order of strength, each

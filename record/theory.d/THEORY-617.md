@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqsz47
 title: 'Mutual information''s SNR derivative is MMSE/2'
+short_label: "MI slope is MMSE/2"
 statement: >-
   In additive Gaussian noise independent of an input of finite power whose
   law does not depend on the signal-to-noise ratio, the derivative of mutual

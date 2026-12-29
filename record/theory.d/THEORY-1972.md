@@ -10,6 +10,7 @@ promote_when: >-
   deprivation can still be prevented because no later hearing or damage
   award can undo it. Whether the decision remains good law is not asserted.
 title: 'Seizure without prior hearing denies due process'
+short_label: "Hearing before seizure"
 statement: >-
   In Fuentes v. Shevin the Supreme Court held that prejudgment replevin
   statutes letting goods be seized from their possessor on a private party's

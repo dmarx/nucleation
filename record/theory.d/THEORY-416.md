@@ -11,6 +11,7 @@ promote_when: >-
   it. The review's own side-by-side comparison cannot settle it, and
   neither can a further definition of work added to the list.
 title: 'Quantum work has four inequivalent notions'
+short_label: "Quantum work, four ways"
 statement: >-
   Quantum thermodynamics has at least four inequivalent notions of work, the
   ensemble average, the two-point-measurement random variable, the

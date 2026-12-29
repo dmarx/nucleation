@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpumpxw
 title: 'Adaptive governance maintains an inquiry ecology'
+short_label: "Keep an inquiry ecology"
 statement: >-
   Adaptive governance is the maintenance of an ecology of partially
   independent inquiry-and-response capacities, differentiated enough for

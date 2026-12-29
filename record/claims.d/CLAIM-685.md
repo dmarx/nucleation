@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu2cwc
 title: 'Self-revision beats monitoring when standards fail'
+short_label: "Revisable standards win"
 statement: >-
   Institutions able to recognize, authorize and carry out revisions of their
   own governing standards avoid persistent normatively significant failures

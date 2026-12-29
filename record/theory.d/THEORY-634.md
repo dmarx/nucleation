@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsuuh4
 title: 'Catalyst ring parity decides pattern mode'
+short_label: "Ring parity sets pattern"
 statement: >-
   In a ring of M chemotactic catalyst species, each making the next one's
   substrate, the non-reciprocal nearest-neighbour coupling makes the linear

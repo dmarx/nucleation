@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpqz0mv
 title: 'Translation as context-indexed bottleneck'
+short_label: "Translation bottleneck"
 statement: >-
   Translation can be posed as a context-indexed information bottleneck:
   compress the source while preserving information about the responses in

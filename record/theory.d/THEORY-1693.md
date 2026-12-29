@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpo63wj
 title: 'Limited attention reveals almost no preferences'
+short_label: "Inattention hides tastes"
 statement: >-
   Freer and Nosratabadi (2026) show that under the standard
   limited-attention model choices reveal almost no preferences, while

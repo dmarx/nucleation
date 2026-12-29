@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphxbli
 title: 'A self can be a continuous mess'
+short_label: "Self as continuous mess"
 statement: >-
   Continuous predicates are test functions, test functions determine
   measures, and so a self can be a continuous mess rather than a countable

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpryy39
 title: 'Hilbert-space functionals are inner products'
+short_label: "Functionals are vectors"
 statement: >-
   Every continuous linear functional on a Hilbert space is the inner product
   with a unique vector of the same norm, given in any orthonormal basis by

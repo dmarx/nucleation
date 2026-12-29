@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmpx49xx
 title: 'feed'
+short_label: "Feed (with memory)"
 statement: >-
   feed: a view, with a memory, over data; a rule that selects, organizes and
   presents objects from an underlying collection, together with a history of

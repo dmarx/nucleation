@@ -25,6 +25,7 @@ promote_when: >-
   (NOTE-823), and the reading stopped at p. 10, before his buffer
   case on pp. 18–23, so that clause is not met by it.
 title: 'The alternate possibilities principle is false'
+short_label: "Blame needs no options"
 statement: >-
   An agent can be morally responsible for what she did although she could
   not have done otherwise, when what made the action unavoidable played no

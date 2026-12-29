@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow068
 title: Decide whether the claim on weakening constraints is reworded to name
   instrumental value
+short_label: "Reword optimizer motive?"
 stage: specified
 delegation: human
 method:

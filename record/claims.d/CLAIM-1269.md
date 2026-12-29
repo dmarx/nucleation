@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpei0cf
 title: 'Biases as spurious sensitivity or invariance'
+short_label: "Bias as false invariance"
 statement: >-
   Relative to a separately justified standard, many cognitive biases are
   spurious sensitivity, a response that varies under a transformation of the

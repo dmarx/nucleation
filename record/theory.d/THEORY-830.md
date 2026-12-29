@@ -21,6 +21,7 @@ promote_when: >-
   prefrontal regions). More onset-locked decoding cannot settle it, since
   the claim is about what happens after onset.
 title: 'Sustained seeing rests on a stable sensory code'
+short_label: "Stable code keeps seeing"
 statement: >-
   In human visual cortex the content of a sustained seen image is carried by
   a stable population code that lasts as long as the image, not by a

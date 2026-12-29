@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpydmf8
 title: 'Legibility filter as the model''s ν'
+short_label: "Legibility as a filter"
 statement: >-
   A legibility filter as the ν of the meaning–authority–legibility model: in
   a safe world where 15% of raw cues are alarms, an admission rule P(admit |

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0nsah
 title: 'The employee''s idea and the ten-day window'
+short_label: "Employee's ten-day idea"
 statement: >-
   An employee with an idea who must justify it to a manager before time goes
   to it: an opportunity open for ten days, formulated in one, justified in

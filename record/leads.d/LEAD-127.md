@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpme72c
 title: 'Search for evidence that thwarting a candidate basic need causes a functional deficit, and thwarting a matched enhancer does not, under intervention'
+short_label: "Test basic-need deficits"
 version: 2
 stage: idea
 delegation: agent

@@ -14,6 +14,7 @@ promote_when: >-
   ignoring the measured overlap, recovers as much, since then the gain is
   a norm correction and not the over-counting of shared directions.
 title: 'Shared directions inflate merged singular values'
+short_label: "Merges overcount sharing"
 statement: >-
   Li et al.: when the layer updates of tasks fine-tuned from one pretrained
   start share singular directions in the layer's output space, adding them

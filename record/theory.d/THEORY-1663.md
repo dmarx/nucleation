@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp84bs2
 title: 'Value failures start with those who state them'
+short_label: "Vague public values fail"
 statement: >-
   Moats and colleagues (2026) argue, from ethnographic cases across European
   algorithmic deployments, that public values invoked without specification

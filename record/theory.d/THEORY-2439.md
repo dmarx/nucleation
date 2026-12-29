@@ -10,6 +10,7 @@ promote_when: >-
   comparisons with the heuristic as stated, and the 2.5% RMSE improvement
   after 10 ratings.
 title: 'An active-learning acquisition policy can be meta-learned end to end across related tasks with no model of how acquisition changes the learner'
+short_label: "Learned query policy"
 statement: >-
   Bachman, Sordoni and Trischler show that an active-learning selection
   policy can be meta-learned end to end with a Matching-Network predictor

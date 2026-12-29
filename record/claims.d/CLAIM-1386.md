@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpaqezl
 status: Active
 title: 'Action readiness is subthreshold potentiation'
+short_label: "Subthreshold readiness"
 statement: >-
   Frijda's action readiness is, in the record's activation model, a
   concern-relative raising of a class of actions' activation toward the

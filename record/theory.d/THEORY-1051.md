@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyk1k6
 title: 'Mutual dependence is parameter-bound, not default'
+short_label: "Mutual dependence varies"
 statement: >-
   In Athreya, Czuppon and Gokhale's model of an incipient endosymbiosis, the
   partner with the larger and faster-growing population evolves faster and

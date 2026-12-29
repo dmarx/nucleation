@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp4vtm7
 title: 'Averaging weights in a basin averages features'
+short_label: "Soups average features"
 statement: >-
   Averaging weights within a basin averages features: the network whose
   weights are the average of several networks in one low-loss basin has, in

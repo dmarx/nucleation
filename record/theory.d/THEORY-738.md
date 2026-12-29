@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbyp9v
 title: 'Imbalanced max-margin optimum is simplex labels'
+short_label: "Imbalanced max-margin"
 statement: >-
   In the unconstrained-features max-margin problem with k classes under step
   imbalance and feature dimension at least k − 1, the unique optimal logits

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8dbp9
 title: 'A monotone continuation value makes weakening a constraint instrumentally valuable'
+short_label: "Weakening limits can pay"
 statement: >-
   In a finite-horizon optimization whose constraint state its own actions
   change, if a weaker constraint state admits the same feasible actions,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpl4xlj
 title: 'For a Bayesian learner with a fixed hypothesis space and likelihood, the posterior is a sufficient developmental state'
+short_label: "Posterior is sufficient"
 statement: >-
   If a learner updates by Bayes' rule on a fixed hypothesis space with a
   fixed likelihood, its response to any future evidence, and so every way

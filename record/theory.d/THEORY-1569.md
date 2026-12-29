@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp35z1e
 title: 'Climate invites intergenerational moral corruption'
+short_label: "Climate moral corruption"
 statement: >-
   Gardiner argues that climate change joins a global commons problem to an
   intergenerational one that institutions and reciprocity cannot solve,

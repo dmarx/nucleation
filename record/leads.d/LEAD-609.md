@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow083
 title: Choose between widening the timing and narrowing the scope of the third
   clause of the claim on platform power
+short_label: "Residual control: when?"
 stage: specified
 delegation: human
 method:

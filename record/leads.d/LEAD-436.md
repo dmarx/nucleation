@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpzb3td
 title: 'Compare generated dependency graphs under controlled commercial objectives'
+short_label: "Test AI code for ad bias"
 stage: idea
 delegation: human
 method:

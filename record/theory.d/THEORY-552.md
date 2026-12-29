@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpirlhp
 title: 'Software job postings fell deepest of any sector'
+short_label: "Software job slump"
 statement: >-
   Indeed's US software-development job-postings index rose to 233.8 in
   February 2022 and fell to 65.2 by mid-February 2025, measured against 1

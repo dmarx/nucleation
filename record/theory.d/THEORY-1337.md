@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqlync
 title: 'Band-power effects can be aperiodic 1/f artefacts'
+short_label: "1/f mimics brain rhythms"
 statement: >-
   Neural field recordings carry aperiodic 1/f-like activity with power at
   every frequency, whose exponent varies with age, state and task; so power

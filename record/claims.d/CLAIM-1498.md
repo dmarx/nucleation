@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp77yy6
 title: 'Selecting by cheap signals reshapes the encounters evaluators develop in'
+short_label: "Proxies shape evaluators"
 statement: >-
   A node whose sampling is small against its feed's churn cannot evaluate
   each item in detail and selects by cheap, legible signals (familiar

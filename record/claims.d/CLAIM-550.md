@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8e3ye
 title: 'Tolerance derives from activation threshold'
+short_label: "Thresholds set tolerance"
 statement: >-
   A perspective's tolerance of departure from what it maintains can be
   derived from its activation threshold: if its activation is z = b(c) +

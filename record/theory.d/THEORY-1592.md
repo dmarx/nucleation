@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcrfd3
 title: 'Group identification yields group-based emotion'
+short_label: "Group-based emotion"
 statement: >-
   Smith and Mackie hold that identifying with a group makes it an aspect of
   the self through self-categorization, so that events are appraised for

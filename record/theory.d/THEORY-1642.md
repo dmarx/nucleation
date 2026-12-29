@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading confirms, from §§1, 3 and 4, the training-free character-reference capability, the reported latency, and the authors' character-reference results on KontextBench.
 title: 'In-context FLUX keeps characters without tuning'
+short_label: "Context keeps characters"
 statement: >-
   A flow-matching transformer fine-tuned from FLUX.1 to condition on a
   context image by sequence concatenation renders a character or object from

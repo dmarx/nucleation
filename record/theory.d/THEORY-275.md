@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo4fgq
 title: 'Information flow follows drive, not coupling'
+short_label: "Bead info follows drive"
 statement: >-
   In two optically trapped beads with a symmetric hydrodynamic coupling, one
   trap moved by a recorded noise drive, time-delayed mutual information and

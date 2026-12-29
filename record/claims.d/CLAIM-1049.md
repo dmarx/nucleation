@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp86z76
 title: 'A governed record syncs without converging'
+short_label: "Records sync, not merge"
 statement: >-
   A governed record can stabilize collaborators' contributions and
   synchronize them without making their perspectives converge: it constrains

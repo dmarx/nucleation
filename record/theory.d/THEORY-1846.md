@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpl7lm5
 title: 'Cybernetic totalism erodes individuality'
+short_label: "Digital hive erodes self"
 statement: >-
   Lanier holds that cybernetic totalism, the application of computer-science
   metaphors to people and reality, spreads through software design and grows

@@ -8,6 +8,7 @@ promote_when: >-
   choice among learning tasks tracks competence and learning progress.
   Whether the account is right is not asserted.
 title: 'When people freely choose among learning activities of varying difficulty, their choices track both their competence and their recent learning progress'
+short_label: "Learners follow progress"
 statement: >-
   Ten, Kaushik, Oudeyer and Gottlieb give participants free choice among
   learning tasks of differing difficulty, one of them unlearnable, and

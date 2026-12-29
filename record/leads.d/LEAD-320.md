@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpzicqu
 title: 'Read Lewin on valence as an outcome''s pull, against reading C'
+short_label: "Read Lewin on valence"
 stage: idea
 delegation: agent
 urgency: low

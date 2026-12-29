@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk8knm
 title: 'A new value is a newly consequential distinction'
+short_label: "Values add distinctions"
 statement: >-
   The emergence of a value is not always a change of weights in an
   evaluation that already had the relevant dimensions: it can be the

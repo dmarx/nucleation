@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpabyf2
 title: 'Ideal-observer stages locate perceptual losses'
+short_label: "Where vision loses info"
 statement: >-
   An ideal observer is optimal relative to the information it is given, so a
   constrained ideal is the optimal decoder of a degraded input, not a

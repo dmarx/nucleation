@@ -4,6 +4,7 @@ status: Active
 formerly:
 - DISTINCTION-tmp8wqwj
 title: 'A shortcut fails its objective off the family; a proxy optimum satisfies it'
+short_label: "Shortcut vs proxy goal"
 between:
 - TERM-184
 - TERM-108

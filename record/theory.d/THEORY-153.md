@@ -16,6 +16,7 @@ promote_when: >-
   mappings of systems onto the model, cannot settle it, because the model
   is what makes them confirmations.
 title: 'Viability needs five recursive subsystems'
+short_label: "Viability's five systems"
 statement: >-
   A system can keep its identity independently within a shared environment
   only if it has five interacting subsystems, the first made of elements

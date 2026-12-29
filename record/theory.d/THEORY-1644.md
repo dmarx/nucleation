@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading confirms, from Tables 1 and 2 and §3.3, the DINO and user-preference comparison with Textual Inversion and the reported training time per subject.
 title: 'Full fine-tuning beats embeddings on fidelity'
+short_label: "Full tuning beats tokens"
 statement: >-
   Fine-tuning all weights of a pretrained text-to-image diffusion model on
   3–5 images of a subject, bound to a rare-token identifier and regularized

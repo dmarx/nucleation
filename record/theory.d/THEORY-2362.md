@@ -11,6 +11,7 @@ promote_when: >-
   users and communities and approach each with radical empathy. Whether the
   account is right is not asserted.
 title: 'Archival ethics should move from a rights framework to a feminist ethics of care, with radical empathy toward everyone a record binds'
+short_label: "Care ethics for archives"
 statement: >-
   Caswell and Cifor argue that archival ethics should move from a
   human-rights framework, legalistic and centred on individual rights, to a

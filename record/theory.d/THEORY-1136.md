@@ -15,6 +15,7 @@ promote_when: >-
   non-linear registration, which would make the failure a wrong choice
   of invariance class rather than distortion.
 title: 'Poincaré embeddings differ by more than isometry'
+short_label: "Poincaré embeddings vary"
 statement: >-
   Poincaré embeddings of one hierarchy from different random seeds differ by
   more than an isometry of the hyperbolic ball, with branches placed

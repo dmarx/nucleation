@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpz7t76
 title: 'Slowing vs anchoring turns on drift''s clock'
+short_label: "Drift's clock decides"
 statement: >-
   Whether slowing an exchange without anchoring anything reduces drift as
   much as anchoring does turns on whether drift accrues per restatement or

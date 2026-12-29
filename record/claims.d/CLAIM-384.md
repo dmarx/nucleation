@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprruzz
 title: 'Linearised evidence log-det from the NTK'
+short_label: "NTK evidence determinant"
 statement: >-
   For a network linearised at its initial parameters, with an isotropic
   Gaussian prior of precision α on the parameter displacement and Gaussian

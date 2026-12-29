@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp66fkd
 title: 'Coupled meaning–influence model vs cut models'
+short_label: "Joint vs separate models"
 statement: >-
   A simulation of the coupled meaning–influence model with three operators
   and four contexts, fitted beside separate models of matched complexity and

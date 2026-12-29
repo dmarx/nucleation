@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp42yq0
 title: 'Observing splits, acting merges'
+short_label: "Probes split, acts merge"
 statement: >-
   More resource for observing splits what can be told apart, and more
   resource for acting merges what can be turned into one another, so a

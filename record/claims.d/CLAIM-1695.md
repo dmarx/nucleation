@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxrinu
 title: 'Conscientious externalization of a capability can undermine the one who makes it'
+short_label: "Handoff costs leverage"
 statement: >-
   A member who conscientiously documents their knowledge, automates their
   recurring work and trains others until the organization no longer needs

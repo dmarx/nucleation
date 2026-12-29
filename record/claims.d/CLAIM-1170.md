@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsx7jd
 title: 'Physics is the observable subset of mathematics'
+short_label: "Physics as math subset"
 statement: >-
   Physics is the subset of mathematics relevant to phenomena it is possible
   to observe

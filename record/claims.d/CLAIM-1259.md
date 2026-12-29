@@ -8,6 +8,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpc3ndh
 title: 'Rarer capabilities are lost sooner'
+short_label: "Rarer skills lost sooner"
 statement: >-
   Where competence decays without funded maintenance, a capability is
   committed only when competent enough and its budget follows observed use,

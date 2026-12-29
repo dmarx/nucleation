@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbf74l
 title: 'Joint measurability alone trivializes KS'
+short_label: "KS needs strong contexts"
 statement: >-
   If contexts are defined by joint measurability alone, every nondisturbing
   correlation, maximally contextual ones included, is realized by trivial

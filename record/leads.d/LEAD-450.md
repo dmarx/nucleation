@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpdw7fb
 title: 'Measure whether the fans judged most typical shift toward the extreme while a dispute with an outside party is salient'
+short_label: "Test fan shift in feuds"
 version: 1
 stage: idea
 delegation: human

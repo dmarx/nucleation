@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp41gfr
 title: 'High-dimensional geometry is a null baseline'
+short_label: "High-D geometry as null"
 statement: >-
   In a high-dimensional representation space a thin radial shell, nearly
   orthogonal random directions and nearly equal pairwise distances arise

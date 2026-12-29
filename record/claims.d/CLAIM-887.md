@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpy1gmq
 title: 'Apparatus constitution predicts nothing of its own'
+short_label: "Apparatus view is idle"
 statement: >-
   Of a fixed partition, one recovered from the dynamics in force and one
   that depends on an apparatus, the first two make different counterfactual

@@ -13,6 +13,7 @@ promote_when: >-
   paper. Not defeated by unbounded norm growth across updates, which the
   title does not deny.
 title: 'Hyperbolic cones make embeddings compatible'
+short_label: "Cones aid compatibility"
 statement: >-
   Bui and colleagues make an updated embedding model backward-compatible by
   lifting both models' embeddings into the Lorentz model and penalising each

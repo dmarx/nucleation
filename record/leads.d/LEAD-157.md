@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpsn7tp
 title: 'Measure the permutation-aligned barrier over several path families, and test whether alignment always removes the barrier between networks known to share a mechanism'
+short_label: "Measure aligned barriers"
 version: 2
 history:
 - version: 2

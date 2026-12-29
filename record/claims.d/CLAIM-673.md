@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp09pjt
 title: 'An arrangement can erode the capacity to govern it'
+short_label: "Disuse erodes oversight"
 statement: >-
   Where the capacities a collective needs to govern an arrangement are
   learned by exercise and lost with disuse, and the arrangement does the

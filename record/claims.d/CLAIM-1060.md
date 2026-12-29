@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpagnsw
 title: 'Governance allocates resources across time'
+short_label: "Governance across time"
 statement: >-
   Organizational governance is partly the intertemporal allocation of scarce
   resources among inquiry, response and the upkeep of the structures that

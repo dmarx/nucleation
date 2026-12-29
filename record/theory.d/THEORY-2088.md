@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp80vhs
 title: 'Shared task structure speeds new associations'
+short_label: "Schemas speed learning"
 statement: >-
   Goudar and colleagues find that a recurrent network trained without a
   meta-learning objective on successive sensorimotor association problems

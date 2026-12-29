@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwx1cm
 title: 'Transfer entropy misses pinned walls'
+short_label: "Pinned domain walls hide"
 statement: >-
   In small trained Z2-symmetric recurrent lattices, domain walls, local
   causal-state coherent structures and intervention-identified operative

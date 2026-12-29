@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpgxgcj
 title: 'Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout''s reuse guarantee'
+short_label: "Check reusable holdout"
 version: 2
 history:
 - version: 2

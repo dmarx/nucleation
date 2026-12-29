@@ -16,6 +16,7 @@ promote_when: >-
   integration measure and conscious state cannot settle it, since such
   measures are proxies on this account whatever they correlate with.
 title: 'PCI is a proxy for Φ, not an approximation'
+short_label: "PCI is a proxy for Φ"
 statement: >-
   IIT 4.0's measure of integrated information is undefined for any system
   that has a non-Markovian graining, which brains are said to have under the

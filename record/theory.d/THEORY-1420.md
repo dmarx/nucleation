@@ -18,6 +18,7 @@ promote_when: >-
   omits, and that the paper's barcode formula for the analytical alkane
   landscape is proved.
 title: 'Persistent homology extends disconnectivity graphs'
+short_label: "Energy surface homology"
 statement: >-
   The sublevelset persistent homology of an energy landscape contains its
   disconnectivity graph as the zero-dimensional part and also records

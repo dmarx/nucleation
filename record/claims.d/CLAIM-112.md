@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwcpf8
 title: 'Operational account is not behaviourism'
+short_label: "No behaviourism implied"
 statement: >-
   The operational account does not say that meaning is nothing but
   observable behaviour, nor that no stable content exists because

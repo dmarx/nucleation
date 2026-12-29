@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeq5py
 title: 'Converging quality-space models target experience'
+short_label: "Quality-space evidence"
 statement: >-
   On Isaac's structuralist account, the strongest evidence that a
   quality-space model targets phenomenal experience, and not only behaviour

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu6t8z
 title: 'Spectral dimension, not width, sets order'
+short_label: "Spectral dim sets order"
 statement: >-
   If a representation's collective deformations have a local Gaussian
   elastic energy on an interaction graph of spectral dimension d_s, their

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5rv9x
 title: 'Inquiry and engineering differ by direction of fit'
+short_label: "Engineering imposes fit"
 statement: >-
   Inquiry and engineering differ by the direction of fit of their
   predicates, not in kind: inquiry adds predicates its object already passes

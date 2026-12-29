@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzjtfu
 title: 'Deep CNNs learn hierarchies via synonym invariance'
+short_label: "CNN synonym invariance"
 statement: >-
   On the Random Hierarchy Model, in the experiments reported (s = 2, L ≤ 4,
   small v), deep CNNs matched to the tree and trained in a feature-learning

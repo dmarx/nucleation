@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpj323r
 title: 'The "I''m the Juggernaut, bitch!" fan redub'
+short_label: "Juggernaut fan redub"
 statement: >-
   A fan redub of an X-Men cartoon, circulated online in 2006, put "I'm the
   Juggernaut, bitch!" into X-Men: The Last Stand three months later

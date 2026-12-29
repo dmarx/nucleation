@@ -11,6 +11,7 @@ promote_when: >-
   a realizable class whose queries are answered validly; or a later paper
   restating the theorem with those conditions.
 title: 'Lossless sample compression gives zero-error active learning with queries logarithmic in the inverse error and memory independent of it, in a realizable setting with valid answers and no withdrawal'
+short_label: "Lossless query memory"
 statement: >-
   Hopkins, Kane, Lovett and Moshkovitz show that if every monochromatic
   sample, under every hypothesis and every valid response to all queries

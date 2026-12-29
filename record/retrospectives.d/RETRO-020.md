@@ -22,6 +22,7 @@ history:
     release notes for 2.1.0 and 2.2.0 say, read once the session had API
     access to luria.
 title: 'The luria 2.2.0 bump: the how-to followed, what it left uncovered, and what review caught'
+short_label: "Luria 2.2.0 bump"
 tags:
 - record
 - mechanism

@@ -10,6 +10,7 @@ promote_when: >-
   heavier-tailed than Rayleigh statistics; and a second branch, or a second
   film, is shown keeping its width over at least ten Rayleigh lengths.
 title: 'Soap films branch light via thickness disorder'
+short_label: "Soap films branch light"
 statement: >-
   In a soap film under a micrometre thick, Patsyk, Sivan, Segev and Bandres
   observe light branching as it propagates, because smooth thickness

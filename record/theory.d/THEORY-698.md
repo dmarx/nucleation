@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzhrlj
 title: 'Probe lattices are guaranteed by construction'
+short_label: "Lattices by construction"
 statement: >-
   Thresholding linear attribute probes on a language model's embeddings
   yields a complete concept lattice for any incidence whatever, so the

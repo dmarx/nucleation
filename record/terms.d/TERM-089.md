@@ -6,6 +6,7 @@ formerly:
 complements:
 - TERM-093
 title: 'apparatus'
+short_label: "Apparatus"
 statement: >-
   apparatus, in the operational sense: a realized organization that
   selectively couples differences in one system to distinguishable outcomes

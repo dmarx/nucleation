@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpzaznf
 title: 'Read Goffman''s The Presentation of Self in Everyday Life for audience segregation'
+short_label: "Read Goffman on self"
 stage: idea
 delegation: agent
 urgency: medium

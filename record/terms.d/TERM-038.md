@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp4ztih
 title: 'relations of a communicative act'
+short_label: "Communicative relations"
 statement: >-
   descriptive, causal and constitutive relations of a communicative act
 version: 1

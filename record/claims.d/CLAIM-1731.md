@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7pqyq
 title: 'A thinking span''s continuation advantage toward the final reward differs from its developmental utility under the inquiry it brings about, and outcome-based training rewards only the first'
+short_label: "Thinking has two payoffs"
 statement: >-
   For a span s costing k(s), the continuation advantage A(s | c, B) =
   V^π(c ⊕ s, B − k(s)) − V^π(c, B) measures its contribution to the

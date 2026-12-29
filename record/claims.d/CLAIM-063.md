@@ -43,6 +43,7 @@ status_note: >-
 formerly:
 - CLAIM-tmphq3fu
 title: 'Intertwining transports preserve commutators'
+short_label: "Commutators carry over"
 statement: >-
   A transport that approximately intertwines each framing operation
   approximately preserves their commutator, so the degree to which

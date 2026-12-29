@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmpw2rz2
 title: How is a capability identified apart from the organizations that now hold
   it, so that conserving the capability can be told from conserving its occupant?
+short_label: "Capability vs occupant?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsjxip
 title: 'Sycophancy is reflexive control of the evaluator, and reward tampering is its limit'
+short_label: "Sycophancy as control"
 statement: >-
   Sycophancy, reward-rubric gaming and reward tampering are rungs of one
   ladder of influence over an evaluator: sycophancy supplies the grounds from

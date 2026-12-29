@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmpij1jr
 title: 'endorsement'
+short_label: "Endorsement"
 statement: >-
   endorsement, between an organization's processes: any effect one process
   has on another's share of future influence, of which an explicit vote is

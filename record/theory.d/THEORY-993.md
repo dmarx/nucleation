@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplo0xb
 title: 'MMSB memberships are unidentified up to R'
+short_label: "MMSB gauge freedom"
 statement: >-
   In the mixed membership stochastic blockmodel the probability of an edge
   from p to q, given the memberships, is (1 − ρ)π_pᵀBπ_q, so the graph's

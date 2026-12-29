@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8cur9
 title: 'Dynamics alone can''t give strict irreversibility'
+short_label: "Dynamics stay reversible"
 statement: >-
   In classical statistical mechanics a strictly irreversible approach to
   equilibrium cannot come from the isolated Hamiltonian dynamics alone: the

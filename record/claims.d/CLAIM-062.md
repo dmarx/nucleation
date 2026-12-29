@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmphgiju
 title: 'Will in every regulator is acceptable'
+short_label: "Will in every regulator"
 statement: >-
   That every regulator with a higher-order attractor counts as having a will
   is acceptable once agency is kept apart from phenomenal experience

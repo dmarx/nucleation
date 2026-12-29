@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpa9usi
 title: 'Kinds are repeatable relational organizations'
+short_label: "Act kinds are relational"
 statement: >-
   Communicative kinds are repeatable organizations of relations among
   participants, norms, commitments and possible consequences, which concrete

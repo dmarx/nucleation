@@ -11,6 +11,7 @@ promote_when: >-
   layers, and that hidden-state covariance similarity decreases with layer
   separation.
 title: 'Tuned lens decodes every layer''s prediction'
+short_label: "Every layer is decodable"
 statement: >-
   Belrose and colleagues show that in pre-LayerNorm transformer language
   models each layer's hidden state can be decoded by an affine translator

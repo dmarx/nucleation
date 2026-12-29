@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxygjx
 title: 'Does layerwise linear feature connectivity hold outside image classification, in transformers and language models connected by spawning, shared pretraining or alignment, and does it carry from pairs to the many-model averages practice uses, model soups and SWA?'
+short_label: "Features average in LMs?"
 version: 1
 tags:
 - loss-landscapes

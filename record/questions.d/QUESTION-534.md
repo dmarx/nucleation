@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpkvxkh
 title: 'Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research?'
+short_label: "Can publishing learn?"
 version: 2
 history:
 - version: 2

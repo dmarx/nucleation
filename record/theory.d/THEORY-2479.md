@@ -9,6 +9,7 @@ promote_when: >-
   property and that a candle flame can be described as realizing it.
   Whether the account is right is not asserted.
 title: 'Constraint closure is not fixed independently of how the system is decomposed'
+short_label: "Closure is modeller-set"
 statement: >-
   Cusimano and Sterner argue that the organizational account of
   biological function does not deliver the objective,

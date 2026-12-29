@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpugh7c
 title: 'Node elimination keeps Dirichlet forms'
+short_label: "Network node elimination"
 statement: >-
   In a passive linear network, eliminating interior nodes by the principle
   of minimum power, which over a general field with positive elements is

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow102
 title: Decide whether any filed claim or case answers the question of an act's
   two identity factors
+short_label: "Act identity settled?"
 stage: specified
 delegation: human
 method:

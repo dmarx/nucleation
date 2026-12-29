@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphvzb7
 title: 'Uniform refresh beats proportional refresh'
+short_label: "Uniform refresh wins"
 statement: >-
   When items change as independent Poisson processes with known rates and a
   fixed total refresh rate is shared among them, refreshing every item

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3dw7j
 title: 'A rivalry that outlives its carriers'
+short_label: "Rivalry outliving fans"
 statement: >-
   A long rivalry between two teams outlives every player, owner and
   supporter who first carried it: new fans inherit the antagonism, its

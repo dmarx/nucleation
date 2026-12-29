@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp0evbm
 title: 'higher-order volition'
+short_label: "Higher-order volition"
 statement: >-
   higher-order volition: an attitude that a given first-order motive or
   regime should be the one that moves to action, Frankfurt's second-order

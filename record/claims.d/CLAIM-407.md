@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppi0xf
 title: 'Informational closure need not keep interventions'
+short_label: "Closure loses responses"
 statement: >-
   A coarse-graining exactly informationally closed under a process's
   ordinary dynamics need not preserve its responses to an intervention on

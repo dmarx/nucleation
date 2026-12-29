@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpidgqq
 title: 'Where access to influence is allocated by measured performance, deception can gain a competitive advantage'
+short_label: "Ad markets favor deceit"
 statement: >-
   Where access to influence is allocated according to economic
   performance, willingness to pay and predicted response, deception can

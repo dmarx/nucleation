@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyy05z
 title: 'Rule on whether a symmetry or conservation law, or a possibility fact in Deutsch and Marletto''s sense, counts as realizing a constraint'
+short_label: "Are symmetries realized?"
 version: 2
 history:
 - version: 2

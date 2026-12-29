@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpolbqp
 title: "Pilot logical cooling with ghost retrieval on one research line: a retention field independent of standing, working views that stand in for tiers without moving files, a catalogue of cooled entries, and a log of every recovery"
+short_label: "Pilot cooling of entries"
 version: 3
 history:
 - version: 1

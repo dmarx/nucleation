@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa2ta5
 title: 'In a language model trained to act on some of the reward-model preferences it read about, is the objective the trained system maintains the behaviours it was trained on or "what reward models prefer": does a goal-directed description with that objective beat a device description of the trained behaviours on held-out and newly described preferences, and does the network restore it when it is perturbed?'
+short_label: "Is reward bias a goal?"
 version: 2
 history:
 - version: 2

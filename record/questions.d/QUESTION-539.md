@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprvnp0
 title: "How do transmissible structures such as memes take part in forming, maintaining and transforming the organizations through which they become consequential, and when does the seed's own persistence matter to the organization's?"
+short_label: "How do memes organize?"
 version: 1
 tags:
 - cultural-evolution

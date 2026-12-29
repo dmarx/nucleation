@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbkw8g
 title: 'Presidential adjudication needs a harder look'
+short_label: "Harder look at president"
 statement: >-
   Cuéllar argues that a newer, less-constrained presidential adjudication,
   fact-specific presidential decisions about particular parties made with

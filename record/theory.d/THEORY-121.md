@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmjijs
 title: 'Guidance control suffices for responsibility'
+short_label: "Guidance control enough"
 statement: >-
   Moral responsibility requires guidance control, moderate
   reasons-responsiveness of the agent's own actual-sequence mechanism, and

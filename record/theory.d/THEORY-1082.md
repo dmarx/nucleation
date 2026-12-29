@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpoeig9
 title: 'Zero cycle holonomy iff twisted zero mode'
+short_label: "Zero holonomy, zero mode"
 statement: >-
   On a connected graph whose edges carry phase shifts αᵢⱼ = −αⱼᵢ, the edge
   relations zⱼ = e^{iαᵢⱼ}zᵢ have a common nonzero solution, equivalently the

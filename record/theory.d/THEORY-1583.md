@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp897s8
 title: 'Self-definition predicts guilt, investment excuses'
+short_label: "Group guilt vs excuses"
 statement: >-
   Leach and colleagues report that in-group identification among Dutch
   students has five components on two correlated higher-order dimensions,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmshc5
 title: 'Available relief bears on present burdens through a duty to help establish what is needed'
+short_label: "Duty to build relief"
 statement: >-
   The availability of relief bears on whether the burdens of a present
   incompatibility among justified demands are justified through a duty to

@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp1kc7j
 title: 'The reconstruction path is observable'
+short_label: "Chain paths observable"
 statement: >-
   In a bridge or chain of progressive reconstruction the path itself is
   observable: which constraints survive early, which are introduced late,

@@ -11,6 +11,7 @@ promote_when: >-
   and that it frees an association whose value refers back to its key where
   a weak pair does not; or that finds any of these wrong.
 title: 'An ephemeron keeps its value only while its key is reachable by another route, which frees associations no query can reach where weak pairs cannot'
+short_label: "Ephemeron reachability"
 statement: >-
   Hayes, describing George Bosworth's design, defines an ephemeron as a
   key-value association whose value a collector traces only after the key

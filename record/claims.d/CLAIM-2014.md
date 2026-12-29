@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcvegt
 title: 'An authority''s undifferentiated response to a crowd can produce the collective it responds to'
+short_label: "Policing forges crowds"
 statement: >-
   An authority that treats a heterogeneous population as one adversary can,
   by imposing a common fate on its members, make them mutually consequential

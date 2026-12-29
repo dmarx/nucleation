@@ -19,6 +19,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp449rr
 title: 'Dynamical and economic separation differ'
+short_label: "Slow isn't amortized"
 statement: >-
   Dynamical separation of time scales (fast deviations relax, leaving a slow
   collective variable) and economic separation (costly formation, cheap

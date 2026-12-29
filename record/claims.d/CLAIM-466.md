@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm0bix
 title: 'Selection and self-scoring lock-in need two cures'
+short_label: "Two cures for lock-in"
 statement: >-
   Lock-in from selectively admitted evidence and lock-in from self-scoring
   need different remedies: weighting admitted evidence by known, positive

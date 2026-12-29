@@ -11,6 +11,7 @@ promote_when: >-
   live-expression analysis is an instance of it run backward with union.
   Whether distributivity holds for any particular analysis is not asked.
 title: 'A global program analysis is a local rule closed over all paths, exact when the rule distributes over the meet'
+short_label: "Dataflow by local rules"
 statement: >-
   Kildall builds global program analysis from a local function giving
   what one straight-line block does to a set of facts: over a finite

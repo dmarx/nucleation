@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpovyed
 title: 'Agent teams succeed by model, not coordination'
+short_label: "Model beats coordination"
 statement: >-
   Zhu and colleagues (2025) find, across six collaborative and competitive
   scenarios, that LLM multi-agent task success depends mainly on the

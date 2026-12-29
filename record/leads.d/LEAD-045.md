@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp67v9a
 title: 'Separate the mechanisms that set acquisition order and timing by training the same unequal-frequency skills under gradient descent and under sign descent'
+short_label: "Compare GD and sign GD"
 version: 2
 history:
 - version: 2

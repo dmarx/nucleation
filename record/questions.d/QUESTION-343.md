@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphbreu
 title: 'Does a rerun of Sarkar, Mukherjee and Sato''s released harness, or an independent implementation, reproduce Table 1''s single-path, uniform and holonomy-weighted accuracies on S4 synchronization with outliers within their intervals, including the paired holonomy − uniform gains?'
+short_label: "Holonomy gains hold up?"
 version: 1
 tags:
 - network-science

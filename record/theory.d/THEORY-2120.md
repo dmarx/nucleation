@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqxwyk
 title: 'Focal points let people coordinate tacitly'
+short_label: "Focal points coordinate"
 statement: >-
   Schelling holds that people who must coordinate without communicating can
   often do far better than chance by converging on a focal point that their

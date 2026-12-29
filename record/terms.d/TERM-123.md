@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp169d8
 title: 'exploitation'
+short_label: "Exploitation"
 statement: >-
   exploitation, relative to a declared standard: one party's benefiting from
   an arrangement on terms that, as they bear on another party's labour,

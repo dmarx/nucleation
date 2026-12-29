@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkwsi6
 title: 'Parallelepipeds need equiprobable sentences'
+short_label: "Analogy needs equal odds"
 statement: >-
   In a toy subject–verb–object corpus whose eight subjects carry every
   combination of three binary aspects, the subjects' raw co-occurrence rows

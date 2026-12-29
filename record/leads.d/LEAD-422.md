@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpntx08
 title: 'Gather the evidence for each link of the advertising-to-authoritarian-susceptibility chain, link by link, against its rivals'
+short_label: "Check ad-autocracy chain"
 version: 1
 stage: idea
 delegation: agent

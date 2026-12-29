@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptsbhv
 title: 'A self as a sloppy mess, in the technical sense'
+short_label: "Self as sloppy system"
 statement: >-
   A self may be considered as a sloppy mess of connected perspectives in the
   technical sense of sloppy: an organization of many coupled degrees of

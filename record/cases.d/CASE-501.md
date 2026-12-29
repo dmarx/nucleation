@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmppc6z4
 title: "Numeric check of Nissim and Stemmer's transfer theorem and of its use in Thresholdout's guarantee"
+short_label: "Nissim-Stemmer check"
 statement: >-
   The probability budget of Nissim and Stemmer's Lemma 3.5 closes at
   every one of 3600 (ε, δ) pairs tested, with the number of copies

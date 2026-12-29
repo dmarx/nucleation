@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp4iy8h
 title: 'Swapping the two persons of a dyad'
+short_label: "Swapped T/V address"
 statement: >-
   Swapping the two persons of a dyad: nonreciprocal T/V address is changed
   by the swap and reciprocal address is not, with a constructed

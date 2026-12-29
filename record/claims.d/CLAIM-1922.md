@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt823p
 title: "A representative's success can create the conditions of its independence from those it represents"
+short_label: "Strong delegates escape"
 statement: >-
   The capabilities that make a representative or curator valuable
   (accumulated expertise, relationships, resources, continuity) are the

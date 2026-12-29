@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpifp69
 title: 'Attention revenue selects against investigation'
+short_label: "Clicks starve reporting"
 statement: >-
   The selection that lets economically weighted demand set a product's
   design extends to news: where attention is the revenue, optimizing for it

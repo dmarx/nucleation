@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4v4na
 title: 'A legibility state adds a mode to the loop'
+short_label: "Legibility adds a mode"
 statement: >-
   In the meaning–authority model linearized at symmetry, a third, maintained
   legibility state that authority moves (ε) and that moves interpretation

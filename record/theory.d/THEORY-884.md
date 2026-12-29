@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7q3ne
 title: 'Exact answers under revision can need finer state'
+short_label: "Revision-closed state"
 statement: >-
   A retained state supports exact answers to a declared family of questions
   after every finite sequence of a declared family of total deterministic

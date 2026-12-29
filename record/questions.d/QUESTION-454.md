@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2lvhi
 title: 'What makes one agent''s authority to decide about another''s body legitimate when the other has standing but cannot decide: the other''s welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent''s consent for an infant and an advance directive for one''s own later self?'
+short_label: "Who decides on my body?"
 version: 2
 history:
 - version: 2

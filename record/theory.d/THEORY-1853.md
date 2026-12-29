@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpoxssh
 title: 'False needs let administration contain change'
+short_label: "False needs block change"
 statement: >-
   Marcuse holds that advanced industrial society contains qualitative change
   by satisfying needs it has itself produced, false needs superimposed by

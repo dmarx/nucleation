@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxoxys
 title: 'Uniform rules cannot tell dissent from attack'
+short_label: "Dissent resembles attack"
 statement: >-
   Where no process holds evidence on a block of tasks that does not come
   from the proposals themselves, a governance rule that treats its members

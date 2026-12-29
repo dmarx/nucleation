@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4ma9f
 title: 'What rate ratio between the levels of a hierarchy, set against the spread of rates within a level and the size of the state space, is enough for a level to show in a chain''s time geometry and keep its place in the tree: the proven sufficient factor, the square of the larger of the edge count and one less than the state count, is far above the ratios at which simulated hierarchies show'
+short_label: "Rate gap for hierarchy?"
 version: 2
 history:
 - version: 2

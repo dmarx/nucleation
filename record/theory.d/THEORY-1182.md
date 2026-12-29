@@ -16,6 +16,7 @@ promote_when: >-
   not predict. More single studies chosen by the authors' knowledge of
   the literature cannot settle it.
 title: 'Anxiety alters learning-rate tuning to uncertainty'
+short_label: "Anxious learning rates"
 statement: >-
   Across seven computational learning studies selected without a systematic
   search, anxiety goes with altered adjustment of learning rate to

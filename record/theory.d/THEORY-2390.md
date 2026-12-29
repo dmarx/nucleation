@@ -10,6 +10,7 @@ promote_when: >-
   irreducible circle of second-personal concepts. Whether the account is
   right is not asserted.
 title: 'Moral obligation is accountability to others with standing to demand'
+short_label: "Duty is accountability"
 statement: >-
   Darwall argues that moral obligation is constitutively second-personal: to
   be morally obligated is to be accountable to others who have the

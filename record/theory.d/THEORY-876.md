@@ -17,6 +17,7 @@ promote_when: >-
   theories, or the failures of language models, cannot settle it, and any
   marker inherits QUESTION-048's difficulty.
 title: 'Consciousness needs an embodied generative model'
+short_label: "Consciousness needs body"
 statement: >-
   Phenomenal consciousness is the coherent functioning of an embodied
   agent's generative model of its sensorium, coherent in space, time and

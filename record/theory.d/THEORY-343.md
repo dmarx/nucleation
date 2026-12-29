@@ -16,6 +16,7 @@ promote_when: >-
   are already held, and they do not separate belief from ability. The memory
   cost needs a preregistered replication of the saved-versus-erased effect.
 title: 'Offloading tracks felt demand, not benefit'
+short_label: "Offload by felt demand"
 statement: >-
   In laboratory choice tasks, people offload cognition more as a task's
   internal demand rises, but the choice follows their evaluation of the

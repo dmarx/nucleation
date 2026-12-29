@@ -31,6 +31,7 @@ promote_when: >-
   The arithmetic of the four-weight example cannot settle it, since it is
   true whatever the weights are for.
 title: 'Capability weights need only a partial ordering'
+short_label: "Partial capability order"
 statement: >-
   In Sen's capability approach the weighting of functionings is left to
   public reasoning, and evaluation can still guide action without agreement

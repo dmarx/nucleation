@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsyvwo
 title: 'Affective architecture is not affective configuration'
+short_label: "Affective architecture"
 statement: >-
   An organization's affective configuration, the affective states its
   perspectives are in, is distinct from its affective architecture, the

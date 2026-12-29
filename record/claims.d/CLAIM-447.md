@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp9ry8f
 title: 'Model-based wanting ranks predicted futures'
+short_label: "Model-based wanting"
 statement: >-
   Model-based wanting is a pursuit process's ranking of the futures it
   predicts under candidate interventions, P(S | do(a)) against P(S |

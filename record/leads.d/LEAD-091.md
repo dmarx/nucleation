@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpfn6o3
 title: 'Run the memory ablation for revision on synthetic inquiries, with MEME''s Cascade and Absence tasks as an external testbed, under two ingestion modes'
+short_label: "Run memory ablation"
 version: 2
 history:
 - version: 2

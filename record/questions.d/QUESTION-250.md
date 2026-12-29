@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpnpl4u
 title: 'Can a macro description of a known mechanism have interventional autonomy, an effective-information advantage over its micro description, without organizational closure or self-individuation?'
+short_label: "Macro EI, no closure?"
 version: 1
 tags:
 - individuation

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpg2wk1
 title: 'A tier is priced by retrieval noise and recovery'
+short_label: "Recovery cost sets tier"
 statement: >-
   The tier an entry is kept in can be chosen by its cost over a review
   horizon, the sum of maintenance, the attention it consumes in contexts

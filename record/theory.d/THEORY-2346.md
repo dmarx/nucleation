@@ -10,6 +10,7 @@ promote_when: >-
   which people understand machines and coordinate them. Whether the
   account is right is not asserted.
 title: 'Alienation from technology is culture''s exclusion of technical reality'
+short_label: "Alienated from machines"
 statement: >-
   Simondon argues that the chief source of alienation in the modern world
   is culture's misrecognition of the machine, which treats technical

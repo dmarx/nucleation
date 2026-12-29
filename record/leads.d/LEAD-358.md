@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp9042n
 title: 'Study developmental prediction in self-play twice: whether representations that predict training consequences emerge in ordinary self-play, and whether a developmental head trained on branch outcomes and given control of the curriculum improves development'
+short_label: "Test self-play foresight"
 version: 2
 history:
 - version: 2

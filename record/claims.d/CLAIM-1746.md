@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdl9xj
 title: 'The change in a learner''s coverage splits into a readiness gain and a shift in which questions it meets, so apparent competence can fall as its frontier expands and rise with no gain'
+short_label: "Learning can look worse"
 statement: >-
   With coverage C(z, μ) = E_{q∼μ}[r(z, q)] on a common comparison space,
   the change in coverage when an acquisition moves a learner from (z, μ_z)

@@ -11,6 +11,7 @@ promote_when: >-
   model cannot settle it, nor can evidence that mirror systems exist or that
   observed action primes movement, which the account takes as given.
 title: 'Layered control, mirroring and simulation could enable imitation, deliberation and mindreading'
+short_label: "Mindreading from control"
 statement: >-
   Hurley proposes, as a functional subpersonal "how possibly" model, that
   imitation, instrumental and strategic deliberation, and the understanding

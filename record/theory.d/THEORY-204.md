@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpi172b
 title: 'Data-limited loss exponent overlaps γ/(2β)'
+short_label: "Data-limited exponent"
 statement: >-
   On TinyStories and WikiText-103, the data-limited exponent of transformer
   test loss, fitted to the lower envelope of learning curves across context

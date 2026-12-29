@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdj0qe
 title: 'Addressability, not storage, anchors'
+short_label: "Addresses make anchors"
 statement: >-
   Storage is not anchoring, addressability is: a structure that is kept but
   cannot be pointed at part by part does not stop re-derivation, and the

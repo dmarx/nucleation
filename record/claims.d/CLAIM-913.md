@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz92ao
 title: 'Sole say is no less legitimate when use is fixed'
+short_label: "Benign sole say is fine"
 statement: >-
   Alternative reading (a) of the discriminating variants: where what a
   power's holder would do is fixed and known, an arrangement in which the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjp2tl
 title: 'Small per-step errors can compound'
+short_label: "Small errors compound"
 statement: >-
   Per-step discrepancies between a chain of maps and a reference chain
   compound through the sensitivity of the later steps, so the same local

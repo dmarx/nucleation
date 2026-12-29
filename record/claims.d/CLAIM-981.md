@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwma3v
 title: 'Effort cost of control fits discounting'
+short_label: "Control falls with cost"
 statement: >-
   An expected-value-of-control effort-cost model fits
   cognitive-effort-discounting choices: the fitted cost of control rises

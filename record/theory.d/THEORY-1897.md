@@ -14,6 +14,7 @@ promote_when: >-
   by more than seed variation. A result about behaviour, collapse or
   accuracy would not settle it either way, since the title asserts none.
 title: 'Merge non-additivity is mostly carried transport'
+short_label: "Merge error is transport"
 statement: >-
   In task-arithmetic merges of two LoRA task vectors into Qwen2.5 and
   Llama-3.2 language models, the non-additive part of the activations at the

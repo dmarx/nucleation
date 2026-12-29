@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second survey or review of the definition of deception reports the same majority, intention required with unintended cases called misleading, and the same minority, Chisholm and Feehan's unintentional deception.
 title: 'Most define deception as intended; misleading need not be'
+short_label: "Deception as intended"
 statement: >-
   Mahon's survey finds that most philosophers define deception as intentionally causing another to have or keep a false belief, keeping misleading for false belief caused without intent, while a minority following Chisholm and Feehan count unintentional causing or allowing of false belief, and of lost or prevented true belief, as deception too
 version: 1

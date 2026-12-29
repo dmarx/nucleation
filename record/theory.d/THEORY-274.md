@@ -19,6 +19,7 @@ promote_when: >-
   also explained by multi-hop supervision, or results on squared-error or
   negative-sampling losses, which the claim does not cover.
 title: 'Sequence models store graphs as geometry'
+short_label: "Graphs become geometry"
 statement: >-
   Sequence models trained only on a graph's edge bigrams store it as a
   global embedding geometry, not as a lookup, although the lookup is

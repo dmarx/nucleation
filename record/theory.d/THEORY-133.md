@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3fc4z
 title: 'Higher-level properties can be the real causes'
+short_label: "Higher levels can cause"
 statement: >-
   In List and Menzies's account of causes as difference-makers, a
   higher-level property that makes a difference to an effect is its cause,

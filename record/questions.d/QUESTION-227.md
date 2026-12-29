@@ -11,6 +11,7 @@ formerly:
 
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: "Does the widen-on-push, narrow-on-fetch rule for a cached interval's width converge to within a stated factor of the best fixed width, and does it hold its cost against the best fixed width and an adaptive cache-or-not rule on data other than its authors' traces?"
+short_label: "Cache widths converge?"
 
 version: 1
 tags:

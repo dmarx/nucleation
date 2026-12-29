@@ -10,6 +10,7 @@ promote_when: >-
   chess, shogi and Go from the rules alone. Whether the account is right
   is not asserted.
 title: 'One self-play algorithm, with search and a learned policy and value, reaches superhuman play in chess, shogi and Go from the rules alone'
+short_label: "Superhuman by self-play"
 statement: >-
   Silver and colleagues show that a single algorithm, AlphaZero, learning
   only from games against itself, reaches superhuman strength in chess,

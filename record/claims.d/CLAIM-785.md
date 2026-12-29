@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj4fzn
 title: 'Each predicate constrains later revisions'
+short_label: "Each field limits edits"
 statement: >-
   Adding a predicate to an entry is adding a constraint on its revisions:
   each field filled, relation drawn, status set, defeater stated and passage

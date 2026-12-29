@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvk1js
 title: 'Semisimple algebras are sums of matrix algebras'
+short_label: "Semisimple decomposition"
 statement: >-
   Over any field, a finite-dimensional associative algebra with no nilpotent
   two-sided ideal is uniquely a direct sum of simple algebras, and each

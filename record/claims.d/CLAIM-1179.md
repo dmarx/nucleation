@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpuzk5o
 title: 'Collective identity as a sloppy pseudo-self'
+short_label: "Sloppy group identity"
 statement: >-
   Collective identity may be a sloppy mess of governed perspectives, that
   is, a pseudo-self, playing a question–answer game

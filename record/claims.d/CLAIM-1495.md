@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6pbsb
 title: "In a network, confirmation feedback loses its unbiased state when the influence matrix's spectral radius times ak exceeds the decay, and weakly coupled communities can lock into opposite readings"
+short_label: "Networks lock in bias"
 statement: >-
   If each node's log odds ℓ_i decay at rate δ and take evidence a·y whose
   sampling is tilted by its neighbours' readings, q(y) ∝ p(y)exp(k(Aℓ)_i)

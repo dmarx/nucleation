@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcawyi
 title: 'Centred kernel fixes representation up to rotation'
+short_label: "Kernel up to rotation"
 statement: >-
   A representation is determined by its centred kernel up to a translation
   and an orthogonal transformation, and the rotation-aligned distance

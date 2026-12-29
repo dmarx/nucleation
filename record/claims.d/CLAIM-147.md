@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpjzq22
 title: 'Trope as transforms around a preserved core'
+short_label: "Trope as preserved core"
 statement: >-
   A trope is a family of observational profiles joined by admissible
   transformations around a core of preserved relations, so trope instances

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy41h5
 title: 'The path from sycophancy to subterfuge is the three-stage pathology of optimization'
+short_label: "Sycophancy to tampering"
 statement: >-
   The stages by which, on the record's account of paperclip maximization, an
   optimization process becomes pathological, objective displacement,

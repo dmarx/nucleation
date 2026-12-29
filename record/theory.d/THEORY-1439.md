@@ -9,6 +9,7 @@ promote_when: >-
   annealed distribution of those folds under staple modifications that
   leave the folds' relative stabilities approximately unchanged.
 title: 'Staple choice steers degenerate origami folds'
+short_label: "Staples steer DNA folds"
 statement: >-
   Dunn and colleagues show that a DNA origami template with several
   approximately degenerate well-folded shapes can be annealed to different

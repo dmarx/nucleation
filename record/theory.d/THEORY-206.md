@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppv845
 title: 'Flattening monomials costs exponential neurons'
+short_label: "Flattening costs neurons"
 statement: >-
   For networks of smooth units without biases, one hidden layer needs
   exactly ∏(rᵢ+1) neurons to match the monomial x₁^r₁⋯xₙ^rₙ's Taylor

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp5d01f
 title: 'shortcut (in a learning system)'
+short_label: "Shortcut (learning)"
 statement: >-
   shortcut, in a learning system: a solution that is reliable over the
   family it was trained on by reading a correlate of what makes its answers

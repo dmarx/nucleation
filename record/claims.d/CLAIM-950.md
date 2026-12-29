@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpn5wpc
 title: 'The competence-restriction loop is demonstrable'
+short_label: "Incompetence trap shown"
 statement: >-
   The competence-restriction loop is demonstrable: in capacity dynamics
   where competence is learned by doing and decays with disuse, making

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp167n
 title: 'Compare an earlier and a later improver of a record-keeping collective from the same fresh state at the same budget, then damage its diagnostic machinery'
+short_label: "Compare record improvers"
 version: 2
 history:
 - version: 2

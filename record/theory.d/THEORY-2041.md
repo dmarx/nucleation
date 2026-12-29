@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqtb3q
 title: 'Trainable depth is set by a correlation scale'
+short_label: "Trainable depth limit"
 statement: >-
   Schoenholz and colleagues show, in mean-field theory of wide random fully
   connected networks with bounded activations and in experiments on MNIST

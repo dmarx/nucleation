@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpner6t
 title: 'A manipulator''s channel is situation, not will'
+short_label: "Manipulator outside will"
 statement: >-
   An alternative: another party's standing channel into an agent is a fact
   about the agent's situation, not a relation of its will-organization,

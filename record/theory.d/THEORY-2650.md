@@ -9,6 +9,7 @@ promote_when: >-
   community while he also asks respect for its members, and that he gives
   no rule for weighing the two.
 title: 'Leopold''s land ethic sets the criterion of right action at the biotic community while asking respect for its members too, and gives no rule for weighing the two'
+short_label: "Leopold's land ethic"
 statement: >-
   Leopold holds that ethics should extend to the land, a community of
   soils, waters, plants and animals in which humans are plain members;

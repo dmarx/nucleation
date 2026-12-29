@@ -15,6 +15,7 @@ promote_when: >-
   it, and neither can the formal results about which axioms yield which
   theory, which hold whatever "part" means.
 title: 'No mereological principle is merely definitional'
+short_label: "Mereology is substantive"
 statement: >-
   No principle of mereology is merely a fixing of what 'part' means: even
   reflexivity, transitivity and antisymmetry face counterexamples that do

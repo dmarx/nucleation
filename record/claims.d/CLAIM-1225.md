@@ -38,6 +38,7 @@ complements:
 - CLAIM-1308
 - CLAIM-1251
 title: 'Separate authority to observe from to act'
+short_label: "Split seeing from acting"
 statement: >-
   An organization's capacity to discover and correct its deficiencies and
   its constituents' protection against unjustified, informationally mediated

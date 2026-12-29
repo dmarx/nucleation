@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpfusdm
 title: 'Two members, one total'
+short_label: "Two members, one total"
 statement: >-
   Two members, one total: a coarse-graining by total output preserves an
   institution's performance, its survival and every prediction it makes, and

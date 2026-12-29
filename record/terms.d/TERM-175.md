@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpjn06u
 title: 'hyperarticle'
+short_label: "Hyperarticle"
 statement: >-
   hyperarticle: a living, versioned body of a work's claims, evidence,
   methods, objections and revisions, each addressable and attributed and

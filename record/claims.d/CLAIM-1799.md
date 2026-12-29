@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprl5oz
 title: 'A model of a domain and a model of how a learner develops in it can dissociate'
+short_label: "Domain vs learner model"
 statement: >-
   A learner's causal model of a domain, how its phenomena respond to
   interventions, and a developmental model, how acquisitions transform

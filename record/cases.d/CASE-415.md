@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpqnoj1
 title: 'Four governance architectures, federated'
+short_label: "Four governance designs"
 statement: >-
   A simulation of four governance architectures over cooperative, honestly
   dissenting and adversarial specialists in a federated learner: audit by

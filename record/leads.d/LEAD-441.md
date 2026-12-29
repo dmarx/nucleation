@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1oetj
 title: 'Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops'
+short_label: "Simulate chaos control"
 version: 1
 stage: specified
 delegation: agent

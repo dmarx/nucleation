@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzkkx2
 title: 'Persistence is capacity to reinstate'
+short_label: "Dormant selves persist"
 statement: >-
   What persists when a self persists through inactivity is the capacity to
   reinstate an organization, not its continuous running, and continuity of

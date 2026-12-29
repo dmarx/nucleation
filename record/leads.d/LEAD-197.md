@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpzraiq
 title: 'Run the assisted-learning study: learners matched on starting skill, practising under an assistant that does the hard step for them or one that does not'
+short_label: "Run the assistance study"
 version: 2
 history:
 - version: 2

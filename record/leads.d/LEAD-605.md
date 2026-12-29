@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow079
 title: Decide whether the claim on settled relations is reworded with the
   exchange's attracting-relation clause
+short_label: "Narrow the rate claim?"
 stage: specified
 delegation: human
 method:

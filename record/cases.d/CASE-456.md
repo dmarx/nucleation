@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp0s9nc
 title: 'Vocabulary adaptation for medical summarization by large language models in high out-of-vocabulary settings'
+short_label: "Llama on medical terms"
 statement: >-
   A 2025 study, as A reports it, finds that even a large language model
   with a vocabulary of about 128,000 entries (Llama-3.1) fragments medical

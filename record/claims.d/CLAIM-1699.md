@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpltweh
 title: 'Lost grounds let a constraint be wrongly dropped or wrongly kept'
+short_label: "Lost reasons, two errors"
 statement: >-
   When the grounds of a standing constraint are not kept, those who maintain
   it can still see that it is realized but can no longer judge whether it

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0oife
 title: 'Can felt valence be operationalized, for systems that report and systems that cannot, by three layers measured independently, an ordering serving as the negotiation''s potential in the system''s conflicts, a hedonic marker that does not depend on choice, and the system''s own model of its potential, and do the layers dissociate where the potential account and its rivals say they should?'
+short_label: "Felt valence measurable?"
 version: 1
 tags:
 - emotion-and-affect

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxrbo1
 title: 'When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, what in general separates credit due to the population as organized from a biased sample of what some members said or did, beyond the one route of a minority made prototypical by outside conflict?'
+short_label: "Does a crowd hold views?"
 version: 2
 history:
 - version: 2

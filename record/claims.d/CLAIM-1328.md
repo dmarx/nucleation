@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpuleno
 title: 'Adequate correctives can compose into a trap'
+short_label: "Local fixes form a trap"
 statement: >-
   Corrective policies each adequate to its own process can compose into a
   feedback loop that makes the demands they serve jointly unrealizable, as

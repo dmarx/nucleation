@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcbfdj
 title: 'Relaxation rate not fixed by learning coefficient'
+short_label: "LLC doesn't set slowness"
 statement: >-
   On the balanced line of a k-fold product loss, gradient flow into a
   degenerate minimum relaxes algebraically, not exponentially, and how

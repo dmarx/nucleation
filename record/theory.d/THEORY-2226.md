@@ -11,6 +11,7 @@ promote_when: >-
   that its no-signalling comes from the A/B-symmetric story and the
   two-of-four response format rather than from a test.
 title: 'Winograd pair weakly violates CHSH'
+short_label: "Winograd CHSH violation"
 statement: >-
   Two Winograd schemas joined in one story make a Bell-CHSH scenario over
   pronoun-and-word observables, and the one instance judged by crowd workers

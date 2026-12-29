@@ -19,6 +19,7 @@ promote_when: >-
   microbial shifts and bleaching, which bear on a different claim that
   this account does not make.
 title: 'Bleaching is exchange breakdown by many routes'
+short_label: "Coral bleaching routes"
 statement: >-
   Coral bleaching is the breakdown of a regulated host–symbiont exchange,
   reached by more than one route, not a single mechanism of symbiont loss

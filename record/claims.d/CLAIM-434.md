@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7df5r
 title: 'A potential exists iff winning moves are acyclic'
+short_label: "Acyclic wins = potential"
 statement: >-
   On a finite set of outcomes, some function rises with every move that wins
   one of a negotiation's conflicts exactly when no chain of winning moves

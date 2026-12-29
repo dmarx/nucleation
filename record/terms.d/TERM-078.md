@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpuilar
 title: 'persistent potential'
+short_label: "Persistent potential"
 statement: >-
   persistent potential: an ordinal potential of a negotiation that is the
   same, up to its class, across successive windows of time, that decides the

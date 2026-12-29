@@ -32,6 +32,7 @@ promote_when: >-
   cannot settle it, whatever they find in prefrontal cortex, because the
   question is what they leave in place.
 title: 'Neither report nor no-report isolates the NCC'
+short_label: "Report can't isolate NCC"
 statement: >-
   Neither report nor no-report paradigms isolate the neural basis of
   consciousness, because post-perceptual cognition that tracks the percept

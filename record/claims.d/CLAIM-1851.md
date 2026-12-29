@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdyxm7
 title: 'The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them'
+short_label: "Evaluation must keep up"
 statement: >-
   An evaluator's resolution is spent from two sides: repeated adaptive
   use of an evaluation sample consumes its capacity to certify

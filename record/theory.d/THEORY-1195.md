@@ -14,6 +14,7 @@ promote_when: >-
   Solutions 1–4 carried through included: they bound what is plausible, not
   what happened.
 title: 'Eulalia breakup made the 800 Ma lunar craters'
+short_label: "Eulalia hit the Moon"
 statement: >-
   About 800 Myr ago the breakup of the Eulalia parent body beside the
   Jupiter 3:1 resonance sent an impact shower to the terrestrial planets and

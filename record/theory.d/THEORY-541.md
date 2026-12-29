@@ -15,6 +15,7 @@ promote_when: >-
   microdomain cannot settle either, since its relevant concepts were chosen
   by its designers.
 title: 'Hand-built representations give away the answer'
+short_label: "Hand-coded inputs cheat"
 statement: >-
   A model of discovery or analogy that is given representations built with
   the answer in view has been given most of the answer, as BACON was with

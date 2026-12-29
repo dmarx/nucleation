@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp83kni
 title: 'Landauer prices only losing distinguishability'
+short_label: "Landauer prices erasure"
 statement: >-
   For a memory evolving reversibly with its environment, Landauer's bound
   prices only steps that lose logical distinguishability, at least k ln 2 of

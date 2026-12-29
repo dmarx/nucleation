@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpow002
 title: Decide whether to reopen the authenticity line
+short_label: "Reopen authenticity?"
 stage: specified
 delegation: human
 method:

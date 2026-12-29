@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdtizm
 title: 'Have the DNA-origami design, quality and device results that the record holds from single groups been reproduced independently: the defects that TEM and gels miss, slow multilayer folding and its cation dependence, yield gains from optimized staple breakpoints, the logic-gated barrel''s AND gate and lock-length dependence, repair from supplied staples, the folding loss from off-target-prone scaffold sequences, and the yields of scaffolded origami?'
+short_label: "DNA designs confirmed?"
 version: 1
 tags:
 - natural-sciences

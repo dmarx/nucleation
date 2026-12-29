@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpymq8w
 title: 'IAD analyses rules-in-use at nested levels'
+short_label: "IAD's nested rule levels"
 statement: >-
   Polski and Ostrom present the Institutional Analysis and Development
   framework as a procedure for policy analysis that attends to rules-in-use

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2ul15
 title: "Programmatic allocation alienates the conferral a creator's work generates"
+short_label: "Creators' sway alienated"
 statement: >-
   A process can generate influence while another process holds the
   authority to decide who receives it: under programmatic advertising the

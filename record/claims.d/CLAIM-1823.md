@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwvyl8
 title: 'A learner cannot repeat an intervention on its own development, so its developmental model is identified only through assumptions linking its states'
+short_label: "Own learning runs once"
 statement: >-
   Each acquisition changes the learner, so a single learner meets each of
   its developmental states once and can observe only one acquisition's

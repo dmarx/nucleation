@@ -11,6 +11,7 @@ promote_when: >-
   at the ecosystem level, with biogeochemical cycles as their case.
   Whether the account is right is not asserted.
 title: 'Ecological functions are grounded in organizational closure at the ecosystem level'
+short_label: "Functions in ecosystems"
 statement: >-
   Nunes-Neto, Moreno and El-Hani propose that the organizational account
   of biological function extends to ecosystems: an item, such as a

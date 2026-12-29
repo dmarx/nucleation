@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpn7ukf
 title: 'ATMS labels data with minimal assumption sets'
+short_label: "ATMS assumption labels"
 statement: >-
   De Kleer (1986) proposes that a truth maintenance system label each datum
   with the minimal sets of assumptions from which the recorded

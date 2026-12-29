@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj5zq1
 title: 'Block averaging exact iff columns sum equally'
+short_label: "Exact block averaging"
 statement: >-
   In a linear structural equation model whose exogenous micro-causes W₁, …,
   W_n drive effects Z = AW + F, with interventions that set all of W, all of

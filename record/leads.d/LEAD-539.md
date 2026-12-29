@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow013
 title: Decide whether to restate the last clause of the three-condition test
   for dominating dependence after the full reading of Marcuse
+short_label: "Restate domination test?"
 stage: specified
 delegation: human
 method:

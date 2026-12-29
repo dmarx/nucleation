@@ -11,6 +11,7 @@ promote_when: >-
   speculative, situated ethics. Whether the account is right is not
   asserted.
 title: 'Care is maintenance, affect and ethico-political commitment, and thinking with care extends it to more-than-human worlds'
+short_label: "More-than-human care"
 statement: >-
   Puig de la Bellacasa argues that care holds together three dimensions, the
   labour of maintenance, affect, and ethico-political commitment, that it is

@@ -20,6 +20,7 @@ promote_when: >-
   settle it: further rereadings of episodes already described, which show
   that the vocabulary applies, not that it discriminates.
 title: 'Agency is affective force, agents its effects'
+short_label: "Agents as effects"
 statement: >-
   Agency can be redescribed without agents, as the affective force by which
   one individuation process takes up another's excess action in a

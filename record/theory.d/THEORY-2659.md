@@ -10,6 +10,7 @@ promote_when: >-
   that its finiteness governs logarithmic against linear query
   complexity for realizable samples.
 title: 'Inference dimension is defined relative to the permitted queries, and finite inference dimension is what makes logarithmic query complexity possible'
+short_label: "Query-relative dimension"
 statement: >-
   Kane, Lovett, Moran and Zhang define the inference dimension of a class
   with a prescribed set of additional queries as the least k such that in

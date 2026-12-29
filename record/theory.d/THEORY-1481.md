@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphv65i
 title: 'Form-based aid creates a capability trap'
+short_label: "Capability trap from aid"
 statement: >-
   Andrews, Pritchett and Woolcock argue that when external funding and
   legitimacy are granted for adopting the forms of capable states

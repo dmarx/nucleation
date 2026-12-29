@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprbebk
 title: 'Emergent specialization in adaptive operators'
+short_label: "Emergent specialization"
 statement: >-
   Emergent specialization and recovery in a population of adaptive
   operators: identically parameterized operators whose contributions,

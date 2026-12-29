@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp824kq
 title: "Facebook's meaningful-interactions ranking, 2018"
+short_label: "Facebook's 2018 ranking"
 statement: >-
   Facebook's 2018 News Feed redesign, which operationalized meaningful
   social interaction as weighted reactions, comments and shares: internal

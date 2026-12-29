@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpuuf3p
 title: 'Three coordinate demands and a composite policy'
+short_label: "Three coordinate demands"
 statement: >-
   Three demands each requiring one coordinate of an outcome to equal 1, with
   attainable outcomes (1,1,0), (1,0,1) and (0,1,1): every pair is jointly

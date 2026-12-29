@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvi601
 title: 'LSH gives sublinear approximate NN queries'
+short_label: "LSH gives sublinear ANN"
 statement: >-
   Locality-sensitive hashing answers approximate near-neighbour queries over
   n points with O(n^ρ) hash evaluations in O(dn + n^{1+ρ}) space, where ρ =

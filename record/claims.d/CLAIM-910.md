@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpp56wv
 title: 'IBP features cannot tell drive from coupling'
+short_label: "IBP can't spot coupling"
 statement: >-
   Where a shared external driver and members' coupling produce the same
   within-group correlation, features inferred from members' activity under a

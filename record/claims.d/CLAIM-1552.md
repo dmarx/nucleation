@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvdk7o
 title: "Concern for a constituent and the constituent's authority vary independently"
+short_label: "Concern isn't authority"
 statement: >-
   A whole's other-oriented concern for a constituent's well-being and the
   constituent's authority over the conditions of that care are independent,

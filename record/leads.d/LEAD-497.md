@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmphpys4
 title: 'Read Wienhues et al.''s survey of extinction ethics, then Rolston, Pugh, Wienhues and Brown et al., for whether a species has value beyond its members that weighs against eliminating a harmful one'
+short_label: "Read on species' value"
 version: 4
 history:
 - version: 1

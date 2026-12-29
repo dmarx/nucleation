@@ -11,6 +11,7 @@ promote_when: >-
   is unjustified and that a species' apparent good is its members'
   aggregate.
 title: 'Species have the intrinsic value valuers confer on them, but their objective intrinsic value is not shown, since natural-historical value is unjustified and a species'' apparent good is its members'' aggregate'
+short_label: "We give species value"
 statement: >-
   Sandler holds that intrinsic value is either subjective, conferred by
   valuers and conditional on their valuing, or objective, as

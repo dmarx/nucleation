@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplwy86
 title: 'Datalog provenance is formal power series'
+short_label: "Datalog provenance"
 statement: >-
   For datalog over a finite input instance annotated from a commutative
   ω-continuous semiring, with an answer's tag defined as the sum over its

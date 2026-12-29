@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow076
 title: Decide whether the base-case claim on distributed agency is superseded
   by its generalization
+short_label: "Retire disjoint roles?"
 stage: specified
 delegation: human
 method:

@@ -9,6 +9,7 @@ promote_when: >-
   combinable in principle with more or less any final goal. Whether the
   account is right is not asserted.
 title: 'Any level of intelligence can pursue almost any final goal'
+short_label: "Orthogonality thesis"
 statement: >-
   Bostrom argues that intelligence and final goals are orthogonal: more or
   less any level of intelligence could in principle be combined with more or

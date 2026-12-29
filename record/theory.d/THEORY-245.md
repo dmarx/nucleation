@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7j1bc
 title: 'Prefrontal cortex carries category, not identity'
+short_label: "PFC codes category only"
 statement: >-
   In a preregistered multimodal test with clearly seen images, prefrontal
   cortex carried a seen image's category but not its identity, and a face's

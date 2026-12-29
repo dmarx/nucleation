@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt226r
 title: 'Golub–Jackson wisdom fails with many closed groups'
+short_label: "Golub–Jackson can fail"
 statement: >-
   Golub and Jackson's characterization of wisdom by a vanishing largest
   influence weight fails in its sufficient direction when a society has many

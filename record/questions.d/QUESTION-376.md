@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3tq0j
 title: 'Since the clone of polymorphisms that fixes the complexity of satisfying a constraint language does not fix the complexity of navigating between its solutions, what property of the language does, beyond Boolean languages with single-variable flips and under resource budgets?'
+short_label: "CSP navigation hardness?"
 version: 3
 history:
 - version: 2

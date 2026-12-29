@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmppi4hm
 title: 'Authenticity'
+short_label: "Authenticity"
 version: 3
 date: '2026-11-30'
 history:

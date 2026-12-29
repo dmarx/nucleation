@@ -9,6 +9,7 @@ promote_when: >-
   through developmental scaffolding and the generative entrenchment of
   scaffolds. Whether the account is right is not asserted.
 title: 'Culture evolves through entrenched scaffolds that each generation develops within'
+short_label: "Culture needs scaffolds"
 statement: >-
   Wimsatt and Griesemer argue that cultural evolution is to be
   understood through development rather than through replicating units

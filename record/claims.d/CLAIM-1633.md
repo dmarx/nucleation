@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpft7sl
 title: 'Fast relaxation keeps a moving relation within M/a; bifurcation makes slow modes'
+short_label: "Fast modes track slow"
 statement: >-
   Both directions of rate differences making structure have elementary
   witnesses at finite rates: if x relaxes at rate a toward a relation

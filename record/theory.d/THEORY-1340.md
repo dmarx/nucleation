@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt161r
 title: 'Task-trained neural subspaces govern from above'
+short_label: "Neural subspace governs"
 statement: >-
   Juarrero reads the delayed-response studies of Churchland, Shenoy and
   colleagues and of Mante, Sussillo and colleagues, as she reports them, as

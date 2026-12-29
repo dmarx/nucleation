@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpacwt7
 title: 'State the criterion that separates reframing a communicative act from changing it, and test it by having judges sort pairs of renderings into the two classes'
+short_label: "Set reframing criterion"
 version: 2
 history:
 - version: 2

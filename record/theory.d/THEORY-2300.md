@@ -12,6 +12,7 @@ promote_when: >-
   that branches end in jumps that enlarge the synchronized cluster, with
   the sequence depending on history.
 title: 'Adaptive coupling splits oscillators by itself'
+short_label: "Chimeras from adaptation"
 statement: >-
   Augustsson and colleagues report that identical phase oscillators coupled
   through slowly adapting product-form weights split by themselves into a

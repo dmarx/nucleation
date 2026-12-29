@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbinho
 title: 'Stem length is not an acquisition clock'
+short_label: "Gene stem lengths tested"
 statement: >-
   Tobiasson, Luo, Wolf and Koonin find, on 5,850 eukaryotic gene stems, that
   normalized stem length does not behave as a clock of acquisition time:

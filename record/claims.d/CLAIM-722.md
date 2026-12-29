@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpa0wdv
 status: Active
 title: 'Unreachable remedy gains no normative power'
+short_label: "Blocked rights persist"
 statement: >-
   Succeeding in making a remedy unreachable gains a wrongdoer no normative
   power over what is owed: a claim still valid under the standard persists

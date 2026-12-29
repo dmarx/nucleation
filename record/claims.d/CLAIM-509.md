@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppxk4w
 title: 'Stem lengths don''t fix acquisition order'
+short_label: "Gene stems give no order"
 statement: >-
   Stem lengths alone do not establish an order of acquisition in
   eukaryogenesis, neither Pittis and Gabaldón's late mitochondrion nor

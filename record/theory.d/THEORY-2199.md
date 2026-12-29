@@ -13,6 +13,7 @@ promote_when: >-
   of z = 6/5, ζ = 3/5, χ = −1/5 is not required, and is held separately
   (THEORY-1095).
 title: 'Ordered flocks scale with new exponents'
+short_label: "Flocks scale anomalously"
 statement: >-
   In Toner and Tu's continuum theory of flocking, the ordered phase of a
   rotation-invariant, number-conserving flock without Galilean invariance

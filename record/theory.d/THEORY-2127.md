@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpwr5sp
 title: 'Language is an invisible-hand phenomenon'
+short_label: "Invisible-hand language"
 statement: >-
   Keller holds that a natural language is a phenomenon of the third kind,
   the unintended causal consequence of many speakers' intentional

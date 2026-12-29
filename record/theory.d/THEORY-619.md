@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqv891
 title: 'Coarse-graining is direct image of clopens'
+short_label: "Coarse-graining clopens"
 statement: >-
   Over the poset of commutative von Neumann subalgebras, coarse-graining a
   projector to a smaller subalgebra is exactly the direct image of its

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpiwx25
 title: 'Does an independent computation of the linearized plane Couette and Poiseuille operators in the energy norm reproduce transient growth of order R, resonance of order R² and a minimal destabilizing perturbation of order R⁻², with leading constants near those of Trefethen et al.''s Table 1?'
+short_label: "Shear growth replicates?"
 version: 1
 tags:
 - natural-sciences

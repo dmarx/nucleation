@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5lktm
 title: 'Two coding agents do worse than one'
+short_label: "Paired coding agents lag"
 statement: >-
   Khatua, Zhu et al. (2026) report that coding agents given compatible but
   overlapping features and a real-time messaging channel succeed markedly

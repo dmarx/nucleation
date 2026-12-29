@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpumkgh
 title: 'Does the impossibility of robustly rational proposition-wise aggregation extend from categorical judgments to corporate attitudes in general: degrees of belief, desires, intentions or emotions?'
+short_label: "Do group desires add up?"
 version: 1
 tags:
 - agency

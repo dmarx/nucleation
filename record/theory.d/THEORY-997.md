@@ -16,6 +16,7 @@ promote_when: >-
   node and edge change rates without a null cannot settle it, since a
   fixed fraction of a dense graph's edges produces the contrast by itself.
 title: 'Fine-tuning rewires existing circuits'
+short_label: "Tuning rewires circuits"
 statement: >-
   When a pretrained language model is fine-tuned on a task it initially
   fails, it acquires the task mainly by reconnecting components it already

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpd9dko
 title: 'Eulalia breakup may have made 800 Ma craters'
+short_label: "Eulalia as crater source"
 statement: >-
   The breakup of the Eulalia parent body beside the Jupiter 3:1 resonance,
   785–965 Myr ago, can plausibly have supplied the cluster of large lunar

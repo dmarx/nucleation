@@ -36,6 +36,7 @@ promote_when: >-
   the flame asserted without the definitions applied, which is how every
   holding in the record now treats it.
 title: 'Organisms differ from flames by differentiation'
+short_label: "Organisms are not flames"
 statement: >-
   Organisms differ from dissipative structures such as a candle flame not by
   far-from-equilibrium self-maintenance, nor by circular self-maintenance

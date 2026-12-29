@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7bmmi
 title: 'Beam slicing samples the iHMM without truncation'
+short_label: "Exact iHMM beam sampling"
 statement: >-
   In the infinite hidden Markov model, drawing at each time step a slice
   variable uniformly below the probability of the transition taken leaves

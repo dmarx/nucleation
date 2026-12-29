@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpaviuz
 title: 'Contextuality is failure of global extension'
+short_label: "No global extension"
 statement: >-
   Formal contextuality is a failure of global extension, distinct from
   ordinary context dependence, and needs Contextuality-by-Default when

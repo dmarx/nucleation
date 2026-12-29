@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2eq34
 title: 'Locating learning in a candidate system needs three tests: the experience made a difference, a change persisted in that system''s retained organization, and the change contributes to the difference'
+short_label: "Three tests for learning"
 statement: >-
   Attributing learning from an experience to a declared candidate system
   requires that the experience made a counterfactual difference to that

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpm4ah0
 title: 'Corrigible resolve versus entrenchment'
+short_label: "Resolve vs entrenchment"
 statement: >-
   A proposed study: two agents keep the same long-term commitment and decide
   alike under ordinary conditions, one protecting it from irrelevant

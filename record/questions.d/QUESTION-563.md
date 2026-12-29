@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp7g8vv
 title: "Do the record's accounts of justice and of the emergence of standing anchor what effective provision under diverse demands has to do with alignment?"
+short_label: "Justice in provision?"
 version: 1
 tags:
 - society-and-governance

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwd0ll
 title: 'Susceptibility can be engineered at several points, exposure, discrimination, salience, appraisal, authority, incorporation and revisability, and interventions that protect equally can differ in what capacity they develop'
+short_label: "Susceptibility levers"
 statement: >-
   Susceptibility can be engineered at distinct points, exposure,
   discrimination, salience, appraisal, authority, incorporation and

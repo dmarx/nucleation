@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpsuzzj
 title: 'correctability'
+short_label: "Correctability"
 statement: >-
   correctability, of an institutional arrangement for a corrective
   objective: the chance that the arrangement, starting from the description

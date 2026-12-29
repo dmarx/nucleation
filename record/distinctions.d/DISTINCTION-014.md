@@ -4,6 +4,7 @@ status: Active
 formerly:
 - DISTINCTION-tmpkvut6
 title: 'How a norm arose, whether it binds and whether it is effective are three questions'
+short_label: "Norm origin vs validity"
 between:
 - CLAIM-1284
 - CLAIM-725

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpm56ps
 title: 'Relative to a stated target, when is a combined form one system, where does its boundary lie, and how long does it last?'
+short_label: "What makes one system?"
 version: 3
 history:
 - version: 2

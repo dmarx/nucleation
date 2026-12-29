@@ -10,6 +10,7 @@ promote_when: >-
   need a human as permanent interpreter. Whether the account is right is
   not asserted.
 title: 'A machine''s perfection lies in its openness, not its automatism'
+short_label: "Open machines are better"
 statement: >-
   Simondon argues that a machine's degree of technical perfection does not
   correspond to its degree of automatism, which buys closure at the cost

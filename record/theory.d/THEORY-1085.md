@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprfjii
 title: 'Flock order is a broken continuous symmetry'
+short_label: "Flocking breaks symmetry"
 statement: >-
   In Toner and Tu's hydrodynamic theory, a flock's ordered state is a broken
   continuous symmetry of a coarse-grained velocity field: speed fluctuations

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp97pg4
 title: 'Luria was extracted from a webapp project'
+short_label: "Luria came from a webapp"
 statement: >-
   Luria did not originate in Nucleation: it was extracted from the process
   the owner used to steer an LLM pair-programming collaboration on a webapp,

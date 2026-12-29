@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe6yfm
 title: 'Pathological regimes need no moral duties'
+short_label: "Pathology without duties"
 statement: >-
   Processes need not owe one another moral duties for a system of them to
   enter a pathological regime of incompatible behaviour, one that takes

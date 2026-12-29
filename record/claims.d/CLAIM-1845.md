@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxhsf7
 title: "How often an activity is observed under an organization is no evidence of its value apart from that organization's costs"
+short_label: "Rare use isn't low value"
 statement: >-
   Where which activities are undertaken depends on what they cost under the
   organization that performs them, the observed frequency of an activity

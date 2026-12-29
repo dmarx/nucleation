@@ -13,6 +13,7 @@ promote_when: >-
   of help seek it less well than a rule set on their measured
   performance would give it.
 title: 'In tutored problem solving, more help does better'
+short_label: "Tutors should help more"
 statement: >-
   Instruction faces an assistance dilemma, help given buying accuracy and
   efficiency at the cost of shallow processing and help withheld buying

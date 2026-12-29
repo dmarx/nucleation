@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnttsk
 title: 'Holistic judgement as default-task fidelity'
+short_label: "Judges use default tasks"
 statement: >-
   A holistic fidelity judgement is fidelity under the judges' default task,
   a weighting of the profile's components that can be estimated on some

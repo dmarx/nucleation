@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcghq5
 title: 'DARVO shifts observers'' blame onto victims'
+short_label: "DARVO shifts blame"
 statement: >-
   Harsey and Freyd find, in a vignette experiment with 235 undergraduates,
   that an accused perpetrator's DARVO statement in response to a

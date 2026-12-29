@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpyn6oi
 status: Proposed
 title: 'Options are not a neutral baseline'
+short_label: "Options aren't neutral"
 statement: >-
   The alternatives against which a governing relationship or principle is
   assessed can be products of that relationship, so the present distribution

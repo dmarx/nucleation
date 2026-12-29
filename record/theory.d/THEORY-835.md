@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3qyox
 title: 'Firms adopt a shared ranking that hurts both'
+short_label: "Shared rankings can hurt"
 statement: >-
   When two firms each hire the best available candidate by a noisy ranking,
   and the ranking model makes an independent re-ranking worth more to the

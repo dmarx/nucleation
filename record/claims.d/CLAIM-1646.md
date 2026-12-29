@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq8c9r
 title: 'A trade-off that holds over every affordable option can be an artefact of scarcity, and the options in view cannot tell'
+short_label: "Scarcity-made trade-offs"
 statement: >-
   An implication among demands that holds over every configuration
   affordable at a budget can hold only because the affordable

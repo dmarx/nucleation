@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4emv9
 title: 'Can a memory be held to keeping what it can infer, and what must it keep besides for its conclusions to stay revisable?'
+short_label: "What must memory keep?"
 version: 1
 tags:
 - learning-theory

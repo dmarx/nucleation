@@ -10,6 +10,7 @@ promote_when: >-
   gain coming from the vocabulary. Whether the account is right is not
   asserted.
 title: 'For biomedicine, pretraining from scratch on in-domain text with an in-domain vocabulary beats adapting a general-domain model'
+short_label: "Biomedical from scratch"
 statement: >-
   Gu and colleagues argue that for a domain with abundant unlabelled
   text, such as biomedicine, pretraining a language model from scratch

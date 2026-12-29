@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpp0chc
 title: 'Justificatory stewardship'
+short_label: "Stewardship of reasons"
 statement: >-
   justificatory stewardship, of an agent acting within a practice whose
   responsibilities are distributed among agents and over time: taking

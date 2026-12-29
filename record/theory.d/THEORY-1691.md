@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpm7h3s
 title: 'Microchimeric cells form an extended immune self'
+short_label: "Extended immune self"
 statement: >-
   Kinder, Stelzer, Arck and Way (2017) argue that the maternal and fetal
   cells that cross the placenta and persist for decades in offspring and

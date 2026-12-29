@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpranb1
 title: 'Justice includes developing an organization that relieves conflicts among justified demands'
+short_label: "Justice by reorganizing"
 statement: >-
   Besides allocating the burdens of an incompatibility among justified
   demands under a fixed organization, justice can concern developing the

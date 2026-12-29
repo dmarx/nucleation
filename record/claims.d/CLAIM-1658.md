@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx2k69
 title: 'A service that supplies the means of its own evaluation'
+short_label: "Service as its own judge"
 statement: >-
   Where a service has come to supply the capacities its consumer needs to
   evaluate it, question formulation, assessment of evidence and judgment,

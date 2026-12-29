@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpk199j
 title: 'Under what conditions does iterated reconstruction preserve, or progressively destroy, task-relative sufficiency?'
+short_label: "Chains keep sufficiency?"
 version: 1
 tags:
 - information-theory

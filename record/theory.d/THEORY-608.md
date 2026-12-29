@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppr4ux
 title: 'Ant groups improve with size; humans don''t'
+short_label: "Ants scale, humans don't"
 statement: >-
   On one physical piano-movers puzzle scaled to the solver, ant groups solve
   better as they grow, while human groups barred from speech and gesture

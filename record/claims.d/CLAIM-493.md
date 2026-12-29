@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpxw0rc
 title: 'Outside conflict makes extremes prototypical'
+short_label: "Conflict lifts extremes"
 statement: >-
   When a fanbase is set against an outside party such as its club's owner,
   its more extreme members become more prototypical of it, so a vocal

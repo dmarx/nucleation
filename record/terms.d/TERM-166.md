@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - TERM-tmpxwa7g
 title: 'pseudo-self'
+short_label: "Pseudo-self"
 statement: >-
   pseudo-self: a multi-perspectival organization with more than one
   independently addressable carrier that is causally integrated relative to

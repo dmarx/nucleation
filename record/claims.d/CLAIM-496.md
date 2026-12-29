@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgwud2
 title: 'Route agreement measures coherence, not fidelity'
+short_label: "Coherence isn't fidelity"
 statement: >-
   Agreement between routes of translation is a measure of coherence, not of
   fidelity, and the two are independent: a rendering that sends every source

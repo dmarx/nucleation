@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9gt89
 title: 'Deployability is a relation, not a property'
+short_label: "Deployable is relational"
 statement: >-
   What a system has, what it knows it has, and what it can deploy within a
   task's deadline are different, and the last is a relation among the

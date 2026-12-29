@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp541sg
 title: 'Available avoidance blocks extinction'
+short_label: "Avoiding bars extinction"
 statement: >-
   As Mancinelli and Bach's systematic review of avoidance learning in
   healthy humans reports it, rating both A, an avoidance response left

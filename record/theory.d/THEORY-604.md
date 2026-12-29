@@ -14,6 +14,7 @@ promote_when: >-
   examples of dualities that are adjunctions cannot settle it, since the
   paper already concedes there is no single account.
 title: 'Most dualities are adjunctions to an opposite'
+short_label: "Dualities as adjunctions"
 statement: >-
   Most mathematical dualities are adjunctions between one category and the
   opposite of another, which become dual equivalences on their fixed points;

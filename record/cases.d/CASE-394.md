@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp55ptq
 title: 'Right function, noisy multiplier'
+short_label: "Noisy x² learner"
 statement: >-
   A learner that has found f(x) = x² but computes it with a noisy
   multiplier, so its values on large inputs are often wrong while it adapts

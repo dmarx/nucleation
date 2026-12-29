@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpl7rgc
 title: 'Excess entropy is past–future information'
+short_label: "Excess entropy"
 statement: >-
   Crutchfield and Feldman show that for a stationary process on a finite
   alphabet the excess entropy, the summed excess of the finite-L

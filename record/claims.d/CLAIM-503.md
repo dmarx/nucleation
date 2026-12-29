@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphhbgz
 title: 'ε-deficiency is a kernel within ε in TV'
+short_label: "Le Cam deficiency via TV"
 statement: >-
   Over finitely many states and finite outcome sets, one experiment is
   ε-deficient relative to another in every decision problem with losses in

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp82zpm
 title: 'Does recent work on the informativeness of small-eigenvalue subspaces during learning bear on the signature of a transition the exchange proposed, in which a previously weak direction becomes informative, a local degeneracy changes and a new distinction becomes independently decodable?'
+short_label: "Do weak directions tell?"
 version: 1
 tags:
 - learning-theory

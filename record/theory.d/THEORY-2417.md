@@ -10,6 +10,7 @@ promote_when: >-
   independence of irrelevant alternatives, non-imposition and non-
   dictatorship together. Whether the account is right is not asserted.
 title: 'No rule turns individual orderings into a social one fairly'
+short_label: "No fair social ordering"
 statement: >-
   Arrow proves that, with at least three alternatives and two individuals,
   no rule that turns every profile of individual orderings into a social

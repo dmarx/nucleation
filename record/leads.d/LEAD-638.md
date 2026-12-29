@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow122
 title: Decide whether the three-entailment table answers the effective-description
   question for linear Gaussian VARs, and so whether the question splits
+short_label: "Closure question split?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplycte
 title: 'Impossibility is met by argument, not failures'
+short_label: "Impossibility is argued"
 statement: >-
   A defeat condition that says something cannot be done is met by an
   argument that it cannot, not by a record of failures, so the admissibility

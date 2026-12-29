@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf7e1r
 title: "Good stewardship reduces a newcomer's epistemic discontinuity and keeps its perspectival discontinuity"
+short_label: "Keep newcomer viewpoints"
 statement: >-
   A newcomer's discontinuity with an ongoing practice has two kinds:
   epistemic, being unable to access the grounds of earlier judgments,

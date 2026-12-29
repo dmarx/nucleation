@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph29mx
 title: 'Competence does not establish a world model'
+short_label: "World model not proven"
 statement: >-
   Competent behaviour does not establish an internal world model: over a
   fixed interface and a finite horizon, an agent with no model, whose

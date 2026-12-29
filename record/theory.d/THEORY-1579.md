@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7vt9y
 title: 'Most feel responsible to future generations'
+short_label: "Most feel duty to future"
 statement: >-
   Syropoulos et al. report that felt responsibility to future generations is
   endorsed by most people in Europe and the US, is nearly unrelated to

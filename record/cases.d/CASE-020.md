@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpkuw2b
 title: 'E3: inference harness dry run'
+short_label: "LM drift harness dry run"
 statement: >-
   E3: the controlled inference harness, dry run only (C5)
 version: 2

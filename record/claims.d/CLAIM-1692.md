@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmya0c
 title: 'A provider can grow more valuable by utilization as its relation grows less empowering'
+short_label: "Usage isn't empowerment"
 statement: >-
   A provider of a recurring service can become more valuable by ordinary
   measures of utilization precisely because the relationship has become

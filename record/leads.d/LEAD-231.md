@@ -8,6 +8,7 @@ title: 'Read Slingerland''s openly available work on wu-wei, as a neighbour
   dynamical account of effortless action: whether the paradox concerns acquiring
   and keeping effortless action, and whether the cultivation and unlearning
   routes differ in what they conserve'
+short_label: "Read wu-wei scholarship"
 version: 1
 stage: idea
 delegation: agent

@@ -24,6 +24,7 @@ promote_when: >-
   field bears on consciousness or Orch OR, and no result about them
   should be counted here.
 title: 'Tryptophan networks support superradiance'
+short_label: "Superradiance in tubulin"
 statement: >-
   Tryptophan networks in microtubule architectures support collective
   superradiant excitonic states, and their thermal quantum yield rises with

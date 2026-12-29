@@ -9,6 +9,7 @@ promote_when: >-
   finite uniform tree showing a power-law window with that exponent ending
   in exponential decay.
 title: 'Ultrametric diffusion decays as a power law'
+short_label: "Power-law tree diffusion"
 statement: >-
   Bachas and Huberman show that a random walk among the leaves of an
   ultrametric tree, with rates set by the height of the common ancestor,

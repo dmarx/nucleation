@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmphlnvx
 title: 'Perspectives persist, transform and may govern their own reproduction'
+short_label: "Perspectives over time"
 statement: >-
   A perspective organizes how circumstances become significant and
   actionable and does not make an agent; it persists in several separable

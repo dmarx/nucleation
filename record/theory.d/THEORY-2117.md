@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpn62lb
 title: 'Apes don''t point, lacking shared intentionality'
+short_label: "Apes lack shared intent"
 statement: >-
   Tomasello argues that apes do not point for one another because they lack
   shared intentionality, so do not understand communicative intentions, lack

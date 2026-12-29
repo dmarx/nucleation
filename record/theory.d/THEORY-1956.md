@@ -10,6 +10,7 @@ promote_when: >-
   from inauthentic accounts and that coordinated pro-Depp networks
   operated. Who organized the activity is not asserted and not asked.
 title: 'Most anti-Heard tweets judged inauthentic'
+short_label: "Anti-Heard bots reported"
 statement: >-
   Tortoise reports that commissioned analysts judged more than half of about
   a million tweets critical of Amber Heard from 2020–21 to come from

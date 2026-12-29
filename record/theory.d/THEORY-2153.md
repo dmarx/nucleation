@@ -11,6 +11,7 @@ promote_when: >-
   (1 − γ/(ℓ − 1)²)/(1 + γ/(ℓ − 1)), and that at or below 1 + √γ the
   overlap tends to zero.
 title: 'Spiked eigenvector overlap has a closed form'
+short_label: "Spiked eigenvector angle"
 statement: >-
   Paul proves that for real Gaussian samples with a spiked covariance and
   fewer variables than samples, the sample eigenvector of a simple spike

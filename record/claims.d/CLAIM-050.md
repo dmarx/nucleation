@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpek80j
 title: 'Blackwell order bounds report fidelity'
+short_label: "Blackwell caps fidelity"
 statement: >-
   For report fidelity, fidelity is relative to the communicative decisions
   receivers make, and Blackwell's order on rendering procedures, over a

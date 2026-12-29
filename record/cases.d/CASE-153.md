@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpo8uso
 title: 'The self-protecting sentry'
+short_label: "Self-protecting sentry"
 statement: >-
   The self-protecting sentry: a hidden world, safe or dangerous, a sentry
   process that favours sheltering and can block inspection with weight κg,

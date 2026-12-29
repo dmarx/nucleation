@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw8xkt
 title: 'Collapsed equivalences become new distinctions'
+short_label: "Collapsed classes reify"
 statement: >-
   Collapsing differences that do not matter into equivalence classes is how
   those classes come to be reified as new distinctions: where a process

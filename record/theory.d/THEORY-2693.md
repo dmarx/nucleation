@@ -9,6 +9,7 @@ promote_when: >-
   by finding SAEs whose encoder and decoder directions differ, which is
   what the propositions permit and not what they prove.
 title: 'A feature''s write and read vectors need not align'
+short_label: "Feature read/write gap"
 statement: >-
   When m sparse features are written by vectors aᵢ and read back linearly
   by probes bᵢ, what reading needs is that each bᵢ is nearly orthogonal to

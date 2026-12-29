@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkoje5
 title: 'Fits fail at the model manifold''s boundaries'
+short_label: "Model fits fail at edges"
 statement: >-
   Transtrum, Machta and Sethna (2010) argue that a nonlinear least-squares
   model's manifold of predictions is typically bounded and ribbon-like, its

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvst9f
 title: 'Egocentrism is self–other undifferentiation'
+short_label: "Undivided self and other"
 statement: >-
   Choifer argues that Piaget's egocentrism is an undifferentiation of self
   and other rather than a preference for one's own view, that children under

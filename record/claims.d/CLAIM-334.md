@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpa4kr6
 title: 'Downward Granger causation is not intervention'
+short_label: "Downward Granger's limit"
 statement: >-
   Granger causation from a macro variable to the micro variables it
   supervenes on, Seth's downward Granger causation, is not evidence of a

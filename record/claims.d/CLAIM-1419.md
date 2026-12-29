@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj9yt0
 title: 'A sycophantic dyad makes the user''s own frame its attractor'
+short_label: "Sycophancy echoes users"
 statement: >-
   A user and a language model in extended conversation form a transmission
   chain of two reconstructors, each turn reconstructing the other's last;

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3gj1j
 title: 'Predictive information grows as (K/2) log N'
+short_label: "Predictive info growth"
 statement: >-
   Bialek, Nemenman and Tishby: the predictive information of a stationary
   series is the subextensive part of its entropy; when the data come from a

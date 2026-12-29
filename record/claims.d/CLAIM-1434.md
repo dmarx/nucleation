@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprblj4
 title: 'A sycophantic chatbot withholds the other''s eyes that apophany has lost'
+short_label: "Sycophancy and apophany"
 statement: >-
   If apophany is marked by the loss of the ability to step outside one's
   current frame and see the situation with others' eyes, a conversation

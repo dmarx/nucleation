@@ -17,6 +17,7 @@ promote_when: >-
   The cross-country table in Drèze & Sen 2013, cited second-hand in
   LIT-287, is not that comparison.
 title: 'Neither utility nor resources track capabilities'
+short_label: "Utility isn't capability"
 statement: >-
   Neither utility information nor resource holdings, alone or together, can
   register claims that arise from how differently people convert resources

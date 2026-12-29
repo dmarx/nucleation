@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9os8f
 title: 'Stabilization and role are not independent'
+short_label: "Role affects stability"
 statement: >-
   How a form is kept in being is not fixed by the form: the same still form
   can persist as a fixed point, by repairing itself after a strike, or by

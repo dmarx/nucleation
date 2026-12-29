@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp3hfjg
 title: 'Test-time training improves robustness to shift'
+short_label: "Self-supervision at test"
 statement: >-
   Sun and colleagues show that fine-tuning a jointly trained network's
   shared features on a self-supervised task formed from each unlabeled test

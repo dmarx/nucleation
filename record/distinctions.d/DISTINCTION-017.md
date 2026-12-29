@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp9nnaf
 title: 'Changing the mechanisms through which influences transform an organization is distinct from holding authority over who may change them'
+short_label: "Engineering vs governing"
 between:
 - TERM-230
 - TERM-246

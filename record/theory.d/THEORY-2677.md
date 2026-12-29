@@ -10,6 +10,7 @@ promote_when: >-
   propagated only through uses whose result is needed, finds that
   variable's assignment dead.
 title: 'Dead code is code that reaches no effect, not code that nothing uses'
+short_label: "Dead code has no effect"
 statement: >-
   Pfenning and Platzer show that liveness, which keeps whatever a later
   instruction uses, cannot find code whose results feed only themselves,

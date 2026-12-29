@@ -20,6 +20,7 @@ promote_when: >-
   with no fall in I(X;T) (ReLU, deep linear) and a network that compresses
   while overfitting (tanh on 30% of the data).
 title: 'SGD diffusion compression explains generalisation'
+short_label: "SGD compression theory"
 statement: >-
   Deep networks generalise because the diffusion phase of SGD compresses
   each layer's information about the input

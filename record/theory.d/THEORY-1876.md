@@ -11,6 +11,7 @@ promote_when: >-
   rate q would do), and the noisy decoded vector is shown to need, and to
   be restored by, a nearest-item clean-up.
 title: 'Circular convolution binds holographic vectors'
+short_label: "Binding by convolution"
 statement: >-
   Plate represents compositional structure in fixed-width distributed
   vectors by binding with circular convolution, superposing by addition and

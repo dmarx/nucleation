@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpoobn7
 title: "Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization"
+short_label: "Survey alignment papers"
 version: 1
 stage: idea
 priority: 30

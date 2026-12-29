@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv2lo3
 title: 'Peer averaging often leaves someone inconsistent'
+short_label: "Averaging inconsistency"
 statement: >-
   When agents holding uniformly random consistent theories over two or three
   atomic sentences each average their theories once, bit by bit, with all

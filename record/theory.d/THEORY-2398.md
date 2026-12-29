@@ -9,6 +9,7 @@ promote_when: >-
   best temporary, leaving value loading as the lasting solution. Whether
   the account is right is not asserted.
 title: 'The control problem must be solved in advance, and its lasting part is loading values'
+short_label: "Control by value loading"
 statement: >-
   Bostrom argues that a first superintelligence could gain a decisive
   strategic advantage and shape the future by its own goals, so that the

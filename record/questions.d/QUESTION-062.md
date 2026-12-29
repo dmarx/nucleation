@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpnw6kj
 title: 'Within a single decision, does a goal govern which response becomes effective by setting the terms of the competition among responses (threshold, starting point, inhibition) rather than by selecting one?'
+short_label: "Do goals set thresholds?"
 version: 1
 tags:
 - behavioral-integration

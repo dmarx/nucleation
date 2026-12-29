@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpz8rdc
 title: 'Aggregate fairness can hide subgroup bias'
+short_label: "Subgroup bias can hide"
 statement: >-
   Boxer, McFowland and Neill (2026) show that a classifier can satisfy a
   group fairness criterion in aggregate for a protected class while

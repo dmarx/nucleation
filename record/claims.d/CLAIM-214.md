@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9negs
 title: 'Posterior criterion needs no alternative sets'
+short_label: "Own-language posteriors"
 statement: >-
   The distribution-over-situations criterion compares each language's own
   listener posterior, so it needs no correspondence of alternative sets;

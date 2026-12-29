@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwtzvu
 title: 'Substitutive assistance makes weakening the governing capacity pay, without anyone intending it'
+short_label: "Deskilling clients pays"
 statement: >-
   Where the capacity by which an organization governs a service is learned
   by doing the work the service can take over and decays with disuse, and a

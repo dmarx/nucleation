@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpww16o
 title: 'Tools replacing labour enslave their users'
+short_label: "Tools can enslave users"
 statement: >-
   Illich holds that industrial tools used to replace labour end by enslaving
   their users, that people need tools to work with rather than tools that

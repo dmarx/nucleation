@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp16mkz
 title: 'Exploitation through successful inclusion'
+short_label: "Inclusion can exploit"
 statement: >-
   An arrangement can exploit through the access it grants: a needed good
   offered on terms that leave the recipient with a lasting encumbrance, a

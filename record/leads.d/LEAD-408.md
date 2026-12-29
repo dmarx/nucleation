@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpixjlr
 title: 'Measure the mismatch among the resolutions of observation, representation, evaluation and transformation in one learning system'
+short_label: "Measure resolution gaps"
 stage: idea
 delegation: agent
 urgency: medium

@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmp8j9h0
 title: 'Response speed is set by chains, not slow parts'
+short_label: "What sets response speed"
 statement: >-
   How fast an organization responds and revises, in the record: a
   first-order reference's time to meet a step times the noise it passes is

@@ -11,6 +11,7 @@ promote_when: >-
   measure of context sampling, or lasting change is not what this title
   asserts and is not needed.
 title: 'Stimulus discrimination training cuts analogue intrusions against suppression'
+short_label: "Training cuts intrusions"
 statement: >-
   Tyson, Ehlers and Wild found that student journalists below clinical
   thresholds, trained once online to tell a present trigger and its safe

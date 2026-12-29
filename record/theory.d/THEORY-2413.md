@@ -10,6 +10,7 @@ promote_when: >-
   assets belong together and an indispensable agent should own the asset.
   Whether the account is right is not asserted.
 title: 'Authority over people derives from control of assets'
+short_label: "Authority through assets"
 statement: >-
   Hart and Moore propose that a firm is the set of non-human assets its
   owners control, that ownership is the residual right to decide the uses of

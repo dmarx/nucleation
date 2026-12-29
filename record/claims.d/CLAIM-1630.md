@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcl7fl
 title: 'The institutional turn is already under way in alignment research'
+short_label: "AI's institutional turn"
 statement: >-
   Alignment research has already turned to the organization in which a
   model acts: research on normative competence and normative institutions,

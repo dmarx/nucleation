@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwit4l
 title: 'Would a system that had phenomenal experience but no phenomenal self-model and no valence, as minimal phenomenal experience is described, have moral standing, and on what ground, given that the argument for a moratorium on synthetic phenomenology locates the risk in a self that can suffer?'
+short_label: "Do selfless minds count?"
 version: 1
 tags:
 - ethics

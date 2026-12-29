@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptv9vu
 title: 'Human epigenetic inheritance can hardly be proven'
+short_label: "Germline proof elusive"
 statement: >-
   Horsthemke argues that human studies of germline epigenetic inheritance
   can exclude genetic inheritance but not ecological or cultural

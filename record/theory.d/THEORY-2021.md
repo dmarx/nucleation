@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpctik9
 title: 'Travelling waves carry global shape information'
+short_label: "Waves carry global shape"
 statement: >-
   Jacobs and colleagues show that recurrent networks with only local
   encoders and local recurrence learn to propagate travelling waves that

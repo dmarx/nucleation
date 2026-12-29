@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3wg6o
 title: 'We are essentially embodied wills'
+short_label: "We are embodied wills"
 statement: >-
   Johnston withdraws the account of his Surviving Death, on which our
   deepest future-directed attitudes fix which future embodiments are ours,

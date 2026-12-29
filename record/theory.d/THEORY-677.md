@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy2zno
 title: 'Precaution alone can''t settle sentience errors'
+short_label: "Sentience: no safe error"
 statement: >-
   Under uncertainty about which beings are sentient, an appeal to precaution
   does not by itself fix which error is worse to make: precaution on behalf

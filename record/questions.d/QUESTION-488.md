@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp860wq
 title: 'When an agent''s own activity on a recurring conflict leaves it with a uniform change of priority among its regimes, one regime now always prevailing where another did, which outlasts the conflict and governs later conflicts of its kind but refines no distinction in its policy and enlarges no set of outcomes it can reach, is that another route to self-formation, or the will-organization''s precedence settling a conflict without being transformed?'
+short_label: "Is reranking a new self?"
 version: 1
 tags:
 - agency

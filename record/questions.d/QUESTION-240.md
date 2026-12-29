@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpc4mhm
 title: 'Does a transport whose local kernels commute with restriction preserve overlap consistency, and does a transport induced by one global stochastic kernel preserve global extendability?'
+short_label: "Do kernels keep gluing?"
 version: 1
 tags:
 - contextuality

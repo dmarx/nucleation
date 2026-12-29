@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7ps0w
 title: 'Downward causation is tuning to aggregates'
+short_label: "Downward cause as tuning"
 statement: >-
   Flack makes downward causation operational as components tuning their
   behaviour to their own estimates of aggregate variables they collectively

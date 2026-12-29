@@ -6,6 +6,7 @@ formerly:
 title: Test whether, among organizations or models with matched relaxation spectra,
   failures to meet demands that need slow modes moved track how controllable those
   modes are rather than how slow
+short_label: "Test slow-mode control"
 version: 3
 stage: idea
 delegation: human

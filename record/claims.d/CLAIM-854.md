@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2r6ur
 title: 'Discrimination peaks in a truncated band'
+short_label: "Signal in truncated band"
 statement: >-
   The most informative signal in a learned spectrum lies in a truncated
   band: the top directions carry common, weakly discriminating structure, as

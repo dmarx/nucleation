@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpgvn5u
 title: 'Safe and just boundaries become actor targets'
+short_label: "Earth limits as targets"
 statement: >-
   Rockström and colleagues (2026) set out the Earth Commission's programme
   for 2024–2027: to extend quantified "safe" boundaries (protecting

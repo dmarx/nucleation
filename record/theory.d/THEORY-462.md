@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8bxd9
 title: 'Monotonic logic can''t represent displaced defaults'
+short_label: "Monotonic logic's limit"
 statement: >-
   If commonsense knowledge includes defaults that later evidence displaces,
   a monotonic logic, in which an added axiom can never remove a theorem,

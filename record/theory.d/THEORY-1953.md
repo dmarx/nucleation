@@ -10,6 +10,7 @@ promote_when: >-
   returns from office and shift procurement toward competitive auctions
   and spending downward.
 title: 'Opposition control cuts rent-seeking'
+short_label: "Opposition cuts graft"
 statement: >-
   After the 2017 Moscow municipal elections, ruling-party deputies serving
   on opposition-majority councils reported about 22% less income, and those

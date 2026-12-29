@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmphyvh3
 title: 'Valence unobserved is not valence absent'
+short_label: "Unseen valence may exist"
 statement: >-
   An organization's goal-conduciveness valence is a disposition of its
   negotiation, the ordering along which its contests would be settled,

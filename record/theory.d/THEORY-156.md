@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpl07kz
 title: 'More informative iff simulable by randomisation'
+short_label: "Informative if simulable"
 statement: >-
   For experiments on a finite parameter set whose outcome spaces are
   standard Borel, being at least as informative for every decision problem

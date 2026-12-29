@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpn1q3j
 title: 'Governing a purpose includes being able to end it'
+short_label: "Purposes must be endable"
 statement: >-
   An institution governs its purpose only if it can find that the purpose,
   or the institution, should not continue and act on that finding through

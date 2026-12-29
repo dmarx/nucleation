@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpgp2qo
 status: Active
 title: 'Voluntary submission against alienation'
+short_label: "Voluntary submission"
 statement: >-
   Voluntary submission against alienation of standing: two informed,
   voluntary delegations of consequential decisions, one limited and still

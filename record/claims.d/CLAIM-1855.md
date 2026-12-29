@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpoyiik
 title: 'That no substantive organization is universally optimal does not make any procedure for developing organizations universally optimal'
+short_label: "No best way to adapt"
 statement: >-
   Adaptive procedures can perform nearly as well as an oracle that knows
   the right organization in advance, over specified classes of problems,

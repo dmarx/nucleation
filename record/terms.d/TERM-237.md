@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmppl85w
 title: 'attentional autonomy'
+short_label: "Attentional autonomy"
 statement: >-
   attentional autonomy: an individual's effective participation in
   governing the organization of attention through which its knowledge,

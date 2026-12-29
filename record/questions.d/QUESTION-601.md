@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpwxciy
 title: "What record of an organization's or an animal's conduct shows that one ordering prevails in the negotiation among its perspectives, which conflicts it wins, for how long, and whether it returns after interruption?"
+short_label: "Which ordering prevails?"
 version: 1
 history:
 - version: 1

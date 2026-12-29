@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpk5car
 title: 'LRE causality tracks pretraining co-occurrence'
+short_label: "Common facts are linear"
 statement: >-
   In OLMo-1B, OLMo-7B and GPT-J, how well an affine map from subject to
   object representation reproduces a factual relation (its LRE causality)

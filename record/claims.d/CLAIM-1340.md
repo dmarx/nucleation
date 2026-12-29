@@ -31,6 +31,7 @@ complements:
 - CLAIM-1252
 - CLAIM-1264
 title: 'Shareholder-value belief binds beyond the law'
+short_label: "Shareholder belief binds"
 statement: >-
   The belief that fiduciary duty requires maximizing shareholder value can
   bind a corporation more tightly than the applicable law does, gaining

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp33vf4
 title: 'Sensor network with drifting correspondences'
+short_label: "Drifting sensor network"
 statement: >-
   A simulated sensor network whose correspondences drift: revising them to
   reduce the sensors' disagreement restores consistency and not accuracy,

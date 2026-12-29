@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcgnsc
 title: 'Relative representations transfer only roughly'
+short_label: "Rough latent transfer"
 statement: >-
   Cosine similarities to matched anchor points are unchanged by exactly the
   maps that preserve each sample's cosines to the anchors, among them every

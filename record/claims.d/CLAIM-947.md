@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6f8w8
 title: 'Conferral rates set capture speed, not outcome'
+short_label: "Rates set capture speed"
 statement: >-
   In the coupled meaning–influence model of two hypotheses and two
   specialists, with conferral a moving average toward a softmax of agreement

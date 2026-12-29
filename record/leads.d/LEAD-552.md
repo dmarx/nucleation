@@ -6,6 +6,7 @@ formerly:
 title: Decide whether Theorem 15's corner point defeats the resource-bounded-learning
   frontier claim, leaves it standing, or narrows it to problems where a coupling
   is shown
+short_label: "Does learning trade off?"
 stage: specified
 delegation: human
 method:

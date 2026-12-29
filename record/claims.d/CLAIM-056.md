@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpghha4
 title: 'Sensitivity-weighted bound on chain drift'
+short_label: "Sensitivity bounds drift"
 statement: >-
   Local transport errors in a reconstruction chain are bounded by the
   per-step discrepancies weighted by the sensitivity of the later

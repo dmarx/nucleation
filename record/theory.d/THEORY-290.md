@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvtupa
 title: 'Debate equilibria can fall short of truth'
+short_label: "Debate can miss truth"
 statement: >-
   In a two-debater, three-proposition model of deductive debate whose payoff
   trades true beliefs against changes of mind, the most truth-conducive

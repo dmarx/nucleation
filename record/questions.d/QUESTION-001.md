@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp1rc70
 title: 'To what extent can an utterance''s pragmatic identity be reconstructed from a globally consistent collection of context-relative judgements, and what fails when it cannot?'
+short_label: "Do act readings cohere?"
 version: 1
 tags:
 - contextuality

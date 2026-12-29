@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpw8qnz
 title: 'RM-bias training generalizes to held-out biases'
+short_label: "Reward bias generalizes"
 statement: >-
   When Claude 3.5 Haiku was given continued pretraining on synthetic
   documents describing 52 fictional reward-model biases and then trained by

@@ -24,6 +24,7 @@ promote_when: >-
   correlating one self-report of authenticity with one of autonomy cannot
   settle it.
 title: 'Self-reports miss implicit true-self accessibility'
+short_label: "True self evades surveys"
 statement: >-
   Implicit accessibility of the true self-concept is not what self-report
   scales of authenticity or of need satisfaction measure, though those two

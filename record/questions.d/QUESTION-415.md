@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpb1gyb
 title: 'Does an independent study of large, exogenous, unconditional windfalls in US administrative data, from lotteries or another as-good-as-random source, find over a multi-year horizon a marginal propensity to earn out of unearned income of roughly −0.5, the windfall largely smoothed rather than spent at once, a per-dollar earnings response rising with pre-win income and falling with prize size, and no increase in self-employment with profits above about $15,000?'
+short_label: "US windfalls cut work?"
 version: 2
 history:
 - version: 2

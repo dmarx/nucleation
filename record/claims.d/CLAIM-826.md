@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjbee7
 title: 'Criticality: no level separation, few classes'
+short_label: "Criticality blurs levels"
 statement: >-
   Near a critical point a system becomes harder to separate into levels and
   easier to classify: fluctuations stay collectively consequential across

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpydeuq
 title: 'One T-maze run: habits persist after devaluation'
+short_label: "One T-maze habit run"
 statement: >-
   In one simulated T-maze task with hand-set parameters, run once per
   condition, an active inference agent's habit, learned by counting its own

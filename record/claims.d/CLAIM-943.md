@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmk056
 title: 'Descriptors inform, impositions perform'
+short_label: "Predicates inform or act"
 statement: >-
   A descriptor and an imposition are an informative and a performative
   update: adding a predicate an entry already passes restricts the

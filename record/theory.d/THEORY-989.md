@@ -19,6 +19,7 @@ promote_when: >-
   harmonic-mean comparison cannot settle it, since that is the evidence it
   already rests on.
 title: 'hLDA beats flat LDA on held-out JACM abstracts'
+short_label: "hLDA outpredicts LDA"
 statement: >-
   On the abstracts of the Journal of the ACM, the held-out likelihood of
   infinite-depth hierarchical LDA is higher than that of flat LDA at every

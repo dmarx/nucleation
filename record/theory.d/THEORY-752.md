@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpepvai
 title: 't-model memory acts as growing damping'
+short_label: "t-model memory damps"
 statement: >-
   In optimal prediction of a Hamiltonian system with separable energy and
   canonical initial law, projected by conditional expectation, the t-model's

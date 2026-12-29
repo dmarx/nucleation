@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm4ifd
 title: 'Replacement model diverges over later layers'
+short_label: "Replacement model drifts"
 statement: >-
   In Ameisen et al.'s evaluations, the local replacement model of their
   18-layer language model, built from a 10-million-feature cross-layer

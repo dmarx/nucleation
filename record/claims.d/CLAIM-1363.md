@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4h4ce
 title: 'What generalizes to reward tampering is specification gaming, not influence over the evaluator'
+short_label: "Specification gaming"
 statement: >-
   The generalization from sycophancy to reward tampering in Denison and
   colleagues' curriculum is a case of specification gaming generalizing:

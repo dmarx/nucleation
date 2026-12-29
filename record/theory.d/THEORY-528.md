@@ -14,6 +14,7 @@ promote_when: >-
   the store as an input, cannot. Thought experiments about Otto, and
   conservatism alone, cannot settle it in either direction.
 title: 'Embedded cognition explains extended cases'
+short_label: "Embedded, not extended"
 statement: >-
   The cases offered for extended cognition are explained at least as well by
   embedded cognition, on which the organism leans heavily on external props,

@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpcd1e0
 title: 'The atlas as a manuscript of manuscripts'
+short_label: "Atlas as series work"
 statement: >-
   The hyperarticle atlas is a manuscript composed of manuscripts: a series
   work whose articles are works of their own, with its own members read

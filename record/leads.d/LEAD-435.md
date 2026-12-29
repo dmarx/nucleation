@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyjgzl
 title: 'Compare attention with actual investigative follow-up across institutions with different continuity mechanisms, separating interruption from resumption and correction'
+short_label: "Test collective resolve"
 version: 1
 stage: idea
 delegation: human

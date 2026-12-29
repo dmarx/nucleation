@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpw8bs2
 title: 'Simulated engagement laboratory'
+short_label: "Simulated engagement lab"
 statement: >-
   A simulated engagement laboratory in two worlds, one with genres planted
   in preferences and one where exposure alone makes the clusters, and five

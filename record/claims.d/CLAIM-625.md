@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptwm5l
 title: 'Gluing and continuation differ for histories'
+short_label: "Gluing isn't continuing"
 statement: >-
   Over time intervals, gluing and continuation are different properties of
   histories: under local dynamics and a pointwise viability constraint the

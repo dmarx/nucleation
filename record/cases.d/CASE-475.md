@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp5in95
 title: 'Checks on the published tables of the ImageNet re-collection, the Kaggle meta-analysis and the saturation index'
+short_label: "Benchmark table checks"
 statement: >-
   On the eight ImageNet rows of Recht and colleagues' Table 1 the gap
   between original and re-collected accuracy is flat in original accuracy

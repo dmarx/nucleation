@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpu5k0o
 title: 'destructive lock-in'
+short_label: "Destructive lock-in"
 statement: >-
   destructive lock-in, of an industrial ecosystem against a declared family
   of future demands: specialization that removes or makes unaffordable the

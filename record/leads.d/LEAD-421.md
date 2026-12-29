@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpgrnb1
 title: 'Measure whether open-source reward signals favour novel work over maintenance'
+short_label: "Test open-source rewards"
 stage: idea
 delegation: human
 method:

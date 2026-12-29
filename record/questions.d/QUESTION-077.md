@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa7vwm
 title: "Is agreement among an agent's interests produced by coupling, as when each sees and follows the current majority, a different kind of integration from agreement because their valuations coincide?"
+short_label: "Is herding integration?"
 version: 1
 tags:
 - behavioral-integration

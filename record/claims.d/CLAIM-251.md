@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpu534h
 title: 'Answerability change is not a change of cover'
+short_label: "Answers don't set covers"
 statement: >-
   A change in which questions a receiver population can answer determinately
   is not by itself a change of cover in the sheaf sense: the cover belongs

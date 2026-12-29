@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6yhlh
 title: 'Same outcome, different participation'
+short_label: "Participation counts too"
 statement: >-
   Two forms of assistance that deliver the same outcome can leave the person
   different participation in worthwhile activity, by removing drudgery, by

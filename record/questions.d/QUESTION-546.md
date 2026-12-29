@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpahfz9
 title: "How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself?"
+short_label: "Geometry of possibility?"
 version: 1
 tags:
 - logic

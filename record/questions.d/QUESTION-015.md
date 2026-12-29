@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmphvylg
 title: 'Given an independently warranted agent with several available action-generating regimes, what maintained relations govern which of them becomes practically effective?'
+short_label: "What makes regimes act?"
 version: 2
 history:
 - version: 2

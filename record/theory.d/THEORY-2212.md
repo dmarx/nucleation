@@ -11,6 +11,7 @@ promote_when: >-
   held for high but not low national identifiers. The title reports what
   the authors found; it does not assert that the effect replicates.
 title: 'Expected group continuity lowers prejudice'
+short_label: "Continuity lowers bias"
 statement: >-
   Simić, Sacchi and Perugini report that expecting one's national group to
   stay the same in the future lowers fear for its future and, through that,

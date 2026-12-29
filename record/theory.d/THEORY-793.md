@@ -16,6 +16,7 @@ promote_when: >-
   moving tangent kernel and the paper's own initial-NTK predictions for
   ResNets are poor.
 title: 'Barlow Twins learns eigenvectors one at a time'
+short_label: "Barlow Twins, small init"
 statement: >-
   Gradient flow on a symmetrized Barlow Twins loss with a linear or
   fixed-kernel model, from generic small initialization and not only from

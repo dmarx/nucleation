@@ -13,6 +13,7 @@ promote_when: >-
   the equation recovers, or further analogies with f = ma, cannot settle
   it.
 title: 'Price equation is a generalization-sketch'
+short_label: "Price equation a schema"
 statement: >-
   The Price equation follows from any ancestor–descendant mapping in a
   closed population and is, like f = ma, a generalization-sketch: a schema

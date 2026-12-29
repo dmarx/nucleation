@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpxuvmn
 title: 'Unresolved frustration occasions self-formation'
+short_label: "Self-formation's trigger"
 statement: >-
   An unresolved discrepancy, read as frustration among maintained demands,
   is an occasion and a sufficient condition for self-formation, a maintained

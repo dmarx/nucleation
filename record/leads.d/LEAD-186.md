@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxhqs2
 title: 'Read the owed IP-Adapter work and test whether a LoRA learned on one base model is reusable on its successor'
+short_label: "Test LoRA on next model"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsy8qn
 title: 'Does the incidence order of a network''s singular strata, which stratum lies in the closure of which, map onto the order in which its representations refine one another, and how far from one-to-one is the map?'
+short_label: "Do strata map features?"
 version: 1
 tags:
 - learning-theory

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpn9tow
 title: 'will-organization'
+short_label: "Will-organization"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8ogv0
 title: 'Run the study of research organizations matched on familiar inquiry and differing in how inquiry is authorized and perspectives maintained, in simulation first, with an arm on slack that holds authorization fixed'
+short_label: "Simulate research labs"
 version: 2
 history:
 - version: 2

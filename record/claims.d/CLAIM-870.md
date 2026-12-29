@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb80wu
 title: 'Life constructions fail the individuation half'
+short_label: "Game of Life falls short"
 statement: >-
   Taken as one system by the gap-isolated block test, the record does not
   individuate the Game of Life block, and the eater only at a one-generation

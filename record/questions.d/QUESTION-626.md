@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpd5714
 title: 'When, if ever, is it permissible to deliberately drive a harmful species extinct, and does it matter whether the elimination is local or global?'
+short_label: "End harmful species?"
 version: 4
 history:
 - version: 1

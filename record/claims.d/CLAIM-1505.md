@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgu4gz
 title: 'Influence is content-relative and set by a propagation matrix, not by consumption or resharing volume'
+short_label: "Volume isn't influence"
 statement: >-
   A node's consumption bandwidth (how much it meets), its curatorial
   throughput (how much it reshares) and its effective influence (how far

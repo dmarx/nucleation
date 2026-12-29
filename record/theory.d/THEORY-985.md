@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgy035
 title: 'Beta process mixes the Indian buffet process'
+short_label: "Beta process behind IBP"
 statement: >-
   The beta process BP(c, B0) is the de Finetti mixing measure of the Indian
   buffet process: given n objects, the next has each existing feature with

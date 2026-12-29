@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpn16i4
 title: 'Stitching penalty is not Blackwell''s order'
+short_label: "Stitching not Blackwell"
 statement: >-
   A task-loss stitching penalty compares representations in one decision
   problem, through a fixed top network and a restricted map class, so it is

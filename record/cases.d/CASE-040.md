@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpmv9pi
 title: 'Topic and act crossed: a factorial design'
+short_label: "Topic × act factorial"
 statement: >-
   Topic and act crossed: a factorial design that decorrelates what a text is
   about from what it does

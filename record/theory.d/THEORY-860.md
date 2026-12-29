@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwiydx
 title: 'Slant gap is ideology gap plus favor exchange'
+short_label: "Media slant's two parts"
 statement: >-
   In Szeidl and Szucs's model of two outlets competing for readers and
   advertisers, where state-owned advertisers reward only the connected

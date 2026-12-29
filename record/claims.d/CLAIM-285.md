@@ -29,6 +29,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpxuigm
 title: 'Policy-based rewards make delegation do work'
+short_label: "Rewards drive delegation"
 statement: >-
   A grant scheme that denies each operator control over its own authority
   can make delegation do work: rewarded for how far their preferred policies

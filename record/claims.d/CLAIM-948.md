@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw3bak
 title: 'Two-specialist model is stubborn-source averaging'
+short_label: "Two stubborn specialists"
 statement: >-
   The coupled meaning–influence model reduced to two specialists and scalar
   authority is a weighted-averaging opinion model with two stubborn sources

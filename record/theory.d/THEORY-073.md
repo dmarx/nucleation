@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnd5gh
 title: 'Blanket placement is fixed by prior modelling'
+short_label: "Markov blankets chosen"
 statement: >-
   In Friston's 2013 formulation and the applications the record holds, a
   Markov blanket does not individuate a system: where it falls is fixed by

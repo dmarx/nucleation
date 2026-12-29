@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpr5tck
 title: 'Within a single mind, what plays the part of the operator model''s independent scoring: what evidence reaches a judgement–observation loop, or what scores it, without passing through the interpretation it tests, and does any of it survive the loss of all action?'
+short_label: "What tests a lone mind?"
 version: 2
 history:
 - version: 2

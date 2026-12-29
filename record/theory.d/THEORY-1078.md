@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkqzrf
 title: 'Possibility needs no actual constructor'
+short_label: "Possible, no constructor"
 statement: >-
   Constructor theory puts constraint in two places: a principle is a law
   that constrains other laws and is tested through its rivals, and a

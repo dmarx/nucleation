@@ -25,6 +25,7 @@ promote_when: >-
   twenty-questions illustration cannot settle it: they are described, not
   sampled.
 title: 'Chat agent''s ''I'' is fixed by context of use'
+short_label: "Chatbot 'I' set by use"
 statement: >-
   What a chat agent's 'I' refers to is fixed by the context of use, not by
   the system: the agent role-plays characters that carry the self-conception

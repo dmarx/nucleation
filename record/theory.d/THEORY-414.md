@@ -15,6 +15,7 @@ promote_when: >-
   from a regulative rule cannot settle it, since every such case reduces by
   construction.
 title: 'Institutions are rules in equilibrium'
+short_label: "Equilibrium institutions"
 statement: >-
   Institutions are rules in equilibrium, correlated equilibria of
   coordination games with several equilibria that the players represent to

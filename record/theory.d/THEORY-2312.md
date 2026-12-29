@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Good defines the smallest set whose members each beat every non-member, proves it unique, and identifies it with the Condorcet winner when there is one. Whether the account is
   right is not asserted.
 title: 'A majority tournament has a unique minimal dominant set'
+short_label: "Unique dominant set"
 statement: >-
   Good proposes that the alternatives of a majority tournament contain a unique smallest set each of whose members beats every alternative outside it, the Condorcet set, which reduces to the Condorcet winner when one exists and otherwise contains a cycle
 version: 1

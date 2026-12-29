@@ -16,6 +16,7 @@ promote_when: >-
   the method worked on them cannot settle it: that is the evidence it
   already rests on.
 title: 'Claude 3.5 Haiku plans ahead within a pass'
+short_label: "Haiku plans ahead"
 statement: >-
   Claude 3.5 Haiku routinely computes intermediate steps within a single
   forward pass and plans its outputs ahead, representing a target before the

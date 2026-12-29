@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpu6kk8
 title: 'Selection and transport split only for fixed input'
+short_label: "Attention: pick vs carry"
 statement: >-
   In Transformer attention the weights each query puts on the positions
   depend only on query–key compatibility, softmax(QKᵀ/√d_k), and the output

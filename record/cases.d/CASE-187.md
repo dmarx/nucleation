@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp1a9u5
 title: 'Three world-modeling agents matched on competence'
+short_label: "Three world-model agents"
 statement: >-
   A proposed study: agents matched on competence over a declared family of
   goals, one planning with an explicit transition model, one a directly

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0cmvc
 title: "Respecting a user's standing is not confirming the user"
+short_label: "Respect isn't agreement"
 statement: >-
   A user's standing toward an epistemic service gives the user authority
   over the purposes of an inquiry, the terms of taking part in it and the

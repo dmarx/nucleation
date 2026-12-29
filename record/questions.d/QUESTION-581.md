@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpl5gu2
 title: "Does supplying a composite as a primitive erode a system's capacity to compose it, as supplied work erodes learned capacity?"
+short_label: "Primitives erode skill?"
 version: 1
 tags:
 - representation-learning

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8nzk0
 title: 'Weak anchoring shows compliance before adequacy'
+short_label: "Weak anchoring flatters"
 statement: >-
   In the anchored model of a response and its co-adapting standard, after a
   transient the gap between them is a fixed small fraction of the response's

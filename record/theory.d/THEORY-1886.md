@@ -10,6 +10,7 @@ promote_when: >-
   classifier that does not use the concept to chance when task and
   concept labels are correlated.
 title: 'Concept probes weight correlated task features'
+short_label: "Probes use correlates"
 statement: >-
   On Kumar, Tan and Sharma, for frozen disentangled representations under
   max-margin training a probe for a concept puts nonzero weight on

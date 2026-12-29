@@ -11,6 +11,7 @@ formerly:
 
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: "Do the released HNSW, NSG and fast-preprocessing DiskANN builds, run independently on Indyk and Xu's published hard instances at the stated parameters, need a search queue of about a tenth of the points before recall@5 rises above zero, and does the same trap appear on natural data with adversarially chosen queries?"
+short_label: "Graph ANN traps recur?"
 
 version: 1
 tags:

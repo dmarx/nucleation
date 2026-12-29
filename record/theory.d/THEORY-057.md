@@ -32,6 +32,7 @@ promote_when: >-
   since variable realisers are compatible with a unified variable above
   them.
 title: 'Emotion categories are not natural kinds'
+short_label: "No natural emotion kinds"
 statement: >-
   Emotion categories are populations of variable instances grouped by the
   perceiver's concepts, not natural kinds with a shared neural or appraisal

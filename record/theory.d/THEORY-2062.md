@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8cm7r
 title: 'In-context few-shot gains grow with model size'
+short_label: "Few-shot grows with size"
 statement: >-
   Brown and colleagues show that in autoregressive language models from 125M
   to 175B parameters, each pretrained on 300B tokens, performance with task

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbt97y
 title: 'Social commitments don''t reduce to beliefs'
+short_label: "Commitments not beliefs"
 statement: >-
   Singh (1999) models a social commitment as a four-place relation C(x, y,
   G, p), in which a debtor x is committed to a creditor y, in the context of

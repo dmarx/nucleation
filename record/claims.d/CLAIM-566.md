@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp99w2g
 title: 'Assembly, persistence, regeneration differ'
+short_label: "Assembled isn't renewed"
 statement: >-
   That a form assembles, that it persists over a specified horizon and that
   the system regenerates it after turnover are three properties with

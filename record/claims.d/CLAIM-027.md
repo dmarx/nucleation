@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8swu5
 title: 'Effective regime set by maintained relations'
+short_label: "Regime set by relations"
 statement: >-
   Which of an agent's available regimes becomes effective depends on
   maintained relations — accessibility, precedence, persistence,

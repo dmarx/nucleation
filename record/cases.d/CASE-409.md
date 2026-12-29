@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpkttf2
 title: 'Memorized table versus found x²'
+short_label: "Memorized vs found x²"
 statement: >-
   A learner that memorized f(2) = 4, f(3) = 9 and f(4) = 16 and one that
   found f(x) = x²: the same answers on the table and the same knowledge of

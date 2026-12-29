@@ -9,6 +9,7 @@ promote_when: >-
   difficulty as one about a designer's intention and does not have
   Darwin judge the parasitoid's harm evil apart from a designer.
 title: 'Darwin finds the ichneumon incompatible with a beneficent and omnipotent designer who intended it, and draws from it doubt about design in detail, not a verdict that nature is evil'
+short_label: "Darwin's ichneumon doubt"
 statement: >-
   Darwin, writing to Gray in 1860, holds that he cannot believe that a
   beneficent and omnipotent God designedly created the Ichneumonidae with

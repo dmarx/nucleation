@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp997s9
 title: 'A service should help its consumers acquire capabilities whose value they could not specify beforehand, without treating that advantage as a warrant for sovereignty'
+short_label: "Assist without ruling"
 statement: >-
   Because a capability's value is its coverage under the questions the
   inquiry will reach once it holds the capability, which its consumer

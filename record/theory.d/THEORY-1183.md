@@ -17,6 +17,7 @@ promote_when: >-
   collective organization; or SHAP readings of the same model, which are
   the conjecture being tested.
 title: 'r/place overthrows have varied precursors or none'
+short_label: "r/place fall cues vary"
 statement: >-
   Crowd-maintained r/place images persist as an equilibrium of attack and
   repair, and their abrupt overthrow is preceded by several distinct

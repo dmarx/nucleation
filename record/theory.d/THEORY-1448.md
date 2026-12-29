@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnu25d
 title: 'Templating raises tile sticky-end concentration'
+short_label: "Templated tile binding"
 statement: >-
   Ni and colleagues show that, in DNA origami cross-tile self-replication,
   binding a monomer tile to a template raises the effective concentration of

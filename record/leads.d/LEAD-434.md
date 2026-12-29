@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpwft6l
 title: 'Specify a constitutional capability impact assessment that scores an arrangement on independent evaluation, maintainability, migration, alternatives and contestation beside its present performance'
+short_label: "Specify capability audit"
 version: 1
 stage: idea
 delegation: agent

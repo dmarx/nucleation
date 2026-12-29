@@ -12,6 +12,7 @@ promote_when: >-
   prestress matrix is zero or positive semidefinite, while no general
   implication holds when it has negative eigenvalues.
 title: 'Self-stress decides if counting predicts rigidity'
+short_label: "Self-stress vs counting"
 statement: >-
   Damavandi, Hagh, Santangelo and Manning show that, for elastic energies
   quadratic in their constraints, constraint counting predicts energetic

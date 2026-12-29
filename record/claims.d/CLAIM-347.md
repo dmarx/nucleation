@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp55mls
 title: 'Frustration is ordinal before quantitative'
+short_label: "Frustration is ordinal"
 statement: >-
   Frustration among an organization's demands is an ordinal fact before it
   is a quantity: the jointly satisfiable sets of demands form a

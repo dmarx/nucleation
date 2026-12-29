@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0vgh7
 title: 'SDT continuum holds; integrated rung unmeasured'
+short_label: "SDT continuum holds"
 statement: >-
   Howard, Gagné and Bureau's (2017) meta-analysis of 486 samples finds that
   self-determination theory's motivation regulations follow a continuum-like

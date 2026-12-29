@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwho4w
 title: 'Psychological altruism is not yet established'
+short_label: "Altruism not established"
 statement: >-
   Doris, Stich, Walmsley and Schulz report that Batson's experiments tell
   against the social-punishment and aversive-arousal versions of egoism,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpj2fl0
 title: 'Two budgets index individuation, run opposite'
+short_label: "Two-budget individuation"
 statement: >-
   A system's budgeted individuation is indexed by two budgets that run in
   opposite directions, observing splitting what can be told apart and acting

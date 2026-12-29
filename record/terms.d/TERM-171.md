@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp9mag8
 title: 'agnotological character'
+short_label: "Agnotological character"
 statement: >-
   agnotological character, of a perspective: a candidate invariant profile
   of its organized epistemic limitations, read from its responses to probes

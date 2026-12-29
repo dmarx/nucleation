@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpmm13o
 title: 'What a budget reaches is not what it holds'
+short_label: "What budgets reach"
 statement: >-
   What a constrained system can reach under a budget is not what it can
   hold: feasible, reachable and reliably reached come apart, the threshold

@@ -9,6 +9,7 @@ promote_when: >-
   O(OPT log N + M log N) mistakes against N experts with M memory, and
   that Ω(M log N) extra mistakes are unavoidable.
 title: 'A learner choosing which facts to keep in a small memory can nearly match the best of several memory-bounded retention policies on an arbitrary stream, with an unavoidable extra cost proportional to memory times the log of the number of policies'
+short_label: "Near-best memory policy"
 statement: >-
   Bhattacharjee and Mahajan show that, when facts are the graph of a
   fixed answer map and arrive with questions in an arbitrary stream, a

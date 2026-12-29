@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphcxoi
 title: 'Perspectives merge by coupling, in examples only'
+short_label: "RQM views merge in cases"
 statement: >-
   In Di Biagio and Rovelli's relational account two classical subsystems'
   perspectives merge, agreeing on a variable's value and on each other's,

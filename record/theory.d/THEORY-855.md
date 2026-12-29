@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnq01l
 title: 'Selective sharing misleads policymakers'
+short_label: "Selected results mislead"
 statement: >-
   In Bala–Goyal network models of unbiased scientists testing a slightly
   better new action, a propagandist who forwards to Bayesian policy makers

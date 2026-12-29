@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that the EASI model names inferential processes and affective reactions as the two routes, and makes the observer's information processing and the expression's perceived appropriateness the moderators. Whether the account is
   right is not asserted.
 title: 'Expressed emotions inform observers by inference and by reaction'
+short_label: "Emotion cues: two routes"
 statement: >-
   Van Kleef proposes that one person's emotional expressions regulate another's behaviour by two routes, inferential processes, in which the observer infers the expresser's feelings, appraisals and intentions, and affective reactions, in which the expression evokes emotion or liking in the observer; which route prevails depends on the observer's motivation and ability to process the information and on the perceived appropriateness of the expression
 version: 1

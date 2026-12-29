@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpowurn
 title: 'Does the record''s organizational account give a path to normativity from first principles: can norms of function and failure be defined from an organization''s own dynamics, and what more do practical and moral authority need?'
+short_label: "Norms from dynamics?"
 version: 3
 history:
 - version: 3

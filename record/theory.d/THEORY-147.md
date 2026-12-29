@@ -17,6 +17,7 @@ promote_when: >-
   work on real psychopathy alone, since the case is avowedly a
   philosopher's construction.
 title: 'Attributability and accountability are independent'
+short_label: "Two responsibilities"
 statement: >-
   Deep responsibility is not limited to the moral, and attributability and
   accountability are independent kinds of it rather than two levels:

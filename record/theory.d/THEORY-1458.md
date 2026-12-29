@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp008j1
 title: 'Scarcity focus leads to costly borrowing'
+short_label: "Scarcity spurs borrowing"
 statement: >-
   In Shah, Shafir and Mullainathan's working paper, players given small
   budgets of seconds or of guesses borrowed a larger share of their budget

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp061to
 title: 'Diagnostic machinery under regime reversal'
+short_label: "Diagnosis after reversal"
 statement: >-
   A proposed study: an organization in a world whose hidden regime reverses
   and then leaves its hypothesis family, with evidence generation, admission

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpuszbx
 title: 'Formalize the will-organization as the state of the grant scheme'
+short_label: "Formalize will as grants"
 version: 2
 history:
 - version: 2

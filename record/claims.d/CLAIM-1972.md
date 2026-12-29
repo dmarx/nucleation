@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptl3mq
 title: 'A reaction catalysed only by its own product is a RAF set, so catalytic closure does not bring organizational closure without a second constraint'
+short_label: "RAF sets need not close"
 statement: >-
   A single reaction that makes a molecule from food and is catalysed by
   that molecule is a reflexively autocatalytic and food-generated set, and

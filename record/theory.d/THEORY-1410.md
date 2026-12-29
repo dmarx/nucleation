@@ -12,6 +12,7 @@ promote_when: >-
   threshold rule with a maximal punishment that is never imposed (outside
   the year-1 interval-rule case).
 title: 'Partial roll-over beats use-it-or-lose-it'
+short_label: "Partial budget rollover"
 statement: >-
   Siemroth shows that when an agent privately knows its organization's
   spending needs and gains from spending above them, a principal who commits

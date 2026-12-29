@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpp6cv9
 title: 'The nonuniversality of memory schemas belongs with the results on histogram bin widths, kernel bandwidths and adaptive optimization'
+short_label: "Schemas like bin widths"
 statement: >-
   That no memory schema is right for every user is of a piece with the
   statistical and optimization results in which the best histogram bin

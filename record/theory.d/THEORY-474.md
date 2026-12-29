@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9pyej
 title: 'Toy-bit ZX calculus mirrors stabilizer theory'
+short_label: "Toy bits mirror qubits"
 statement: >-
   Spekkens' toy bit theory, restricted to maximal knowledge and
   post-selected measurements, has a universal, sound and complete ZX-style

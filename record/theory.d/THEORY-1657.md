@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp65ljh
 title: 'There is no distinctive right to an open future'
+short_label: "Open-future right idle"
 statement: >-
   Millum argues that there is no distinctive right to an open future: the
   argument from future autonomy fails because autonomy as demand is grounded

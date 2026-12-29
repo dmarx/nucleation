@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpnu96v
 title: 'A collective''s stance need not be its members'''
+short_label: "Collective stance"
 statement: >-
   What a collective is credited with need not be what its members hold: an
   organized whole's operative intention is not the expectation of its

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpil84i
 title: 'Coerced endorsement launders authority into apparent legitimacy'
+short_label: "Coerced praise misleads"
 statement: >-
   Evaluation (what an agent judges), endorsement (what it communicates),
   conferral (how it changes another's influence) and authorization (what

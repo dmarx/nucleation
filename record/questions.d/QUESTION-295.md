@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpl8ywi
 title: 'Can processes that share one update rule and differ only in parameters and history come to hold stable, differentiated authority without any governance role being coded in, and can the same rule entrench whatever gained influence early?'
+short_label: "Authority from one rule?"
 version: 2
 history:
 - version: 2

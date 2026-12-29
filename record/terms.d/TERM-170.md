@@ -21,6 +21,7 @@ complements:
 - TERM-124
 - TERM-066
 title: 'institutional sociopathy'
+short_label: "Institutional sociopathy"
 statement: >-
   institutional sociopathy, relative to a declared standard of standing: the
   condition of an institution to which the needs and claims of those it

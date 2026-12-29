@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptimdb
 title: 'Order-effect growth bounds distortion'
+short_label: "Order growth flags error"
 statement: >-
   Under one outcome kernel for both orders of two framings, a rendering's
   observed order effect on an item exceeds the source's by at most the sum

@@ -8,6 +8,7 @@ promote_when: >-
   intellectual curiosity predicts academic performance beyond
   intelligence. Whether the account is right is not asserted.
 title: 'Intellectual curiosity predicts academic performance alongside, and partly independently of, intelligence and effort'
+short_label: "Curiosity tracks grades"
 statement: >-
   von Stumm, Hell and Chamorro-Premuzic meta-analyse studies of academic
   performance and find that typical intellectual engagement, a measure of

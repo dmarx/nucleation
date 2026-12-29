@@ -12,6 +12,7 @@ promote_when: >-
   The survey's other results (barrier families, generational figures) are
   not asked.
 title: 'A garbage collector frees what no legal future action can reach, and every strategy trades space for detection work'
+short_label: "Garbage is unreachable"
 statement: >-
   Wilson presents garbage collection as reclaiming what is unreachable from
   a root set, which is safe because no legal sequence of program actions

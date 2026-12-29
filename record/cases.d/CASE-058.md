@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp58yn4
 title: 'FactBank and stance-triangle annotation'
+short_label: "FactBank stance labels"
 statement: >-
   FactBank's source-relative factuality labels and Kiesling et al.'s
   stance-triangle annotation: one stance construct annotated reliably, the

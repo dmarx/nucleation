@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcsh5p
 title: 'Flow-regulation, not flow, is the achievement'
+short_label: "Regulating flow matters"
 statement: >-
   For an adaptive inquiry the achievement is not flow as a state but
   flow-regulation as an organizational capability: to enter, sustain,

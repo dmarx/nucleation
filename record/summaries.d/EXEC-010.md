@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpc3y9u
 title: 'Distributed agency'
+short_label: "Distributed agency"
 version: 3
 date: '2026-12-02'
 history:

@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp33gkh
 title: 'T2I benchmarks miss stance and uptake'
+short_label: "T2I tests miss stance"
 statement: >-
   Existing text-to-image benchmarks evaluate object presence, attributes and
   whether spatial or interactive relations are depicted, not the stance,

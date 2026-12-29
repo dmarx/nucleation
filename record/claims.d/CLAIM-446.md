@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8z857
 title: 'Anxiety may be governance-maintained'
+short_label: "Defences sustain anxiety"
 statement: >-
   Some persistent anxiety may be governance-maintained rather than
   belief-maintained: anticipated threat grants defensive processes authority

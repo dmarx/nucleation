@@ -20,6 +20,7 @@ status_note: >-
 formerly:
 - CLAIM-tmph3w8f
 title: 'Reconstruction chains fall into three regimes'
+short_label: "Three chain regimes"
 statement: >-
   Repeated reconstruction chains fall into different regimes under
   conditions assigned in advance, contracting toward conventions,

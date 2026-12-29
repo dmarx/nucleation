@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgt4a6
 title: 'Intelligence belongs to an ecology of inquiry'
+short_label: "Intelligence as ecology"
 statement: >-
   Intelligence is to be understood through epistemic, ecological richness,
   as a property of an ecology of inquiry and not only of a single problem

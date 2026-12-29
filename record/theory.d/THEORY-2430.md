@@ -9,6 +9,7 @@ promote_when: >-
   functions under stated environmental symmetries. Whether the account is
   right is not asserted.
 title: 'In Markov decision processes with suitable symmetries, optimal policies for most reward functions tend to keep options open and avoid states that end them'
+short_label: "Optimal play seeks power"
 statement: >-
   Turner, Smith, Shah, Critch and Tadepalli define the power of a state as
   its average optimal value over a distribution of reward functions, and

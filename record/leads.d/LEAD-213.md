@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2h1r1
 title: 'Judge retention and drift by triangulating three probe families, a mechanical retention measure, blind model raters and the owner on a subsample, and count a finding only where they agree'
+short_label: "Triangulate drift judges"
 version: 2
 history:
 - version: 1

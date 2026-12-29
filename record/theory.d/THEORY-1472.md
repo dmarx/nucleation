@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp84p6d
 title: 'Sites and services built lasting neighbourhoods'
+short_label: "Serviced plots last"
 statement: >-
   Michaels, Nigmatulina, Rauch, Regan, Baruah and Dahlstrand find that
   greenfield neighbourhoods given formal plots, roads and water mains under

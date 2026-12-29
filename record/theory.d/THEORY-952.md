@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeglfj
 title: 'Wald''s boundaries bound SPRT error rates'
+short_label: "SPRT error-rate bounds"
 statement: >-
   In Wald's sequential probability ratio test, which samples until the
   likelihood ratio of two simple hypotheses leaves an interval (B, A), the

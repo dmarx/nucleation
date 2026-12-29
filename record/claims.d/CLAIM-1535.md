@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpksnxi
 title: 'Curatorial capacity and the alignment of its objective fail independently'
+short_label: "Curators fail two ways"
 version: 3
 role: thesis
 warrant: interpretive

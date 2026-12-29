@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmp5yknw
 title: 'Quality as preserved constraints'
+short_label: "Constraint-count quality"
 statement: >-
   A translation's quality is the number of formal and semantic constraints
   it preserves

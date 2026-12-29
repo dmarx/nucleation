@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmtmq7
 title: 'Abstract rules follow data diversity, not design'
+short_label: "Rules from diverse data"
 statement: >-
   Li and Webb report that in small transformers and attention-free MLPs
   trained from scratch on in-context ABA/ABB completion with arbitrary

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0uka6
 title: 'When a lawful copy is found, read Simondon''s own text on information as disparity'
+short_label: "Read Simondon's own text"
 version: 1
 stage: idea
 delegation: human

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpa5ipg
 title: 'Selling access to an agent''s attention differs from selling influence over authority it delegated for another purpose'
+short_label: "Ads aren't bought sway"
 statement: >-
   An advertiser that buys access to an agent's attention, as a separate
   and identified message, stands to the agent differently from one that

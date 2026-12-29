@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpw46vw
 title: 'Beyond what records kept of each capacity bound, what observations, interventions, or models can distinguish a warranted reserve of specialized capability from wasteful redundancy when ordinary operation seldom exercises it, and how is that evidence weighed against the capability''s cost?'
+short_label: "Reserve or redundancy?"
 version: 2
 history:
 - version: 2

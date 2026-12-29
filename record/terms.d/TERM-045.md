@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpg0hhr
 title: 'self'
+short_label: "Self"
 statement: >-
   self, and which sense
 version: 8

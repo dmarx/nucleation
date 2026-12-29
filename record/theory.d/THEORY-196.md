@@ -13,6 +13,7 @@ promote_when: >-
   Further experiments in which deep trees need more bits than bushy ones
   cannot settle it, because the upper bound already predicts that.
 title: 'Hyperbolic trees need bits linear in depth'
+short_label: "Hyperbolic depth costs"
 statement: >-
   A finite tree embeds in the hyperbolic plane with worst-case distortion 1
   + ε, but because a hyperbolic distance d takes about d bits to write, its

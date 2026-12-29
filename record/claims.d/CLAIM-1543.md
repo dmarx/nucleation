@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpya3sx
 title: 'Supply–demand and production–consumption are distinct relations that can be coupled without being one'
+short_label: "Demand isn't consumption"
 version: 2
 role: thesis
 warrant: interpretive

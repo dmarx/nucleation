@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9lnfi
 title: 'Stable points lie within 2L_zε/γ of the optimum'
+short_label: "Performative gap bound"
 statement: >-
   A model optimal for the distribution its own deployment induces, a
   performatively stable point, need not minimize the risk it actually

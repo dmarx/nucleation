@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpzjjds
 title: 'Governing possibility'
+short_label: "Governing possibility"
 version: 3
 date: '2026-11-30'
 history:

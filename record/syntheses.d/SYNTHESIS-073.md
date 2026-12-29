@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp2gov9
 title: 'Granger and transfer entropy are only predictive'
+short_label: "Granger, TE and ΦID"
 statement: >-
   Granger causality and transfer entropy are predictive quantities relative
   to a stated information set: complete measurement is not enough for an

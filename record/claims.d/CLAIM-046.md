@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd81nk
 title: 'Define fidelity on observable responses'
+short_label: "Fidelity without latents"
 statement: >-
   Different hidden-state models can produce identical observations, so
   pragmatic identity and fidelity should be defined on observable responses

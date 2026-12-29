@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp99ydy
 title: 'Size principle follows from informative speech'
+short_label: "Size principle derived"
 statement: >-
   A speaker who chooses words to minimise the information lost about a
   single intended referent, with words' literal meanings uniform over their

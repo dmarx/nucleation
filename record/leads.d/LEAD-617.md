@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow091
 title: Choose whether the opinion-dynamics question's "adaptive networks"
   names the class of co-evolving models or the works the record has read
+short_label: "Which adaptive networks?"
 stage: specified
 delegation: human
 method:

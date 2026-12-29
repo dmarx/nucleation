@@ -34,6 +34,7 @@ promote_when: >-
   from the advantages of felt over unfelt pain cannot settle it, because
   they assume that the pain is felt.
 title: 'Basic affective consciousness is subcortical'
+short_label: "Feeling without cortex"
 statement: >-
   A basic, affective form of consciousness is realised subcortically, in the
   upper brainstem and thalamus, before and without cortex, and its first

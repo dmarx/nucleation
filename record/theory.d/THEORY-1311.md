@@ -16,6 +16,7 @@ promote_when: >-
   differences in correlates between the existing scales, or a frustration
   scale that is all negatively worded cannot settle it either way.
 title: 'BPNSFS frustration is a keying artefact'
+short_label: "Frustration as artefact"
 statement: >-
   The BPNSFS frustration scales measure low need satisfaction in negatively
   keyed form, not need frustration in the sense of active thwarting, so the

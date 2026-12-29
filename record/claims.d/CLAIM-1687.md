@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmps6klo
 title: 'Delegated documentation discharges the stewardship duty'
+short_label: "Documenting is delegable"
 statement: >-
   An agent who adequately performs their assigned work, where the
   organization assigns documenting it to someone else, keeps no duty of

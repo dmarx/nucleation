@@ -10,6 +10,7 @@ promote_when: >-
   and more conduct violations recorded against them in the private
   facilities.
 title: 'Per-diem private prisons in Mississippi held people about 90 days longer with no lower recidivism, along with more of the conduct violations they cite'
+short_label: "Per-diem prolongs prison"
 statement: >-
   Mukherjee finds, from private prison capacity shocks in Mississippi
   between 1996 and 2004, that people assigned to private prisons served 4

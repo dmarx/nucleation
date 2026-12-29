@@ -24,6 +24,7 @@ promote_when: >-
   describing the 1998 result cannot settle it, and neither can more
   questionnaires without a suggestion control.
 title: 'Synchronous brushing induces rubber hand illusion'
+short_label: "Rubber hand by synchrony"
 statement: >-
   Brushing a seen rubber hand in synchrony with the hidden real hand makes
   touch be felt at the rubber hand, makes it be reported as one's own, and

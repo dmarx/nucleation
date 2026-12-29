@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpklhva
 title: 'Where the additive bound fails, what bound on accumulated drift holds when distortion is directed and need not satisfy the triangle inequality?'
+short_label: "Directed drift bound?"
 version: 2
 history:
 - version: 2

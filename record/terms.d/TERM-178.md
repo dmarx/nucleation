@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpx4zke
 title: 'constitutional regeneration'
+short_label: "Constitution regenerated"
 statement: >-
   constitutional regeneration, of an organization: its capacity to maintain
   valuable constitutive relationships through changes in the processes that

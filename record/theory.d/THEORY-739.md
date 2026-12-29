@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpppb1u
 title: 'word2vec proxy learns eigenvectors in sequence'
+short_label: "Word2vec learns in steps"
 statement: >-
   For the quartic proxy of word2vec with tied weights, symmetric reweighting
   and constant weights, the rank-d minimisers are the top d eigenvectors of

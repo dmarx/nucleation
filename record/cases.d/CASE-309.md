@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp06m60
 title: 'The manipulated will''s unmanipulated twin'
+short_label: "Unmanipulated twin"
 statement: >-
   The manipulated will's unmanipulated twin: the same agent, from the same
   state, reaches the very same organization by its own revision under a

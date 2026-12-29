@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz8eh5
 title: 'Haiku plans rhymes before writing the line'
+short_label: "Haiku plans its rhymes"
 statement: >-
   In Claude 3.5 Haiku, writing the second line of a rhyming couplet whose
   first line ends "grab it", features for the candidate rhymes "rabbit" and

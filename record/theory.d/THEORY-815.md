@@ -28,6 +28,7 @@ promote_when: 'A proof that greedy layered search on the graph HNSW actually bui
 # The claim. Repeat it as the body's `# THEORY-815:` heading; the lint checks
 # that the two agree.
 title: 'Hierarchical NSW gives logarithmic search cost'
+short_label: "HNSW cost is logarithmic"
 statement: >-
   Layering a navigable small-world graph on nested random subsets of the
   data, with links separated by length scale and each layer's degree capped,

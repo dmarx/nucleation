@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3hfw5
 title: 'A governed record can keep an intention as externalized, revisable intentionality, effective without being held in working memory, with its authority, grounds and revision governed apart from the procedures that carry it out'
+short_label: "Records hold intentions"
 statement: >-
   A governed record can hold an intention as externalized, revisable
   intentionality: its organizational significance persists in a maintained

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphaoty
 title: 'LLMs rarely revise defeated conclusions'
+short_label: "LLMs rarely revise"
 statement: >-
   Wilie, Cahyawijaya et al. (2024) report that language models given a
   premise that should defeat an earlier conclusion mostly fail to revise it,

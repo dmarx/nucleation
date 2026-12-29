@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnc0v3
 title: 'A collective''s taste can be its maintained evaluative apparatus, not its members'' agreement'
+short_label: "Group taste is apparatus"
 statement: >-
   A collective's taste can be convergent (members independently develop
   similar orderings), coordinated (members hold different orderings that

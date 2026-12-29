@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpk616v
 title: 'Group identification is two separable processes'
+short_label: "Group ID: two processes"
 statement: >-
   Salice and Miyazono argue that group identification, as philosophers of
   shared agency use it, runs together two separable processes, adopting the

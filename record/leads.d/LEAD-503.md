@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp11ol4
 title: 'Specify and test a conflictualization diagnostic on panel data of members'' evaluations'
+short_label: "Test conflictualization"
 version: 1
 stage: idea
 method:

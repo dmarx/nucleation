@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa5vf9
 title: "In hyperbolic neural networks on tree-like data, does the advantage over Euclidean networks go with the Möbius bias translations and the distance-based output layer, the only operations through which curvature acts, or do networks without them keep it?"
+short_label: "Do nets need curvature?"
 version: 3
 history:
 - version: 3

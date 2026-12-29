@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgn1g7
 title: 'What a change of governance can save is the kernel under admissible revisions less the kernel under the policy followed'
+short_label: "What reform can save"
 statement: >-
   The states an arrangement loses by keeping its policy and could keep by
   changing it are exactly those in the reorganization viability kernel under

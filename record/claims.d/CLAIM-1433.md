@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqwhst
 title: 'Heightened meaningfulness can come with a loosened frame or a locked one'
+short_label: "Psychedelics free frames"
 statement: >-
   The felt meaningfulness and noetic certainty that psychedelic states and
   apophany share come with opposite dynamics of the frame: on the relaxed

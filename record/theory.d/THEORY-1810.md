@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyxqep
 title: 'Blackboard eased reconfiguring, hid network state'
+short_label: "Hearsay-II's trade-off"
 statement: >-
   - **Sentence**: Lesser and Erman (1977) report from three years of
   Hearsay-II that independent knowledge sources cooperating only through a

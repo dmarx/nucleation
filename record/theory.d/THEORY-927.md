@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2p13l
 title: 'MoE gates collapse without balancing loss'
+short_label: "Unbalanced MoE collapses"
 statement: >-
   In a sparsely-gated mixture-of-experts layer trained without balancing
   losses, the gate came to give large weights to the same few experts, which

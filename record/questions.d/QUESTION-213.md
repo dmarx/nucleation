@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8n4yk
 title: 'In which causal systems would the effect still occur had a higher-level property been realized differently, and how would an intervention show it?'
+short_label: "When is macro the cause?"
 version: 1
 tags:
 - causality

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpuxgzy
 title: 'Wells Fargo''s Community Bank, 2002–2016'
+short_label: "Wells Fargo accounts"
 statement: >-
   Wells Fargo's Community Bank, 2002–2016: unauthorized and unwanted
   accounts that the board's own investigation traced to the sales model, the

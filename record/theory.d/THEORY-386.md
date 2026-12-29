@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsvwtz
 title: 'Optimal cached interval width is a cube root'
+short_label: "Cube-root interval width"
 statement: >-
   When a cached interval of width W is kept valid by its source, which
   pushes a refresh at cost C_vr whenever the value leaves it, and queries

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpqo06u
 title: 'HKB coordination mode near a capacity fold'
+short_label: "HKB near a capacity fold"
 statement: >-
   A coordination mode kept by a capacity near its fold: in the HKB model
   whose coupling c is produced at αc²/(1 + c²) against unit decay, as α

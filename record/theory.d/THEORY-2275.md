@@ -10,6 +10,7 @@ promote_when: >-
   progeny, reproduction being development plus progeneration, with no
   level fixed in advance. The survey's own wording does not meet it.
 title: 'Reproducers develop and overlap with progeny'
+short_label: "Griesemer's reproducers"
 statement: >-
   Wilkins and Bourrat report Griesemer's reproducer as an entity that
   develops and overlaps materially with its progeny, reproduction being

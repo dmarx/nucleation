@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0gx60
 title: 'When the reification rule prices a candidate found in the same data, among many directions the data only partly determine, what must its Occam term count, and how far does the search inflate the candidate''s d''?'
+short_label: "Occam price of a search?"
 version: 4
 history:
 - version: 2

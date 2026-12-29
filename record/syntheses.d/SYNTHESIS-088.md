@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpvz4mj
 title: 'Formal apparatus: eighteen parts, sparsely linked'
+short_label: "Formal apparatus"
 statement: >-
   The formal-apparatus line is eighteen part accounts and fifty-one entries
   integrated directly, because the line is cross-cutting and sparse: most of

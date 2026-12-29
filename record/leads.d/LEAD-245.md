@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7mkn0
 title: 'Read an elaborating type system to test whether elaboration or coercion insertion is the update that moves a term to fit the type it is checked against, as the record''s account of specification says'
+short_label: "Read on type elaboration"
 version: 1
 stage: idea
 delegation: agent

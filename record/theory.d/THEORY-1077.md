@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpiycpt
 title: 'Consistency radius bounds distance to sections'
+short_label: "Consistency radius bound"
 statement: >-
   On a presheaf of pseudometric spaces, the consistency radius of an
   assignment, the largest distance between an observation and the

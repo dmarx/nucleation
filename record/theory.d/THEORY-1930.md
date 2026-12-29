@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpep26k
 title: 'Ride-hail drivers make meaning through games'
+short_label: "Ride-hail work as games"
 statement: >-
   Cameron finds, in four years of fieldwork with ride-hail drivers, that
   without managers or coworkers drivers make their work meaningful through

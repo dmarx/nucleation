@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpx3rfn
 title: 'Re-anchoring to held entries counters drift in long conversations on mind and AI'
+short_label: "Re-anchoring slows drift"
 statement: >-
   Since a conversation can seed a belief that outlasts it once exposure
   carries a user past a threshold, and a chat model's position follows

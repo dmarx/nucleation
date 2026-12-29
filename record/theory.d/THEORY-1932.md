@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpesp6v
 title: 'Uber safety culture contributed to Tempe crash'
+short_label: "Uber culture fed a crash"
 statement: >-
   The NTSB found that the probable cause of the 2018 Tempe crash of an Uber
   ATG test vehicle was its operator's failure to monitor the road because

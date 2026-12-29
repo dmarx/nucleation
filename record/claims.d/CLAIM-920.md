@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp974nn
 title: 'Present upkeep alone sets no norm'
+short_label: "No norm without history"
 statement: >-
   On selection-based teleosemantics, a self-maintaining system's
   anticipation can be false by a norm of its own only if selection or

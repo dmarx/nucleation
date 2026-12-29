@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpha13d
 title: 'Read the dynamics batch on scale separation and localized structure, with Ott and Antonsen''s reduction as a candidate defeater'
+short_label: "Read on scale separation"
 version: 3
 history:
 - version: 2

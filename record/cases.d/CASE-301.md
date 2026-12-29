@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp59xy5
 title: 'Two-class Gaussian mixture, hidden direction'
+short_label: "Hidden-direction mixture"
 statement: >-
   A two-class Gaussian mixture along a hidden direction, whose same-class
   cosines vanish with dimension while a readout along the direction stays 84

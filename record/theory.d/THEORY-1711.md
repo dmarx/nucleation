@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvj9k2
 title: 'Kind onset and parthood in pregnancy separate'
+short_label: "Fetal timing vs parthood"
 statement: >-
   Finn (2023) argues that when an organism of the gestating organism's kind
   begins and whether the foster is a proper part of or merely contained by

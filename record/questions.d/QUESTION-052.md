@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpb7zsv
 title: 'Beyond linear decisions at the population level, if a kind''s admissible transformations are given as a distribution over pairs of its realizations, is the top eigenspace of the pair operator, or the top left singular space when the transformations are directed, its stable, decision-sufficient signature, and what makes one span the signature when other spans tie?'
+short_label: "Eigenspace as signature?"
 version: 2
 history:
 - version: 2

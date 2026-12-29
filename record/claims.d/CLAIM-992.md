@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp46m6e
 title: 'Feature grain narrows the alignment test'
+short_label: "Barrier test, narrowed"
 statement: >-
   Read at the grain of features, the toy study narrows the alignment test of
   mechanism to where a same-mechanism control connects and the probe

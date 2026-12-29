@@ -14,6 +14,7 @@ promote_when: >-
   if the lineages nearest eukaryotes are found to grow without partners,
   by respiration or autotrophy, as their primary way of life.
 title: 'Asgard ancestor lived in hydrogen syntrophy'
+short_label: "Syntrophic Asgard host"
 statement: >-
   The Asgard archaeal ancestor of eukaryotes depended on metabolic partners:
   like Candidatus Prometheoarchaeum syntrophicum, it degraded amino acids in

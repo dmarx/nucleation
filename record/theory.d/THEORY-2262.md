@@ -13,6 +13,7 @@ promote_when: >-
   DSOLVE or a later liquid-type checker that infers, from the qualifiers
   given, the types the paper's Section 2 reports for max, sum and foldn.
 title: 'Liquid types make inference decidable'
+short_label: "Liquid type inference"
 statement: >-
   Rondon, Kawaguchi and Jhala's liquid types are dependent types {ν : B | φ}
   whose predicates, wherever a type must be inferred, are conjunctions of

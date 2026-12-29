@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfm1ma
 title: 'Hidden-context distillation leaves CMI loss'
+short_label: "Hidden-context CMI loss"
 statement: >-
   When a teacher's next-token distribution depends on a context the student
   cannot observe, the forward-KL-optimal student is the teacher averaged

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpokwr8
 title: 'reflexive adaptation'
+short_label: "Reflexive adaptation"
 statement: >-
   reflexive adaptation: a response fitted to an environment that the
   response has itself partly produced, so that its fit to the present

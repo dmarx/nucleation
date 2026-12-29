@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpzqep9
 title: 'Accountability without blame is proposed'
+short_label: "Answerable without blame"
 statement: >-
   Accountability without blame and normative governability: blame and
   accountability are proposed to come apart, so that correction does not

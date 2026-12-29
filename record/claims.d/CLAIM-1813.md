@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpup3f1
 title: 'Autonomy is the governance of susceptibility, not independence from influence, and it is distinct both from agency and from sovereignty'
+short_label: "Autonomy isn't isolation"
 statement: >-
   Since learning, education, cooperation and inquiry all require
   susceptibility, autonomy cannot mean independence from influence; agency

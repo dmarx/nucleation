@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpq39lu
 title: 'Guided field may be the gradient of no density'
+short_label: "Guidance has no density"
 statement: >-
   Classifier-free guidance extrapolates between a conditional and an
   unconditional score learned by one network; with exact scores this equals

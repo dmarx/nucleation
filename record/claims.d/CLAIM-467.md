@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpocjxw
 title: 'Learned allocation no better than a router'
+short_label: "Governance ties a router"
 statement: >-
   Under full-information, independent audits, a learned allocation of
   influence among specialists is no better than a contextual router trained

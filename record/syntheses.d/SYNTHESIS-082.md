@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmphb9rl
 title: 'Contextuality is failure of extension, not gluing'
+short_label: "Gluing and contextuality"
 statement: >-
   Whether local descriptions make one global one is settled only once the
   failure is located: the event sheaf always glues, and contextuality is a

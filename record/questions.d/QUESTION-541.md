@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvpsv1
 title: "What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity?"
+short_label: "Invariants of an idea?"
 version: 1
 tags:
 - epistemology

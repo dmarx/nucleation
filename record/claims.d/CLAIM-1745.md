@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc83qr
 title: 'Predicting developmental tests to within ε needs at least as many distinguishable representational states as a 2ε-separated packing of the histories'
+short_label: "Foresight needs capacity"
 statement: >-
   If a learner's predictions of a family of developmental tests are
   functions of its representation and within ε of the truth on every test

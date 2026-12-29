@@ -13,6 +13,7 @@ promote_when: >-
   measure tracks meaning, or picks out agents, is not asserted and cannot
   settle it either way.
 title: 'Semantic information is what viability needs'
+short_label: "Viability-relevant info"
 statement: >-
   Kolchinsky and Wolpert define a system's semantic information as the part
   of its syntactic information about its environment that is causally

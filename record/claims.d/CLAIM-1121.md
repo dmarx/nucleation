@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk4bou
 title: 'Added hard constraints cannot relieve frustration'
+short_label: "Limits keep frustration"
 statement: >-
   A regulation that only adds hard constraints to a fixed dynamical model
   can only shrink the compatibility complex of the public demands, so it

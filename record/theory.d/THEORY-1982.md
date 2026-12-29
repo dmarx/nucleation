@@ -11,6 +11,7 @@ promote_when: >-
   can ground rectificatory duties. Whether dirty hands are always produced
   by others' wrongdoing is not asserted and not asked.
 title: 'Overridden duties leave a moral remainder'
+short_label: "Moral remainder"
 statement: >-
   Dirty hands are coherent, on Eggert's account: when two actual duties
   conflict, an act that is all things considered permissible, even required,

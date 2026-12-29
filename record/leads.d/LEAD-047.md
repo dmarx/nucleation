@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7inht
 title: 'Find a study that measures a defensive process''s authority apart from threat belief, intervening on its authority or evidence access while the represented threat stays fixed'
+short_label: "Find fixed-threat study"
 version: 1
 stage: idea
 delegation: agent

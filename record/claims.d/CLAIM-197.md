@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk4fd7
 title: 'Disjoint contexts always glue'
+short_label: "Disjoint contexts glue"
 statement: >-
   Sections over contexts that do not overlap always glue, so a sense that
   differs between disjoint contexts is not a gluing failure: a failure needs

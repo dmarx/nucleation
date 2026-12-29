@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8bimm
 title: 'Regulatory surplus can be captured asymmetrically'
+short_label: "Regulatory surplus taken"
 statement: >-
   Cooperation yields a regulatory surplus, the monitoring, verification,
   contingency planning and conflict resolution that reliance makes

@@ -6,6 +6,7 @@ superseded_by:
 formerly:
 - CLAIM-tmp0stxa
 title: 'Single renderings can still be judged'
+short_label: "Judging one rendering"
 statement: >-
   The procedure-level fidelity thesis's title says observational fidelity is
   not defined for a single rendering of a single item, which is more than it

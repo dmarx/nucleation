@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow107
 title: Decide whether the computation on the scaffolding model changes the
   standing of Bourrat's two papers
+short_label: "Regrade Bourrat papers?"
 stage: specified
 delegation: human
 method:

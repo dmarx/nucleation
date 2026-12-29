@@ -23,6 +23,7 @@ line:
 - dependence-and-domination
 - organizational-normativity
 title: 'organizational contract'
+short_label: "Organizational contract"
 statement: >-
   organizational contract: a maintained relation among the processes of an
   organization that governs how they interact, explicitly agreed or formed

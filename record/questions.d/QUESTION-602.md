@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp1mwq4
 title: 'Which properties of biological self-constitution carry over to institutions and computational systems?'
+short_label: "Self-making beyond life?"
 version: 1
 tags:
 - philosophy-of-biology

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzzeqo
 title: 'Jurisdictions over shared states can leave a system without valence'
+short_label: "Overlap can end valence"
 statement: >-
   Assigning an organization's contests to regions, each governed by a
   different perspective whose own ranking is consistent, can make the

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpi6n8k
 title: 'No iterated-learning reading measures stance'
+short_label: "Unmeasured chain stances"
 statement: >-
   The record's iterated-learning readings bear on lexical, structural and
   functional transmission, and none measures stance, footing or speech-act

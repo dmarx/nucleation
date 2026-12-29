@@ -20,6 +20,7 @@ promote_when: >-
   sample. More studies that compare meditators meditating with
   non-meditators doing something else cannot settle it.
 title: 'TM pure awareness reports not tied to EEG'
+short_label: "TM reports not in EEG"
 statement: >-
   Experienced Transcendental Meditation practitioners report more pure
   awareness than matched counting controls, and multivariate EEG separates

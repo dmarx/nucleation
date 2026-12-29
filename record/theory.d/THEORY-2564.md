@@ -13,6 +13,7 @@ promote_when: >-
   whether such experiments show constitution, which the account does not
   claim.
 title: 'Recast as causal-betweenness experiments, top-down mutual manipulability experiments are not fat-handed'
+short_label: "Fat-handedness avoidable"
 statement: >-
   If constitutive relevance is read as causal betweenness, a top-down
   mutual manipulability experiment sets the phenomenon's input and detects

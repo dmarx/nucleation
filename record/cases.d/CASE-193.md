@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpbd03o
 title: 'Four model classes on a two-context task'
+short_label: "Four two-context models"
 statement: >-
   Four model classes on one task with two contexts, targets ±1 and demands
   ŷ_A ≥ ½, ŷ_B ≤ −½: a shared scalar is regular and frustrated (λ = ½), a

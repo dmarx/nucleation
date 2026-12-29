@@ -10,6 +10,7 @@ status_note: >-
   the parties take opposite roles, which makes a functional complex, not a
   collective.
 title: 'A sustained feud is a collective whose members are the two families, a whole unified by the feuding relation in which each plays one role'
+short_label: "Feud as a collective"
 statement: >-
   A sustained feud is a collective in Guizzardi's sense: an integral whole
   whose members are the two families, unified by the relation of feuding,

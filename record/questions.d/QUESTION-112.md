@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmpzf5on
 title: How should the sufficiency of a retained state be judged when the family
   of future decisions can itself change in response to what the inquiry finds?
+short_label: "Memory when aims change?"
 version: 4
 history:
 - version: 2

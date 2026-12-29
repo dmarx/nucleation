@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfzykx
 title: 'Sheaf class sets which labellings diffusion splits'
+short_label: "Sheaf class sets splits"
 statement: >-
   In the time limit, sheaf diffusion on a graph projects node features onto
   the harmonic space of its sheaf Laplacian, and which labellings that space

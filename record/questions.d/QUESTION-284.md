@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmptrgg1
 title: 'In any domain, for a stated kind of entity, what tells when the constraints on its relations partly constitute its identity, its boundary or what it can do, rather than only characterizing an entity individuated without them; and are a boundary a process detects, one it maintains and one it constitutes three different things?'
+short_label: "Do relations constitute?"
 version: 3
 history:
 - version: 3

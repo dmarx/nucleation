@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpims74
 title: 'Synergy as whole minus union information'
+short_label: "Synergy as whole − union"
 statement: >-
   Synergy can be measured as the whole minus the union of its parts, the
   union information being the least information the sources could jointly

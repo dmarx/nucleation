@@ -10,6 +10,7 @@ promote_when: >-
   subspace Fω the memory term vanishes because Fω is invariant under the
   dynamics, rederived from the paper or a second source.
 title: 'Mori''s GLE predicts nothing beyond its fit'
+short_label: "Mori's GLE only refits"
 statement: >-
   Widder and Schilling show that the Dyson–Duhamel identity behind the
   generalized Langevin equation is proved only when PL is bounded, as for

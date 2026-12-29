@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkvi10
 title: 'One tangle need not be a flood of papers'
+short_label: "One tangle, fewer papers"
 statement: >-
   A record that holds one tangle of interrelated ideas removes the reason to
   publish it as a flood of interrelated papers: the whole tangle can be

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpes8q7
 title: 'Publications as claim-and-support graphs'
+short_label: "Papers as claim graphs"
 statement: >-
   Clark, Ciccarese and Goble propose that a scientific publication be
   represented as a micropublication: a principal claim with its attribution

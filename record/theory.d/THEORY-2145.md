@@ -11,6 +11,7 @@ promote_when: >-
   and that math or reasoning benchmarks decline more steeply under
   reordering or parallel execution than commonsense ones.
 title: 'Middle layers share a space but do distinct work'
+short_label: "Middle layers differ"
 statement: >-
   Sun, Pickett, Nain and Jones report that in frozen pretrained transformers
   the hidden states fall into a few beginning layers, a large middle and one

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpfqjj8
 title: 'Measured against the agreement between two or more native raters scoring the same translations, how close does a reference-based metric such as COMET come to that ceiling in scoring the pragmatic adequacy of LLM translations of culturally loaded utterances into English, per pragmatic phenomenon, on items chosen in advance?'
+short_label: "COMET vs rater ceiling?"
 version: 1
 tags:
 - translation

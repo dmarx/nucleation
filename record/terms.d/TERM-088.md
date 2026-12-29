@@ -6,6 +6,7 @@ formerly:
 complements:
 - TERM-098
 title: 'individuation'
+short_label: "Individuation"
 statement: >-
   individuation, and which sense: descriptive (an inquiry can distinguish
   and track it), dynamical (its organization persists under specified

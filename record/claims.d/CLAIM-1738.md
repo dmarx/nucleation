@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpay0vk
 title: 'A motivated change to a Luria configuration is a candidate instance of organizational self-formation when the change arose from the project''s own work on a recurring discrepancy, is maintained, and serves a class of later ones'
+short_label: "Config as self-formation"
 statement: >-
   A change to a project's configuration converts something learned through
   participation into a maintained constraint, distinction, affordance or

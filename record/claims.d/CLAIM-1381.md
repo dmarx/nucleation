@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8hi2v
 title: 'Search engine optimization is a population breaking the correlates a ranking reads'
+short_label: "Publishers game rankings"
 statement: >-
   A ranking reads features that accompany relevance and quality across the
   web as it is, so it is reliable over that family the way a shortcut is,

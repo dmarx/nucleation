@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpihvi3
 title: 'The record''s topics grow by splitting, and their hierarchy is held only in how they co-occur'
+short_label: "Topics grow by splitting"
 statement: >-
   The record's topic vocabulary develops by differentiation: when a
   cluster of holdings becomes coherent enough, a new topic is split off

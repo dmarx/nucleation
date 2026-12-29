@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdsiv5
 title: 'Inbound edges lower revision chance per audit'
+short_label: "Citation blunts audits"
 statement: >-
   Per audit or reframing a claim undergoes, the chance that it takes a
   substantive revision falls as inbound rests_on and grounds edges accrue,

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow116
 title: Decide whether Tomasello's 2026 interview meets the promotion condition
   of the graded-control-tiers account
+short_label: "Promote Tomasello tiers?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpeurg3
 title: 'susceptibility'
+short_label: "Susceptibility"
 statement: >-
   susceptibility, of an organization: the transformations a given
   influence can occasion in it, relative to its acquired structure, the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpyzdwh
 title: 'Two viable regimes with an absorbing failure'
+short_label: "Absorbing failure chain"
 statement: >-
   Two viable regimes exchanging at rate 1, one of which fails at rate 0.02
   into an absorbing state: conditioned on survival the chain settles within

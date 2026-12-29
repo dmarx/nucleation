@@ -24,6 +24,7 @@ promote_when: >-
   that physics allows. Further arguments that we are certain we feel
   cannot settle it, since the account predicts that certainty.
 title: 'Consciousness claims caricature attention'
+short_label: "Attention schema theory"
 statement: >-
   Claims to be conscious are produced by an automatic internal model, and
   since such models are schematic, the intangible, what-it-is-like essence

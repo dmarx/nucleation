@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpirvdi
 title: 'Topos quantities take spread values, not reals'
+short_label: "Topos values are spreads"
 statement: >-
   In the Döring–Isham topos representation of quantum theory a bounded
   physical quantity cannot take values in the topos's real-number object; it

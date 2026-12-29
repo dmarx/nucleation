@@ -28,6 +28,7 @@ promote_when: >-
   plants; and more arguments from the definition of consciousness as
   ownership.
 title: 'Homeostatic feelings make contents conscious'
+short_label: "Conscious via feelings"
 statement: >-
   A content of mind is conscious when a continuous flow of homeostatic
   feelings identifies it as the organism's own; the feelings are conscious

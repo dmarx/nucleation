@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpe27ub
 title: 'SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge'
+short_label: "SEO as Goodhart"
 statement: >-
   Of the variants into which Goodhart's law has been divided, search engine
   optimization is chiefly the adversarial and causal kinds: publishers

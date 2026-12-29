@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpshw39
 title: 'Beta–Bernoulli features vs shared-driver null'
+short_label: "Beta–Bernoulli vs driver"
 statement: >-
   A dynamic beta–Bernoulli feature model fitted to a linear organizational
   simulator against a shared-driver null matched on within-group

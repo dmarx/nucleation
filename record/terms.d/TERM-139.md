@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpt3vht
 title: 'relevant, irrelevant and marginal'
+short_label: "Relevant perturbations"
 statement: >-
   relevant, irrelevant and marginal, said of a perturbation at a fixed point
   of a renormalization-group map

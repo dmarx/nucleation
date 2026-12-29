@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpukwxl
 title: 'Spread MLP edits insert 10,000 facts at once'
+short_label: "10,000 LM facts edited"
 statement: >-
   In GPT-J, inserting 10,000 CounterFact counterfactuals at once by a
   closed-form least-squares update of the MLP output matrices of layers 3 to

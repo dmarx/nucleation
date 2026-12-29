@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1wp8k
 title: 'Compare independent competence, migration cost and governance alternatives before and after different forms of assistance'
+short_label: "Compare forms of help"
 version: 1
 stage: idea
 delegation: human

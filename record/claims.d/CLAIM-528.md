@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1qybv
 title: 'Interventions show production, not constitution'
+short_label: "Intervening shows causes"
 statement: >-
   That a mechanism realizes a capacity can mean that the capacity is
   produced through it over time or that the capacity consists in it at a

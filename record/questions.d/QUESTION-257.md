@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4japt
 title: 'When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not?'
+short_label: "What survives a lapse?"
 version: 3
 history:
 - version: 3

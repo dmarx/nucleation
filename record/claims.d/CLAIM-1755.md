@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfrow0
 title: 'Predicting how an inquiry moves under an acquisition is predicting the effect of an intervention'
+short_label: "Acquiring is intervening"
 statement: >-
   Predicting what questions an inquiry will reach if it acquires a given
   capability is predicting the effect of an intervention on the

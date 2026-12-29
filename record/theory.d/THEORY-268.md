@@ -15,6 +15,7 @@ promote_when: >-
   hand-built toys with negative local values, which show only that the
   arithmetic allows it, or a report of the average score alone.
 title: 'Averaged emergence can be locally negative'
+short_label: "Emergence dips negative"
 statement: >-
   An emergence measure averaged over a system's transitions can be positive
   while its local value is negative at particular transitions, so emergence

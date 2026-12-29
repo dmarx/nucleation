@@ -14,6 +14,7 @@ promote_when: >-
   question, and experimental results about it neither promote nor refute
   this.
 title: 'Bush–Mosteller drives probability matching'
+short_label: "Probability matching"
 statement: >-
   Under Bush–Mosteller learning with negative payoffs, the continuous-time
   limit is a replicator term in benefits plus a probability-matching term,

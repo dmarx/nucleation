@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbgq5o
 title: 'Ungrammatical moves amend the grammar'
+short_label: "Misfits amend grammar"
 statement: >-
   The record's grammar is fixed at any moment but amendable by decision, and
   in practice a move that fit no scheme or relation has repeatedly been

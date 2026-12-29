@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow003
 title: Decide whether to restate the pragmatic-frame claim's defeat condition
   at the level the claim means
+short_label: "Restate frame defeater?"
 stage: specified
 delegation: human
 method:

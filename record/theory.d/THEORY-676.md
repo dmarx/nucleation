@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy0c02
 title: 'Dewar''s MaxEP derivations don''t reach far regime'
+short_label: "MaxEP proof falls short"
 statement: >-
   Dewar's information-theoretic derivation of maximum entropy production
   does not reach the far-from-equilibrium regime where the principle is

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzsow8
 title: 'The duty to keep grounds for successors reduces to familiar duties'
+short_label: "Stewardship adds no duty"
 statement: >-
   The duty to keep and pass on the grounds of one's decisions for those who
   inherit them is no duty of its own: beneficence, nonmaleficence,

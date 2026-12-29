@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpq5i0m
 title: 'Can relationally indexed normative judgments be objective about the standards and perspectives themselves, so that some conflicts between standpoints have objectively better resolutions, without presupposing the normativity they were meant to explain?'
+short_label: "Are standards objective?"
 version: 3
 history:
 - version: 3

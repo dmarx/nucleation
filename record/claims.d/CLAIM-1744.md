@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc4tr2
 title: 'A narrowly governed institutional purpose that acquires developmental foresight about others can come to govern the formative relationships through which they develop without becoming susceptible to the claims those transformations occasion'
+short_label: "Institutional foresight"
 statement: >-
   Artificial intelligence can supply an organization with knowledge,
   developmental foresight and the means of engineering others'

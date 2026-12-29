@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnx3am
 title: 'The conscientious micropredator'
+short_label: "Harm-minimizing vampire"
 version: 1
 standing: fictional
 kind: thought-experiment

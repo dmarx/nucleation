@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxcj7n
 title: 'Operationalize optimization jurisdiction and test whether it explains outcomes beyond incentive and regulatory-capture accounts'
+short_label: "Measure jurisdiction"
 version: 2
 history:
 - version: 2

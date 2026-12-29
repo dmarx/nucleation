@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpc3txv
 title: 'What shows that a pursuit is maintained by a community rather than attributed to it by an observer?'
+short_label: "Real collective pursuit?"
 version: 1
 tags:
 - social-ontology

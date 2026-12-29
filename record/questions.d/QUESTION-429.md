@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmps5xqd
 title: "Does an independent re-analysis of Banerjee, Hanna, Kreindler and Olken's harmonized micro-data, or a further pooled analysis of randomized evaluations of government cash transfer programmes, find no systematic effect of the transfers on whether adults work or on their weekly hours, with moderate reductions excluded for men?"
+short_label: "Cash-work null holds?"
 version: 2
 history:
 - version: 2

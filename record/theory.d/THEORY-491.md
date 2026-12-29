@@ -15,6 +15,7 @@ promote_when: >-
   controlled trials with patently mismatched controls cannot settle it,
   and neither can further appeals to the evidence hierarchy's standing.
 title: 'Randomisation adds only selection-bias control'
+short_label: "Randomising adds little"
 statement: >-
   Of the five standard arguments that randomisation gives a clinical trial
   special evidential weight, only the selection-bias argument is sound, and

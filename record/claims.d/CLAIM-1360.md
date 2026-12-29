@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3gqdp
 title: 'Intrinsic cognitive load is a task''s least-peak threshold, and working memory is a peak budget'
+short_label: "Intrinsic load is a peak"
 statement: >-
   Cognitive load theory's intrinsic load, the number of interacting elements
   a learner must hold at once to solve a task, is CLAIM-571's transition

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0rc8a
 title: 'Organizations formed in conflict can overlap without nesting, so membership labels can misplace their boundaries'
+short_label: "Conflict groups overlap"
 statement: >-
   In an ecology of conflict, gangs, the feuds among them, alliances, markets
   and policing practices can each be organizations whose boundaries cross

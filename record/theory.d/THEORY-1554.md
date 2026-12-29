@@ -9,6 +9,7 @@ promote_when: >-
   and its constraint space determine each other one to one, and that the
   pairs fall into 26 types across one to six non-redundant constraints.
 title: 'Flexure permitted motions and constraints are dual'
+short_label: "Flexure motion duality"
 statement: >-
   For a rigid stage held in parallel by ideal wire-like flexures under small
   motions, the motions the stage permits and the lines along which a

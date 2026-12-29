@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppgcbt
 title: 'Preparation independence makes ψ ontic'
+short_label: "ψ ontic by independence"
 statement: >-
   In any ontological model that reproduces the quantum predictions and
   treats independently prepared systems as having product distributions over

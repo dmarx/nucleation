@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp14mq0
 title: "Map the record's claims in a stability-generativity phase space, prose stability against new structure formed around each claim, at matched age, and test whether the regimes the map shows are distinguishable and stable under reasonable choices of measure"
+short_label: "Map claims by stability"
 version: 2
 history:
 - version: 1

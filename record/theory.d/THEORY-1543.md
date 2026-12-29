@@ -12,6 +12,7 @@ promote_when: >-
   return when opportunities in it rise, beyond firms that kept
   investing.
 title: 'Absorptive capacity rests on prior R&D knowledge'
+short_label: "Absorption needs own R&D"
 statement: >-
   A firm's ability to recognize, assimilate and apply outside knowledge
   rests on its prior related knowledge, built largely as a byproduct of its

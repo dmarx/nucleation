@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpywff6
 title: 'question drift'
+short_label: "Question drift"
 statement: >-
   question drift: a provisional answer becoming part of the question an
   inquiry is pursuing, as distinct from query drift, in which the queries

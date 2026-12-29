@@ -15,6 +15,7 @@ promote_when: >-
   safe stimulus unchanged. Studies that keep the signal cannot settle
   it.
 title: 'Removing safe avoidance raises threat expectancy'
+short_label: "Losing avoidance alarms"
 statement: >-
   In three laboratory studies of healthy humans, offering a costless
   avoidance response for a stimulus never paired with the aversive outcome

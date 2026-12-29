@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp79btt
 title: 'Post-alignment linear barrier rises with depth'
+short_label: "Barrier grows with depth"
 statement: >-
   The linear barrier left after aligning independently trained networks over
   the architecture's symmetries rises with depth

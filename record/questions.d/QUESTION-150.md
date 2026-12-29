@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpr1c4g
 title: 'In the Poincaré ball H^r for r > 2, does embedding a tree with worst-case distortion 1 + ε need Ω((ℓ/(εr)) log deg_max) bits per coordinate for r up to about log deg_max, and Ω(ℓ/ε) beyond, matching the code-based upper bound?'
+short_label: "Hyperbolic tree bits?"
 version: 2
 history:
 - version: 2

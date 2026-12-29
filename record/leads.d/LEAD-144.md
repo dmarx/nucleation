@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpq1z2m
 title: 'Fit the dynamic beta-Bernoulli feature model to a mechanistic organizational simulator that does not assume its prior, with a shared-driver null, and score it on held-out interventions on the coupling'
+short_label: "Fit feature model to sim"
 version: 2
 history:
 - version: 2

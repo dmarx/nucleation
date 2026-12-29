@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp13ihw
 title: 'Read Rothe, Lake and Gureckis on question asking, with Markant et al. and Coenen et al., for whether formulating a question is a bound of its own beside answering it'
+short_label: "Read on question asking"
 stage: specified
 delegation: agent
 method:

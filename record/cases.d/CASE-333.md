@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp69rk8
 title: 'Eight coupled oscillators with displaced drive'
+short_label: "Eight-oscillator network"
 statement: >-
   A simulated network of eight coupled oscillators carrying correspondence
   maps: a shared drive and coupling give the same phase locking and gluing,

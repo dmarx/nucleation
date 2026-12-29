@@ -6,6 +6,7 @@ superseded_by:
 formerly:
 - CLAIM-tmp3lv11
 title: 'October design builds its outcome in'
+short_label: "Circular topic-act test"
 statement: >-
   The only design for the October thesis builds its outcome in: the act is
   fixed by whoever writes the items, and the topic-only baseline is built to

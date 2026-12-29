@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgx2s5
 title: 'Haiku composes Dallas→Texas→Austin in two hops'
+short_label: "Haiku's two-hop capital"
 statement: >-
   In Claude 3.5 Haiku, on the prompt "Fact: the capital of the state
   containing Dallas is", which it completes with "Austin", an attribution

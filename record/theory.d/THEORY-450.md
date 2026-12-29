@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6743v
 title: 'Scale raises the ceiling on wealth inequality'
+short_label: "Scale lifts Gini ceiling"
 statement: >-
   Across 1,176 premodern archaeological sites, the house-size Gini rises
   only weakly with the number of levels of political hierarchy and with

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmplxxfq
 title: 'Chain bounds give no test of the act''s survival'
+short_label: "Reconstruction chains"
 statement: >-
   Along a chain of reconstructions, per-step discrepancies weighted by later
   sensitivity bound the departure from a reference transport but give no

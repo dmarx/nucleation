@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5nb96
 title: 'Sheaf canonicity is axiomatic, not a theorem'
+short_label: "Sheaf canonicity assumed"
 statement: >-
   Robinson's claim that sheaves are the canonical data structure for sensor
   integration rests on an axiomatization, not a theorem: six axioms are

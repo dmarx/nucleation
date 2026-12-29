@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp07sug
 title: 'Across many artworks of one crowd-built canvas, do placements follow revisions of each artwork''s design made or approved by a small identifiable set of accounts, rather than the designs recording what placers had already done, and does the coordination record assign to other groups placements that a behaviour-only method gives to one?'
+short_label: "Who leads crowd art?"
 version: 1
 tags:
 - social-science

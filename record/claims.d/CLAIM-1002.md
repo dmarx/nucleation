@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp104zk
 title: 'Perspectives help only if failures independent'
+short_label: "Independent views help"
 statement: >-
   Parallel perspectives raise the chance that some route answers a question
   only insofar as their failures are independent, so keeping several is

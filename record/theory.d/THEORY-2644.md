@@ -9,6 +9,7 @@ promote_when: >-
   harmfulness to hosts or humans does not diminish whatever intrinsic
   value it has; the title's conditional needs only the second.
 title: 'If species are intrinsically valuable, harmful parasites have the same value as their hosts, so excluding them from conservation should give way to case-by-case weighing'
+short_label: "Harmful parasites' value"
 statement: >-
   Brown, Dunn, Quinnell, Clarke, Cunningham and Goodman argue that
   excluding parasites that threaten human health or their hosts'

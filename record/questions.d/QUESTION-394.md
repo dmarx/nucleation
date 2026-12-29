@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvweyo
 title: 'How does the optimal threshold for provisionally committing a specialized resource vary with congestion, geography, available substitutes, assessment accuracy, and the cost of leaving other contingencies uncovered?'
+short_label: "When to dispatch early?"
 version: 1
 tags:
 - operations-research

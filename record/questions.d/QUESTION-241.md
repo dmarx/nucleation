@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmphi1l2
 title: 'In the coupled meaning–influence model linearized at its symmetric state, when is the symmetric state unstable, and does scoring conferral independently of the interpretation remove the instability?'
+short_label: "Meaning loop unstable?"
 version: 2
 history:
 - version: 2

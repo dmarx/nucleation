@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp5bnsn
 title: 'What can report, no-report, deficit and architectural evidence each establish about experience as opposed to access, and does any of it survive in a system that lacks cortex or biology?'
+short_label: "What shows experience?"
 version: 3
 history:
 - version: 2

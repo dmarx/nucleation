@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpu84bn
 title: 'Do trained networks follow the continually renormalized gradient flow toward neural collapse under MSE loss, and does the classifier stay near the least-squares classifier of its features outside Han, Papyan and Donoho''s settings?'
+short_label: "Does central path hold?"
 version: 1
 tags:
 - learning-theory

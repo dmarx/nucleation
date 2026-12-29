@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp8qhth
 title: 'developmental acquisition function'
+short_label: "Readiness-gain function"
 statement: >-
   An acquisition function valuing a candidate acquisition a for a learner
   in organization z by the expected readiness gain it brings, measured on

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpxg821
 title: 'Biomedical language models robust to linguistically sub-optimal tokenization'
+short_label: "Bad tokenizing harmless"
 statement: >-
   A 2023 BioNLP study, as A reports it, finds that segmenting biomedical
   terms more accurately in linguistic terms does not improve masked

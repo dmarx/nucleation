@@ -40,6 +40,7 @@ history:
     it, and its Arm B and Not-stated entries stay as citations. No
     other change.
 title: 'Who harmed whom is not who dominated whom'
+short_label: "Harm vs domination"
 statement: >-
   Responsibility for another's conditions, and moral exploitation: who
   harmed whom is kept apart from who dominated whom, arranging another's

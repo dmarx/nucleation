@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4mq28
 title: 'World-modeling as a family of capabilities'
+short_label: "World-modeling as skills"
 statement: >-
   World-modeling is a family of resource-bounded capabilities for producing
   and using predictions about an environment's possibilities and

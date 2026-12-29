@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprsrxs
 title: 'When the ordering that prevails a system''s negotiation ranks its states by a proxy for its maintenance rather than by its maintenance, as a firm''s potential metric may, is that valence, and is it the form that metric fixation in organizations and addiction in persons share?'
+short_label: "Valence on a proxy?"
 version: 2
 history:
 - version: 2

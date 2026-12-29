@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu6c7h
 title: 'False insight is a gamed evaluator where a motive selects it, and a miscalibrated cue where none does'
+short_label: "Motives can game insight"
 statement: >-
   An alternative to CLAIM-1393 and CLAIM-1441: where a motive selects
   what a mind takes for insight, whether the comfort of a content or the

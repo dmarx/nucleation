@@ -12,6 +12,7 @@ promote_when: >-
   weaken the reductive view (pp. 53–54). Whether contractualism is right is
   not asserted.
 title: 'Failing to help establish needed norms is a wrong'
+short_label: "Duty to build norms"
 statement: >-
   Scanlon now holds that an act is wrong when someone could reasonably
   reject, on personal reasons weighed against others' opposing reasons, any

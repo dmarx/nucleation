@@ -16,6 +16,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp471wm
 title: 'Krifka fixes the updates, Blackwell tests them'
+short_label: "Krifka plus Blackwell"
 statement: >-
   Krifka's performative updates fix which changes in conversational standing
   count, and Blackwell comparison tests whether a rendering preserves the

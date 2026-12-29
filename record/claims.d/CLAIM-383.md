@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyj9zk
 title: 'Shear flows have transient growth at least cR'
+short_label: "Shear growth at least cR"
 statement: >-
   In plane Couette and plane Poiseuille flow, measured in the energy norm,
   the linearized operator about the laminar profile has transient growth at

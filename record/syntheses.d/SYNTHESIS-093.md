@@ -15,6 +15,7 @@ history:
     defeater, summary and introduction change to say so; its
     components and the links it states are unchanged.
 title: 'Duties of governing what others depend on'
+short_label: "Duties to the dependent"
 statement: >-
   What is owed by those who govern an arrangement others depend on, and
   whether the capacity to govern it survives: power over it has separable

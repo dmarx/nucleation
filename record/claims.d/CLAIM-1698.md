@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphb1qb
 title: 'Dependence one is well placed to meet grounds a duty to meet it'
+short_label: "Dependence grounds duty"
 statement: >-
   Where an important interest of another depends on an agent, in that the
   agent is well placed to meet it and can do so at reasonable cost, that

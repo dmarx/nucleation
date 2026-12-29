@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpup7x5
 title: 'Inner-product sketches need Θ(n log n/ε²) bits'
+short_label: "Inner-product bit cost"
 statement: >-
   Storing every inner product of n points of the unit ball of R^k to
   additive error ε takes Θ(n log n/ε²) bits once k ≥ log n/ε² and Θ(nk log(2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6lt8x
 title: 'Interchange interventions don''t fix direction'
+short_label: "Interchange is ambiguous"
 statement: >-
   In the three-unit identity network x ↦ x(1, 0, 1) ↦ (0, 2, 1)·h, aligning
   the input with the third unit and aligning it with the direction (h₁ +

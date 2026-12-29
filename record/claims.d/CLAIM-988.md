@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn4gbs
 title: 'Organizational account not exposed to choice point'
+short_label: "Constitutivism not used"
 statement: >-
   Alternative reading (c) of the constitutivism test: the record's
   organizational account is not exposed to Leffler's choice point, because

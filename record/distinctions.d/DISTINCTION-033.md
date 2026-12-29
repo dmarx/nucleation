@@ -4,6 +4,7 @@ status: Active
 formerly:
 - DISTINCTION-tmpgsurp
 title: 'Suffering adversity together and regulating it together are different routes to a collective'
+short_label: "Suffering vs regulating"
 between:
 - CLAIM-2029
 - CLAIM-1168

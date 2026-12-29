@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbszhs
 title: 'On routine tasks governance only adds cost'
+short_label: "Governance taxes routine"
 statement: >-
   On routine tasks, where no schema change is warranted, explicit change
   governance adds cost and no benefit: it raises neither justified

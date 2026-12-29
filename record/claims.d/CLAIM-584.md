@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsmebu
 title: 'Unused specialized capability is wasteful'
+short_label: "Idle capability as waste"
 statement: >-
   Maintaining a specialized capability that is seldom or never exercised for
   its specialized function is wasteful

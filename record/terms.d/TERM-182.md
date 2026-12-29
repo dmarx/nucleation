@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp3t5jq
 title: 'consolidation'
+short_label: "Consolidation"
 statement: >-
   consolidation (of entries): replacing several entries, or part of one,
   in ordinary use by a more economical representation that maintains the

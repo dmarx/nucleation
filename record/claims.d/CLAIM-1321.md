@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmptn64c
 title: 'Only judgements need keeping as feed memory'
+short_label: "Judgement-only feed log"
 statement: >-
   The memory of a feed divides into the history of its data, of its
   definition and of its decisions; where the feed is a deterministic query,

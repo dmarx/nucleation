@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpha4sq
 title: 'Optimal compressions at two budgets need not nest'
+short_label: "Nesting of compressions"
 statement: >-
   Optimal compressions at two budgets need not nest: for one four-state
   source both the deterministic and the stochastic information-bottleneck

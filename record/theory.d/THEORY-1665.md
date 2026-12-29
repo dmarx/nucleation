@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9nkgq
 title: 'Newspaper closures raise local borrowing costs'
+short_label: "Lost press, dearer debt"
 statement: >-
   Gao, Lee and Murphy (2020) find that after a local daily newspaper closes,
   a county's municipal borrowing costs rise by about 5 to 11 basis points in

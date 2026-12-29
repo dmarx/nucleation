@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpproc1
 title: 'Given that information-bottleneck optima at two budgets need not be nested, what condition on P(X, Y), beyond Y a function of X or X and Y both binary, guarantees that the coarser optimum is a (possibly noisy) function of the finer, X → Z₂ → Z₁, and how much is lost by forcing nesting when it fails?'
+short_label: "When do IB optima nest?"
 version: 3
 history:
 - version: 2

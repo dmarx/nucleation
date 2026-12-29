@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpepx9m
 title: 'Power law needs linear attachment plus entry'
+short_label: "Attachment needs entry"
 statement: >-
   Cumulative advantage gives a power law only in a particular form:
   attachment linear in current size together with continual entry of new

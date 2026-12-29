@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp5bi3h
 title: 'Can adding, removing, or reassigning organizational constraints cause a transition in the dimension or connectivity of the organization''s feasible response space?'
+short_label: "Constraint thresholds?"
 version: 1
 tags:
 - complex-systems

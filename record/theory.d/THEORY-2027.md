@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgjb4y
 title: 'Backprop loses plasticity over many tasks'
+short_label: "Backprop plasticity loss"
 statement: >-
   Dohare and colleagues show that networks trained by standard
   backpropagation on long sequences of new supervised tasks (Continual

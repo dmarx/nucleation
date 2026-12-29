@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdn4s2
 title: 'Cooperation domains factor only by relevance'
+short_label: "Cooperation scale split"
 statement: >-
   Questionnaire items written for morality-as-cooperation's seven domains
   form seven factors when rated for relevance to moral decisions, in the UK,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0jq5k
 title: 'Blackwell bounds what any receiver can use'
+short_label: "Blackwell caps receivers"
 statement: >-
   Blackwell's order bounds what a rendering makes possible for any receiver,
   and a given receiver's access is usable information relative to the rules

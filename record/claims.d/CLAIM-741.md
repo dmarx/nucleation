@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpol7nz
 status: Active
 title: 'Respecting a right is a property of policy'
+short_label: "Rights bind policies"
 statement: >-
   Whether an arrangement respects a right that protects a choice is a
   property of its policy over the protected choices, not of any realized

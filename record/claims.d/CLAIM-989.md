@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprcgr5
 title: 'Fixed relata leave the standard''s force relative'
+short_label: "Standards bind locally"
 statement: >-
   Alternative reading (b) of the constitutivism test: where an
   organization's own constitution fixes the standard a judgment about it is

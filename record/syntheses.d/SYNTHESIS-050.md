@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpg8tir
 title: 'Grant scoring decides if authority entrenches'
+short_label: "Grants and entrenchment"
 statement: >-
   Conferral among an organization's processes is any effect on another's
   share of future influence, and a grant is conferral through a maintained

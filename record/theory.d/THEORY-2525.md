@@ -10,6 +10,7 @@ promote_when: >-
   unigram model over tokens comes near optimal cross-entropy. Whether
   the account is right is not asserted.
 title: 'With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters'
+short_label: "Tokenizing aids unigrams"
 statement: >-
   Rajaraman, Jiao and Ramchandran find that transformers trained on
   characters from higher-order Markov sources can fail to learn them,

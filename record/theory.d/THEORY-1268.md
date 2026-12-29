@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnaoak
 title: 'Current precision costs at least 2k_B entropy'
+short_label: "Precision costs entropy"
 statement: >-
   In a nonequilibrium steady state of a thermodynamically consistent Markov
   jump network, the entropy produced while a current is counted, times the

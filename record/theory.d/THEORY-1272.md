@@ -15,6 +15,7 @@ promote_when: >-
   and not the LLC, or a fitted d_s that exceeds λ in converged networks.
   More fits of log R on log t with d_s defined by the fit cannot settle it.
 title: 'Late SGD weights drift sub-diffusively'
+short_label: "Late SGD sub-diffusion"
 statement: >-
   Late in training, SGD weights drift sub-diffusively, with displacement
   growing as a power of training time set by a spectral dimension and the

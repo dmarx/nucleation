@@ -15,6 +15,7 @@ promote_when: >-
   hypotheses in a trained network; a learning curve with a sharp drop
   cannot settle it, since other mechanisms produce those.
 title: 'Generalization error can jump at critical load'
+short_label: "Critical-load error jump"
 statement: >-
   In the thermodynamic limit, with examples and capacity growing together at
   fixed load, generalization error can jump discontinuously with the load

@@ -18,6 +18,7 @@ promote_when: >-
   regressions of edit success on tracing cannot settle it: that is the
   evidence it already rests on.
 title: 'Localizing a fact differs from editing it'
+short_label: "Locating isn't editing"
 statement: >-
   In transformer language models, locating where a forward pass carries
   information about a fact and finding where a weight edit best changes the

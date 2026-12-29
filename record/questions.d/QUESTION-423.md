@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphi77o
 title: 'Does an independent derivation or computation, on a network other than Rocks and Mehta''s two examples, confirm their generalized index theorem with prestress and heterogeneous stiffness, the identity of zero-displacement tensions with states of self-stress, the joint-symmetry rule for the forces that excite linear zero modes, and the redirection and localization of those forces by symmetry-breaking prestress?'
+short_label: "Prestress index theorem?"
 version: 1
 tags:
 - natural-sciences

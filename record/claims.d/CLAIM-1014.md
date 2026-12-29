@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp31b3v
 title: 'Harmony and singularity are independent'
+short_label: "Harmony vs singularity"
 statement: >-
   Harmonious integration and organizational singularity are independent: a
   correctable plurality with no overarching perspective is harmonious and

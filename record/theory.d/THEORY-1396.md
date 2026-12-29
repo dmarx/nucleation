@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphqo3c
 title: 'Coverage models moved toward explicit availability'
+short_label: "Coverage model evolution"
 statement: >-
   Mukhopadhyay and colleagues present static coverage models for emergency
   response as moving from deterministic models that treat a facility as

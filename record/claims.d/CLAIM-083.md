@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpnvxfj
 title: 'Fidelity preserves interaction possibilities'
+short_label: "Fidelity as interaction"
 statement: >-
   Pragmatic translation fidelity is the preservation, under corresponding
   communicative conditions, of the ways an utterance transforms

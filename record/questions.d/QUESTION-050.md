@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp816oh
 title: 'Does a communicative act''s identity split into a factor internal to the interpreter and a relational factor fixed by world and community, and which of the two must a translation preserve?'
+short_label: "Is act identity twofold?"
 version: 2
 history:
 - version: 2

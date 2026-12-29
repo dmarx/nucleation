@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpnozcu
 title: 'Merging fails on features without counterparts'
+short_label: "Unmatched merge features"
 statement: >-
   Merging models trained on different tasks from different initialisations
   fails where their features have no counterpart in the other model, and

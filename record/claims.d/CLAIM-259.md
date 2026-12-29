@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpz239h
 title: 'Decision term as positive risk increase'
+short_label: "Infidelity as added risk"
 statement: >-
   For report fidelity, the decision term should be the positive part of the
   risk increase on the same decision problem, with losses in [0, 1] and a

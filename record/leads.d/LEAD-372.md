@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpzyolj
 title: 'Train a small transformer on environments with hidden causal structure, some observationally equivalent and interventionally different, and track five tiers of prediction and self-direction across checkpoints'
+short_label: "Train on hidden causes"
 version: 2
 history:
 - version: 2

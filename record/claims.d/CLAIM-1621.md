@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6bim1
 title: 'Distributing alignment across an organization only relocates the alignment problem'
+short_label: "Alignment just relocates"
 statement: >-
   Distributing alignment's functions across a governed organization only
   relocates the alignment problem: the governing apparatus can itself

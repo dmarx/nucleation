@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpxq35n
 title: 'The record as its own apparatus'
+short_label: "Record as apparatus"
 version: 3
 date: '2026-12-02'
 history:

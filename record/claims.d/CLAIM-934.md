@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpphfb4
 title: 'Register evaluations by randomized perturbation'
+short_label: "Perturb to test uptake"
 statement: >-
   Whether an organization registers a process's evaluation can be measured
   without reading how the experimenter set it, as the response of the

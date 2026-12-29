@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpehubi
 title: 'Buchnera keeps only what its host lacks'
+short_label: "Buchnera's kept genes"
 statement: >-
   On Shigenobu and colleagues' genome of Buchnera sp. APS, the aphid
   symbiont keeps the genes for the amino acids its host cannot make and has

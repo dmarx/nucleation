@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpl13hb
 title: 'Synaptic plasticity alone can''t explain memory'
+short_label: "Memory beyond synapses"
 statement: >-
   Blackiston, Shomrat and Levin argue, from learned behaviour reported to
   survive brain remodelling in metamorphosing insects, regenerating planaria

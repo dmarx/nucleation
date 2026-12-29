@@ -12,6 +12,7 @@ promote_when: >-
   persistence after restored conditions counts only once slow transient
   succession is excluded (THEORY-136).
 title: 'Degraded feedbacks block restoration'
+short_label: "Feedbacks block recovery"
 statement: >-
   Where degradation has built biotic–abiotic feedbacks that hold the
   degraded state, such as invader-driven fire and nitrogen cycles, herbivory

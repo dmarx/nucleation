@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpeunrd
 title: 'The gut complex is constitutive of cognition'
+short_label: "Gut is part of cognition"
 statement: >-
   Boem, Greslehner, Konsman and Chiu (2024) argue that embodied accounts of
   cognition should include the "gut complex", the enteric nervous,

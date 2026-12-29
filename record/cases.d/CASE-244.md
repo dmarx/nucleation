@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp10ykm
 title: 'Toxoplasma gondii and ant-manipulating fungi'
+short_label: "Toxoplasma, zombie ants"
 statement: >-
   Toxoplasma gondii and the ant-manipulating fungi: parasites whose hosts
   behave in ways that favour the parasite's transmission, through the host's

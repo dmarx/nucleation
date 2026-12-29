@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprq0nb
 title: 'BERT anaphora: only CbD 2.0 gives one verdict'
+short_label: "BERT favours CbD 2.0"
 statement: >-
   On the BERT anaphora data only Contextuality-by-Default 2.0 gives a single
   verdict once signalling is allowed: the sheaf figure is that of a

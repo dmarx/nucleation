@@ -13,6 +13,7 @@ promote_when: >-
   replication argument, with the measure stated. The paper's own proof,
   already followed here, does not by itself promote the account.
 title: 'Value of information nonconcavity is an artifact'
+short_label: "Radner–Stiglitz artifact"
 statement: >-
   The Radner-Stiglitz nonconcavity of the value of information is an
   artifact of how the amount of information is measured: under a

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp1bwsn
 title: 'Translations differ by delivery frame'
+short_label: "Translation as framing"
 statement: >-
   What fundamentally distinguishes variations of a translation is the frame
   from which it is delivered

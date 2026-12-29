@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpildq9
 title: 'Do the concepts a language model''s workspace makes reportable across an Assistant episode share an episode-level mixture, so that an LDA-style admixture over J-lens readouts predicts their co-occurrence better than one persona selected per conversation and better than independent draws per position; does intervening on the inferred mixture change which concepts reach report while leaving the consumers that bypass the workspace unchanged; and if two models matched on persona distribution and mixture differ under such interventions, whose will-organization is that difference: the simulated Assistant''s, the network''s or the deployed system''s?'
+short_label: "Is J-space an LDA?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbrxww
 title: 'Mona Lisa on r/place was decided in a forum'
+short_label: "Mona Lisa by forum"
 statement: >-
   In one case study of the 2017 r/place Mona Lisa, what was added to or
   removed from the image was, once its forum opened, decided off the canvas,

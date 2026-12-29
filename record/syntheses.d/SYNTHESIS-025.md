@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmp3crnp
 title: 'When a distinction becomes a concept is open'
+short_label: "When concepts form"
 statement: >-
   When a learned distinction becomes a concept is open, and a candidate term
   holds the record's working answer: a concept is a reusable, consequential

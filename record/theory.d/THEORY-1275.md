@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzcsl4
 title: 'SGD transitions only partly match the posterior'
+short_label: "SGD vs posterior phases"
 statement: >-
   In the toy model of superposition, at the paper's one SGD setting, the
   Bayesian counterparts of the observed training chain 4⁺⁺⁻ → 4⁺ → 5 → 5⁺

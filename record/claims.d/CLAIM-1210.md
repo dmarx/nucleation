@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0d1fq
 title: 'Implicit contracts form without agreement'
+short_label: "Implicit contracts form"
 statement: >-
   Contracts include implicit ones: an unspoken understanding can form as
   expectations and assumptions built on consistently observed behaviour

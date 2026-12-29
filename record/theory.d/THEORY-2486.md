@@ -11,6 +11,7 @@ promote_when: >-
   with the historical cases they give. Whether the account is right is
   not asserted.
 title: 'Organizations emerge as autocatalytic multiple networks'
+short_label: "Autocatalytic networks"
 statement: >-
   Padgett and Powell propose that organizations and markets emerge as
   autocatalytic networks, sets of production rules, skills and relations

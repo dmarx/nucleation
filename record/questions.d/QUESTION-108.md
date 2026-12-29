@@ -6,6 +6,7 @@ formerly:
 title: When a structured record does better than a summary, a transcript or a posterior
   on revision tasks, is it because it retains more, because what it retains is easier
   to reach, or because the operations a reviser needs are easier to perform on it?
+short_label: "How records aid revision"
 version: 3
 history:
 - version: 3

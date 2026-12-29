@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpiteyb
 title: 'Resolution is several resolutions, observational, representational, evaluative, transformational, developmental and temporal, which need not develop together'
+short_label: "Resolution is plural"
 statement: >-
   The resolution of an organization is not one quantity: what it can
   observe, what it represents, what it can evaluate, what it can

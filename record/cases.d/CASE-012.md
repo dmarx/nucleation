@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpcc78z
 title: 'The modernized refrains of Henley''s Villon'
+short_label: "Modern Villon refrains"
 version: 1
 standing: fictional
 kind: thought-experiment

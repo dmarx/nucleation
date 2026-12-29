@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdwfva
 title: 'Defeat tests treat audience variance as noise'
+short_label: "Audiences aren't noise"
 statement: >-
   The defeat tests pool unnamed judges and treat their disagreement as
   noise, though the theory makes the act partly constituted by its audience;

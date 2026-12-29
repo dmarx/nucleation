@@ -6,6 +6,7 @@ formerly:
 title: Decide whether to revise the training-family shortcut claim as A18
   §2 proposes, rewording "it does harm exactly where" and naming "the validated
   family" in its remedies
+short_label: "Reword shortcut harm?"
 stage: specified
 delegation: human
 method:

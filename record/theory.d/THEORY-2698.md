@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8pl4u
 title: 'Control exploits feedback loops, not clamped variables'
+short_label: "Control needs free loops"
 statement: >-
   Weinberger (2026) holds that a control system uses a feedback loop at a
   shorter time scale to make a causal relation at a longer one, as the

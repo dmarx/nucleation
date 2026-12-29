@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprft5t
 title: 'Bisimulation metric estimable without a model'
+short_label: "Model-free bisimulation"
 statement: >-
   The bisimulation metric between two finite Markov chains with observed
   states and a known cost bounded by 1 can be estimated without a transition

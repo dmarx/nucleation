@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpccx4i
 title: 'Partner violence types differ by control context'
+short_label: "Partner abuse: 4 types"
 statement: >-
   Johnson argues that partner violence comprises distinct types defined by
   the couple's control context rather than by the violence, intimate

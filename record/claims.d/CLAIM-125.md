@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnyfix
 title: 'Two open problems for cover-changing transport'
+short_label: "Cover-changing transport"
 statement: >-
   Directed transport between empirical models whose covers change has two
   open problems: when it preserves decision-relevant information, and how it

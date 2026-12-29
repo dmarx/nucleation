@@ -16,6 +16,7 @@ promote_when: >-
   from the ideal. Further second-hand summaries of the book, and more
   endorsements of comparative justice, cannot settle it.
 title: 'Rawls is incomplete, not transcendentalist'
+short_label: "Rawls merely incomplete"
 statement: >-
   Rawls's theory of justice is transcendental only in the formal sense that
   its principles state when a society is perfectly just; it already yields

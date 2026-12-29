@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkfnig
 title: 'Trade-off form can witness contextuality'
+short_label: "Predictability trade-off"
 statement: >-
   For a state whose four-state reflection orbit is realizable, generalized
   noncontextuality bounds two binary predictabilities by |⟨X⟩| + |⟨Z⟩| ≤ 1,

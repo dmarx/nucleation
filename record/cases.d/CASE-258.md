@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjrrhk
 title: 'Fairy circles in Sun''s kernel model, rerun'
+short_label: "Fairy circles rerun"
 statement: >-
   Fairy circles in Sun and colleagues' shrub–grass kernel model, rerun: the
   hollow rings are made by the kernel contraction imposed by hand, with or

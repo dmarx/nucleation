@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2npho
 title: 'Conditional normative results need not wait on a foundational theory of which standards are justified'
+short_label: "Norm grounds can wait"
 statement: >-
   The record's normative and architectural results can be stated
   conditionally, given justified requirements, and published without a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp2p39p
 title: 'Keeping the proposition does not keep the act'
+short_label: "Act beyond proposition"
 statement: >-
   Keeping the proposition does not keep the act: renderings that keep it can
   perform a different act, a rendering judged to keep the act while changing

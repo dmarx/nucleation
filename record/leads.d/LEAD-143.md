@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpptm0r
 title: 'Measure whether the features of model soups and SWA iterates equal the average of their members'' features, and the barrier after alignment against depth at fixed width, including in transformers'
+short_label: "Measure soup features"
 version: 2
 history:
 - version: 2

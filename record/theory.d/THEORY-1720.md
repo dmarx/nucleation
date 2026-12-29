@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzg8u7
 title: 'Users deserve a say in recommender goals'
+short_label: "Users' say in feed goals"
 statement: >-
   Naudts, Helberger, Veale and Sax (2025) argue that because recommender
   systems on very large online platforms perform a public function, their

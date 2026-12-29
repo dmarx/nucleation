@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpdk9nd
 title: 'Fidelity is relative to receivers and tasks'
+short_label: "Fidelity for receivers"
 statement: >-
   Fidelity is relative to receivers and tasks: Blackwell's order on
   rendering procedures sets the ceiling a rendering puts on report

@@ -15,6 +15,7 @@ promote_when: >-
   different parcellation. Further reviews by the same group cannot settle
   it.
 title: 'Visceromotor regions form one intrinsic system'
+short_label: "One visceromotor system"
 statement: >-
   The brain's visceromotor and interoceptive regions form one intrinsic
   system that reproduces their tract-traced anatomy and contains the hubs of

@@ -18,6 +18,7 @@ promote_when: >-
   (anterior cingulate, midbrain neuromodulators, lateral prefrontal
   cortex) is not part of the claim.
 title: 'Prediction error spikes mark event boundaries'
+short_label: "Surprise splits events"
 statement: >-
   Event boundaries are perceived where perceptual prediction error rises
   transiently; at those points working-memory event models are reset and

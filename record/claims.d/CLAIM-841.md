@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsr8r4
 title: 'A power law alone does not indicate criticality'
+short_label: "Power law ≠ criticality"
 statement: >-
   A power law or a scale-invariant law does not by itself indicate
   criticality: symmetry, flux, growth, coarsening, geometry and broad

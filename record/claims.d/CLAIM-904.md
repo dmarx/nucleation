@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjwc0h
 title: 'Compensation does not need a block'
+short_label: "Non-blocks compensate"
 statement: >-
   Compensation under a sustained load does not need a block: in a phi4
   lattice kink and in the locked cluster of a uniformly coupled Kuramoto

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp1jy98
 title: 'Have the DNA-origami folding-pathway and thermodynamic results that the record holds from single groups been reproduced independently: the order in which staple domains bind and the compacted intermediate, where folding nucleates under changed staple concentrations, the design aggregates that order defectivity, the asymmetric hysteresis and the nucleation barrier of domain-level models, and single-fold stability and blocking by excess staple?'
+short_label: "DNA folding confirmed?"
 version: 2
 history:
 - version: 2

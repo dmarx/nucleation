@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp7t3cw
 title: 'Diffusion is a test case for pragmatic transport'
+short_label: "Diffusion as test case"
 statement: >-
   Conditional generation is a case for the pragmatic-transport theory and
   not a realization of it: adding scores composes two conditions exactly

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpd26fs
 title: "Do real groups whose members update by averaging reach a settled estimate that moves away from the truth as the largest influence weight grows, as DeGroot's model predicts?"
+short_label: "DeGroot in real groups?"
 version: 1
 tags:
 - network-science

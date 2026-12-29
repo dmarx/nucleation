@@ -18,6 +18,7 @@ promote_when: >-
   effectively neutral, or if beneficiaries spread until the function is
   lost from the community.
 title: 'Leaky-function loss evolves by plain selection'
+short_label: "Leaks breed dependence"
 statement: >-
   Losing a costly function whose product leaks to neighbours is favoured by
   ordinary individual selection in large free-living microbial populations,

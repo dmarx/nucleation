@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpptl3y
 title: 'Shared constraint stabilizes equal authority'
+short_label: "Shared curb keeps parity"
 statement: >-
   In ḋ = (α − κ)d − βd³, with d the difference between two parties' shares
   of authority, α their self-reinforcement and κ a constraint that bears on

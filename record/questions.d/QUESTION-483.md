@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmpk7u3e
 status: Open
 title: "Does the record's organizational account only supplement contractualism, or does it show an allocation or transformation of normative powers that reasonable rejection cannot explain without importing principles of standing or authority?"
+short_label: "Reply to contractualism?"
 version: 3
 history:
 - version: 2

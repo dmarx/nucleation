@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpovy47
 title: 'Cross-modal renderings can improve access'
+short_label: "Images can reveal stance"
 statement: >-
   Cross-modal reconstruction often improves a receiver's access to an
   implicit communicative relation beyond the text-only baseline, as when

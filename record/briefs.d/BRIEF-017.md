@@ -2,6 +2,7 @@
 number: 17
 status: Active
 title: Repair missing provenance edges
+short_label: "Repair provenance edges"
 slug: provenance-repair
 summary: adding missing `grounds` and `corroborates` edges so claims credit their
   prior literature

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmrmfy
 title: 'Where deception raises private margins, assurance must constrain the ad auction rather than enter it as one performance signal'
+short_label: "Ad quality as constraint"
 statement: >-
   Deception can raise a seller's private margin, by avoiding costs honest
   producers bear or by promising what they cannot; where that gain exceeds

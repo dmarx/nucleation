@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxim6p
 title: 'Data favour inactive sources at zero residual'
+short_label: "No residual, source off"
 statement: >-
   In infinite sparse factor analysis, where a binary mask says whether a
   source is active at a data point and an independent Gaussian value says

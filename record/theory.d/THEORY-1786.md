@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpqb5z0
 title: '620 LLM ontology updates from 10-Q filings'
+short_label: "10-Q ontology updates"
 statement: >-
   The TRACE-OU-Bench card (2026) describes 620 LLM-generated ontology-update
   proposals from SEC 10-Q filings of 2016–2026

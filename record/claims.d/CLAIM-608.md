@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpp3odb
 title: 'History is a further relatum of judgment'
+short_label: "Judgments index history"
 statement: >-
   The histories that judgments about an organization's continuity, reform or
   obligations depend on add a relatum to the judgment beside its standpoint,

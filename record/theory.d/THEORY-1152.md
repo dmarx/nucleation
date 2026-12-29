@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptcy1h
 title: 'Strongest GW lower bound has a closed form'
+short_label: "Closed-form GW bound"
 statement: >-
   Between two weighted directed networks with node measures, the
   Gromov–Wasserstein distance is bounded below by a hierarchy of invariants,

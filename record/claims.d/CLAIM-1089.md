@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpew899
 title: 'Rescaling changes the procedure, not the learner'
+short_label: "Rescaling keeps learner"
 statement: >-
   A function-preserving rescaling before fine-tuning is a change of the
   fine-tuning procedure and not of the learner, since gradient descent on

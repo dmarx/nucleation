@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqtbzj
 title: "From generic small initialization, does gradient flow on a symmetrized Barlow Twins loss with a linear or fixed-kernel model follow the aligned trajectory, learning the top eigenvectors one at a time in order of eigenvalue?"
+short_label: "Barlow Twins unaligned?"
 version: 1
 tags:
 - representation-learning

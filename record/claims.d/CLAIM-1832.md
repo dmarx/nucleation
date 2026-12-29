@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzw9jv
 title: 'Developmental guidance can be compiled into an organization''s dispositions, which then serve without the model that produced them, so intelligence can make itself obsolete unless the organization stays susceptible to evidence that its compiled guidance has failed'
+short_label: "Compiled advice can fail"
 statement: >-
   Earlier evaluation of developmental possibilities can become embodied in
   retained dispositions, such as a researcher's sensitivity to promising

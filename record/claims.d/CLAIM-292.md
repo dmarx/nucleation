@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp23r9z
 title: 'Belief-dependent retrieval is not itself bias'
+short_label: "Adaptive search not bias"
 statement: >-
   Retrieval that depends on current belief is not a bias in itself: adaptive
   search can be rational when inference accounts for how the evidence was

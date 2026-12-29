@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqpfvh
 title: 'Recognition follows maintainers, not the name'
+short_label: "Forks follow maintainers"
 statement: >-
   In contested open-source successions the community's recognition followed
   the maintainers and not the name: where the creator or the body of core

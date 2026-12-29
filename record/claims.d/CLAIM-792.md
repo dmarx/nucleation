@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmtv1b
 title: 'Noticing misfits delegated, not revision'
+short_label: "Misfit-hunting delegated"
 statement: >-
   In this record the noticing of grammar misfits moved from incidental to
   procedural, from filing agents who met a missing word to review procedures

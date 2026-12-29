@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpliavq
 title: 'The castle topic across eigenmodes'
+short_label: "The castle topic"
 statement: >-
   The monograph's castle topic, persistent across refinement by
   construction, persists as no eigenmode: in its rank-2 and rank-3

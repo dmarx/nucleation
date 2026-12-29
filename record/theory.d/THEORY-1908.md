@@ -10,6 +10,7 @@ promote_when: >-
   across tasks between the start model's pass@128 and its gain, with the
   gain nil or negative on math.
 title: 'Prolonged RL can expand pass@k beyond base'
+short_label: "Long RL expands reach"
 statement: >-
   Liu and colleagues report that more than 2,000 steps of RL on a diverse
   task suite, with decoupled clipping and dynamic sampling, a KL penalty and

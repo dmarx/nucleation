@@ -19,6 +19,7 @@ promote_when: >-
   Liao et al.'s closed forms and MNIST-like data cannot settle it: that
   checks the formulas, not that the peak is the divergence.
 title: 'Ridge removes the double-descent peak'
+short_label: "Ridge vs double descent"
 statement: >-
   In random-features ridge regression the double-descent peak is a
   divergence of the test error at the interpolation threshold 2N = n as the

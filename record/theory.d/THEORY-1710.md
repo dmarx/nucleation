@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpv6d66
 title: 'Protect any data that infers mental states'
+short_label: "Protect mental data"
 statement: >-
   UNESCO's Recommendation on the Ethics of Neurotechnology (2025) extends
   protections for autonomy, freedom of thought and mental privacy from

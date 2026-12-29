@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2e8d8
 title: 'Authoritarian susceptibility can rise without a change in democratic commitments'
+short_label: "Autocracy without assent"
 statement: >-
   A society can remain sincerely committed to democracy while becoming more
   vulnerable to authoritarian consolidation: where resource allocation

@@ -6,6 +6,7 @@ formerly:
 title: Decide whether joint persistence reached by adaptation answers the
   question of developing a repertoire that makes infeasible demands jointly
   feasible
+short_label: "Adapting makes feasible?"
 stage: specified
 delegation: human
 method:

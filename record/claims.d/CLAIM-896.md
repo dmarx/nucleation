@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpalxab
 title: 'Signalling bias costs power, not validity'
+short_label: "CbD bias costs power"
 statement: >-
   In a Contextuality-by-Default test on free binary answers, estimated
   signalling is biased upward when true signalling is small, so a detection

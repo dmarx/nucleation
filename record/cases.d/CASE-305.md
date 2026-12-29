@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpykltu
 title: 'Site percolation and Reed–Frost cluster sizes'
+short_label: "Percolation and epidemic"
 statement: >-
   Cluster sizes in two-dimensional site percolation and final sizes of a
   small Reed–Frost epidemic, below and above their thresholds

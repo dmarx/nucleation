@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8r2a9
 title: 'Paper arguments can be modelled as a graph'
+short_label: "Paper argument graphs"
 statement: >-
   - **Sentence**: Song, Cheng, Zhou and Wang (2022) model the argumentation
   of scientific papers as a knowledge graph of typed argumentation units

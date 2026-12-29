@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpvmjgd
 title: 'Interacting accumulators on an influence network'
+short_label: "Networked accumulators"
 statement: >-
   Interacting accumulators on an influence network: if each perspective's
   continuous support for one of two interpretations follows dxᵢ = [dᵢ − λxᵢ

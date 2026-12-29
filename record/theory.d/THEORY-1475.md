@@ -21,6 +21,7 @@ promote_when: >-
   is found to match the Maori text, not only Best's abridged translation.
   The modern claims are filed as Mauss's argument and need no further test.
 title: 'Gifts oblige giving, receiving and returning'
+short_label: "Gifts oblige a return"
 statement: >-
   On Mauss's comparative account, gifts in archaic societies are voluntary
   in form but obligatory to give, to receive and to return. In Maori law the

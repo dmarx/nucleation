@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj6rbi
 title: 'Class repair lifts the overload ceiling from μ/λ to min(1, kμ/λ)'
+short_label: "Class repair fixes more"
 statement: >-
   Where valid challenges arrive at rate λ, review resolves them at rate μ <
   λ, and a review of a challenge that stems from a defective rule can

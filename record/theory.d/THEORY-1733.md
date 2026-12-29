@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4d13i
 title: 'Gated ontology evolution lifts data agents'
+short_label: "Gated ontology evolution"
 statement: >-
   Chong et al. (2026) report that EvoOntology, an agent-facing ontology with
   content, schema and tool layers that an evolution agent revises by

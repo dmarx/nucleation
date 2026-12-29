@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqtrh6
 title: 'Compare sponsored and organic-first results on navigational queries for interception of an already selected destination'
+short_label: "Test search interception"
 version: 1
 stage: idea
 method:

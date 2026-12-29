@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqmwur
 title: 'Hedonism is a regime that grants consummatory feedback authority, not an objective'
+short_label: "Hedonism as governance"
 statement: >-
   Hedonism is better characterized by which processes are authorized to
   revise an agent's motivational ordering, and on what timescale, than by

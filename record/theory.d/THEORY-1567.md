@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2nd2j
 title: 'Significance, persistence, contingency multiply'
+short_label: "Long-term value formula"
 statement: >-
   MacAskill, Thomas and Vallinder factor the change in value an event makes
   through a feature of the world as significance times persistence times

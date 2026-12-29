@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp16lc7
 title: 'An evaluative ordering need not potentiate activity, so taste and affect are different structures'
+short_label: "Taste is not affect"
 statement: >-
   A consummatory ordering, which differentiates realized encounters
   evaluatively, an activation field, which says which classes of activity

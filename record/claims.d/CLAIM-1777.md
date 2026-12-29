@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpldpqm
 title: 'Making the governing configuration a state with its own input channels separates controlling an organization from controlling the relationships through which it can be controlled, and an organization can gain the first while losing the second'
+short_label: "Reach up, self-rule down"
 statement: >-
   If an organization's governing configuration g is given its own
   dynamics, ġ = H(g, x) + D_s(g)a + D_e(g)b, beside its state's, ẋ = F(x,

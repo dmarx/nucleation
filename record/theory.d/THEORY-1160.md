@@ -12,6 +12,7 @@ promote_when: >-
   current plan can be seen to fail. Further wins on the same benchmarks,
   by similar margins, do not settle it.
 title: 'Plan-gradient queries beat other active rules'
+short_label: "Plan-gradient queries"
 statement: >-
   Choosing which source objects to have an oracle match, by the derivative
   of a proxy utility of the entropic transport plan (its nearness to a

@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpgzz38
 title: 'Construct a nucleus that, once formed, takes part in producing or repairing the constraints of its own formation, and measure when the loop closes'
+short_label: "Build self-made nucleus"
 version: 3
 history:
 - version: 2

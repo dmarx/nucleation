@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpqq6jz
 title: 'The Brookhollow Apartments fire, Wichita'
+short_label: "Brookhollow fire"
 statement: >-
   The Brookhollow Apartments fire, Wichita, 2023: a mayday after a stair
   roof collapses on two companies opens a second emergency inside a search

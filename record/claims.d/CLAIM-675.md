@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6wuql
 title: 'Assess support by capability trajectory'
+short_label: "Judge support over time"
 statement: >-
   Two forms of support that give a party the same capabilities now can leave
   it different capabilities later: where capacity is learned by doing and

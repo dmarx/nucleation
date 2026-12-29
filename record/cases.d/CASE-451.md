@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpenx6a
 title: 'Family policing under a protective mandate'
+short_label: "Family policing"
 statement: >-
   The U.S. child welfare system, as Roberts reports it, investigates a large
   share of Black families, removes children mostly over neglect bound up

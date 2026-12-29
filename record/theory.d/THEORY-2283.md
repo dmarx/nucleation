@@ -12,6 +12,7 @@ promote_when: >-
   the authors' own simulation re-run, nor by a finding of stock-outs
   caused by central shortage.
 title: 'Zambian stock-outs came from replenishment rules'
+short_label: "Reorder-rule stock-outs"
 statement: >-
   Leung, Chen, Yadav and Gallien find, from stock cards in 145 Zambian
   clinics and a validated simulation, that stock-outs of

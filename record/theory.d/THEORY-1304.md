@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp37m50
 title: 'LDA draws a topic per word, a mixture per doc'
+short_label: "LDA: a topic per word"
 statement: >-
   In latent Dirichlet allocation each document draws its own topic mixture
   from a Dirichlet shared across the corpus and draws a topic afresh for

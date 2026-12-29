@@ -16,6 +16,7 @@ promote_when: >-
   global regime. Examples from organisms, which the paper already gives,
   cannot settle it.
 title: 'Closure both stabilizes and propagates variation'
+short_label: "Closure and variation"
 statement: >-
   Mossio, Montévil and Longo argue that closure of constraints both
   stabilizes and propagates variation: it regenerates each constraint beyond

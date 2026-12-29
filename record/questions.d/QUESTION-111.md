@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmpviyn9
 title: Which communicative distinctions remain recoverable by a bounded interpreter
   after a rendering, and how does the cost of recovering them change under framing?
+short_label: "Recoverable on a budget?"
 version: 1
 tags:
 - pragmatics

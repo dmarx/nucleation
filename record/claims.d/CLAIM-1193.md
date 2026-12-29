@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx9nrj
 title: 'Possibility and realization are separate'
+short_label: "Possible isn't realized"
 statement: >-
   Possibility and realization are separate dimensions of a regulatory
   regime: its compatibility complex says which sets of public demands some

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpikr36
 title: 'Search for studies of context sampling after cued trauma recall in PTSD against trauma-exposed controls, and for exposure-matched intervention contrasts'
+short_label: "Find PTSD gaze studies"
 version: 1
 stage: idea
 delegation: agent

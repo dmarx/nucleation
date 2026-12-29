@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprq1cq
 title: 'Run the improver-improving collective with its evaluation battery under different disclosure regimes, to see whether an unchanged battery loses its ability to tell real improvement from accommodation'
+short_label: "Test disclosure regimes"
 version: 2
 history:
 - version: 2

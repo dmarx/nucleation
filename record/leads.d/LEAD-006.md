@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphfbq0
 title: 'Investigate task composition: whether a structure learned for one task lowers the cost of later tasks composed on it, with learners matched on first-stage performance, looking first for prior research that already runs the experiment'
+short_label: "Study task composition"
 version: 2
 history:
 - version: 2

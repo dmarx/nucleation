@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp24fw0
 title: 'Only the actor testifies on the Juggernaut line'
+short_label: "Juggernaut: actor's word"
 statement: >-
   The only production testimony found on how the Juggernaut line reached the
   film is the actor's: the director had seen the fan redub online and phoned

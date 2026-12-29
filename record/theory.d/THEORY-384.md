@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpry4qh
 title: 'α-pruned graphs make greedy NN search provable'
+short_label: "α-pruned graph guarantee"
 statement: >-
   A nearest-neighbour graph built by pruning each point's links against all
   other points with a factor α > 1, so that from every point some link is α

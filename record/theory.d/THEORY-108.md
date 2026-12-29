@@ -22,6 +22,7 @@ promote_when: >-
   estimate) that separates the cases, since that would bear on why
   curvature fails, not on whether global structure predicts.
 title: 'Connectivity, not flatness, predicts accuracy'
+short_label: "Connected beats flat"
 statement: >-
   Across load and temperature, the connectivity and output similarity of
   independently trained solutions predict test accuracy where endpoint

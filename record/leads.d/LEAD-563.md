@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow037
 title: Decide whether the direction-of-fit term says which reading of a requirement
   already met it means, Searle's world to word or the term's descriptor
+short_label: "Fit when already met?"
 stage: specified
 delegation: human
 method:

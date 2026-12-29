@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpruupf
 title: 'Organizations that build influence infrastructure can acquire influence over the institutions that govern it'
+short_label: "Builders sway regulators"
 statement: >-
   Organizations that develop consequential infrastructure for exercising
   influence can also acquire capabilities for influencing the institutions

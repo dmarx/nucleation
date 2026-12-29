@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0s0qo
 title: "A cooperation's requirements are formalized incrementally, so what its schema must distinguish grows with use"
+short_label: "Schemas grow with use"
 statement: >-
   What a cooperation requires of a memory or record is in large part tacit
   when the cooperation begins, and is made stateable in use, a step at a

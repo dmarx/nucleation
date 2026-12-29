@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpqvj8f
 title: 'Function-vector heads drive few-shot ICL'
+short_label: "ICL by function vectors"
 statement: >-
   Yin and Steinhardt show that, in twelve language models from 70M to 7B
   parameters, few-shot in-context accuracy depends mainly on function-vector

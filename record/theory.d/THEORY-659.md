@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwx87w
 title: 'State-attributed FIMI channels are a small core'
+short_label: "State FIMI core is small"
 statement: >-
   In the EEAS's 2024 sample of 505 foreign information manipulation
   incidents, the overt state voice is a small core: of the 2,055 channels

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpz8xkx
 title: 'What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses?'
+short_label: "What may records forget?"
 version: 1
 tags:
 - information-retrieval

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpc1lto
 title: 'The foster is not shown to be part of the gravida'
+short_label: "Fetal parthood unproven"
 statement: >-
   Geddes (2022) argues that Kingma's case that the foster is part of the
   gravida fails, because her four organism-delineation criteria are either

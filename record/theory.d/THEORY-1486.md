@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmcnzn
 title: 'Graduation programme gains outlast support'
+short_label: "Graduation aid lasts"
 statement: >-
   Banerjee, Duflo, Goldberg, Karlan, Osei, Parienté, Shapiro, Thuysbaert and
   Udry find, in six randomized trials, that a time-limited bundle of a

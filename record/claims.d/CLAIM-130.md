@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2i7yj
 title: 'Telling is not changing the situation'
+short_label: "Vignettes only inform"
 statement: >-
   Telling an interpreter about a communicative situation, do(I = a), is a
   different intervention from changing the situation, do(S = s): only a

@@ -14,6 +14,7 @@ promote_when: >-
   x^(−1∓√(2λ)) in the zero-drift case. Not met by a proof of Kesten's
   theorem, which the title does not assert.
 title: 'Multiplicative growth can yield power laws'
+short_label: "Growth yields power laws"
 statement: >-
   Mitzenmacher traces preferential attachment from Yule and Simon to the
   Web-graph models and Gibrat's multiplicative process to the lognormal, and

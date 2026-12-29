@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpyesgg
 title: 'How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent?'
+short_label: "What marks exploitation?"
 version: 6
 history:
 - version: 6

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpq7bvl
 title: 'Resource amount does not fix assembly success'
+short_label: "Resources and assembly"
 statement: >-
   Whether an assembly reaches its target is not fixed by how much resource
   it has: a resource that also sets the costs it pays, as heat does, gives a

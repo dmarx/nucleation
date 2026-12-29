@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow059
 title: Decide whether the learning term takes version 3, asking each claim
   that uses it to say whether the retention it means is localized or identified-but-distributed
+short_label: "Split learning's sense?"
 stage: specified
 delegation: human
 method:

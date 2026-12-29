@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmzijj
 title: 'Under what conditions is an organizational perspective constitutive of an agent''s practical organization, rather than one of the perspectives that influence the agent, and can a perspective be agentic in its own right under the record''s competing criteria of agency?'
+short_label: "Which views make agents?"
 version: 2
 history:
 - version: 2

@@ -11,6 +11,7 @@ promote_when: >-
   interests, and that costly competition toward the out-group appears only
   when interests conflict or are perceived to.
 title: 'In-group cooperation can fuel intergroup conflict'
+short_label: "Cooperation can divide"
 statement: >-
   Human cooperation is readily sustained between individuals, above all in
   dyads, through precise reciprocity, empathy and a partner who cannot be

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpetkqm
 title: 'Roles are understood only in joint collaboration'
+short_label: "Roles need joint goals"
 statement: >-
   Tomasello argues that a participant can understand a social role only
   inside cooperation structured by shared intentionality, a joint goal with

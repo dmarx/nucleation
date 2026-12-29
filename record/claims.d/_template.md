@@ -12,6 +12,11 @@ status: Proposed
 # One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: What the record holds, stated as a finding
 
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-032 says how to write one.
+short_label: ''
+
 version: 1
 
 # thesis | counter | granted | disclaimed | supposed — whose voice this is

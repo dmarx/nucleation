@@ -16,6 +16,7 @@ status_note: >-
 formerly:
 - CLAIM-tmprti7p
 title: 'Taking part can precede reinterpretation'
+short_label: "Taking part can reframe"
 statement: >-
   An interaction can make available a way of relating that its participants'
   operative perspectives did not hold, by giving each a role to enact in it,

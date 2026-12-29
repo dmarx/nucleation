@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphp5nw
 title: 'Measure justificatory significance and reconstruction burden in a change history'
+short_label: "Measure lost rationale"
 version: 2
 history:
 - version: 2
