@@ -111,9 +111,6 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
-          # The default is one day. Agents that can't reach the site read
-          # this artifact (QUERYING.md), and a quiet day uploads no new one.
-          retention-days: 7
 
   # Separate from the build because it is the only job that needs to write.
   deploy:

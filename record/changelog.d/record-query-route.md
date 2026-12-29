@@ -5,4 +5,3 @@
 ### Changed
 
 - Checking whether an idea is already held uses the site's search and links, not grep alone, in the `read-and-file` and `run-lead` skills, [BRIEF-004](record/briefs.d/BRIEF-004.md) and [BRIEF-017](record/briefs.d/BRIEF-017.md).
-- The Pages build stays downloadable for seven days instead of one.
