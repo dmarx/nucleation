@@ -39,7 +39,8 @@ The anthology met the same problem and now has a label on every document (its
   `scratch/tools/short_labels.py` prints the worksheet, checks the labels and
   writes them.
 - **A label is a name, not the claim.** It must not suggest the opposite of what the
-  document says, nor assert what the record has retired.
+  document says, nor assert what the record has retired. It may drop a hedge, which
+  the title keeps.
 - **It is optional until every document has one**, and then required. The graph shows
   the code of a document without one, so labels can arrive in batches.
 
@@ -56,7 +57,7 @@ The anthology met the same problem and now has a label on every document (its
 ## Consequences
 
 - The first application is a pilot of 367 documents across every kind but
-  POSTMORTEM, filed with this decision. The lead read each label against its title and changed 16. A
+  POSTMORTEM, filed with this decision. The lead read each label against its title and changed 15. A
   second worker labelled 39 of the documents blind: 10 came out the same, and most of
   the others named the same subject in other words. So a label is one good name among
   several, and is reviewed for what misleads, not for agreement.

@@ -45,7 +45,8 @@ paper), so a label need not. Give every document on the sheet a label.
    problem", "Discursive dilemma"). Do not coin a term or an acronym. Take a name
    only from the sheet, the document or a close reading of it.
 4. **Not mislead.** A label is too short to be the claim, but it may not suggest
-   the opposite, nor drop a "not" or a "may" that the claim turns on.
+   the opposite, nor drop a "not" the claim turns on. A hedge ("may", "in part",
+   "tends to") can go: the title keeps it.
 5. **Not assert what the record has retired.** The graph does not show status. A
    document whose status is Rejected or Superseded gets the name of its idea, a
    noun phrase. A duplicate is named as one: "Marionette case (dup)".
@@ -71,8 +72,7 @@ paper), so a label need not. Give every document on the sheet a label.
 - **THEORY, an account it has read**: the finding, with its verb if it fits
   ("Plans need strong goals").
 - **CLAIM**: what the record holds, with its verb if it fits ("Promises bind
-  successors"). When a "can" or "may" does not fit beside the verb, drop the verb
-  and name the idea.
+  successors").
 - **QUESTION**: the question, cut down ("Can groups have beliefs?").
 - **ARG, an argument**: its route, not its conclusion: the claim it concludes is
   beside it. Make the route say the subject ("From base-model scaling", not
@@ -130,8 +130,8 @@ From the pilot here, 367 documents:
 ## Changes
 
 - v2 (2026-12-29): after the pilot. A decision lead is a question; an argument's
-  route says its subject; a claim whose hedge does not fit is a noun phrase; terms
-  get a capital; RLHF and SEO are allowed; labels are saved with each part read,
+  route says its subject; a hedge may be dropped, at the owner's word; terms get
+  a capital; RLHF and SEO are allowed; labels are saved with each part read,
   since no worker kept to 25 documents at a time.
 - v1 (2026-12-29): adapted from the anthology's (its fifth revision) for this
   record's kinds.
