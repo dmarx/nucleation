@@ -1,0 +1,62 @@
+---
+status: Proposed
+title: 'Every document in the graph has a short label'
+short_label: "Short graph labels"
+version: 1
+tags:
+- record
+date: '2026-12-29'
+summary: >-
+  At the owner's word, a `short_label` field, 24 characters at most, names a
+  document where its title is too long. The graph on a document's page shows it in
+  place of the code. Delegated workers write it under BRIEF-032, and a close
+  reading takes its paper's. It is optional until every document has one, and then
+  required, as in the anthology. Rejected: cutting titles, and requiring the field
+  from the start.
+---
+
+# ADR-tmpoi811: Every document in the graph has a short label
+
+## Context
+
+A document's page draws it among up to ten documents it is linked to. Each dot
+showed its code, so the drawing said how many documents were linked and of what
+kind, and nothing about what they were. Titles here are statements, and few fit
+under a dot.
+
+The anthology met the same problem and now has a label on every document (its
+ANTH-ADR-076). The owner asked for the same here on 2026-12-29.
+
+## Decision
+
+- **`short_label` is a field on every kind that can be a dot**, and
+  `graph.label_by` names it. It is at most 24 characters, which is where mantle
+  cuts, and unique within a kind. LINE and WORK documents have none: the graph
+  does not draw `line` or `works`.
+- **A close reading's label is its paper's**, derived, as its tags are.
+- **BRIEF-032 says how to write one.** A worker reads a worksheet of titles,
+  statements and links and proposes labels; it changes no document.
+  `scratch/tools/short_labels.py` prints the worksheet, checks the labels and
+  writes them.
+- **A label is a name, not the claim.** It must not suggest the opposite of what the
+  document says, nor assert what the record has retired.
+- **It is optional until every document has one**, and then required. The graph shows
+  the code of a document without one, so labels can arrive in batches.
+
+## Alternatives considered
+
+- **Cut the title at 24 characters.** Titles here begin with their subject or their
+  condition, so neighbours in one line of argument would share a cut title.
+- **Require it from the start.** Every pull request would fail until some 12,000
+  documents were labelled, and many are open at any time.
+- **Label only what a graph draws.** About 1,600 works are linked to nothing but
+  their reading and appear in no graph. They can come last; a link added later puts
+  them in one.
+
+## Consequences
+
+- A dot no longer says its code. Pointing at it shows the title, and the lists beside
+  the graph give every code.
+- A document retired later may need a new label, since the graph does not show status.
+- The script is a copy of the anthology's, with the links read from any field instead
+  of a list. A fix to one may be owed to the other.
