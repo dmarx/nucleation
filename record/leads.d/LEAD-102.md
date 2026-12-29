@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphqkoe
 title: 'Run the factorial study of wording, attributed speaker and judgement order, with hierarchical, sequential and quantum models compared and the order effects of different renderings of the same sources'
+short_label: "Run order-effects study"
 version: 2
 history:
 - version: 2

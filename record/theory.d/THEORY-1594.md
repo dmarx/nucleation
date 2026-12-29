@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdfele
 title: 'POW fathers'' sons died earlier in old age'
+short_label: "POWs' sons died earlier"
 statement: >-
   Costa, Yetter and DeSomer report that sons born after the Civil War to
   Union soldiers held as prisoners when exchanges had stopped had about 1.11

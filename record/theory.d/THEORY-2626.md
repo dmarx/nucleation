@@ -13,6 +13,7 @@ promote_when: >-
   either. Whether the argument is sound, or what the objective unifier
   is, is not what the title asserts and cannot settle it.
 title: 'Hurley (1994) holds that whether conscious states are co-conscious cannot be settled from the contents of consciousness alone'
+short_label: "Unity unseen from within"
 statement: >-
   Hurley (1994) holds that what settles whether simultaneous conscious
   states are co-conscious cannot be further content, first-person content

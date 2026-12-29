@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpip5os
 title: 'CKA and Bures bound each other by rank only'
+short_label: "CKA–Bures bound by rank"
 statement: >-
   CKA and normalized Bures similarity are the Euclidean and the Bures
   comparison of normalized kernels, and each bounds the other only within a

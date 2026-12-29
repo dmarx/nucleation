@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpucrbf
 title: 'Meta agent search beats hand-designed agents'
+short_label: "Meta agent search wins"
 statement: >-
   Hu, Lu and Clune (2024) report that a fixed foundation-model meta agent
   which writes new agents as code, scores each on validation data and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2m4ke
 title: 'More informative iff reproducible by garbling'
+short_label: "Blackwell's theorem"
 statement: >-
   For experiments with finitely many states and finitely many outcomes,
   being at least as informative in every decision problem is the same as

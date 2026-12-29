@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwitpu
 title: 'Quantum logic began modular, not orthomodular'
+short_label: "Modular quantum logic"
 statement: >-
   Birkhoff and von Neumann proposed the modular law, not orthomodularity,
   and proved it fails for closed subspaces in infinite dimension; Husimi

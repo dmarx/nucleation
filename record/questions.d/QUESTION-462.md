@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8ifit
 title: 'Can arrangements make gains in people''s capabilities self-reinforcing, so that security, credible refusal, wider participation and more accountable institutions each raise the next and the dependency ratchet runs the other way, and if so past what threshold and on what continuing supply?'
+short_label: "Can capability compound?"
 version: 1
 tags:
 - well-being

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpt5uc1
 title: 'Translation variants as frame transformations'
+short_label: "Translation as reframing"
 statement: >-
   Variations in translation are transformations between pragmatic frames of
   reference that preserve selected invariants of the communicative act

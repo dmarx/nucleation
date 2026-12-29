@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0yn8v
 title: 'Compare populations matched on present outcomes under a common disturbance, diversified against single-industry economies, car-dependent against multimodal cities, unionized against non-unionized workforces, to test whether equal performance hides different maintenance, development and authority'
+short_label: "Compare matched groups"
 version: 2
 history:
 - version: 2

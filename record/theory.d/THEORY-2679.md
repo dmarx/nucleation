@@ -12,6 +12,7 @@ promote_when: >-
   different role. Whether Darwinian populations are best described this
   way is not asked.
 title: 'For Darwinian purposes reproduction is graded and permissive, and needs only a countable individual'
+short_label: "Reproduction is graded"
 statement: >-
   Godfrey-Smith holds that the reproduction Darwinian change needs is
   graded and permissive: it shades into growth and into transformation,

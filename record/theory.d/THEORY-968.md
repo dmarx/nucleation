@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4lqc8
 title: 'SAE features never beat raw dimensions on MIB'
+short_label: "SAEs lag neurons on MIB"
 statement: >-
   In the Mechanistic Interpretability Benchmark's causal-variable
   localization baselines on Gemma-2 2B and Llama-3.1 8B, features of the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7x3wf
 title: 'Bisimulation metric is optimal transport'
+short_label: "Bisimulation is OT"
 statement: >-
   For finite action-free labelled Markov chains, the discounted bisimulation
   metric, defined as the unique fixed point of Ferns et al.'s equation, is a

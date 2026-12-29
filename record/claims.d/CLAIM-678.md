@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdp56s
 title: 'Three separable dimensions of technological power'
+short_label: "Tech power is threefold"
 statement: >-
   Power over a technological arrangement has at least three dimensions that
   can be held and distributed separately: operational power, over how it

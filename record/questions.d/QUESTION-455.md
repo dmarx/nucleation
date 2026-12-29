@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgciew
 title: 'Can one organism impose its goals on another: do parasites that redirect their hosts'' behaviour, such as Toxoplasma gondii and the ant-manipulating fungi, show an organism setting the ends that another''s own machinery pursues, and in what sense of goal?'
+short_label: "Do parasites set goals?"
 version: 1
 tags:
 - agency

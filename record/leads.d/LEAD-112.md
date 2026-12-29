@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpj1na4
 title: 'Find cases where access and experience come apart and each kind of evidence follows one of them: superblindsight, inconspicuous rivalry recorded intracranially, a marker accepted in advance'
+short_label: "Find unfelt access cases"
 version: 2
 stage: idea
 delegation: agent

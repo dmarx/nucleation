@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppvvyq
 title: 'Stable endpoints can be far from the ancestor'
+short_label: "Stable chains stray far"
 statement: >-
   Serial transmission is reconstructive and filtered by the transmitters'
   inductive biases, so a stable endpoint can be far from the ancestral

@@ -10,6 +10,7 @@ promote_when: >-
   drop in test accuracy as α grows from 1 for a standard CNN with centred
   output.
 title: 'Lazy training is produced by output scale'
+short_label: "Lazy training by scale"
 statement: >-
   Chizat, Oyallon and Bach show that lazy training, in which a non-linear
   model trained by gradient methods stays close to its linearization at

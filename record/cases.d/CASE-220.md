@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpvdu02
 title: 'Factorial assembly: routing and stabilization'
+short_label: "Factorial assembly study"
 statement: >-
   A proposed factorial assembly study: two scaffold routings of one target
   crossed with uniform or targeted early stabilization, at fixed geometry

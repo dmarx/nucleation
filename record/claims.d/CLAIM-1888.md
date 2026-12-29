@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb7f2r
 title: "Targeted advertising can reach a community's members while bypassing the organization through which they exercise collective agency"
+short_label: "Ads bypass curators"
 statement: >-
   Where a creator's work has formed a community and not only an audience,
   targeted advertising lets an outside interest reach the community's

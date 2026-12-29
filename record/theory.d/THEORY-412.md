@@ -18,6 +18,7 @@ promote_when: >-
   dunes or vortices dissipate, nor the exactness of Eq. (8), which is
   granted.
 title: 'Driven matter looks adapted without replication'
+short_label: "Adapted-looking matter"
 statement: >-
   Driven matter tends toward states that look adapted to the drive, with no
   replication needed: of two outcomes of a system driven by a fixed external

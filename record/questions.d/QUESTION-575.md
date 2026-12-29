@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpddgdb
 title: 'Is a learner''s accuracy in predicting the consequences of formative interventions evidence of the causal organization it has acquired, and of how much?'
+short_label: "Is foresight causal?"
 version: 1
 tags:
 - cognition

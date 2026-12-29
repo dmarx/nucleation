@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyp0ju
 title: 'The record holds most of the series'' research'
+short_label: "Series mostly researched"
 statement: >-
   Most of the research the article series governance-of-becoming proposed
   has already been done on the record: the role its proposed experiments

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3i2ui
 title: 'Search the treatment literature for dismantling trials that cut a maintaining link with exposure held fixed, or for individual data showing hysteresis'
+short_label: "Find dismantling trials"
 version: 1
 stage: idea
 delegation: agent

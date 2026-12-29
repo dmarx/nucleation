@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqbo50
 title: 'Active features hide in the noise bulk'
+short_label: "PCA sees features late"
 statement: >-
   In the factored-feature model a feature switches on, and its regularized
   loss is singular, at the same point s = λ, but sample PCA detects the

@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmpcjeut
 title: 'The session''s changes to luria.yaml of 2026-11-19: a work for the owner''s manuscript, the explication form, and the LEAD scheme'
+short_label: "Schema edits, 19 Nov"
 version: 3
 history:
 - version: 2

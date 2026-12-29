@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0bqyu
 title: 'Violation penalty bites only where inquiry pays'
+short_label: "Unrewarded inquiry stops"
 statement: >-
   Measured against the same institution scored internally without the
   penalty on newly recognized violations, the penalty lowers inquiry only

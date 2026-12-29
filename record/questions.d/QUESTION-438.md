@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp71nlk
 title: 'As a coupled oscillator system''s parameters vary, when do changes in the compatibility complex of its synchronization demands coincide with bifurcations of its locked states, and which ways of their coming apart occur?'
+short_label: "Sync demands bifurcate?"
 version: 1
 tags:
 - mathematics

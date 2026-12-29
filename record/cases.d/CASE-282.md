@@ -4,6 +4,7 @@ formerly:
 - CASE-tmp9vd9x
 status: Proposed
 title: 'The aquifer with private recycling'
+short_label: "Private aquifer recycler"
 statement: >-
   The aquifer with privately owned recycling: two households each need four
   units of water service from an aquifer that sustains six units of

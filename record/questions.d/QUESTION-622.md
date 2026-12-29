@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsrpbf
 title: 'Do the objectives organizing a relationship become increasingly represented in the constitution of its participants?'
+short_label: "Do goals shape members?"
 version: 1
 tags:
 - society-and-governance

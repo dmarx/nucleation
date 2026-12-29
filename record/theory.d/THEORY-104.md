@@ -19,6 +19,7 @@ promote_when: >-
   matrix-based information estimate cannot settle it, since what that
   estimate measures is in question.
 title: 'Best OOD readout layer lies below the top'
+short_label: "Best OOD layer below top"
 statement: >-
   Under distribution shift the best layer for a linear readout lies below
   the top: across the last layers of a trained network, in-distribution

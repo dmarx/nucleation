@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplzgyl
 title: 'A model of what acquisitions will bring about is separable from the valuation that chooses among them, and intelligence is the model'
+short_label: "Predicting isn't valuing"
 statement: >-
   A learner's prediction of what an acquisition will bring about (its
   later capabilities, acquisition costs, questions, susceptibility and

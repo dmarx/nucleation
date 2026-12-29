@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnu6ih
 title: 'Finer scrubbing gains reflect washout, not insight'
+short_label: "Scrub gains from washout"
 statement: >-
   On a three-layer parenthesis-balance classifier, causal-scrubbing
   hypotheses that resample the terms of one head's input separately scored

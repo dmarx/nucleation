@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv8nto
 title: 'Kinship designs cannot split DNA from marks'
+short_label: "Kinship confounds marks"
 statement: >-
   A comparison of genetically related with unrelated parent–child pairs, as
   in donor-gamete and adoption designs, can attribute an effect to what the

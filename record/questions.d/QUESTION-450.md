@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpiib1m
 title: "Does a law that constrains without being produced by what it constrains, such as a symmetry, a conservation law or constructor theory's laws of possibility, count as a constraint realized and maintained by something, or does it individuate kinds while realized by nothing?"
+short_label: "Are laws realized?"
 version: 2
 history:
 - version: 2

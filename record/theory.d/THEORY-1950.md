@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxpdlu
 title: 'Answerability is the only moral responsibility'
+short_label: "Answerability alone"
 statement: >-
   Smith argues that answerability is the only kind of moral responsibility:
   attributability without answerability is not responsibility,

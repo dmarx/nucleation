@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5pd5m
 title: 'Approximate intertwiners carry commutators'
+short_label: "Approximate intertwiners"
 statement: >-
   If a map approximately intertwines two operators, with defects E_A = ΦA −
   A′Φ and E_B = ΦB − B′Φ, then Φ[A,B] − [A′,B′]Φ = A′E_B + E_A B − B′E_A −

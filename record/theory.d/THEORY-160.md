@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3dh4x
 title: 'Bracket antisymmetry yields symmetry–conservation'
+short_label: "Noether via antisymmetry"
 statement: >-
   In the algebraic Hamiltonian setting, symmetry and conservation correspond
   because the bracket is antisymmetric, which for a bilinear bracket is each

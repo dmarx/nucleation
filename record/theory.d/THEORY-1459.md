@@ -12,6 +12,7 @@ promote_when: >-
   by losses. Cross-national correlations, which are what the paper rests
   on, and further historical narrative cannot settle it.
 title: 'Earned tax revenue builds state capacity'
+short_label: "Taxing builds states"
 statement: >-
   The source of a state's revenue shapes its capacity and accountability:
   revenue earned by taxing citizens obliges the state to build a

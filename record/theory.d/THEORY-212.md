@@ -16,6 +16,7 @@ promote_when: >-
   solvable model itself, such as simulations matching the formulas, cannot
   settle it.
 title: 'Layer balance sets rich versus lazy learning'
+short_label: "Rich vs lazy by balance"
 statement: >-
   In a two-layer linear network trained by gradient flow, the relative scale
   of the two layers, which gradient flow conserves, sets the learning

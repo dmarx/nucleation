@@ -16,6 +16,7 @@ promote_when: >-
   settle it, since the chapter's excerpts were chosen to show the
   aspects together.
 title: 'Evaluation, positioning, alignment: one stance'
+short_label: "Stance has three aspects"
 statement: >-
   In conversation, evaluating an object, positioning oneself and aligning
   with another speaker are three aspects of one stance act rather than three

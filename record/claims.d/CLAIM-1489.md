@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpndl8b
 title: 'Any process can signal obstruction, but only some can register pleasantness'
+short_label: "Few sense pleasantness"
 statement: >-
   Every process an organization depends on can communicate that something
   is wrong with it, if only by failing to produce its expected output, but

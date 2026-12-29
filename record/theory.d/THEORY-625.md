@@ -27,6 +27,7 @@ promote_when: >-
   More examples of status functions from one society cannot settle it,
   since the paper's examples already fit by construction.
 title: 'Institutions are accepted status functions'
+short_label: "Status functions"
 statement: >-
   Institutional facts are status functions, imposed by collective acceptance
   on things that cannot perform the function by their physical structure

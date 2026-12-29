@@ -9,6 +9,7 @@ promote_when: >-
   general and exist once functions too close to the smoother class are
   removed. Whether the account is right is not asserted.
 title: 'Confidence bands cannot in general be both honest over a range of smoothness classes and adaptive in width to the unknown smoothness'
+short_label: "Honest bands can't adapt"
 statement: >-
   Hoffmann and Nickl find that confidence bands for an unknown function
   that keep their coverage uniformly over a union of smoothness classes

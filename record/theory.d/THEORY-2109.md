@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgq14u
 title: 'Human morality arose in two cooperative steps'
+short_label: "Two-step moral evolution"
 statement: >-
   Tomasello and Vaish hold that human morality is a form of cooperation that
   arose in two steps, repeated in child development, first collaboration

@@ -10,6 +10,7 @@ promote_when: >-
   meet only at the flat state of a developable vertex and are disjoint
   when the sector angles do not sum to 2π.
 title: 'Non-flat degree-4 vertex modes are disconnected'
+short_label: "Non-flat degree-4 split"
 statement: >-
   Foschi, Hull and Ku hold that the two folding modes of a degree-4 rigid
   origami vertex whose sector angles do not sum to 2π are disconnected,

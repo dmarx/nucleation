@@ -8,6 +8,7 @@ promote_when: >-
   purposiveness rests on regulatory control and not on closure of
   constraints alone. Whether the account is right is not asserted.
 title: 'Purposiveness rests on regulatory control, not on closure alone'
+short_label: "Purpose needs regulation"
 statement: >-
   Bich argues that the organisational account of biological teleology,
   which grounds an organism's purposiveness in the closure of

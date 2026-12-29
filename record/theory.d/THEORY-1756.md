@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpe8wmn
 title: 'One change object serves as patch and diff'
+short_label: "Change as patch and diff"
 statement: >-
   Hegde et al. (2025) present KGCL, a data model and controlled natural
   language for ontology and knowledge-graph changes in which one change

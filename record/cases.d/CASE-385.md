@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmphfmrb
 title: 'Permutation-aligned MLPs and loss barriers'
+short_label: "Aligned MLP barriers"
 statement: >-
   Small numpy MLPs aligned by permutation and measured on three path
   families: the barrier left after alignment falls with width whatever the

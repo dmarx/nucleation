@@ -10,6 +10,7 @@ promote_when: >-
   confirmatory test, while US expectancy ratings taken after the
   instruction do not differ between instruction groups.
 title: 'Withholding avoidance didn''t change expectancy'
+short_label: "Threat belief unmoved"
 statement: >-
   Sridhar, Biagi and Wake report that a brief instruction to withhold
   avoidance in order to test one's threat expectancy left US expectancy and

@@ -10,6 +10,7 @@ promote_when: >-
   Corollary 16. Not met by an experiment: no finite search can show that
   no smaller sketch exists.
 title: 'Deterministic ℓ2-norm sketches need ε⁻² log(ε²n) rows'
+short_label: "Norm-sketch row bound"
 statement: >-
   A fixed linear sketch Ax with m rows, from which ‖x‖₂ can be estimated
   to within ε‖x‖₁ for every x ∈ R^n, exists exactly when A's kernel can be

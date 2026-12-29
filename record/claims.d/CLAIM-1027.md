@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp58rtz
 title: 'Relational linearity in GPT-2 and Pythia'
+short_label: "GPT-2 linearity shared"
 statement: >-
   In GPT-2 small and Pythia-70m the context representations and the pivoted
   unembeddings each span the whole space, so the containments of the

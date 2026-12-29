@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmp3x39i
 title: 'Correcting a regulator: separate achievements'
+short_label: "Correcting a regulator"
 statement: >-
   Correcting a regulator and keeping a plurality correctable, in the record:
   legibility, authority, affordability and maintained capacity are separate

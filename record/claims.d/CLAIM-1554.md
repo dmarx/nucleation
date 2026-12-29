@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1h9gx
 title: 'A whole can be fluent by exporting disfluency to its parts'
+short_label: "Flow can burden members"
 version: 2
 role: thesis
 warrant: interpretive

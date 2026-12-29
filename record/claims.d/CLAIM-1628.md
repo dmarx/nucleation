@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpap8r1
 title: 'The capacities support must preserve are the governing ones'
+short_label: "Help must keep self-rule"
 statement: >-
   What an arrangement of support must preserve is not every capacity it
   takes over but those through which the people it serves govern it,

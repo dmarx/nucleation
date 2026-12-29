@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe0iew
 title: 'The potential tracks wanting, not liking'
+short_label: "Potential tracks wanting"
 statement: >-
   An ordering serving as the negotiation's potential, as the potential
   account of valence defines it, tracks 'wanting', not 'liking': sensitized

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp4xa7p
 title: 'Shared descent needs a chart-invariant test'
+short_label: "Testing shared descent"
 statement: >-
   Whether a learner's demands share a descent direction is decided by a test
   that a change of chart, or a function-preserving symmetry that is a

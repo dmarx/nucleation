@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4119m
 title: 'Adding tests that probe directions an evaluation already probes cannot raise its resolution of causal models'
+short_label: "Retesting adds no detail"
 statement: >-
   The resolution with which a family of developmental tests tells causal
   models apart is fixed by its separation modulus, the least predictive

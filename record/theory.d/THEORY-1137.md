@@ -11,6 +11,7 @@ promote_when: >-
   when it is small, on models beyond the two synthetic ones and the one
   dataset reported; or showing that it does not.
 title: 'Compatibility cost wins with rich interventions'
+short_label: "Compatibility cost wins"
 statement: >-
   When an abstraction map between two causal models is learned by optimal
   transport from paired interventional distributions, a transport cost that

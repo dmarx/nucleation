@@ -16,6 +16,7 @@ promote_when: >-
   that the signal and good choice go together, not that one causes the
   other.
 title: 'Somatic markers prune options before reasoning'
+short_label: "Body marks prune options"
 statement: >-
   Ventromedial prefrontal cortex stores links between kinds of situation and
   the body states they produced, and re-enacting those states when an option

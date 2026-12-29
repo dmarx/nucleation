@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp124n3
 title: 'Can a deep network during training have meaningful affect-like states, such as frustration of its demands, and to which unit, the network, the network–optimizer pair or the training process, would they belong?'
+short_label: "Affect in training nets?"
 version: 3
 history:
 - version: 2

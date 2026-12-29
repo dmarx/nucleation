@@ -13,6 +13,7 @@ promote_when: >-
   the cases already given (metal detectors, phone radiation, water
   molecules) cannot settle it, since the principles were drawn from them.
 title: 'BCI software can be a body part, server not'
+short_label: "BCI code as body part"
 statement: >-
   For moral purposes the body is bounded below by depth: objects whose real
   definitions are too microphysically committal are not body parts though

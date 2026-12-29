@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmphoumu
 status: Open
 title: 'Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor''s capacity to influence the allocation?'
+short_label: "Independent overseers?"
 version: 2
 history:
 - version: 2

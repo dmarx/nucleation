@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Callard defines aspiration as the rational pursuit of values not yet held, motivated by proleptic reasons, with intrinsic conflict resolved by work rather than choice, and grounds responsibility for one's character in such self-creation. Whether the account is right
   is not asserted.
 title: 'Aspiration is rational self-transformation by proleptic reasons'
+short_label: "Aspiration is rational"
 statement: >-
   Callard proposes that aspiration, the activity by which a person comes to care about a value they do not yet hold, is rational though the reason for it is available only to the person they will become: aspirants act on proleptic reasons, acknowledged defective versions of the reasons they expect to grasp; the transformation involves intrinsic conflict between the old and the new point of view on value, resolved not by deliberation or choice but by work to see the world anew; and because a person can so create themselves, they are responsible for having become who they are
 version: 1

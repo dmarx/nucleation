@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpa8tdg
 title: 'Preserving structure does not preserve capacities'
+short_label: "Structure isn't capacity"
 statement: >-
   Preserving an inherited arrangement's structure does not preserve the
   capacities it realizes, since what an arrangement realizes depends on its

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpoy9w4
 title: 'descent'
+short_label: "Descent"
 statement: >-
   descent, and which sense: provenance, lineage, common ancestry or causal
   descent

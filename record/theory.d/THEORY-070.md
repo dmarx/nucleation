@@ -24,6 +24,7 @@ promote_when: >-
   that dACC responds to conflict, errors, pain or reward, which every
   account of dACC accommodates.
 title: 'Control allocation is a cost-benefit computation'
+short_label: "Control by cost-benefit"
 statement: >-
   How much cognitive control to exert, and on what, is decided by a
   cost-benefit computation (the expected value of control) in a

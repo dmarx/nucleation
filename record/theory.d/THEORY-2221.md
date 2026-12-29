@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxypfa
 title: 'Regulation is second-order control'
+short_label: "Second-order regulation"
 statement: >-
   Bich, Mossio, Ruiz-Mirazo and Moreno (2016) define biological regulation
   as second-order control by a subsystem the organism produces but which

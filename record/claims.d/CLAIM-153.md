@@ -2,6 +2,7 @@
 number: 153
 status: Active
 title: 'Self-incoherence as monodromy over three contexts'
+short_label: "Self fails round a cycle"
 statement: >-
   Failure of a self to hold together across contexts is a monodromy around a
   cycle of contexts: any two locally consistent contexts glue, and the

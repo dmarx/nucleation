@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmphfm1y
 title: 'Consummatory feedback in a softmax pursuit model'
+short_label: "Softmax pursuit model"
 statement: >-
   A pursuit score W_t(x) = W⁰_t(x) + αh_t(y)K(x, y), background score plus
   the authority α of consummatory feedback h from a recently realized

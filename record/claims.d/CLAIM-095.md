@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmps5hv6
 title: 'Meet objections with results, not hedges'
+short_label: "Results beat hedges"
 statement: >-
   Anticipated objections are better met by precise definitions,
   constructions and results than by hedges

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2oloi
 title: 'Hardest queries are not good governance'
+short_label: "Hard queries aren't best"
 statement: >-
   Practical questions put to an organization can be modelled as queries met
   by realizations, and their relation as a robust interrogation game in

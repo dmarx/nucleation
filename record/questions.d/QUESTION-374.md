@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3icc7
 title: 'What is the structure of a system''s individuation indexed jointly by an observing budget and an acting budget, which invariants of that bifiltration are computable, and where do observing and acting draw on the same resource so that the two cannot be raised together?'
+short_label: "Observe and act budgets?"
 version: 1
 tags:
 - individuation

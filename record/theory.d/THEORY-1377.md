@@ -11,6 +11,7 @@ promote_when: >-
   selection rule, the number of candidates sampled per step and the
   fraction of triangular facets as Li and Choi report.
 title: 'Facet planarity tunes origami rigidity'
+short_label: "Planarity tunes origami"
 statement: >-
   Li and Choi show that the rigidity of general origami patterns can be
   tuned by enforcing or relaxing the planarity of selected facets, and that

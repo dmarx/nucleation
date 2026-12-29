@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzrl0a
 title: 'Refining a category exposes misfits'
+short_label: "Refining exposes misfits"
 statement: >-
   In a record of inquiry that amends its grammar when a move fits nothing,
   refining a category makes misfits in the refined region more noticeable

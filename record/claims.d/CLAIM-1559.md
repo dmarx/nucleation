@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcf3pz
 title: 'Affective consequences of speaking can change what a whole knows with no member changing a belief'
+short_label: "Affect filters knowledge"
 version: 2
 history:
 - version: 2

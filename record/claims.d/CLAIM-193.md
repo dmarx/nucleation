@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmppqir6
 title: 'Beyond kernel symmetry, the analyst decides'
+short_label: "Analysts go past kernels"
 statement: >-
   A linear probe family can tell apart only realizations whose
   representations differ in normalized kernel, and kernels fix a

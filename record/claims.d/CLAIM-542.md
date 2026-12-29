@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpptgk8
 title: 'Sensitivity does not fix control''s allocation'
+short_label: "Sensitivity ≠ control"
 statement: >-
   Sensitivity does not fix the allocation or the authorship of control:
   linearized, every input reaches the final state through the same

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnyf9e
 title: 'Repair alone never frees a nucleus from supply'
+short_label: "Repair can't free nuclei"
 statement: >-
   A nucleus that repairs the constraint of its own formation without
   producing it cannot free that constraint from outside supply while any

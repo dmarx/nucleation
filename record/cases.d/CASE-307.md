@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpdcoyb
 title: 'Revision rates of claims with inbound edges'
+short_label: "Claim revision rates"
 statement: >-
   The record's history from 2026-10-07 to 2026-11-22, counted at matched
   age, shows claims with inbound rests_on or grounds edges taking

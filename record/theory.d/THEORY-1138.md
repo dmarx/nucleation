@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdtrq6
 title: 'Lovász-cost OT stays convex if submodular'
+short_label: "Submodular OT is convex"
 statement: >-
   Optimal transport whose cost is the Lovász extension of a submodular set
   function on source–target assignments stays a convex problem, a zero-sum

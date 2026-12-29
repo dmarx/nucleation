@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpix6ba
 title: 'Acquisitions an inquirer chooses are confounded with where its inquiry was already going'
+short_label: "Learner choice confounds"
 statement: >-
   Where acquisitions are chosen by the inquirer, the questions reached
   after an acquisition reflect both its effect and the trajectory that led

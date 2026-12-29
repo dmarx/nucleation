@@ -18,6 +18,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnt2nd
 title: 'Value is fixed by contrasts within the system'
+short_label: "Contrast sets word value"
 statement: >-
   A term's value, as distinct from its signification, is fixed by its
   contrasts with the coexisting terms of its system

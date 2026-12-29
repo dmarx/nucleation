@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpx4k5f
 title: 'MI lower bounds relax one Barber–Agakov bound'
+short_label: "MI bounds share one root"
 statement: >-
   The critic-based variational lower bounds on mutual information,
   Donsker–Varadhan, NWJ, MINE's and InfoNCE, are relaxations of one

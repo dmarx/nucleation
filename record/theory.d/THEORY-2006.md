@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3dqbl
 title: 'Longer pre-training can worsen fine-tuned models'
+short_label: "Pre-training too long"
 statement: >-
   Springer and colleagues show that, past an inflection point in
   pre-training length, language models degrade more under a fixed-size later

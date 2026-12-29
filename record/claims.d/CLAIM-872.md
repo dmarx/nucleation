@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpiyf8w
 title: 'Flow''s positivity is during, not after'
+short_label: "Flow's lift comes during"
 statement: >-
   The experience-sampling studies the record has read put what positivity
   flow has during the episode and not after it: within persons flow goes

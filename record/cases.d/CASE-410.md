@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpktyr7
 title: 'The Juggernaut line''s route to the reshoot'
+short_label: "Juggernaut line's route"
 statement: >-
   The Juggernaut line's route to the reshoot, from production testimony and
   a circulation-network model: the actor says the director saw the redub

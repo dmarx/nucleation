@@ -11,6 +11,7 @@ promote_when: >-
   that no bound of order δ holds in general. Whether the bound extends
   to functions into [0, 1] is not asked.
 title: 'An approximately differentially private algorithm cannot output a predicate that overfits its sample, except with probability of order δ/ε up to a log factor'
+short_label: "Approx. DP generalizes"
 statement: >-
   Nissim and Stemmer show that if an (ε, δ)-differentially private
   algorithm runs on n ≥ (2/ε²) ln(8/δ) i.i.d. samples from a distribution

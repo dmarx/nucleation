@@ -20,6 +20,7 @@ promote_when: >-
   reports of pure awareness cannot settle it, since the account was built to
   fit them.
 title: 'Pure awareness models tonic alertness, selflessly'
+short_label: "Awareness as alertness"
 statement: >-
   Pure awareness, on Metzinger's account, is the content of a temporally
   thin model of the organism's own tonic alertness, its capacity to know;

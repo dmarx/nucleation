@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpjays1
 title: 'organizational compassion'
+short_label: "Group compassion"
 statement: >-
   organizational compassion: a regime in which another perspective's
   suffering or distress potentiates, in the receiving organization,

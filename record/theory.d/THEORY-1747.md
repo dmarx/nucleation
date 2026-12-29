@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9qlii
 title: 'LLM groups fail to surface unshared facts'
+short_label: "LLM groups miss facts"
 statement: >-
   Li, Naito and Shirado report that on 65 hidden-profile tasks, multi-agent
   LLM groups pool distributed facts poorly (30.1% after discussion against

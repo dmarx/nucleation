@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp88ld
 title: "Track a fixed probe set's representations across training checkpoints at several widths and sample sizes, against isotropic, covariance-matched and shuffled nulls, and time a linear probe's onset against PCA outlier detachment, cone enrichment and collective relaxation, to tell concentration, detectability and collective organization apart"
+short_label: "Time probes against PCA"
 version: 3
 history:
 - version: 2

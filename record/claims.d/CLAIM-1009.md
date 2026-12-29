@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2enpa
 title: 'The inquiry frontier needs an answer frontier'
+short_label: "Add an answer frontier"
 statement: >-
   The inquiry frontier should include an answer frontier: the record's
   inquiry frontier, the questions an agent can formulate, is only the

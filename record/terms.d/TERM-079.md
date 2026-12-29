@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp8gcbf
 title: 'belief'
+short_label: "Belief"
 statement: >-
   belief, of a process: a maintained, truth-directed inferential commitment,
   held to the degree that the process uses a proposition as a premise in

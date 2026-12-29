@@ -8,6 +8,7 @@ complements:
 - TERM-074
 - TERM-082
 title: 'perspective'
+short_label: "Perspective"
 statement: >-
   perspective, and which sense: organizational, represented or phenomenal
 version: 8

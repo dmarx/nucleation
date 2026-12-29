@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfmmkt
 title: 'Overload caps timely challenges at μ/λ'
+short_label: "Overload caps challenges"
 statement: >-
   When an institution produces challengeable decisions faster than its
   corrective process can resolve them, the formal right to challenge stays

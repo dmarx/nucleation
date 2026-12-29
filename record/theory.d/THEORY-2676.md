@@ -11,6 +11,7 @@ promote_when: >-
   includes every statement that can affect the criterion, possibly with
   more.
 title: 'What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable'
+short_label: "Least slice uncomputable"
 statement: >-
   Weiser defines a slice as any deletion of statements from a program
   that preserves, on every halting input, the values of chosen variables

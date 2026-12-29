@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptbea0
 title: 'Convergent training enables innovation'
+short_label: "Dogma aids innovation"
 statement: >-
   Kuhn, as Kindi reads his 1959 essay, holds that innovation in a mature
   science depends on convergent thinking as much as on divergent, because

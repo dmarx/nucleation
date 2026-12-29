@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp3bdbx
 title: 'Anchoring shifts estimates without evidence'
+short_label: "Anchors sway estimates"
 statement: >-
   In comparative anchoring tasks, considering an anchor shifts the later
   numerical estimate without adding evidence about the target, and the shift

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplstea
 title: 'Under what conditions does a population of heterogeneous processes develop a self-maintaining, internally differentiated governance structure that acts coherently without suppressing the plurality of processes it emerges from?'
+short_label: "Can governance emerge?"
 version: 4
 history:
 - version: 2

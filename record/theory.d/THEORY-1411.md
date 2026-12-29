@@ -11,6 +11,7 @@ promote_when: >-
   the variance of crease stiffness grows while enlarging the attractors of
   those that remain.
 title: 'Creased sheet can learn to classify forces'
+short_label: "Folding sheet classifier"
 statement: >-
   Stern, Arinze, Perez, Palmer and Murugan show in simulation that a creased
   thin sheet trained by repeatedly folding it under example force patterns,

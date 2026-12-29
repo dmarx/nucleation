@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpmdrmj
 title: 'institutional developmental freedom'
+short_label: "Developmental freedom"
 statement: >-
   institutional developmental freedom: the maintained capacity of an
   organization, through legitimate and effective participation by parties

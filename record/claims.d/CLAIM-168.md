@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpm5571
 title: 'Will-organization identification is circular'
+short_label: "Agents by will: circular"
 statement: >-
   Identifying agents by their will-organization is circular:
   will-organization is defined for an agent already given, and the

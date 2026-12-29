@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpwsjea
 title: 'Imagination is a collective political field'
+short_label: "Imagination is political"
 statement: >-
   Benjamin argues that imagination is a collective capacity and a field of
   political struggle, which institutions ration and dominant imaginaries

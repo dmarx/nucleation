@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmphs0uo
 title: 'Formal apparatus'
+short_label: "Formal apparatus"
 version: 3
 date: '2026-12-02'
 history:

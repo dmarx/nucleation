@@ -28,6 +28,7 @@ promote_when: >-
   has not decided that a Bures-type quantity on those coordinates counts;
   and the identity is the reader's, not a proved statement of the source.
 title: 'Kernel convergence fixes features up to symmetry'
+short_label: "Kernel-only convergence"
 statement: >-
   Convergence of representations, in the Platonic hypothesis's sense, is
   convergence of kernels, which fixes representations only up to the

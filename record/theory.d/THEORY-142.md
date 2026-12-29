@@ -14,6 +14,7 @@ promote_when: >-
   simulations, or more case histories of firms caught in competency traps,
   cannot settle it.
 title: 'Exploitation crowds out exploration'
+short_label: "Exploration crowded out"
 statement: >-
   Because the returns to exploitation are surer, nearer and closer to the
   decision than the returns to exploration, organizational learning refines

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp9lu6c
 title: 'richness'
+short_label: "Richness"
 statement: >-
   richness, of an ecosystem: the maintained plurality of differentiated,
   viable ways in which it can recognize possibilities, formulate demands and

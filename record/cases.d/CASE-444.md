@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6j1kv
 title: 'The redundant compensating component'
+short_label: "Redundant-looking part"
 statement: >-
   A repairer finds an apparently redundant component; the service manual
   identifies it and a schematic shows its connections, but neither says

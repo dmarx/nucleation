@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpw5877
 title: 'Random-label pretraining can speed learning'
+short_label: "Random labels can help"
 statement: >-
   Maennel and colleagues find that convolutional networks pretrained on
   images with random labels, rescaled and given a fresh head, usually learn

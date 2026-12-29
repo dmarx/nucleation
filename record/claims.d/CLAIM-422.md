@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplrpat
 title: 'A recorded correction is not a maintained one'
+short_label: "Recorded fixes can lapse"
 statement: >-
   A successful corrective act, an executable procedure and a maintained
   organizational capacity are three different things, so an organization can

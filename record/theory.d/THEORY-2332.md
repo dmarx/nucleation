@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading of the entry, or of Mele's Self-Deception Unmasked (2001), confirms that deflationary accounts take motivationally biased treatment of evidence, with no intention to deceive, as sufficient for self-deception, and distinguish it from innocent error by motivation.
 title: 'Self-deception needs a motive, not an intention'
+short_label: "Self-deception by motive"
 statement: >-
   Deweese-Boyd's survey holds that self-deception need not be intentional: on deflationary accounts, chief among them Mele's, a false belief acquired by treating evidence in a motivationally biased way, against the weight of the evidence, is self-deception, and motivation is what separates it from innocent error
 version: 1

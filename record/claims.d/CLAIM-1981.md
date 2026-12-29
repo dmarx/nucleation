@@ -9,6 +9,7 @@ status_note: >-
   with its negation as a held claim"). It is the negation of [CLAIM-1184](CLAIM-1184.md)'s
   first premise, and [ARG-228](../arguments.d/ARG-228.md)'s matched-outcome construction carries it.
 title: 'Standing to contest a harm is not only a means against the harm'
+short_label: "Standing is no mere tool"
 statement: >-
   Standing to contest a harm does not matter only as a means of
   preventing or remedying the harm: defeating it wrongs those affected

@@ -17,6 +17,7 @@ promote_when: >-
   settings in Pythia cannot settle it, nor can comparisons in which the
   ground truth is not exhaustive patching.
 title: 'Corrected attribution patching is a good prefilter'
+short_label: "AtP* works as prefilter"
 statement: >-
   For fine-grained nodes of transformer language models generally,
   attribution patching corrected for attention saturation is a reliable

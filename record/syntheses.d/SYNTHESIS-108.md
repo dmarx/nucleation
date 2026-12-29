@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmplih4n
 title: 'Collapsing irrelevant differences reifies classes'
+short_label: "Reifying equivalences"
 statement: >-
   How an equivalence becomes a unit: the owner's hypothesis that collapsing
   differences that do not matter is how classes are reified, made

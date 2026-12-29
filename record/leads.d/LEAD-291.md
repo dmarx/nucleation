@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp9snzi
 title: 'Run the Luria study under rising automation: periodically make the inherited ontology or evaluation criteria inadequate, and measure whether the human–AI collective still recognizes the inadequacy, authorizes, implements and stays ready for the next revision'
+short_label: "Test record automation"
 version: 3
 stage: idea
 delegation: human

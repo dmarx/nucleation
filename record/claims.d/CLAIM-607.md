@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp0p4d
 title: 'Same NP hardness, different navigation'
+short_label: "NP-alike, moves differ"
 statement: >-
   Of two constraint languages both NP-complete to satisfy, navigation can be
   polynomial for one and PSPACE-complete for the other: deciding whether two

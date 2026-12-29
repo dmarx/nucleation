@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4pk8d
 title: 'Activate-then-cancel can both be optimal'
+short_label: "Dispatch, then cancel"
 statement: >-
   In a sequential decision problem with informative reassessment,
   provisional activation and subsequent cancellation of a capability can

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpg9x2o
 title: 'Holonomy across three evaluative contexts'
+short_label: "Three-context holonomy"
 statement: >-
   Three simulated evaluative contexts with transport derived by fit on
   shared commitments give holonomy indistinguishable from the identity in

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvc1pj
 title: 'Drift tracks arrival rate over anchoring rate'
+short_label: "Drift when filing lags"
 statement: >-
   How fast an argument grows sets how it grows: drift tracks how fast new
   material arrives relative to how fast it is anchored, so a fast, prolific

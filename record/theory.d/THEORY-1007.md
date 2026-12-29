@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuogp2
 title: 'Feature circuits are small but lean on error nodes'
+short_label: "SAE circuits need errors"
 statement: >-
   On four subject–verb agreement tasks in Pythia-70M and Gemma-2-2B,
   circuits of sparse-autoencoder features and autoencoder error nodes,

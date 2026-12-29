@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgqn4f
 title: 'An intervention engineers knowledge when it changes what an organization can represent or know, and engineers will when it changes how what it knows acquires practical significance'
+short_label: "When edits engineer will"
 statement: >-
   An intervention is knowledge engineering when it changes what an
   organization can represent or know and will engineering when it changes

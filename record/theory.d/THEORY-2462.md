@@ -9,6 +9,7 @@ promote_when: >-
   give Thresholdout with its reuse guarantee. Whether the account is right
   is not asserted.
 title: 'Bounded max-information between data and an analysis''s output bounds overfitting, and a holdout consulted only through noisy thresholds can be reused many times'
+short_label: "Noisy holdouts reusable"
 statement: >-
   Dwork, Feldman, Hardt, Pitassi, Reingold and Roth define the max-
   information between a dataset and the output of an analysis, show

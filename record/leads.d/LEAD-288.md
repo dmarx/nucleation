@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp71xhs
 title: 'Read the research on what drives LLM sycophancy: scaling and instruction tuning, human preference data, deployment feedback, warmth training, separable kinds, and generalization to reward tampering'
+short_label: "Read sycophancy's causes"
 version: 2
 history:
 - version: 2

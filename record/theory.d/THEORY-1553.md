@@ -11,6 +11,7 @@ promote_when: >-
   overriding the assistant's output rather than by the tasks' difficulty
   alone.
 title: 'Generative AI makes hard tasks harder'
+short_label: "GenAI hardens hard tasks"
 statement: >-
   Generative AI assistants make easy tasks easier and hard tasks harder for
   their users, leaving the user the hard share of the work with the added

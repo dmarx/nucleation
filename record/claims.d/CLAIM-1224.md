@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2tzk5
 title: 'Contribution is not the unit of publication'
+short_label: "Paper isn't contribution"
 statement: >-
   The unit of scholarly contribution is not the unit of publication: a paper
   is a communication artifact and a contribution a change in the state of

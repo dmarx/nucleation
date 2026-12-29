@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpk9cmk
 title: 'Formal-language pre-pretraining saves tokens'
+short_label: "Formal pre-pretraining"
 statement: >-
   Hu, Petty, Shi, Merrill and Linzen report that a short first phase of
   training on a formal language with hierarchical dependencies, before

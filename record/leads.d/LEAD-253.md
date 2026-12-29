@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpdy0f8
 title: 'Read originalism''s, unitary executive theory''s and conservatism''s defenders in their own statements, to check the strawman marks on the exchange''s three critiques and the three objections filed against them'
+short_label: "Read originalism's case"
 version: 1
 stage: idea
 delegation: agent

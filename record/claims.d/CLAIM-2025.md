@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppgbkm
 title: 'A self-sustaining conflict can capture how proposals are judged, so that who made a proposal replaces what it proposes'
+short_label: "Feuds judge by proposer"
 statement: >-
   A conflict that has come to maintain itself can take over the procedures
   by which the parties judge proposals, so that a proposal is accepted or

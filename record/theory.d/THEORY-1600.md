@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg47d7
 title: 'Generative legacy stands apart as its own factor'
+short_label: "Legacy is its own factor"
 statement: >-
   Sandoval-Obando and colleagues report that in 430 Chilean teachers a
   14-item Spanish Loyola Generativity Scale has three factors, a three-item

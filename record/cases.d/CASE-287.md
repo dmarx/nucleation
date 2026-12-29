@@ -4,6 +4,7 @@ formerly:
 - CASE-tmphljcr
 status: Active
 title: 'Same claim, two procedural paths'
+short_label: "Same lawsuit, two paths"
 statement: >-
   Same claim, two procedural paths: a claimant certain to win 100 at
   judgment, with 50 to spend at 10 a month, nets 60 if judgment takes four

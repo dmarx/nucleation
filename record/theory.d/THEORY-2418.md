@@ -8,6 +8,7 @@ promote_when: >-
   alignment and proposes fair, reflectively endorsable principles as its
   target under pluralism. Whether the account is right is not asserted.
 title: 'Alignment''s target is a question of fair principles, not only of technique'
+short_label: "Fair principles for AI"
 statement: >-
   Gabriel argues that the technical and normative sides of AI alignment
   are interrelated, distinguishes the candidate objects of alignment

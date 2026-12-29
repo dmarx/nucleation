@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmp4pept
 title: 'Nucleating an argument'
+short_label: "Nucleating an argument"
 version: 3
 date: '2026-12-02'
 history:

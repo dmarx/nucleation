@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpx1wdw
 title: 'Partners include each other in the self'
+short_label: "Partners as part of self"
 statement: >-
   Branand, Mashek and Aron report that in close relationships partners
   experience each other's resources, perspectives and identities as partly

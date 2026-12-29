@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp1c6sd
 title: 'epistemic acquisition'
+short_label: "Epistemic acquisition"
 statement: >-
   An acquisition counted by its consequence of answering, or reducing
   uncertainty about, a question under the learner's current organization,

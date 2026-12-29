@@ -17,6 +17,7 @@ promote_when: >-
   threshold, or if such endosymbionts prove to carry the missing
   functions in unannotated or highly divergent genes.
 title: 'Symbionts lose envelope, then translation genes'
+short_label: "Symbionts shed envelopes"
 statement: >-
   Bacterial endosymbionts lose their cell-envelope and envelope-transport
   genes together below about 400 kb and begin to lose translation genes

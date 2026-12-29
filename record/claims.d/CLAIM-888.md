@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc4gyx
 title: 'Separate models miss the meaning–influence loop'
+short_label: "Split models miss loops"
 statement: >-
   In the coupled meaning–influence model, where each operator's authority is
   scored against the interpretation it helped make dominant, a governance

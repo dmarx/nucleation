@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpws54x
 title: "When a memory survives the rebuilding of the nervous system that formed it, as through insect metamorphosis or planarian head regeneration, what carries it across, and what does that show about whether the animal after is the one that learned?"
+short_label: "Memory in a new brain?"
 version: 1
 tags:
 - individuation

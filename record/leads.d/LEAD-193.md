@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpymltz
 title: 'Run the study of investigators starting from an equilibrium-only schema on a synthetic oscillatory system, with three regimes on the same benchmarks'
+short_label: "Test equilibrium schema"
 version: 2
 history:
 - version: 2

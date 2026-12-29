@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8uwye
 title: 'HSIC with identity maximizes average squared MMD'
+short_label: "HSIC maximizes view MMD"
 statement: >-
   Maximizing HSIC between representations and image identity maximizes the
   average squared MMD between the images' view distributions, whose kernel

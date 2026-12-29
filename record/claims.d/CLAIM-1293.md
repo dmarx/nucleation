@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkvzcn
 title: 'Contracts can form between processes'
+short_label: "Contracts bind processes"
 statement: >-
   Contracts can form between processes, as service-level agreements do
   between services, and can operationalize standing: a contract's

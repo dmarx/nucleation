@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgnnj0
 title: 'Precedence, jurisdiction, suspension vary apart'
+short_label: "Rule powers vary apart"
 statement: >-
   Precedence, jurisdiction and suspension can vary independently
 version: 2

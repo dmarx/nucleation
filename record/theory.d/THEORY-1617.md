@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptv00n
 title: 'Laypeople weigh happy and unhappy lives equally'
+short_label: "Joy counts like misery"
 statement: >-
   Caviola et al. report that laypeople judge adding a very happy person to a
   world as good as adding a very unhappy one is bad, prefer larger happy

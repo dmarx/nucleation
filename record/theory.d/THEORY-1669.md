@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpao6ui
 title: 'Judge journalism ML data by journalism ethics'
+short_label: "Journalism data ethics"
 statement: >-
   Dierickx et al. propose that the quality of datasets used for machine
   learning in journalism be assessed against three principles of journalism

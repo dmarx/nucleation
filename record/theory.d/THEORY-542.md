@@ -14,6 +14,7 @@ promote_when: >-
   the behavioural half. More qualitative orderings matched to single
   experiments cannot settle it.
 title: 'Inferring speaker intent improves word learning'
+short_label: "Intent helps learn words"
 statement: >-
   A word learner that infers speakers' referential intentions jointly with
   the lexicon, and lets words be uttered non-referentially, learns object

@@ -7,6 +7,7 @@ status_note: >-
   The details are A's report of Darwin's Origin, chapter VII, which the
   record has not registered or read; to be checked on reading.
 title: 'Amazon ants dependent on the workers they capture'
+short_label: "Slave-making Amazon ants"
 version: 1
 standing: documented
 kind: specimen

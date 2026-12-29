@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpyc009
 title: 'How does structural frustration among jointly incompatible demands relate to operative thwarting of a constituent''s demands, and under what conditions can one occur without the other?'
+short_label: "Frustration vs thwarting"
 version: 1
 tags:
 - self-governance

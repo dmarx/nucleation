@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpex36a
 title: 'In networks trained on relational-rule tasks under varied data diversity, does the emergence of role abstraction (a quotient of inputs by token relabelling) coincide with balanced-partition (fibration) structure among the network''s units, or can either occur without the other?'
+short_label: "Roles track fibrations?"
 version: 1
 tags:
 - representation-learning

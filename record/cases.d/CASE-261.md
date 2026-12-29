@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpbjaiq
 title: 'The stipulated AI hospital network'
+short_label: "AI hospital network"
 statement: >-
   A hospital network, stipulated, adopts an AI coordination system that
   improves diagnosis, cuts administrative cost and treats more patients,

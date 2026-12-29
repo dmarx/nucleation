@@ -4,6 +4,7 @@ status: 'Open'
 formerly:
 - QUESTION-tmpkd7a1
 title: 'Does an experiment on a 2D DNA origami, resolving domains or staples during annealing, show that most staples bind fully soon after their first domain binds and that assembly proceeds without a measurable nucleation barrier?'
+short_label: "DNA folds barrier-free?"
 version: 1
 tags:
 - natural-sciences

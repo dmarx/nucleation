@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdyxb5
 title: 'Under iterated transport, when do observational, structural and decision distortion converge together, diverge, or evolve independently?'
+short_label: "Do distortions converge?"
 version: 1
 tags:
 - information-theory

@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpaedgb
 title: 'Kinds identified by a realization-free invariant'
+short_label: "Invariants fix kinds"
 statement: >-
   A communicative kind is identified by an invariant that does not depend on
   any one realization, as a group character identifies a representation up

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptdlel
 title: 'Run the identity-acquisition study: when does a capability reachable by sampling become reliable in training, and does reliability coincide with the learned identity becoming localized'
+short_label: "Time identity learning"
 version: 2
 history:
 - version: 2

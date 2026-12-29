@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplbobh
 title: 'Cognitive load theory is the theory of legibility to an observer bounded by working memory'
+short_label: "Legibility under load"
 statement: >-
   TERM-064's legibility is relative to an observer's rules, categories and
   resources, and cognitive load theory specifies the resources for an

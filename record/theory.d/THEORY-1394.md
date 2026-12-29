@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph4325
 title: 'Hypercube Markov chain models busy units'
+short_label: "Hypercube queueing model"
 statement: >-
   Larson and Odoni's hypercube model represents an urban emergency service's
   N distinguishable units, each busy or free, as a Markov chain on the

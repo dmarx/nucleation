@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpylhdj
 title: 'Cited claims are revised more, not less'
+short_label: "Cited claims change more"
 statement: >-
   Inbound rests_on and grounds edges do not move a claim's text out of the
   part still open to revision: at matched age, cited claims are revised more

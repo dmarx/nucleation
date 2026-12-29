@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp21jtb
 title: 'What fixes the exponent a given mechanism for a power law produces: geometry, dimension, a balance of growth against loss, or the distribution of an underlying parameter?'
+short_label: "Why this tail exponent?"
 version: 1
 tags:
 - probabilistic-modeling

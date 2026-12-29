@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpvu536
 title: 'Brooks, Kelso and Levin: three views of wholes'
+short_label: "Brooks, Kelso and Levin"
 statement: >-
   Brooks's architecture, Kelso's coordination dynamics and Levin's
   bioelectric selves are three different ways of understanding what an

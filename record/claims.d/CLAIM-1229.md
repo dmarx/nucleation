@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4rfba
 title: 'Reward capacity for inquiry, not accumulation'
+short_label: "Reward inquiry capacity"
 statement: >-
   What scholarly evaluation should recognize is contribution to a
   community's maintained capacity for inquiry and not the maintenance of a

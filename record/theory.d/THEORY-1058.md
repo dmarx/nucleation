@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp49y4o
 title: 'One prohibition yields quantum-like information'
+short_label: "Quantumness from one ban"
 statement: >-
   Given constructor theory's principles of locality and of classical
   information, a single further prohibition, that two information

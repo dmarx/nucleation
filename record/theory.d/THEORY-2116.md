@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpm38wl
 title: 'Shared intentionality is uniquely human'
+short_label: "Only humans share goals"
 statement: >-
   Tomasello and colleagues propose that what is uniquely human in cognition
   is shared intentionality, an evolved motivation and capacity to take part

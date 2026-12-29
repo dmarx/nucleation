@@ -22,6 +22,7 @@ promote_when: >-
   Pettit and Tollefsen, which are filed unread, could also move it, since each is reported
   to bear on exactly this seam.
 title: 'Nested-agent minds split on unprincipled criteria'
+short_label: "Minds made of agents"
 statement: >-
   A mind of mindless agents and a mind of minded agents are one
   functionalist move run in two directions, and what separates them is an

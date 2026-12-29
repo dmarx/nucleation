@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprkpq5
 title: 'Collective identity as a slow mode of the game'
+short_label: "Group self as slow mode"
 statement: >-
   A collective identity may be a historically sustained organization of
   overlapping perspectives whose interactions constitute an evolving

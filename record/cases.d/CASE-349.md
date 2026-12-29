@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpi9sds
 title: 'Finite Markovian augmentation in linear VAR'
+short_label: "Markov-augmented VAR"
 statement: >-
   Finite Markovian augmentation of a linear coarse variable, computed
   exactly in linear Gaussian VAR(1) models with vector coarse variables: the

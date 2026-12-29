@@ -10,6 +10,7 @@ promote_when: >-
   from single-principal alignment. Whether the account is right is not
   asserted.
 title: 'Cooperation among many agents is an open problem for AI, beside aligning one'
+short_label: "AI cooperation is open"
 statement: >-
   Dafoe, Hughes, Bachrach, Collins, McKee, Leibo and colleagues propose
   Cooperative AI as a research programme: that problems of cooperation, in

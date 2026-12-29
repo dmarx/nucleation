@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbrxt2
 title: 'Three axiom pairings yield GEM; Simons'' doesn''t'
+short_label: "Mereology axiom pairings"
 statement: >-
   From core mereology, classical extensional mereology (GEM) is reached by
   exactly three pairings of a decomposition principle with an

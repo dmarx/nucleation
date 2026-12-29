@@ -16,6 +16,7 @@ promote_when: >-
   composition is not causation cannot settle it, since that premise is not
   what reciprocal-causation advocates dispute.
 title: 'Niche construction can''t cause selection itself'
+short_label: "Selection not niche-made"
 statement: >-
   Natural selection cannot be both a cause and an effect of a process such
   as niche construction: if selection is an emergent population-level

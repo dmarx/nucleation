@@ -12,6 +12,7 @@ status_note: >-
   2026-11-17 asks for is not filed. It is also stated in TERM-124, which
   is not adopted.
 title: 'Residual control leaves terms at discretion'
+short_label: "Contract gaps give power"
 statement: >-
   In an incomplete contract the party holding residual rights of control
   decides the contingencies the contract did not cover, so a relationship

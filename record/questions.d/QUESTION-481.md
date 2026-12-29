@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmpgeqju
 status: Open
 title: 'Who has standing to authorize changes to an arrangement''s governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it?'
+short_label: "Who may amend the rules?"
 version: 2
 history:
 - version: 2

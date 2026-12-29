@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplo4ca
 title: 'Last-peak budgeting shrinks what is reachable'
+short_label: "Peak budgets cut reach"
 statement: >-
   A budget set each period to the peak resource spent the period before
   never rises, so the configurations an organization can reach shrink

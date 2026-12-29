@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpi53l1
 title: 'Test the argument for justificatory stewardship against the literature on professional ethics, epistemic dependence, collective responsibility, maintenance and repair'
+short_label: "Test stewardship novelty"
 version: 1
 stage: idea
 priority: 25

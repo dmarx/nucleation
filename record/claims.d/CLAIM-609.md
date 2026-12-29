@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5iqbr
 title: 'Bond stiffness never redirects zero-mode force'
+short_label: "Stiffness can't redirect"
 statement: >-
   In a central-force network at a stable ground state, the external force
   that couples to a linear zero mode u is (T + λI)u, with T the prestress

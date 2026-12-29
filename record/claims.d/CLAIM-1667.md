@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdoodk
 title: 'Transfer of an artifact need not transfer its governability'
+short_label: "Sale can retain control"
 statement: >-
   Transferring possession or ownership of an artifact and transferring
   authority over the conditions of its continued functioning are distinct

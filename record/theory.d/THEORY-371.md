@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe404c
 title: 'CQ equivalence is homomorphism both ways'
+short_label: "Query equivalence test"
 statement: >-
   For conjunctive queries without equality or comparisons, two queries are
   equivalent exactly when homomorphisms run both ways between the queries

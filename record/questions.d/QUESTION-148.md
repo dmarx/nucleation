@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvxp0f
 title: 'Do bilinear knowledge-graph scores (RESCAL, ComplEx, HolE, the Neural Tensor Network, QuatE) admit a representation as a coboundary of a sheaf of vector spaces, or is there a proof that they do not?'
+short_label: "Bilinear KGs as sheaves?"
 version: 1
 tags:
 - mathematics

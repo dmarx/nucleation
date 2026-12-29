@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3lml8
 title: 'Consistent assignments: holonomy-fixed vectors'
+short_label: "Holonomy-fixed vectors"
 statement: >-
   For an O(d)-valued connection on a connected graph, the assignments that
   meet every edge relation xᵢ = Tᵢⱼxⱼ form a space isomorphic to the vectors

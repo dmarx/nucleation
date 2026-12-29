@@ -20,6 +20,7 @@ promote_when: >-
   redescriptions of episodes in the new vocabulary, which show that it
   applies, not that it discriminates.
 title: 'Persons and organizations are coexisting levels'
+short_label: "No person-to-group gap"
 statement: >-
   Persons and organizations can be described not as successive stages, with
   the collective built up from individuals, but as coexisting levels of

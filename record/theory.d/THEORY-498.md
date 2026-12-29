@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpd2ifs
 title: 'Axioms holding isn''t a structure of experience'
+short_label: "Axioms miss experience"
 statement: >-
   A mathematical structure whose domains are aspects of experience and whose
   axioms hold there is not thereby a structure of experience, because that

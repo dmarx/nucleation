@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpphu1p
 title: 'Specify the decision signature and prove or refute the eigenspace candidate for the directed case'
+short_label: "Test directed signature"
 version: 2
 history:
 - version: 2

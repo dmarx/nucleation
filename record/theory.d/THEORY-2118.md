@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpoak8v
 title: 'Early morality is not heteronomous'
+short_label: "Early moral autonomy"
 statement: >-
   Killen and Smetana hold that Piaget was right that peer relations foster
   concepts of fairness and that strict equality precedes equity, but wrong

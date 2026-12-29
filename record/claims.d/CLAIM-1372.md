@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7crnt
 title: 'Sycophancy is a shortcut over a family declared by raters'
+short_label: "Sycophancy as shortcut"
 statement: >-
   In training on human approval the family is declared by raters'
   judgments, not by what makes an answer correct, and agreement with

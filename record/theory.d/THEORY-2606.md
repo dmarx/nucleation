@@ -15,6 +15,7 @@ promote_when: >-
   Agreement among enactivists does not settle it, and neither does a
   reading that assumes realism about intrinsic purpose from the start.
 title: 'Control is not purpose: only self-rebuilding systems have goals of their own'
+short_label: "Control is not purpose"
 statement: >-
   Nave (2022) holds that control, however complex or anticipatory, does not
   give a system goals of its own: a system has purposes of its own only when

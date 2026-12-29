@@ -19,6 +19,7 @@ promote_when: >-
   Case 1 is not responsible, rather than biting it. More surveys cannot
   settle it.
 title: 'Manipulation shows determinism defeats desert'
+short_label: "Manipulation argument"
 statement: >-
   An agent manipulated so that he meets every leading compatibilist
   condition is not morally responsible in the basic-desert sense, no

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnshue
 title: "In two processes that promote each other's production, a transient seed leaves a maintained organization only when mutual promotion exceeds twice the turnover and the seed carries both past an unstable threshold"
+short_label: "Seeding mutual promotion"
 statement: >-
   In the model ẋ = s_x + k y²/(1+y²) − d x, ẏ = s_y + k x²/(1+x²) − d y,
   with sources s_x, s_y that seed the processes and are then withdrawn,

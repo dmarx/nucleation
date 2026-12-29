@@ -2,6 +2,7 @@
 number: 4
 status: Active
 title: Idea ledger for one segment of a long exchange
+short_label: "Exchange idea ledger"
 slug: exchange-ledger
 summary: reading one segment of a long exchange into an idea ledger
 revision: 4

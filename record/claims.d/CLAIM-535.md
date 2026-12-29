@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg1n2c
 title: 'Policy needs one action per observation class'
+short_label: "One act per observation"
 statement: >-
   An organization that acts on what it observes has a policy acceptable in
   every circumstance exactly when, for each observation, the circumstances

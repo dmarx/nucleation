@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa223w
 title: 'Diffusion hyperbolic distance keeps local tree'
+short_label: "Local tree by diffusion"
 statement: >-
   If the diffusion densities' Hellinger distances obey a Hölder bound with
   exponent θ in d_T / t^(1/β) and are bounded below once d_T exceeds a

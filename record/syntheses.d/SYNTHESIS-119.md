@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmp69tyj
 title: 'A power law does not identify its mechanism'
+short_label: "Power-law mechanisms"
 statement: >-
   In the record, a power law does not identify its mechanism: many routes
   produce one, each read from its dynamics, criticality among them; chaos,

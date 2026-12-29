@@ -11,6 +11,7 @@ promote_when: >-
   with justice developed within a wider network of care. Whether the account
   is right is not asserted.
 title: 'Care is a distinct moral theory''s central value, a practice and a value, reaching political and global relations'
+short_label: "Care as a moral theory"
 statement: >-
   Held argues that the ethics of care is a distinct moral theory, not a
   supplement to theories of justice and not a form of virtue ethics: its

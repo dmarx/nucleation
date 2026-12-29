@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqgnk6
 title: 'How far are independently trained latent spaces from a cosine-preserving map: is the held-out residual of the best orthogonal-times-scalar map close to that of the best linear map where anchor-based stitching works, and does the gap grow where it fails?'
+short_label: "Latent maps orthogonal?"
 version: 1
 tags:
 - representation-learning

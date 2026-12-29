@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpym2vz
 title: 'Participation ratio misses intrinsic dimension'
+short_label: "Spectrum misses true dim"
 statement: >-
   A rank power-law spectrum with exponent just above 1, at the limit that
   Stringer's smoothness bound, α > 1 + 2/m on the tail of a smooth code of

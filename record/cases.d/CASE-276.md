@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp4gbo6
 title: 'Third-country removals, 2025–2026'
+short_label: "Third-country removals"
 statement: >-
   Third-country removals, 2025–2026: a district court held that people must
   get meaningful notice and a meaningful opportunity to raise a fear of

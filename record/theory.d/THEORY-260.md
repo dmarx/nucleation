@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpevdge
 title: 'Structure–noise split needs non-universal models'
+short_label: "Structure–noise split"
 statement: >-
   An individual string's information splits non-trivially into structure and
   noise only in a model class without a universal member: with partial

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp37mxv
 title: 'STATE-Bench poses 450 stateful enterprise tasks'
+short_label: "450 stateful agent tasks"
 statement: >-
   Liu and Yadav (2026) describe STATE-Bench as 450 multi-turn enterprise
   tasks in which an agent changes a database through tools while a

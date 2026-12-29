@@ -13,6 +13,7 @@ promote_when: >-
   and described after the fact, cannot settle it, and neither can the
   standard σ²/n result for averaging independent errors.
 title: 'Collective intelligence is modular bounded compute'
+short_label: "Groups as pooled compute"
 statement: >-
   Collective intelligence is resource-bounded computation with a larger but
   modular budget: a group has more sensing, state, processing and action

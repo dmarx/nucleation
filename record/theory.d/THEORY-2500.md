@@ -10,6 +10,7 @@ promote_when: >-
   tolerance, in place of the self/non-self criterion. Whether the
   account is right is not asserted.
 title: 'The immune system responds to sudden change in molecular motifs, not to non-self'
+short_label: "Immunity tracks change"
 statement: >-
   Pradeu, Jaeger and Vivier propose that what triggers an immune
   response is not the foreign origin of what immune receptors meet but a

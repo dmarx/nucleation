@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpi30r9
 title: 'Read Chen, Papadimitriou and Peng on memory for continual learning, with Van Waerebeke et al., Friedman and Meir, and Palmarini et al., for the scope of stored work and when revising a learned structure beats rebuilding it'
+short_label: "Read on continual memory"
 stage: specified
 delegation: agent
 method:

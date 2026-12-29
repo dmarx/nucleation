@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb125k
 title: 'No evidence larger intervention sets do worse'
+short_label: "More isn't shown worse"
 statement: >-
   That adding an intervention to a working set can make an organization's
   target less likely is not shown by the open evaluations coded for equal

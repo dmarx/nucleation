@@ -24,6 +24,7 @@ promote_when: >-
   neither can a preference study that asks which set of images matches the
   prompt best.
 title: 'Boosting attention restores neglected subjects'
+short_label: "Attention saves subjects"
 statement: >-
   In Stable Diffusion, a subject named in a two-subject prompt is left out
   of the image when its token governs no region of the cross-attention map

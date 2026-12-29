@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzblpf
 title: "Which observable diversity index, if any, tracks an ecosystem's richness, and under what conditions on how constituents' capacities combine, what they share and how a demand reaches the one that can meet it does diversity remain a generally accurate measure of it?"
+short_label: "Which diversity index?"
 version: 1
 tags:
 - ecology

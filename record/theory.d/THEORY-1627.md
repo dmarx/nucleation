@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxfzge
 title: 'Post-war family milieu outweighs wartime history'
+short_label: "Home life outweighs war"
 statement: >-
   Danieli, Norris and Engdahl report that, among 422 adult children of
   Holocaust survivors, parents' wartime internment was linked to the

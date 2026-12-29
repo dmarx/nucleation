@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4zmw6
 title: 'The one-scheme rule kept what a chain checks'
+short_label: "One-scheme rule enables"
 statement: >-
   Luria's rule that a chain walks one scheme was enabling as well as
   restrictive, in the sense of a constraint that stores work later

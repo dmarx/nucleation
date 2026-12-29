@@ -16,6 +16,7 @@ promote_when: >-
   it: more cases of harmful online influence, which bear on outcomes and
   not on the process, or the definition itself, which is stipulated.
 title: 'Covert exploitation always harms autonomy'
+short_label: "Covert influence harms"
 statement: >-
   Covert influence that exploits a person's decision-making vulnerabilities
   harms her autonomy in the process of deciding, by making her opaque to

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpohouk
 title: 'Kink counts predictable before freeze-out'
+short_label: "Kinks predictable early"
 statement: >-
   Suzuki, Li and Zurek show, in simulations of a noisy, overdamped
   one-dimensional φ⁴ field quenched through its symmetry-breaking

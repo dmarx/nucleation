@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow106
 title: Decide whether to adopt the scaffolding-model study and its finding
   on Bourrat's measures
+short_label: "Adopt Bourrat scaffold?"
 stage: specified
 delegation: human
 method:

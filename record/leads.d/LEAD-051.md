@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8tdky
 title: 'Read Peng and colleagues on maternal microchimerism and specify the comparison of own-maternal-cell tolerance against donor-supplied tolerogenic cells'
+short_label: "Read Peng microchimerism"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1wlu2
 title: 'Unity of activity is not unity of authority'
+short_label: "Unity without one ruler"
 statement: >-
   Coordinated unity of an organization's activity does not entail unity of
   authority over it: unity of purpose, execution, specification and

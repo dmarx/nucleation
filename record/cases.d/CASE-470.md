@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmptyg2k
 title: "Programmatic advertising and a publisher's sponsorship capability"
+short_label: "Publisher ad dependence"
 statement: >-
   A publisher that hands its advertising to an automated intermediary
   stops cultivating sponsors, lets go of the staff who sold and

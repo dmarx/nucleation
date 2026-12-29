@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgjiy3
 title: 'Does a second source state that, in an infinite-horizon screening relationship with only short-term contracts and irreversible quitting, the patient limit is pooling with no learning when the prior that the agent is low-cost is below a threshold and firing of the high-cost agent when it is above?'
+short_label: "Pool-or-fire confirmed?"
 version: 1
 tags:
 - game-theory

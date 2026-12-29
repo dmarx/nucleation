@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpza0id
 title: 'Engagement design against users'' commitments'
+short_label: "Engagement vs user goals"
 statement: >-
   A proposed study: whether a recommender's objective with interface
   friction, or a game's monetization design, raises engagement or revenue by

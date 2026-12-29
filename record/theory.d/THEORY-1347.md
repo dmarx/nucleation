@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpw35bj
 title: 'Partner need fulfilment predicts relation quality'
+short_label: "Partners who meet needs"
 statement: >-
   In Patrick, Knee, Canevello and Lonsbary's three correlational studies,
   perceiving that a romantic partner fulfils one's needs for autonomy,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzfd02
 title: "Does causal emergence of effective information in Hoel, Albantakis and Tononi's temporal and spatio-temporal macros survive a common intervention distribution, or does it come from comparing a macro step that spans several micro steps with a single micro step?"
+short_label: "Temporal EI emergence?"
 version: 2
 history:
 - version: 1

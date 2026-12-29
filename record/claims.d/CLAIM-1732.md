@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp80rky
 title: 'A learner that predicts every developmental test to within ε cannot merge histories whose predictions differ by more than 2ε'
+short_label: "Foresight limits merging"
 statement: >-
   If a learner's predictions of a declared family of developmental tests
   are functions of its retained representation and each is within ε of

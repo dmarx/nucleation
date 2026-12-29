@@ -9,6 +9,7 @@ promote_when: >-
   chemoton, autocatalytic sets and others, share closure as their common
   core. Whether the account is right is not asserted.
 title: 'The main theories of life converge on organizational closure'
+short_label: "Life theories converge"
 statement: >-
   Cornish-Bowden and Cárdenas survey the main theories of life, among
   them autopoiesis, Rosen's (M,R)-systems, Gánti's chemoton,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuumxo
 title: 'Macro can beat micro in effective information'
+short_label: "Macro EI can beat micro"
 statement: >-
   With uniform interventions imposed separately at each level, a
   coarse-grained macro description of a known discrete mechanism can have

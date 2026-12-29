@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpaeic7
 title: 'Linear attention learns staged by input spectrum'
+short_label: "Linear attention stages"
 statement: >-
   Under gradient flow averaged over tasks and data, a linear-attention layer
   trained on in-context regression learns as a two-layer linear network from

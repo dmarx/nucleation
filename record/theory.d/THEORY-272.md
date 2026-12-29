@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplenr2
 title: 'Hopfield nets recall up to about 0.15N'
+short_label: "Hopfield capacity 0.15N"
 statement: >-
   In Hopfield's 1982 simulations at N = 30 and 100, a network of threshold
   units with symmetric Hebbian couplings acts as a content-addressable

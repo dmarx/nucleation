@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpu1inm
 title: 'A founder whose protective authority keeps a competent successor from proving competence'
+short_label: "Overprotective founder"
 statement: >-
   In a family business facing succession, most of the family believe the
   successor competent, yet the possibility of failure keeps giving the

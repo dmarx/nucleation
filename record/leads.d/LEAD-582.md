@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the frustration-and-thwarting claim answers the first
   and second parts of the question relating them, so that it takes `answers`
   and the question splits
+short_label: "Is thwarting answered?"
 stage: specified
 delegation: human
 method:

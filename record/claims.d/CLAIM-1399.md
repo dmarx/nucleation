@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpejuha
 title: 'Optimizing content for a language-model reader is reflexive control of the evaluator from outside'
+short_label: "SEO for LLMs is control"
 statement: >-
   When the reader of the web is a language model that retrieves and
   composes answers, optimizing content for it is no longer manufacturing

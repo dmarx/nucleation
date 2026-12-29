@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp6b0ul
 title: 'Claims connect only through scheme applications'
+short_label: "Claims link via schemes"
 statement: >-
   Chesñevar et al. (2006) propose, as a draft consensus specification, an
   Argument Interchange Format whose core represents arguments as directed

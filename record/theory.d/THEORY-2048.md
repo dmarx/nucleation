@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpuy990
 title: 'Travelling waves extend RNN memory'
+short_label: "Waves extend RNN memory"
 statement: >-
   Keller and colleagues show that a simple recurrent network whose
   recurrence is a local convolution initialised as a shift carries

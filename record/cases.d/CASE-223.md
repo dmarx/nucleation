@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpcr92d
 title: 'Contested and accepted open-source successions'
+short_label: "Contested successions"
 statement: >-
   A proposed study of open-source projects whose name, code or hosting
   passed to a new steward, comparing successions the community contested

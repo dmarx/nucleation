@@ -9,6 +9,7 @@ promote_when: >-
   reconciling novelty and intermediate-complexity accounts. Whether the
   account is right is not asserted.
 title: 'Curiosity approximates a strategy for making one''s knowledge more useful, which reconciles accounts favouring novelty with accounts favouring intermediate complexity'
+short_label: "Curiosity seeks utility"
 statement: >-
   Dubey and Griffiths argue that curiosity can be understood as
   approximately maximizing the expected usefulness of one's knowledge

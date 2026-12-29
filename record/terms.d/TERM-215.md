@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmph6ia5
 title: 'effective repair capability'
+short_label: "Effective repairability"
 version: 2
 history:
 - version: 2

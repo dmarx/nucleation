@@ -13,6 +13,7 @@ promote_when: >-
   the chooser does the bundling, only as his, so a rival reading of the
   same pattern does not defeat it.
 title: 'Choosing in a series raises patience'
+short_label: "Serial choice is patient"
 statement: >-
   Schuhr finds in a laboratory experiment with real money that intertemporal
   choices presented as a free series of two or three paired decisions,

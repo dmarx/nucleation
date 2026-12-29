@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpq29mb
 title: 'AI devices rest on planetary extraction'
+short_label: "AI rests on extraction"
 statement: >-
   Crawford and Joler argue that even a small AI device rests on a planetary
   system of extraction of minerals, labour and data, whose value

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmph678z
 title: 'Sen''s two freedoms map reach and organization'
+short_label: "Sen's two freedoms"
 statement: >-
   Sen's two aspects of freedom divide along the record's line between what
   an agent can viably reach and the organization that selects among it:

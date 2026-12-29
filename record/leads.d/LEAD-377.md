@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp78iy5
 title: 'Adapt the matched-cause design of CausalTrustBench to the governed schema adaptation study'
+short_label: "Borrow CausalTrustBench"
 stage: idea
 priority: 20
 urgency: medium

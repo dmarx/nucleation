@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpa8ttt
 title: 'Authority shares identifiable from contexts'
+short_label: "Probes reveal authority"
 statement: >-
   For an organization whose response in each probe context is the
   authority-weighted mixture of its processes' known response profiles, the

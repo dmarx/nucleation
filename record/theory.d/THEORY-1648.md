@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0mlhk
 title: 'Headlines grew longer, negative and clickbaity'
+short_label: "Headlines turn clickbait"
 statement: >-
   Nickl, Moussaïd and Lorenz-Spreen report that across some 40 million
   English-language news headlines from 2000 to the early 2020s, headlines

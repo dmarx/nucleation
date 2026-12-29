@@ -12,6 +12,7 @@ promote_when: >-
   morality. Refuted by such a reduction, or by an argument the record
   accepts that the needed standard cannot be had.
 title: 'Meaning is active love of worthy objects'
+short_label: "Meaning is active love"
 statement: >-
   Meaningfulness is a dimension of a good life distinct from happiness and
   morality, arising when a person loves objects worthy of love and engages

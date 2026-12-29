@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuwwjx
 title: 'Harmonic observables keep their expectation'
+short_label: "Harmonicity keeps means"
 statement: >-
   Under Markov reconstruction kernels, an observable's expectation is
   invariant when the observable is harmonic (K f = f), and drifts by at most

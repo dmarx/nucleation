@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8kk5p
 title: 'Curation can substitute for its receivers'' appraisal or develop it'
+short_label: "Curation can teach taste"
 statement: >-
   A curator can transmit an ordering (which encounters it favours),
   transfer evaluative capability (so that consumers can draw distinctions

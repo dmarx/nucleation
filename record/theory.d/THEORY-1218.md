@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptcb8e
 title: 'MoE gate collapse is self-reinforcing'
+short_label: "MoE gates self-reinforce"
 statement: >-
   In a sparsely-gated mixture-of-experts layer trained without balancing
   losses, the gate's concentration on a few experts arises by

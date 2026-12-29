@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpumk4q
 title: 'dIBP prevalence is constant across covariates'
+short_label: "dIBP prevalence constant"
 statement: >-
   In the dependent Indian buffet process each item's feature indicator is a
   Gaussian process thresholded at the quantile of a stick length that does

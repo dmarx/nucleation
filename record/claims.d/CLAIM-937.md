@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1o9d0
 title: 'Signalling: valid tests, no unbiased estimator'
+short_label: "Signalling is testable"
 statement: >-
   Contextuality-by-Default signalling has no unbiased estimator at any
   finite count, but it has a confidence interval and a no-signalling test

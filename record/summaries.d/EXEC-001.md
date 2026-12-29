@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpp8tyj
 title: 'Organizational affect'
+short_label: "Organizational affect"
 version: 3
 date: '2026-11-29'
 history:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3kgjq
 title: 'Likelier outcomes release more heat on average'
+short_label: "Likely paths shed heat"
 statement: >-
   For a system driven by a protocol fixed in advance, with microscopic
   reversibility and with forward and reverse processes started uniformly on

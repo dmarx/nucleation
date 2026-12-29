@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe422n
 title: 'Refinability needs a Markov chain of channels'
+short_label: "Refinement needs Markov"
 statement: >-
   For a memoryless source with finite alphabets and a per-letter distortion,
   a description at rate R(D₁) can be refined to distortion D₂ < D₁ at total

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7rb6m
 title: 'Additive units cannot detect a given sum'
+short_label: "Sums need a joint unit"
 statement: >-
   A unit that thresholds a pre-activation equal to a term depending only on
   one operand plus a term depending only on the other cannot be active on

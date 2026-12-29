@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxo1f1
 title: 'Find production testimony of how the fan redub reached the reshoot, and compare a circulation-network model with the list of identifiable contributions'
+short_label: "Trace the fan redub"
 version: 2
 history:
 - version: 2

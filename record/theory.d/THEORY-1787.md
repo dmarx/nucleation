@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqtonx
 title: 'Grammar types laws reliably, components less so'
+short_label: "Grammar sorts laws well"
 statement: >-
   Basurto et al. (2010) report that Crawford and Ostrom's grammar can be
   applied to legislation, coding each institutional statement by attribute,

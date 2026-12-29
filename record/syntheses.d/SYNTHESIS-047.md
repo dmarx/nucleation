@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp2stjj
 title: 'Collectives persist by transmission, not likeness'
+short_label: "Collective persistence"
 statement: >-
   A collective that replaces all its members, or a self that goes inactive,
   persists on the record's account by causal transmission of the

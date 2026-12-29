@@ -10,6 +10,7 @@ promote_when: >-
   contextuality. A CHSH-type violation computed without accounting for unequal
   marginals cannot settle it either way.
 title: 'Published behavioural contextuality data show none'
+short_label: "Behaviour not contextual"
 statement: >-
   Once context-dependent marginals are separated from contextuality, the
   behavioural, social and word-meaning data published as contextual show

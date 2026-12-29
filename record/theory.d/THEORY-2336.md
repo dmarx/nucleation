@@ -10,6 +10,7 @@ promote_when: >-
   morally worthy action, so that deference has a cost. Whether the account
   is right is not asserted.
 title: 'Moral understanding is not transmitted by testimony'
+short_label: "Moral testimony's limit"
 statement: >-
   Hills argues that moral understanding, grasping why an action is right
   or wrong, differs from moral knowledge in that it involves abilities to

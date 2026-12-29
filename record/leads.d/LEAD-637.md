@@ -8,6 +8,7 @@ formerly:
 title: Decide whether either cost-priced individuality objective computed
   on the scaffolding model meets the coarse-grained-individuals account's
   promotion condition
+short_label: "Promote coarse-graining?"
 stage: specified
 delegation: human
 method:

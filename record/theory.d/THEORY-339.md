@@ -26,6 +26,7 @@ promote_when: >-
   sample against summary reuse, cannot settle it: dependence on the earlier
   answer is already held, and what is missing is the efficiency half.
 title: 'Probability judgments reuse earlier answers'
+short_label: "Judgments reuse answers"
 statement: >-
   People's answers to a probability query depend on their own answers to an
   earlier query whose result it can use: a person's sub-answer predicts

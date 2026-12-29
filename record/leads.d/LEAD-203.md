@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpdv2tt
 title: 'Read the metastability paper of Bovier and colleagues and, once a copy is supplied, Fenichel''s geometric singular perturbation theory, to put the two halves of the hierarchy-and-hyperbolicity claims on readings: the small-noise time geometry of reversible chains, and the persistence of normally hyperbolic slow manifolds'
+short_label: "Read Bovier and Fenichel"
 version: 2
 history:
 - version: 2

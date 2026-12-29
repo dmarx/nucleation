@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Smith states the condition of choosing from the smallest set whose members each beat every outsider, and what else the paper proves about rules over a variable electorate; the second half is the least certain part of this expectation. Whether the account is
   right is not asserted.
 title: 'The Smith set: the least set beating all outside it'
+short_label: "Choose from Smith set"
 statement: >-
   Smith proposes the condition, later named for him, that a social choice should come from the smallest set of alternatives each of which beats every alternative outside it in pairwise majority, and studies which aggregation rules over a variable electorate meet conditions of that kind
 version: 1

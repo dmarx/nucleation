@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpduv33
 title: 'Learning shifts which invariants are stable'
+short_label: "Learning sets invariants"
 statement: >-
   An adaptive interpreter's state includes its message, context knowledge
   and learned parameters, and learning can make some relational invariants

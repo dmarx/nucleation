@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0pdrg
 title: 'Blow-up adds no observation, only a normal form'
+short_label: "Blow-up adds no data"
 statement: >-
   Resolving a singularity by blow-up reparametrizes the states and adds no
   observation, so it cannot make indistinguishable states distinguishable:

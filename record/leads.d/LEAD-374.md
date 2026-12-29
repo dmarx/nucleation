@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp24mn0
 title: 'Weigh merging POSTMORTEM and RETRO into one review scheme with a kind, against the reasons they were kept apart'
+short_label: "Merge POSTMORTEM, RETRO?"
 version: 1
 stage: idea
 method:

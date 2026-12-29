@@ -14,6 +14,7 @@ promote_when: >-
   by the definitions cannot settle it, since the definitions were written
   to sort them.
 title: 'Being reproduced does not entail reproducing'
+short_label: "Genes are reproducees"
 statement: >-
   Being reproduced does not entail reproducing: genes of multicellular
   organisms, like hearts, are reproducees with little reproductive autonomy

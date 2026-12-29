@@ -11,6 +11,7 @@ promote_when: >-
   resource, and argues against single-solution panaceas. Whether the
   account is right is not asserted.
 title: 'Social-ecological systems are diagnosed by a nested multitier framework of variables'
+short_label: "Social-ecological tiers"
 statement: >-
   Ostrom proposes that social-ecological systems be analysed with a
   common, nested, multitier set of variables, in which four first-tier

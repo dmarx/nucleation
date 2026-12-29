@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpk0nka
 title: 'Pragmatic transport: twelve parts around survival'
+short_label: "Pragmatic transport"
 statement: >-
   The pragmatic-transport line is twelve part accounts, of communicative
   kinds, of fidelity relative to receivers, of the communicative object and

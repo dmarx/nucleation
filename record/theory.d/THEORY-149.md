@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsk5aw
 title: 'Commons last under structural design principles'
+short_label: "Commons can self-govern"
 statement: >-
   Users can govern a shared resource durably without either privatisation or
   central control, and the institutions that last are marked not by

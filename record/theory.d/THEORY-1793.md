@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsuvav
 title: 'Self-referential agents improve, sometimes regress'
+short_label: "Gödel Agent mostly gains"
 statement: >-
   Yin and colleagues report that an LLM agent able to inspect and rewrite
   its own running code, including its self-improvement routine, raised its

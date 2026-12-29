@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpang8w
 title: 'Read Golub and Jackson''s Proposition 2 and Theorem 3 with their definitions of influence and wisdom for several closed groups'
+short_label: "Read Golub–Jackson"
 version: 2
 history:
 - version: 2

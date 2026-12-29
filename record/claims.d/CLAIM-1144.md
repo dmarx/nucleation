@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpntzjo
 title: 'Identity stability and adaptability are in tension'
+short_label: "Identity vs adaptability"
 statement: >-
   There is an inherent tension between stabilizing an organization's
   identity and keeping it adaptable, and the appropriate response to a

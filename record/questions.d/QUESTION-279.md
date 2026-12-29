@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpivy6b
 title: 'What would certify that no remedy is available to an institutional arrangement, rather than that its present procedures failed to find, authorize or carry one out before the deadline?'
+short_label: "Proof of no remedy?"
 version: 3
 history:
 - version: 3

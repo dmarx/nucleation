@@ -20,6 +20,7 @@ promote_when: >-
   later narratology, cannot settle it, since the scheme was built to fit
   such tales.
 title: 'All wondertales share one function sequence'
+short_label: "One wondertale sequence"
 statement: >-
   The Russian wondertale is built from a small fixed set of character
   functions in a fixed order, so that all wondertales share one composition

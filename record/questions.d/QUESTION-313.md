@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpumzkc
 title: 'When a habit is modelled as a prior over policies that grows by counting, do the counts fitted to an animal''s or a person''s own choice history predict when behaviour becomes insensitive to devaluation, and when it still switches at once?'
+short_label: "Do habits count choices?"
 version: 2
 history:
 - version: 2

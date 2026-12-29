@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmps61fl
 title: 'Agent-regret fits faultless harm'
+short_label: "Williams on agent-regret"
 statement: >-
   Williams holds that agent-regret, a first-person regret expressed in a
   willingness to repair, is fitting for harm one caused without fault, so

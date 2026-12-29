@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpl6unn
 title: 'Signalling estimators, binary contextuality'
+short_label: "Signalling estimators"
 statement: >-
   A check of signalling estimators, a guaranteed interval and an exact
   no-signalling test for binary Contextuality-by-Default systems, by

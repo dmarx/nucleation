@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpt54pv
 title: 'Set the persistence results of chemical reaction network theory against the production-cycle result'
+short_label: "Apply reaction networks"
 version: 1
 stage: idea
 delegation: human

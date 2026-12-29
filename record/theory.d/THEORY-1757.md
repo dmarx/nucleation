@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpeofqm
 title: 'GPT-4 recursively improves its own improver'
+short_label: "GPT-4 improves improver"
 statement: >-
   Zelikman et al. (2023) report that a GPT-4-powered improver program,
   applied recursively to its own code with a meta-utility equal to the

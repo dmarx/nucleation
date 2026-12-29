@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbhvt0
 title: 'When does an organization nucleated by adversity come to depend on the adversity, so that its maintenance obstructs the conditions it was organized to achieve?'
+short_label: "Do groups need hardship?"
 version: 1
 refines:
 - QUESTION-087

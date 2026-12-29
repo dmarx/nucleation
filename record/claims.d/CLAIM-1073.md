@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpchkck
 title: 'Questioning and answering are exchanged roles'
+short_label: "Asker and answerer swap"
 statement: >-
   Within a collective, questioning and answering are roles that perspectives
   take up and exchange, not two fixed players, so the question–answer game a

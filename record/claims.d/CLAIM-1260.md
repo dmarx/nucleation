@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc4q8o
 title: 'Blog series as a route through hyperarticles'
+short_label: "Blog series as routes"
 statement: >-
   A series of blog posts can be laid out as a route through the space of
   hyperarticles over the record, chosen as an orbit or as a geodesic

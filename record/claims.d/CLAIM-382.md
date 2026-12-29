@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt2jwl
 title: 'Autoencoder representations are rotation-invariant'
+short_label: "Autoencoder rotations"
 statement: >-
   In an autoencoder initialised with i.i.d. Gaussian weights and zero biases
   and trained by SGD or momentum SGD on a loss of its output, the law of

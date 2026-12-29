@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprxak2
 title: 'On confounded causal systems larger than toy models, with a known causal partition, does gradient search for the causal information bottleneck through an adjustment set find the partition by p(y | do(x)) reliably, and how often does it fail?'
+short_label: "Does causal IB scale?"
 version: 1
 tags:
 - causality

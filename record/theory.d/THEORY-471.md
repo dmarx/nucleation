@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp91cqx
 title: 'Mental states aren''t machine-table states'
+short_label: "Minds not machine tables"
 statement: >-
   Psychological states are not the machine-table states of an organism's
   unique best description as a probabilistic automaton, because some are

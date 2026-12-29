@@ -16,6 +16,7 @@ promote_when: >-
   not implicate. More successful rank-one edits cannot reinstate it
   (Makelov et al.'s Lemma D.2).
 title: 'Facts stored as mid-layer MLP key–values'
+short_label: "Mid-layer fact storage"
 statement: >-
   In autoregressive transformer language models, factual associations are
   stored in middle-layer MLP modules as linear key–value memories: the MLP

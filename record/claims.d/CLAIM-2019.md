@@ -8,6 +8,7 @@ status_note: >-
   and a persistence no object explains; the specimen ([CASE-503](../cases.d/CASE-503.md)) is
   stipulated, and no case yet separates the two.
 title: 'In a self-perpetuating feud, opposition comes to be pursued for its own sake'
+short_label: "Feuding for its own sake"
 statement: >-
   Two groups set against each other by a specific harm or sequence of harms
   can come, as the dispute develops its own momentum, to oppose each other

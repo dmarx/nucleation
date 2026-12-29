@@ -15,6 +15,7 @@ promote_when: >-
   avoidance is at stake. A qualitative match of new simulations to further
   published effects cannot settle it.
 title: 'Pessimistic future-step values mimic anxiety'
+short_label: "Pessimism mimics anxiety"
 statement: >-
   In a Markov decision process, an agent that evaluates actions as if it
   will fail to avoid danger at later steps, while in fact choosing optimally

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp1ptqp
 title: 'Proposal review regimes compared'
+short_label: "Proposal review regimes"
 statement: >-
   A proposed study: project proposals of independently rated promise and
   matched requirements, run through centralized review, translation support,

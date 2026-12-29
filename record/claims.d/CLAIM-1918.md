@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprm0av
 title: 'Removing a revenue source does not reproduce the capabilities it funded, and replacing it needs funding governed independently of the funder''s discretion'
+short_label: "Ad ban won't fund news"
 statement: >-
   Restricting an objectionable business model does not by itself reproduce
   the capabilities that depended on it, so a restriction on advertising

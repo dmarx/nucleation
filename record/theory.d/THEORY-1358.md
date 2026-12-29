@@ -14,6 +14,7 @@ promote_when: >-
   categories, by a stated fit measure; curve shapes matched by eye in the
   original paradigm cannot settle it.
 title: 'Causal schemas enable one-shot causal learning'
+short_label: "One-shot causal schemas"
 statement: >-
   In Kemp, Goodman and Tenenbaum's account, people learn to learn causal
   models by inferring a causal schema, a partition of objects into

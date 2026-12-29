@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmphvbov
 title: 'Corporate sanctions that ended'
+short_label: "Lifted firm sanctions"
 statement: >-
   Corporate sanctions that ended, coded from open sources for whether the
   firm kept weighing others' harms after: the one estimate that separates

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpbgx9i
 title: 'Signal-only against substantive realization under detection'
+short_label: "Signal-only work"
 statement: >-
   A producer is paid 12 whenever an evaluator observes a quality signal;
   substantive work supplies quality and the signal at cost 10, signal-only

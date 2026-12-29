@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpf9kt1
 title: 'Apply one representational intervention to consumers with different prior domain experience, to test whether its value falls with the reconstructive capability already acquired'
+short_label: "Test expertise reversal"
 version: 1
 stage: idea
 delegation: agent

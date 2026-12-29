@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp366sr
 title: 'appetitive curation'
+short_label: "Appetitive curation"
 version: 1
 tags:
 - information-retrieval

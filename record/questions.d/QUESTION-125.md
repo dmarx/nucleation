@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpk2ozr
 title: 'When a candidate block gains or loses the gap that isolates it as a parameter varies, does the change in its identifiable boundary coincide with a bifurcation of its dynamics, and what does each way of their coming apart show?'
+short_label: "Boundary = bifurcation?"
 version: 2
 history:
 - version: 2

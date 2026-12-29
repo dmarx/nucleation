@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp72lji
 title: 'Matched constructions fit reasonable rejection'
+short_label: "Contractualism copes"
 statement: >-
   The matched constructions proposed for testing contractualism, as stated,
   are each explained by reasonable rejection without a principle of who

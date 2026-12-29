@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9q4q1
 title: 'Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere'
+short_label: "Voice safety is local"
 statement: >-
   The safety of speaking up in an organization is a property of directed
   relations, indexed to who speaks, to whom, about what kind of matter and

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1b3hj
 title: 'Training-point value shrinks as pretraining runs'
+short_label: "Data value shrinks"
 statement: >-
   Wang and colleagues find, with a per-step Shapley value of each training
   point toward a validation loss summed over a run, that in GPT-2

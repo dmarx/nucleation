@@ -13,6 +13,7 @@ promote_when: >-
   root causes. Evidence that conflicts are in fact so sustained does not
   bear on it; the entry reports what Bramsen argues.
 title: 'Bramsen argues that conflict is a mode of interaction, a no that follows a no, sustained by its own momentum and a web of interactions rather than by its root causes'
+short_label: "Conflict as interaction"
 statement: >-
   Bramsen argues that conflict is a mode of interaction, a "no" that
   follows another "no", with the ritual structure of friendly interaction

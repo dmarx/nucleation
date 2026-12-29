@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp028ap
 title: 'Portability is effective when another organization can continue the work, not when its data can be exported'
+short_label: "Export isn't portability"
 statement: >-
   A right to leave an arrangement is effective only if the user can
   transfer enough of the organization of their work, its relationships,

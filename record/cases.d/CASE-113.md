@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmplvjrp
 title: 'A deep network under conventional training'
+short_label: "Conventional training"
 statement: >-
   A deep network under conventional training: competing losses, an external
   optimizer and a scheduler, with three architectures that move governance

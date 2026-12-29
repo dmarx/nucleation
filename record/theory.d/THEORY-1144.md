@@ -12,6 +12,7 @@ promote_when: >-
   reuses TyDiP's model-screened judges or its extreme-quartile selection
   does not settle it.
 title: 'Politeness classifier transfers but trails natives'
+short_label: "Politeness cues transfer"
 statement: >-
   A multilingual classifier trained only on English politeness ratings
   separates the most from the least polite requests in nine other languages

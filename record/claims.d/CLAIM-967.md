@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqvkag
 title: 'Multi-reader retention tests need matched nulls'
+short_label: "Memory tests need nulls"
 statement: >-
   A test of whether a forgotten association survives that counts it retained
   when any of several readers (other cues, runner-up answers, probes at

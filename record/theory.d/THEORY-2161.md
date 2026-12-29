@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpthmd7
 title: 'SGD''s top-Hessian component doesn''t train'
+short_label: "Top Hessian steps idle"
 statement: >-
   Song, Ahn and Yun find that in small-learning-rate SGD on small MLP, CNN
   and Transformer classifiers the stochastic gradient lies mostly in the

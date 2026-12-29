@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp49j7m
 title: 'Relative extrinsic aspirations go with ill-being'
+short_label: "Relative extrinsic goals"
 statement: >-
   In Kasser and Ryan's two cross-sectional samples, holding constant how
   much a person aspires to overall, the relative importance of extrinsic

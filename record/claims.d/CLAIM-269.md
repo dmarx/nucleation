@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqe024
 title: 'Linear readouts distinguish only up to kernels'
+short_label: "Readouts stop at kernels"
 statement: >-
   A regularized linear readout can tell apart only representations that
   differ in normalized kernel, and kernels fix a representation only up to

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmpg2eh2
 title: 'What persists is the organization, not repertoire'
+short_label: "Persisting organization"
 statement: >-
   When an organized individual persists through changes of state and mode,
   in the dynamical and historical senses of persistence, what persists is

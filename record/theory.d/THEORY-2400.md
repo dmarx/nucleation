@@ -11,6 +11,7 @@ promote_when: >-
   models the human as too far from rational. Whether the account is right is
   not asserted.
 title: 'A robot uncertain of the human''s objective has an incentive to allow being switched off, which certainty removes'
+short_label: "Unsure robots defer"
 statement: >-
   Hadfield-Menell, Dragan, Abbeel and Russell show, in a game where a human
   can switch a robot off, that a robot uncertain about the human's utility

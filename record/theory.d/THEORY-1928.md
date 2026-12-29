@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdlw9l
 title: 'Operators absorb blame as moral crumple zones'
+short_label: "Operators absorb blame"
 statement: >-
   Elish argues that when control over an automated system is distributed
   across people and machines, responsibility for its failures can be

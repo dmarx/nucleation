@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphdsoh
 title: 'Journalism is a constituent process of collective volition, not only a product'
+short_label: "Journalism as group will"
 statement: >-
   Investigative journalism is part of a community's distributed perception
   and one of the processes through which its sustained collective pursuits

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6nup8
 title: 'Persona-vector shifts predict finetuned traits'
+short_label: "Finetuned persona shifts"
 statement: >-
   In two 7–8B chat models, the shift that finetuning induces along a
   difference-of-means persona vector correlates with how strongly the

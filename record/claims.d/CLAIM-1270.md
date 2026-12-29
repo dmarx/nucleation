@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpersgx
 title: 'Process contracts hide in ordinary behaviour'
+short_label: "Hidden process contracts"
 statement: >-
   An organization's characteristic structure can include the contracts
   maintained among its processes, which its ordinary behaviour does not

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuc1dc
 title: 'Beyond restriction-compatible kernels and kernels induced by one global kernel, which stochastic transports carry compatible empirical models to compatible ones and preserve global extendability: which conditions are necessary, and what does a transport that changes the cover do?'
+short_label: "Which transports cohere?"
 version: 3
 history:
 - version: 2

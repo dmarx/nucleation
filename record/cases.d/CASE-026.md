@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpr705l
 title: 'Insider slang read as imitation'
+short_label: "Slang heard as imitation"
 statement: >-
   Modern slang that makes the insider sound like an outsider imitating the
   subculture

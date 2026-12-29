@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzlagu
 title: 'Do the effective dimensions of one system, the number of its stiff Fisher directions at a given resolution, the dimension of its predictive states, the number of its relevant renormalization-group directions and its fractal dimension, agree, and when do they come apart?'
+short_label: "Do dimensions agree?"
 version: 1
 tags:
 - information-geometry

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjvllb
 title: 'Alternative perspectives are legibility regimes'
+short_label: "Perspectives ease asking"
 statement: >-
   Maintained alternative perspectives are alternative legibility regimes:
   each lowers the cost of making some kinds of question intelligible and

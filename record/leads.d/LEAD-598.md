@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow072
 title: Choose between "orthogonal" and "complements" for the claim that paperclip
   maximizing is already here
+short_label: "Orthogonal to alignment?"
 stage: specified
 delegation: human
 method:

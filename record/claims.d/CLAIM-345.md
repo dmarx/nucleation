@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1glr8
 title: 'Equal controllability rank, unequal cost'
+short_label: "Controllable yet costly"
 statement: >-
   Equal controllability rank does not fix the cost of control: for x_{t+1} =
   x_t + b·u the least quadratic effort for a displacement Δ is Δ²/b²,

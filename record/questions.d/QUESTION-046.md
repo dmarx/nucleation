@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4ltsz
 title: 'What criterion, applied the same way to a modular mind and to an organized group, would say whether an organized whole is a subject of experience and not only an agent?'
+short_label: "Subject or mere agent?"
 version: 2
 history:
 - version: 2

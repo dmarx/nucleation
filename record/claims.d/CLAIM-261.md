@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5vc3p
 title: 'Acting as one needs no synchronization'
+short_label: "Divided minds act as one"
 statement: >-
   Synchronization of an agent's interests is desirable, but not necessary
   for acting as one: internal conflict shows a human agent acting while its

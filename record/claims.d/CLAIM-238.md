@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplkh2i
 title: 'Defeat conditions that cannot be met'
+short_label: "Unmeetable defeat tests"
 statement: >-
   Many of the line's defeat conditions cannot in practice be met: the
   comparative ones are null results with no margin over an observable set

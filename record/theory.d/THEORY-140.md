@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe60l0
 title: 'Columbia repeated Challenger''s causes'
+short_label: "Challenger causes recur"
 statement: >-
   The Columbia Accident Investigation Board found that the institutional
   causes of the Challenger accident had not been fixed and recurred in

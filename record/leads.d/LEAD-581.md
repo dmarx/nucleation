@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the competence-restriction loop case's demonstration
   moves the self-confirming competence-restrictions claim's warrant from interpretive
   to demonstrated
+short_label: "Ban trap demonstrated?"
 stage: specified
 delegation: human
 method:

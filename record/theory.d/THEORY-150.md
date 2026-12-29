@@ -15,6 +15,7 @@ promote_when: >-
   worse cannot settle it, since a decaying platform is what the account
   was built from.
 title: 'Platforms decay in three stages'
+short_label: "Enshittification stages"
 statement: >-
   A platform that sits between the two sides of a market and can cheaply
   change how it allocates value tends to decay in three stages, first good

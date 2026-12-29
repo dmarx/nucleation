@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow082
 title: Choose between widening the claim's routes with the exchange's taxonomy
   and filing the taxonomy as a distinction
+short_label: "Widen ignorance routes?"
 stage: specified
 delegation: human
 method:

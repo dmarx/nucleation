@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpaw08o
 title: 'Russian ''hybrid war'' names an aim, not a means'
+short_label: "Hybrid war names an aim"
 statement: >-
   Clark (2020), synthesising open writing by Russian military authors of
   2015 to 2020, chiefly Chekinov and Bogdanov, Bartosh and Kiselev, with no

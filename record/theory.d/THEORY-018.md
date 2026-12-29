@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp053xo
 title: 'LM final-layer inner product is not intrinsic'
+short_label: "No intrinsic LM metric"
 statement: >-
   Softmax training identifies a language model's final-layer representation
   only up to an invertible linear map, so no inner product on it is

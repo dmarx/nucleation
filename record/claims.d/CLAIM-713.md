@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyjzi8
 title: 'Moral commitment is an exploitable resource'
+short_label: "Duty can be exploited"
 statement: >-
   A moral commitment is exploitable as a resource: because a committed party
   reliably acts on it, whoever controls the circumstances that trigger it

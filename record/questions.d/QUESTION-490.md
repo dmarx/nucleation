@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp57ji2
 title: 'Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts?'
+short_label: "Self-keeping defects?"
 version: 2
 history:
 - version: 2

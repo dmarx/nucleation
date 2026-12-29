@@ -9,6 +9,7 @@ promote_when: >-
   privileged ones, improving robustness to prompt injection with little
   capability loss. Whether the account is right is not asserted.
 title: 'Training a model to rank instructions by source privilege makes it more robust to prompt injection while keeping its capabilities'
+short_label: "Privilege cuts injection"
 statement: >-
   Wallace and colleagues propose an instruction hierarchy in which system
   messages outrank user messages and both outrank tool outputs and other

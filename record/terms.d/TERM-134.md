@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp7m4at
 title: 'predicate'
+short_label: "Predicate"
 statement: >-
   predicate (of an entry), read as a test
 version: 2

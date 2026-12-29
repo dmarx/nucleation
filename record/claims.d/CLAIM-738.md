@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpnb4v4
 status: Active
 title: 'Rights, demands and commitments are distinct'
+short_label: "Rights aren't demands"
 statement: >-
   Rights, demands and commitments are distinct and none establishes another:
   a right does not depend on being demanded or on anyone's commitment to it,

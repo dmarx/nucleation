@@ -15,6 +15,7 @@ promote_when: >-
   what it says; or the survey's reading of it as consumer-based, which
   Millikan disputes.
 title: 'Sign content comes from producer–consumer history'
+short_label: "Signs mean by history"
 statement: >-
   On Millikan's biosemantics, a sign has content because a producer and a
   consumer were shaped by selection or learning to cooperate through it: its

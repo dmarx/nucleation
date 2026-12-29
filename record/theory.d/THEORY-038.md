@@ -16,6 +16,7 @@ promote_when: >-
   but no terminal object, with physical significance the set-theoretic
   formulation lacks.
 title: 'Category theory gives radical OSR no support'
+short_label: "Categories don't aid OSR"
 statement: >-
   Category theory gives radical ontic structural realism no formal support:
   generalized elements exist in every category, morphisms relate objects the

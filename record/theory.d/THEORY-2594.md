@@ -17,6 +17,7 @@ promote_when: >-
   binary-report studies cannot settle it, since a conservative criterion
   is what the account predicts they will show.
 title: 'Blindsight is degraded conscious vision'
+short_label: "Blindsight is conscious"
 statement: >-
   Residual discrimination in blindsight rests on severely and qualitatively
   degraded but conscious vision, which subjects do not acknowledge because

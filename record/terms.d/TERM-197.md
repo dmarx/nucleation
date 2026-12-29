@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpe1umo
 title: 'feed (cache)'
+short_label: "Feed (cache)"
 statement: >-
   feed: a view on a record that manages the availability of the record's
   content to the consumers downstream of it, and so is functionally a

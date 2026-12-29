@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj8d91
 title: 'Transmission stabilizes pragmatic stances'
+short_label: "Stances settle in chains"
 statement: >-
   Repeated reconstruction is attraction toward conventional regions of
   communicative possibility: pragmatic stances, not only lexicon and

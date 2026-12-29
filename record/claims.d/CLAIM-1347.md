@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp23xa5
 title: 'Affect names no single kind'
+short_label: "Affect isn't one kind"
 statement: >-
   "Affect" in the record names a family, not a kind: emotion as claimed
   precedence, the system's valence as a granted ordering, and frustration as

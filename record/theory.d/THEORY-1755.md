@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpdui86
 title: 'Closed-set classifiers have unbounded open risk'
+short_label: "Unbounded open risk"
 statement: >-
   Boult et al. (2019) argue that a classifier that labels the whole input
   space, including the region far from its training data, has unbounded open

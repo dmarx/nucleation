@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcv4h8
 title: 'Markov blankets exist around almost any set'
+short_label: "Markov blankets abound"
 statement: >-
   A Markov-blanket partition is defined relative to a chosen internal set,
   so a graph has one around almost any set of nodes, and the formalism alone

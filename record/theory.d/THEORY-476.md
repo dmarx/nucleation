@@ -30,6 +30,7 @@ promote_when: >-
   contradiction cannot settle it, since consistency is what the
   construction guarantees.
 title: 'Stage-aggregate persons make identity matter'
+short_label: "Persons as stage sums"
 statement: >-
   If continuant persons are maximal aggregates of person-stages interrelated
   by the psychological relation R, then the relation of belonging to one

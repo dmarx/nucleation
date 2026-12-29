@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp158w7
 title: 'Publishing systems fix what counts as work'
+short_label: "Publishing defines work"
 statement: >-
   A publishing system is part of the apparatus of inquiry: its
   representation of scholarly work fixes which kinds of labour are

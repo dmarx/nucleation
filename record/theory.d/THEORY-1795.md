@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpt5rqc
 title: 'Tool evidence helps weak beliefs, flips strong'
+short_label: "Tools help unsure LLMs"
 statement: >-
   Zhao and colleagues report that for language models on multiple-choice
   reasoning benchmarks, tool evidence helps when the model's pre-tool belief

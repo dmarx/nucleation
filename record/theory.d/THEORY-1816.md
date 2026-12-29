@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpf6iis
 title: 'Saint-Domingue theatre upheld the racial scale'
+short_label: "Theatre's racial scale"
 statement: >-
   Prest argues that the public theatre of colonial Saint-Domingue upheld the
   colonial racial scale, seating free people of colour apart from whites and

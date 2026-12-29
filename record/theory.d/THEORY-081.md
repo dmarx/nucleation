@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9y0ia
 title: 'Reduced-model evidence is a prior-ratio average'
+short_label: "Evidence as prior ratio"
 statement: >-
   The evidence of any model formed from a full model by changing only its
   prior is the full evidence times the full posterior expectation of the

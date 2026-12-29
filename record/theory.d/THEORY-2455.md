@@ -8,6 +8,7 @@ promote_when: >-
   Theorem 5 with ℓ = k and α = 1 (p. 11), and Theorem 26 with its
   pointwise-modular clause (p. 33), as stated.
 title: 'Diminishing expected returns given what has been observed make greedy acquisition provably near the best adaptive policy, and without them no efficient policy is'
+short_label: "When greedy is near best"
 statement: >-
   Golovin and Krause show that when a sequential acquisition objective has
   diminishing expected returns conditioned on what has been observed

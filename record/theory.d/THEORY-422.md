@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2psod
 title: 'No network is best for every group-learning task'
+short_label: "No best group network"
 statement: >-
   In the standard formal models of group learning, no communication network
   is best for every epistemic problem: costly transmission favours minimally

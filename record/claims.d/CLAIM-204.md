@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3wo5j
 title: 'Uptake-grounded kind, receiver-recovered fidelity'
+short_label: "Uptake grounds act kinds"
 statement: >-
   A communicative kind's identity is grounded in its relational
   organization, for which competent participants' uptake is the standard;

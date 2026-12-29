@@ -10,6 +10,7 @@ promote_when: >-
   contract of a composed system is the conjunction of its components'
   contracts with the latent variables existentially quantified.
 title: 'Composite contracts conjoin component contracts'
+short_label: "Conjoined contracts"
 statement: >-
   Schultz and Spivak model behavior types as sheaves on a topos of time
   intervals, which include families whose short-window compliance does not

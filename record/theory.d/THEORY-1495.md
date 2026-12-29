@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpw0b45
 title: 'Hatchery fish are less fit in the wild'
+short_label: "Hatchery fish less fit"
 statement: >-
   Araki, Berejikian, Ford and Blouin find hatchery salmonids generally less
   fit in the wild than wild fish, worst for nonlocal segregated stocks

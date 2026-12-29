@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7vutq
 title: 'XY minimization can report false obstructions'
+short_label: "XY minima can mislead"
 statement: >-
   On a cycle of five or more contexts with zero monodromy, the XY energy has
   stable twisted local minima of positive energy, so a local minimization of

@@ -10,6 +10,7 @@ promote_when: >-
   reaction rates, and re-form when refuelled. Whether the account is
   right is not asserted.
 title: 'A chemically fuelled gel exists only while fuel is consumed, and refuelling restores it'
+short_label: "Gels that live on fuel"
 statement: >-
   Boekhoven and colleagues find that a chemical fuel can drive the
   self-assembly of fibres and gels that persist only while the fuel is

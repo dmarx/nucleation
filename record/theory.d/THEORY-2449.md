@@ -9,6 +9,7 @@ promote_when: >-
   with departures concentrated in a minority. Whether the account is right
   is not asserted.
 title: 'Across more than a hundred Kaggle competitions, public and private leaderboard scores agree within sampling noise in most, so substantial adaptive overfitting is uncommon'
+short_label: "Kaggle rarely overfits"
 statement: >-
   Roelofs, Shankar, Recht, Fridovich-Keil, Hardt, Miller and Schmidt
   compare the repeatedly consulted public leaderboards of more than a

@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpyox87
 title: 'What a record of inquiry keeps'
+short_label: "What a record keeps"
 version: 3
 date: '2026-12-02'
 history:

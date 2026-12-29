@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptk22h
 title: 'Construct and validate a measure of footing and stance: a definition given to judges, reliability between and within judges at a target fixed in advance, and known-groups validity on reattributed sentences'
+short_label: "Validate stance measure"
 version: 2
 history:
 - version: 2

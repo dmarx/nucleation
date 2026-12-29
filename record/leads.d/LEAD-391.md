@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpouiqu
 title: 'Write up luria''s coupling of schema change to a cited decision as a bounded paper, against ontology and metamodel evolution'
+short_label: "Write up schema coupling"
 version: 1
 stage: idea
 delegation: agent

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpn361s
 title: 'Convergence is not preservation'
+short_label: "Converging isn't keeping"
 statement: >-
   Retaining information about the ancestor and drifting in the population's
   distribution are different profiles: a chain can forget where it started

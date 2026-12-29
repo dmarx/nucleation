@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow112
 title: Decide whether the eigenspace-signature question is reworded to its
   two residues or closed, now that the directed case is localized
+short_label: "Narrow eigenspace query?"
 stage: specified
 delegation: human
 method:

@@ -11,6 +11,7 @@ status_note: >-
   reinstate an organization and not a running quantity, and the title
   does not yet say so.
 title: 'Selfhood as conserved coherence'
+short_label: "Self conserves coherence"
 statement: >-
   A system persists as the same self over an interval when a coherence
   measure is approximately conserved along its own trajectory, not merely

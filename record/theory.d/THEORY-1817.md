@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpi3g1u
 title: 'Black education debt shows predatory inclusion'
+short_label: "Predatory education debt"
 statement: >-
   Seamster and Charron-Chénier define predatory inclusion as giving a
   marginalized group access to a good, service or opportunity it was

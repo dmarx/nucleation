@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpzotci
 title: 'The Washington Senators and their successors'
+short_label: "Washington Senators"
 statement: >-
   The Washington Senators: the original club became the Minnesota Twins in
   1961, an expansion club took its name in Washington and became the Texas

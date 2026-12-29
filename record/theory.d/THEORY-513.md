@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeh08y
 title: 'Prior-relative observational entropy unifies many'
+short_label: "Prior-relative entropy"
 statement: >-
   Observational entropy taken relative to a maximum-entropy prior τ, S(τ) −
   D_M(ρ‖τ), lies between S(ρ) and S(τ) for states meeting the prior's

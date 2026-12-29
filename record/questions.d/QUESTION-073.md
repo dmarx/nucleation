@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcs4qg
 title: 'Are teasing and reproach individuated by the speaker''s communicative intention, or partly by a frame the parties sustain together and by their standing?'
+short_label: "What makes it teasing?"
 version: 1
 tags:
 - pragmatics

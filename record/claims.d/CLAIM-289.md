@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp75182
 title: 'Non-stochasticity survives recursive models'
+short_label: "Non-stochasticity holds"
 statement: >-
   Non-stochastic strings stay non-stochastic under total recursive models:
   their minimal randomness deficiency agrees with the finite-set one to

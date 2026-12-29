@@ -10,6 +10,7 @@ promote_when: >-
   reducing everyone's working time with a secured income. Whether the
   account is right is not asserted.
 title: 'Economic rationality has limits past which commodifying an activity destroys its sense'
+short_label: "Economic reason's limits"
 statement: >-
   Gorz argues that economic rationality, the calculation of output per
   unit of labour time for exchange, is proper only within limits, that

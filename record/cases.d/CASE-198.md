@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp06sg5
 title: 'An architecture-mediated transition'
+short_label: "Transition via staging"
 statement: >-
   An architecture-mediated transition: moving between two configurations by
   first switching to a staging architecture under which the path is cheaper,

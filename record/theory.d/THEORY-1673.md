@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbjhs5
 title: 'Gut microbes contribute to, not cause, disorders'
+short_label: "Gut microbes contribute"
 statement: >-
   Almarzooqi and colleagues (2026) conclude that the gut microbiome is a
   biologically plausible and modifiable contributor to psychiatric disorders

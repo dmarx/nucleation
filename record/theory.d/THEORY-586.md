@@ -12,6 +12,7 @@ promote_when: >-
   and so counts Bohmian mechanics as epistemic. Another informal example
   of a term both ontic and epistemic cannot settle it either.
 title: 'ψ-ontic states can still represent knowledge'
+short_label: "ψ-ontic can be knowledge"
 statement: >-
   The ψ-ontology theorems exclude only overlap of the distributions that
   distinct quantum states induce over ontic states; overlap is sufficient

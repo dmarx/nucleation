@@ -15,6 +15,7 @@ promote_when: >-
   amendment keeping the core can sort. Further examples that fit the
   analysis cannot settle it, since it was built from such examples.
 title: 'Meaning works through recognized intention'
+short_label: "Meaning as intention"
 statement: >-
   To mean something by an utterance, in the non-natural sense, is to intend
   it to produce an effect in an audience by means of the audience's

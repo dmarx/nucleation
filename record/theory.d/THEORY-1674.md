@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbnpoy
 title: 'Newsroom AI is experimental, for efficiency'
+short_label: "Newsroom AI experiments"
 statement: >-
   Lefèvre, Errando and colleagues (2025) find, from 30 documents and 41
   interviews covering 19 news outlets in France, Spain and French-speaking

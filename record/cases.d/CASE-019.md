@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjlkvg
 title: '"Hug from Doug"'
+short_label: "Hug from Doug"
 version: 1
 standing: documented
 kind: specimen

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp85kj5
 title: 'If-then plans work only with a strong active goal'
+short_label: "Goals gate if-then plans"
 statement: >-
   Implementation intentions affect performance only when the goal intention
   they serve is strong and activated, so the cue-triggered response is gated

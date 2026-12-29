@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpqruw9
 title: 'Outside maintainers for mutual maintenance'
+short_label: "Outside maintainers"
 statement: >-
   A ladder of outside maintainers for the mutual-maintenance model: a
   constant supply of the capacity, a supply running the same production law

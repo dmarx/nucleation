@@ -28,6 +28,7 @@ promote_when: 'Replication outside the protocol of LIT-618, read in the record. 
 # The claim. Repeat it as the body's `# THEORY-788:` heading; the lint checks
 # that the two agree.
 title: 'Training past zero error yields neural collapse'
+short_label: "Collapse past zero error"
 statement: >-
   Training a deep classifier past zero training error generally collapses
   its last-layer features onto their class means, drives the centred means

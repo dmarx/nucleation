@@ -11,6 +11,7 @@ promote_when: >-
   relational ethics rather than only reassigning property. Whether the
   account is right is not asserted.
 title: 'Restitution of colonial-era cultural objects is owed permanently and begins a new relation, not only a change of owner'
+short_label: "Restitution, not loans"
 statement: >-
   Sarr and Savoy argue that cultural objects taken from sub-Saharan Africa
   under colonial conditions should be returned permanently, not lent, to the

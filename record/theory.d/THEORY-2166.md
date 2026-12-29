@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpt1tw7
 title: 'Geodesics to manifold edges reduce sloppy models'
+short_label: "Geodesic model reduction"
 statement: >-
   Transtrum and Qiu reduce a sloppy model by following a geodesic along the
   Fisher metric's least sensitive direction until its smallest eigenvalue

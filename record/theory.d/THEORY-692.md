@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyw70u
 title: 'Far from equilibrium, fluctuations can grow'
+short_label: "Fluctuations can grow"
 statement: >-
   Near equilibrium, steady states minimise entropy production and every
   fluctuation decays; far from it, the excess entropy production has no

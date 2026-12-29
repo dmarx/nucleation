@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow010
 title: Choose what the three-tests-for-agency claim rests on now that its
   unit criterion is superseded
+short_label: "Base for agency tests?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpazwuz
 title: 'Condominial sewers last only with agency upkeep'
+short_label: "Sewers need agency care"
 statement: >-
   Watson finds, across seven Brazilian cities, that condominial sewerage
   cost a third to a quarter of conventional sewerage and performed as well

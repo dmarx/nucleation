@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0hhij
 title: 'Goods are values only in a bounded life'
+short_label: "Value needs mortality"
 statement: >-
   Cottingham reports that the third lecture of Scheffler's Death and the
   Afterlife holds that a life must be temporally bounded for its goods to

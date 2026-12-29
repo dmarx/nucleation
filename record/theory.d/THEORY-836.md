@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5rkez
 title: 'Nicaragua''s independent outlets drifted to regime'
+short_label: "Nicaragua's media drift"
 statement: >-
   Scored between Nicaragua's regime-owned outlets and its exiled or online
   opposition outlets, on the prevalence of topics relevant to the regime's

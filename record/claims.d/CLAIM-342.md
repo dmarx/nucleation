@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt568z
 title: 'Unselected evidence, not action, stops lock-in'
+short_label: "Selected data locks in"
 statement: >-
   What keeps a judgement–observation loop from confirming itself is evidence
   whose arrival or scoring does not pass through the interpretation it

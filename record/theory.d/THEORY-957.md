@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjv5er
 title: 'Importance weighting estimates unseen signals'
+short_label: "Weighting unseen signals"
 statement: >-
   When the signal law depends on the decision, Kwon and Perchet's
   approachability algorithm learns what each decision would reveal only from

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2k67n
 title: 'ReLU rescaling equals step-size change'
+short_label: "Rescaling is step size"
 statement: >-
   A function-preserving rescaling of a ReLU network's hidden units, taken as
   a disruption of its learned state, is exactly a change of the optimizer's

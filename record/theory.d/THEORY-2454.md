@@ -8,6 +8,7 @@ promote_when: >-
   formerly rewarded, now irrelevant and unrewarded stimuli capture
   attention. Whether the account is right is not asserted.
 title: 'Stimuli previously paired with reward capture attention involuntarily even when no longer rewarded or relevant to the task'
+short_label: "Past reward grabs focus"
 statement: >-
   Anderson, Laurent and Yantis train participants to associate colours
   with reward and then show that those colours, now neither salient nor

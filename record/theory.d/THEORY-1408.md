@@ -11,6 +11,7 @@ promote_when: >-
   from the bulk winding numbers, including floppy modes or states of
   self-stress at an interface where the local count balances.
 title: 'Topological count fixes isostatic zero modes'
+short_label: "Topological mode count"
 statement: >-
   Kane and Lubensky show that in isostatic lattices the number of zero modes
   in a region equals a local count of sites and bonds plus a topological

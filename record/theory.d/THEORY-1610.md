@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppemix
 title: 'Wide person-affecting view solves non-identity'
+short_label: "Existence as a benefit"
 statement: >-
   Parfit argues that narrow person-affecting principles fail in non-identity
   and different-number cases, and that a wide person-affecting principle, on

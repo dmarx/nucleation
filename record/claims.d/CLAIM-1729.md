@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6nqd7
 title: 'An intention is a prospective commitment whose governing of later activity is not given by forming it, and it can act by reorganizing future susceptibility as well as by directing action'
+short_label: "Intention isn't control"
 statement: >-
   Forming an intention does not establish that it will govern later
   activity, and governing activity by an intention does not establish

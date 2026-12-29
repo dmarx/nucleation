@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpo8cwu
 title: 'Commutator bounds cross-level coupling'
+short_label: "Commutator caps coupling"
 statement: >-
   Off exact symmetry, the commutator of a learning operator with a level's
   projector, over the level's slowest rate and its share of the target,

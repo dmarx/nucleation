@@ -6,6 +6,7 @@ formerly:
 title: When does whether a resource is available for an action depend on the organization
   of an agent–environment system rather than on what any one member knows or can
   do?
+short_label: "Is availability shared?"
 version: 2
 history:
 - version: 2

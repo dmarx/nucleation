@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7mzg1
 title: 'Locked-in cases cannot show action-free loops'
+short_label: "Locked-in case limits"
 statement: >-
   In the completely locked-in state, evidence of lucid judgement has to
   cross a channel the patient drives, which is action in active inference's

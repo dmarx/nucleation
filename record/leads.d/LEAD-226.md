@@ -6,6 +6,7 @@ formerly:
 title: Extend the readiness simulator with a redesign arm, a sweep of reserve sizes
   between holding cost and threshold, and a harm absent from the demand specification
   introduced mid-run
+short_label: "Simulate route redesign"
 version: 3
 history:
 - version: 2

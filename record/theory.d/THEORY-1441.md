@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5gqa0
 title: 'Scaffold topology sets staple binding order'
+short_label: "Staple order by scaffold"
 statement: >-
   Schneider, Möritz and Dietz show that, in isothermal folding at 50 °C of
   one multilayer DNA origami brick, staple domains bind in a defined order

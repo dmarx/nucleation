@@ -7,6 +7,7 @@ status_note: >-
   Both sides are Proposed claims ([CLAIM-670](../claims.d/CLAIM-670.md), [CLAIM-1694](../claims.d/CLAIM-1694.md)), and no case yet
   witnesses the same organization's integration on each side.
 title: "An organization can integrate through its constituents' dependence or through their developing autonomy"
+short_label: "Dependence vs autonomy"
 between:
 - CLAIM-670
 - CLAIM-1694

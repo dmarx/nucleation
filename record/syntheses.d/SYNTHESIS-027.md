@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp78y0i
 title: 'Low use does not show a reserve is waste'
+short_label: "Low use may not be waste"
 statement: >-
   Readiness for a rare contingency is a probability of effective response
   under an imposed contingency, which a record of use does not measure, so

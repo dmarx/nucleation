@@ -15,6 +15,7 @@ promote_when: >-
   more cases of slow institutions that people follow, which do not separate
   slowness from accuracy.
 title: 'Slow aggregates become environments parts tune to'
+short_label: "Slow aggregates guide"
 statement: >-
   An aggregate variable much slower than the behaviour producing it becomes
   an environment the components tune to whether or not it summarizes the

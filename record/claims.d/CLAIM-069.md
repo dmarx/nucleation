@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpje74v
 title: 'Multimaximal couplings replaced 2016 CbD'
+short_label: "2016 CbD's successor"
 statement: >-
   The 2016 Contextuality-by-Default criterion was being replaced by
   multimaximal couplings as it appeared, and the change matters for

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp332d7
 title: 'An endorsed pursuit and a predisposition differ in whether the will-organization grants their precedence'
+short_label: "Endorsed vs predisposed"
 between:
 - CLAIM-1896
 - CLAIM-283

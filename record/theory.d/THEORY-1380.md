@@ -17,6 +17,7 @@ promote_when: >-
   fields, solves every CSP over a finite language on a finite domain
   preserved by a weak near-unanimity operation in polynomial time.
 title: 'Finite CSPs are in P or NP-complete'
+short_label: "CSP: P or NP-complete"
 statement: >-
   Zhuk shows, independently of Bulatov, that for a finite set of relations
   on a finite domain, deciding satisfiability is solvable in polynomial time

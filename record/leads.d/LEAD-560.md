@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow034
 title: Decide whether the relativized definition of cross-scale concordance
   removes the reason the original cross-scale concordance term was set aside
+short_label: "Revive concordance term?"
 stage: specified
 delegation: human
 method:

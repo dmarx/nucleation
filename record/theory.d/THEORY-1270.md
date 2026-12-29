@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpshz26
 title: 'Entropy production doesn''t select stable states'
+short_label: "Entropy picks no state"
 statement: >-
   Entropy production does not select which of several maintained steady
   states is the stable one: in the bistable Schlögl model the state the

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmphvng7
 title: 'Stored work can expand capability under budgets'
+short_label: "Stored work and budgets"
 statement: >-
   Stored work and the cost structure of possibility: a stabilized constraint
   that supplies cheaper operations can move a task under a per-task budget,

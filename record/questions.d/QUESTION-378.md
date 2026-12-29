@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8jsu9
 title: 'Under what conditions does coupling two locally rigid organizational subsystems create new adaptive degrees of freedom at their interface?'
+short_label: "Can joining add freedom?"
 version: 1
 tags:
 - complex-systems

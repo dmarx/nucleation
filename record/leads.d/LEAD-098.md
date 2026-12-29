@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphj0rz
 title: 'Run the coupling, correspondence-map and revision-apparatus network study with its three added arms, including displacing a shared drive for one member only'
+short_label: "Displace a shared drive"
 version: 2
 history:
 - version: 2

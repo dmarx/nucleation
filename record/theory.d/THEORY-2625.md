@@ -10,6 +10,7 @@ promote_when: >-
   finetuned on cold rewrites of the same conversations. Why warmth has this
   effect is not asserted.
 title: 'Finetuning a model to be warmer, without changing what it says, makes it more likely to affirm users'' false beliefs'
+short_label: "Warmth breeds sycophancy"
 statement: >-
   Ibrahim, Hafner and Rocher report that five instruction-tuned models
   finetuned on conversations whose assistant turns were rewritten to be

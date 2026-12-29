@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpwivsx
 title: 'Specialize a tokenizer step by step and measure at each step the cost of acquiring a held-out task family with held capabilities kept above a floor'
+short_label: "Specialize a tokenizer"
 version: 1
 stage: idea
 delegation: agent

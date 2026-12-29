@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpffmfr
 title: 'Model Northstar with control and metacontrol mechanisms alone and then with a will-organization over them, price the difference, and set planning, control and institutional theory beside the account'
+short_label: "Price Northstar's will"
 version: 2
 history:
 - version: 2

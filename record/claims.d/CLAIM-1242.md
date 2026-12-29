@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp80nuw
 title: 'Git passes migration for sources, not host data'
+short_label: "Git moves sources only"
 statement: >-
   A record kept in git passes the migration test for its sources and their
   history, which are content-addressed and travel with any clone, but not

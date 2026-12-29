@@ -10,6 +10,7 @@ promote_when: >-
   with the obstacle in place, and that every thin-element strain stays at
   or below the cap, so that no point hinge forms.
 title: 'Bistable truss becomes single-piece frame'
+short_label: "Truss to one-piece frame"
 statement: >-
   Kinoshita and Ohsaki show that a bistable compliant truss mechanism, whose
   second stable state comes from snap-through stopped by contact with an

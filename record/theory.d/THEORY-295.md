@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz5itv
 title: 'Reproducibility need not track truth'
+short_label: "Reproducible isn't true"
 statement: >-
   In a community whose consensus model is replaced whenever a single sound
   pairwise model comparison favours the challenger, which models get

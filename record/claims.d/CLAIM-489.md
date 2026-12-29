@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpgbiz1
 title: 'Significance from contrast, not reference'
+short_label: "Contrast over reference"
 statement: >-
   A sign's communicative significance is fixed by its contrasts within a
   system rather than by correspondence to a referent

@@ -14,6 +14,7 @@ promote_when: >-
   that baseline. A further comparison against random guessing at the right
   proportions cannot settle it.
 title: 'MMSB memberships predict protein function'
+short_label: "MMSB predicts proteins"
 statement: >-
   Mixed memberships fitted by a fifteen-block MMSB to 871 yeast proteins'
   curated physical interactions carry information about the proteins'

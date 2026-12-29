@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp74xnn
 title: 'Integration needs no endosymbiont gene transfer'
+short_label: "Imports fill gene gaps"
 statement: >-
   On Sørensen and colleagues' review, a bacterial endosymbiont becomes
   genetically integrated, the authors' mark of an organelle, when nuclear

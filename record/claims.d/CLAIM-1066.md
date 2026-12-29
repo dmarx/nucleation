@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbzwmr
 title: 'Slow modes carry identity, must stay controllable'
+short_label: "Identity in slow modes"
 statement: >-
   An organization's identity can be carried by slow collective degrees of
   freedom that constrain faster activity, while its adaptability requires

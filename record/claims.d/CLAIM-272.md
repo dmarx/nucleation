@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2cza3
 title: 'Equal action budgets do not equalize influence'
+short_label: "Equal acts, unequal sway"
 statement: >-
   Giving every member an equal budget of actions does not equalize their
   influence: coordination is one route, letting a member's plan direct other

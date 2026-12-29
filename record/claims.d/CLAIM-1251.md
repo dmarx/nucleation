@@ -40,6 +40,7 @@ grounds:
 - THEORY-857
 - THEORY-1842
 title: 'Observability is also a surface for domination'
+short_label: "Observability as control"
 statement: >-
   The organizational impetus for observability and the vulnerability of
   legibility as a control surface for coercive domination are in tension,

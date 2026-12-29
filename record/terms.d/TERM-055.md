@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp5f7cu
 title: 'operational availability'
+short_label: "Operational availability"
 statement: >-
   operational availability, of a resource for an action: the chance that an
   agent–environment system, given the cue it actually has, deploys the

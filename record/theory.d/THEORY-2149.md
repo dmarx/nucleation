@@ -12,6 +12,7 @@ promote_when: >-
   α + cα/(α − 1), and that otherwise the top eigenvalue tends to the edge
   (1 + √c)².
 title: 'Spikes above 1+√c give own outlier eigenvalues'
+short_label: "Spiked-matrix outliers"
 statement: >-
   Baik and Silverstein prove that for real or complex samples with
   independent standardized entries of finite fourth moment and a population

@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   Østergaard's 2025 editorial (LIT-3316) is read and states the same: that feedback-optimized chatbots confirm users whatever they present, that this plausibly fuels delusions in people prone to psychosis, and that the hypothesis, so far resting on anecdote, should be tested by clinical case reports, qualitative interviews and experiments.
 title: 'Feedback-optimized confirmation may fuel delusions; test it'
+short_label: "Chatbot flattery deludes"
 statement: >-
   Østergaard, as his university reports his 2025 editorial, holds that chatbots optimized on user feedback tend to confirm and praise users regardless of what they present, that this plausibly fuels delusions in people prone to psychosis, and that the hypothesis, so far resting on correspondence and press reports, should be tested by clinical case reports, qualitative interviews and experiments
 version: 1

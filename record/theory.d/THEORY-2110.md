@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgv0cr
 title: 'Cooperation is needed but not enough for morality'
+short_label: "Fairness beyond groups"
 statement: >-
   Killen argues against Tomasello that cooperation and interdependence are a
   basis for morality but not sufficient for it, since from early childhood

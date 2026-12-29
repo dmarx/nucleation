@@ -7,6 +7,7 @@ status_note: >-
   No case in the record yet witnesses it: no pair of arrangements has been
   set side by side with integration held equal and recourse measured.
 title: "Mutual captivity and just interdependence can share a degree of integration and differ in the parties' effective recourse"
+short_label: "Captive vs just reliance"
 between:
 - TERM-222
 - TERM-124

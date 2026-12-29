@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpqixf6
 title: 'Bracoviruses are obligate wasp symbionts'
+short_label: "Bracovirus as symbiont"
 statement: >-
   Strand and Burke argue that bracoviruses, descended from a nudivirus that
   infected the ancestor of microgastrine wasps about 100 million years ago,

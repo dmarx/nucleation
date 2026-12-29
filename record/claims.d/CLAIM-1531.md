@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpfbglx
 title: 'Consumption has motivational, hedonic, functional and developmental dimensions, and liking measures only one'
+short_label: "Value exceeds liking"
 version: 1
 role: thesis
 warrant: interpretive

@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpm0rpn
 status: Active
 title: 'Three hospitals obtaining extra work'
+short_label: "Hospitals and extra work"
 statement: >-
   Three hospitals with the same output, budget, staff competences and
   commitments, differing only in how extra work is obtained: negotiated

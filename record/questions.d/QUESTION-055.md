@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgy8la
 title: 'If communicative categories form a non-Boolean lattice, and the communicative object is a presheaf over contexts, over which base category is it one, and does some probe family split it into sectors that no probe connects?'
+short_label: "Presheaf over what base?"
 version: 5
 history:
 - version: 2

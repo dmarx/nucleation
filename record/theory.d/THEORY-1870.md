@@ -8,6 +8,7 @@ promote_when: >-
   one shaping experiment showing the original probe degrading while a
   refitted probe at the same or a later layer recovers the concept.
 title: 'Concept penalties fool probes; concept persists'
+short_label: "Penalties fool probes"
 statement: >-
   On Fel, Kowal and colleagues, penalizing a model's reliance on or
   expression of a probed concept during training can degrade the original

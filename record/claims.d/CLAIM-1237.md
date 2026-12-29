@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6nzs1
 title: 'Supply doing one''s work lowers one''s terms'
+short_label: "Help erodes bargaining"
 statement: >-
   Where a party's fallback is valued by what it could produce alone from a
   capacity learned by doing that needs capacity already present to grow, and

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp06usk
 title: "Do volume-maximizing joint-embedding objectives prefer equal-sized clusters as they are actually trained, and does the preference cost semantic transfer on naturally long-tailed data?"
+short_label: "SSL equal-cluster bias?"
 version: 1
 tags:
 - representation-learning

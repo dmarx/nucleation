@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpcqu6f
 title: 'Read the literature on community governance, platform migration, advertising economics, private certification, representation, funding interruption and political advertising that A48 names'
+short_label: "Read on ad governance"
 version: 1
 stage: idea
 method:

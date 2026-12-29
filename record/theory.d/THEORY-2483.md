@@ -11,6 +11,7 @@ promote_when: >-
   organizationally closed system. Whether the account is right is not
   asserted.
 title: 'Luhmann does not show that social systems are autopoietic'
+short_label: "Social autopoiesis doubt"
 statement: >-
   Mingers argues that Luhmann's theory, in which social systems consist
   of communications that produce further communications, does not

@@ -19,6 +19,7 @@ promote_when: >-
   in toolkit terms cannot settle it; the paper's own illustrations are of
   that kind.
 title: 'Culture supplies a toolkit, not ends'
+short_label: "Culture as toolkit"
 statement: >-
   Culture shapes action less by setting its ends than by supplying a
   repertoire of skills, habits and styles from which people build strategies

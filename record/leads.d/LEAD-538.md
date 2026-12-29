@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow012
 title: Decide whether the filing-cost claim takes a scope note that it prices
   filing for the record's own reuse and not what is owed to others
+short_label: "Price filing for others?"
 stage: specified
 delegation: human
 method:

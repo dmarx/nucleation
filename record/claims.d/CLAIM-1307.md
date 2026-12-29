@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp0ufw
 title: 'Reflexive control can shape organization formation'
+short_label: "Control over formation"
 statement: >-
   Reflexive control can act on how a target's characteristic organization
   forms, not only on the evidence, criteria or circumstances of its

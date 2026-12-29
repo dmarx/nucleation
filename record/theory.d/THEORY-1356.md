@@ -11,6 +11,7 @@ promote_when: >-
   latter, an excess of errors that would be correct under a previously
   learned task-set over other error types.
 title: 'People build latent task-sets unprompted'
+short_label: "Unprompted task-sets"
 statement: >-
   Collins and Frank propose that people learning stimulus–action rules by
   reinforcement spontaneously build latent task-sets cued by one input

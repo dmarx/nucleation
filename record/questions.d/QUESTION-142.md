@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpb09gm
 title: 'For unital JB-algebras, is the existence of a dynamical correspondence exactly what makes observables generate symmetries of what they conserve, as Alfsen and Shultz''s theorem, quoted by Baez, states?'
+short_label: "Noether in JB-algebras?"
 version: 1
 tags:
 - mathematics

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwa1vj
 title: 'Which interventions tell the relations that constitute a communicative act from those that only accompany or diagnose it?'
+short_label: "Constitutive of an act?"
 version: 3
 history:
 - version: 2

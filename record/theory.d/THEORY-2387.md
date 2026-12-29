@@ -9,6 +9,7 @@ promote_when: >-
   incentivize influence, and find no candidate notion of alignment under
   change free of drawbacks. Whether the account is right is not asserted.
 title: 'Where rewards change and can be influenced, no single notion of alignment is satisfactory'
+short_label: "No one alignment notion"
 statement: >-
   Carroll, Foote, Siththaranjan, Russell and Dragan formalize preferences
   that change, and that an AI system can influence, as dynamic-reward

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp64xks
 title: 'Efficacy does not settle whose the will is'
+short_label: "Efficacy isn't ownership"
 statement: >-
   Explaining practical efficacy does not settle whose the will is
 version: 4

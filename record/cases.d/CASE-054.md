@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp15jvz
 title: 'Joking relationships: Crow, Hidatsa and Africa'
+short_label: "Joking relationships"
 statement: >-
   Joking relationships: one kind among the Crow and in Africa with no route
   between them, descended between Crow and Hidatsa, and a transported tale

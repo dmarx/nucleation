@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzvz98
 title: 'Sheaf''s 0.148% is the more defensible figure'
+short_label: "BERT favours sheaf test"
 statement: >-
   If contextuality in signalling data means contextuality that survives
   treating the signalling as error, the sheaf test's 0.148% is the more

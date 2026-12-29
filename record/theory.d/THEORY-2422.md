@@ -8,6 +8,7 @@ promote_when: >-
   regulation of priority structures. Whether the account is right is not
   asserted.
 title: 'Attention is the activity of structuring the mind into a priority structure, what is central and what peripheral, rather than a spotlight or a resource'
+short_label: "Attention as priority"
 statement: >-
   Watzl argues that attention is the agent's activity of regulating
   priority structures, the ordering of the parts of a mental life by how

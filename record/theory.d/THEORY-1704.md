@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpskf4o
 title: 'Fetal cells extend the placenta beyond the womb'
+short_label: "Placenta beyond the womb"
 statement: >-
   Boddy and colleagues (2015) argue that fetal microchimerism's paradoxical
   effects on maternal health reflect a mix of aligned and conflicting

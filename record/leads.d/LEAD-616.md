@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow090
 title: Decide whether the arms of the first synchronization-laboratory study
   meet the laboratory claim's defeat condition
+short_label: "Sync lab claim defeated?"
 stage: specified
 delegation: human
 method:

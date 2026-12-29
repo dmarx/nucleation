@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp1ugth
 title: 'Folk agency attributions cannot defeat the test'
+short_label: "Folk agency can't refute"
 statement: >-
   Ordinary and legal attributions of agency to an artifact cannot serve as
   the independent marks that would defeat the record's agency test, because

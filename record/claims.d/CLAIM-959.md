@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp85wj6
 title: 'Thick membership can ground associative duties'
+short_label: "Membership grounds duty"
 statement: >-
   Where membership in a whole is normatively thick, a collective institution
   that is an agent or a cooperative scheme its constituents belong to,

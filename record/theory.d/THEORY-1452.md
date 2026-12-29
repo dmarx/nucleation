@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy8h1y
 title: 'Staple pools let DNA origami self-heal'
+short_label: "Staples heal DNA origami"
 statement: >-
   Scheckenbach, Schubert, Forthmann, Glembockyte and Tinnefeld show that
   folded DNA origami can be repaired from strands supplied in solution,

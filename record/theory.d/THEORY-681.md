@@ -17,6 +17,7 @@ promote_when: >-
   we speak of ships, churches and rivers cannot settle it: they show usage,
   not the source of the belief.
 title: 'The self is a bundle of perceptions'
+short_label: "Bundle theory of self"
 statement: >-
   If every real idea derives from an impression, there is no idea of a
   simple self persisting through life; the mind is a bundle of perceptions,

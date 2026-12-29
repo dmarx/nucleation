@@ -15,6 +15,7 @@ promote_when: >-
   (5.34) as the paper states it, since it compares thresholds for an
   above-random correlation and for correct decoding.
 title: 'Spectral synchronization is near-optimal'
+short_label: "Spectral synchronization"
 statement: >-
   In angular synchronization with outlier offsets, a polynomial-time
   spectral relaxation, the top eigenvector of the Hermitian matrix of

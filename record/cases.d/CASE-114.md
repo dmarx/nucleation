@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmps7vk0
 title: 'The imagined owner'
+short_label: "The imagined owner"
 version: 7
 history:
 - version: 5

@@ -14,6 +14,7 @@ promote_when: >-
   segmentation scores, which validate the recovery method and not the
   dynamics.
 title: 'Lasting r/place art is repaired, not unattacked'
+short_label: "r/place art is repaired"
 statement: >-
   On a contested shared canvas, the artworks that last are those whose
   coalitions keep repairing them under continual overwriting, not those left

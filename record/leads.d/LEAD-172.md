@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmput8rh
 title: 'Run the modular-addition checkpoint study and its prospective test: fit the coupled feature-circuit description on early checkpoints and predict later functional change under held-out training interventions'
+short_label: "Track modular addition"
 version: 2
 history:
 - version: 2

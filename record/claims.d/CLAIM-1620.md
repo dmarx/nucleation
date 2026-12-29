@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4fyzv
 title: 'Incomplete specification is no argument for unrestricted discretion'
+short_label: "Gaps grant no free rein"
 statement: >-
   That a producer's mandate cannot settle in advance how every contingency
   is to be resolved does not show that the producer must hold unrestricted

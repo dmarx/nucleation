@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0w77a
 title: 'Measured on another game, or on Hex with a standard AlphaZero implementation or larger networks, is the iso-strength trade between training compute and tree-search compute again a straight line in log–log space ending at a one-node search, and is its slope, reported with its uncertainty and with test-time compute in a stated unit, within error of Jones''s −1.2?'
+short_label: "Train-search beyond Hex?"
 version: 2
 history:
 - version: 2

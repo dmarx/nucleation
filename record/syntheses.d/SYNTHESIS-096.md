@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmp42cg7
 title: 'What a learned system retains is reader-relative'
+short_label: "What models retain"
 statement: >-
   What a learned system retains is held relative to its readers, cues,
   interventions and budgets: the owner's claim that a disposition is

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgz4cf
 title: 'Computation can create V-information'
+short_label: "Computing creates V-info"
 statement: >-
   Information usable by a predictor restricted to a family V can be created
   by computing on the data, so the data-processing inequality fails for

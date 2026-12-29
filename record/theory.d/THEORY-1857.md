@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpt6mee
 title: 'Algorithmic reliance deskills moral reasoning'
+short_label: "Moral deskilling by AI"
 statement: >-
   Adewuyi reports Vallor as holding that AI systems mirror past human data
   and can change human character, that reliance on algorithmic decision

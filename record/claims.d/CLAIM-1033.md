@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp64hmn
 title: 'Tempe contrast is criminal law vs investigation'
+short_label: "Tempe: crime vs inquiry"
 statement: >-
   The Tempe contrast is between the criminal law and a safety investigation,
   not between blame and its absence: a company's criminal liability turns on

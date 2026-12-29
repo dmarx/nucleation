@@ -16,6 +16,7 @@ promote_when: >-
   More dictionary entries for '-able' adjectives cannot settle it; they bear
   on the words, not on the properties.
 title: 'Dispositions are restricted possibilities'
+short_label: "Fragility as possibility"
 statement: >-
   Ordinary dispositions can be modelled as restricted possibilities
   individuated by their manifestation alone: 'fragile' as manifestation in a

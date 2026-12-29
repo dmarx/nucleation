@@ -11,6 +11,7 @@ promote_when: >-
   and §§3 and 7's deferral of learning and compilation to utility over
   lifetimes.
 title: 'A computation is worth its expected effect on the action eventually taken, including through the computations it enables, and the tractable approximations drop that effect'
+short_label: "Value of computation"
 statement: >-
   Russell and Wefald define the value of a computation as the expected
   gain in the utility of the external action the agent will eventually

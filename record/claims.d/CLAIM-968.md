@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpco6u9
 title: 'Distinguishing budget is a measurable threshold'
+short_label: "Distinguishing budget"
 statement: >-
   Probing two compatibility-equivalent constraint systems at rising move
   budgets, the distinguish-or-not verdict stabilizes at a finite budget

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdk0fo
 title: 'Forman curvature is a local degree statistic'
+short_label: "Local Forman curvature"
 statement: >-
   Forman–Ricci curvature of a graph edge, taken with no cells above the
   edges, depends only on the weights of the edge, its two endpoints and the

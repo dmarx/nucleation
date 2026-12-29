@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpftim9
 title: 'Legacy writing nudges pro-environmental intent'
+short_label: "Legacy prompts go green"
 statement: >-
   Wickersham et al. report that writing about one's legacy, or about a loved
   place under climate change, raised pro-environmental intentions and

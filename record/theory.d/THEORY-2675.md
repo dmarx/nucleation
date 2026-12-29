@@ -11,6 +11,7 @@ promote_when: >-
   definitions and uses adjusted for recomputation, and keeps every
   spilled value correct by stores and reloads.
 title: 'A register allocator demotes the value whose recovery costs least per conflict relieved, keeping every value correct'
+short_label: "Spill the cheapest value"
 statement: >-
   Chaitin allocates registers by coloring the graph of computations that
   are live at once, removing safely any node with fewer neighbours than

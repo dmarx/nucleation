@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpao6hx
 title: 'What do described experiences of delusions with mathematical content have in common, and is their felt certainty the felt quality of mathematical insight?'
+short_label: "Math delusions alike?"
 version: 1
 tags:
 - insight-and-delusion

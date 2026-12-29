@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpuhjne
 title: 'Regressional Goodhart is a gamed evaluator with no optimizer, the shape the counter gives false insight'
+short_label: "Goodhart without gaming"
 statement: >-
   CLAIM-1397 notes that the regressional and extremal kinds of Goodhart's
   law fail with no gaming: the top of a ranking by a noisy indicator

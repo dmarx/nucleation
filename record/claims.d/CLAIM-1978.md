@@ -10,6 +10,7 @@ status_note: >-
   thresholds; the derivation and the count are checked, the paper is not
   yet read.
 title: 'Exact threshold inference under at most r named deletions needs the r+1 largest observations and no fewer: n+1 states with insertions alone, all 2^n with deletion unbounded'
+short_label: "Thresholds need top r+1"
 statement: >-
   For records that are sets of positive observations of a threshold rule
   1[x ≤ θ] on an n-point ordered domain, queries asking of each point

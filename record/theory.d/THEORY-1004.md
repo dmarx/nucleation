@@ -17,6 +17,7 @@ promote_when: >-
   show as much redistribution as the paper's pairs. More annotated
   examples cannot settle it.
 title: 'Agreement features shift from tokens to grammar'
+short_label: "From tokens to grammar"
 statement: >-
   In Pythia-1B, OLMo-1B and BLOOM-1B, the crosscoder features that most
   affect subject–verb agreement change over pretraining: at early

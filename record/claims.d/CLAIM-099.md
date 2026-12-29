@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpswafr
 title: 'Acting and governing among regimes differ'
+short_label: "Acting isn't governing"
 statement: >-
   Maintaining a regime of effective action and maintaining the capacity to
   govern among regimes are not the same achievement

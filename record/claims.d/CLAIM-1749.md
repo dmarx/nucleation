@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpex1br
 title: 'A benchmark''s depreciation tracks the community''s adaptive exposure to it better than its calendar age'
+short_label: "Use wears out benchmarks"
 statement: >-
   The loss of a benchmark's evaluative utility to adaptive overfitting is
   better predicted by the community's adaptive exposure to it than by its

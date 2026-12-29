@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpavkxk
 title: 'Ad hoc correspondences decide nothing'
+short_label: "Ad hoc matching is void"
 statement: >-
   Local descriptions that disagree are not thereby incompatible: whether
   they obstruct a joint description is decided only relative to a specified

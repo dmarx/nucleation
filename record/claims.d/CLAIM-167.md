@@ -14,6 +14,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpl4ha3
 title: 'One-way drive still makes one system'
+short_label: "One-way drive unites"
 statement: >-
   One-way drive rightly passes the threshold criterion: a metronome and its
   musician, or a nerve and its muscle, form one system relative to a target

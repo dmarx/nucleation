@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp9b3gk
 title: 'relational normative realism'
+short_label: "Relational norm realism"
 statement: >-
   relational normative realism, as frame-, order-, scale- and
   perspective-relative normative realism: the position that a normative

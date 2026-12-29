@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9knln
 title: 'Barad holds that an intra-action enacts an agential cut within a phenomenon'
+short_label: "Barad's agential cut"
 statement: >-
   Barad holds that relata do not precede relations, so that phenomena are
   ontologically primitive, and that a specific intra-action within a

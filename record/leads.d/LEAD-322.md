@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptg95k
 title: 'Read the hyper-palatability studies for which of five mechanisms their evidence can tell apart'
+short_label: "Read overeating studies"
 version: 1
 stage: idea
 delegation: agent

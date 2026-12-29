@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpz6mng
 title: 'Positive Bayes-risk increase tracks Blackwell'
+short_label: "Blackwell: no added risk"
 statement: >-
   With losses in [0, 1] and a stated prior, the positive part of the
   Bayes-risk increase on the same decision problem, D⁺_Q(U → V; π), is

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwn3wr
 title: 'Imposed vulnerability strengthens responsibility'
+short_label: "Imposed risk adds duties"
 statement: >-
   Where an organizational transformation increases a constituent's
   vulnerability to the discretionary choices of a responsible agent, and

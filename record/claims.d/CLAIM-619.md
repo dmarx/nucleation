@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplgp4k
 title: 'Suppressed challenge reads as success'
+short_label: "Silence reads as success"
 statement: >-
   An organization can be disposed to answer a credible challenge by reducing
   the capacity for future challenge, classifying the challenge as the

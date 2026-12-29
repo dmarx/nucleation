@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmnjir
 title: 'Nucleation is a transfer test of luria'
+short_label: "Nucleation tests luria"
 statement: >-
   Nucleation is a transfer test of luria: what it tests is whether
   distinctions first useful for governing software development stay useful

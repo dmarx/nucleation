@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkx2sz
 title: 'Only reconstruction stitching tests sufficiency'
+short_label: "Stitch by reconstruction"
 statement: >-
   Model stitching tests whether a transport preserves decision-relevant
   information only in its reconstruction form: a map fitted to reproduce the

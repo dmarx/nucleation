@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp23xiu
 title: 'Indecisiveness is a disposition beside valence'
+short_label: "Indecision isn't valence"
 statement: >-
   A terminal cycle of a negotiation's winning moves is indecision, and the
   probability of ending in one, from the situations the organization meets,

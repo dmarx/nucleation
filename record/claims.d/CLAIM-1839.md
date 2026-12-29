@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6qdxw
 title: 'Reorganizing representational primitives can substitute for other resources of adaptation'
+short_label: "Primitives save training"
 statement: >-
   Under some conditions, acquiring or reorganizing the primitives a system
   reads, such as a language model's vocabulary, reduces the parametric

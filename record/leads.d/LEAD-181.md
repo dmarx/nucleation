@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpweaab
 title: 'Use the tolerance-indexed simulation to test whether penalizing newly recognized violations produces avoidance of inquiry'
+short_label: "Test inquiry avoidance"
 version: 2
 history:
 - version: 2

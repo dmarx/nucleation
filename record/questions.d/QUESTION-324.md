@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp3ugy5
 title: 'Are the conditions an effective description is asked to meet (predictive sufficiency, dynamical independence, memory closure, approximation fidelity, tractability) of one logical kind, or are some of them parameters of the regime under which the others are assessed rather than conditions in their own right?'
+short_label: "Model virtues: one kind?"
 version: 2
 history:
 - version: 2

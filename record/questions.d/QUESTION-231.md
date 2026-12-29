@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwvrrh
 title: "Does Coifman and Lafon's α-normalized diffusion limit hold on a compact manifold with boundary, in L² on band-limited functions at a stated rate, and does the iterated operator P_{ε,α}^{t/ε} converge to the semigroup of the limit operator?"
+short_label: "Diffusion maps at edges?"
 version: 1
 tags:
 - mathematics

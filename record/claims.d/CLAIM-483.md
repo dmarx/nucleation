@@ -22,6 +22,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpuhp12
 title: 'Memoryless collaboration fails at identity'
+short_label: "Identity fails, not form"
 statement: >-
   An argument developed with collaborators who keep no memory fails mainly
   at identity and not at structure, so that coding what recurs, not argument

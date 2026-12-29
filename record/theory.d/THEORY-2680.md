@@ -11,6 +11,7 @@ promote_when: >-
   candidate organism, that is not a Darwinian individual. Whether the
   squid-Vibrio placement is right is not asked.
 title: 'Darwinian individuality and organismality are two graded roles, each had by some things without the other'
+short_label: "Individuals of two kinds"
 statement: >-
   Godfrey-Smith holds that evolution makes two kinds of individual, each a
   matter of degree: Darwinian individuals, members of populations with

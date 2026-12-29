@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphu7q4
 title: 'Do colour-naming systems stay near the information-bottleneck bound when the need distribution is measured independently of the naming data, and do lexicons in a second semantic domain?'
+short_label: "Colour naming optimal?"
 version: 1
 tags:
 - linguistics

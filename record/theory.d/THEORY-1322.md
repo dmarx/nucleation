@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeqxmj
 title: 'Need frustration absorbs depression–eating link'
+short_label: "Needs tie mood to eating"
 statement: >-
   In Belgian adolescents, need frustration measured by the twelve BPNSFS
   frustration items statistically absorbs most of the association between

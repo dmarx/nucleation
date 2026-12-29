@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdjib7
 title: 'Restating an idea in held terms breaks the dyad''s reconstruction toward the user''s frame'
+short_label: "Outside terms break echo"
 statement: >-
   Where a user and a model converge because each turn reconstructs the
   last toward the user's framing or toward the model's narrative priors,

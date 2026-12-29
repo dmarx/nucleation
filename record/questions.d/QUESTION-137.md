@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxheie
 title: "Do human transmission chains converge to the learners' independently measured prior where their responses behave as posterior samples, and depart from it as the MAP analysis predicts where they behave as maximizers?"
+short_label: "Human chains to prior?"
 version: 1
 tags:
 - linguistics

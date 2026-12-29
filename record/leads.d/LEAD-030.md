@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp3983g
 title: 'Run the laboratory of genres, which separates classes inferred, classes used and classes that reshape preferences'
+short_label: "Run the genre laboratory"
 version: 2
 history:
 - version: 2

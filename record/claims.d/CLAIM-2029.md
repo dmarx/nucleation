@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxkw8m
 title: 'Shared hardship can nucleate a collective whose bonds outlast the hardship'
+short_label: "Hardship forges groups"
 statement: >-
   Hardship undergone together can nucleate a collective out of previously
   independent individuals, and the bonds, dispositions and identity it

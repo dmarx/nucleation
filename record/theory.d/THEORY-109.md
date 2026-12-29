@@ -20,6 +20,7 @@ promote_when: >-
   More single curves between more pairs cannot settle it, since that is the
   evidence already held.
 title: 'SGD solutions form one connected low-loss set'
+short_label: "SGD minima are connected"
 statement: >-
   The solutions SGD finds in a deep network lie in one connected low-loss
   set, joined by simple curves and spanning volumes of measurable dimension,

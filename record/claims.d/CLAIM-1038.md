@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6thmv
 title: 'Diversity tracks richness via independent routes'
+short_label: "Diversity marks richness"
 statement: >-
   Diversity indicates an ecosystem's richness because differentiated
   constituents that persist preserve partially independent routes through

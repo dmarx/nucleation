@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpf0b31
 title: 'Revisable safeguards beat fixed role-limited audit'
+short_label: "Revising beats auditing"
 statement: >-
   In a simulated federated learner with two of seven evaluators compromised,
   revisable safeguards with an honest monitor moved the trade-off between

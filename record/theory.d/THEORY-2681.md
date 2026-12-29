@@ -12,6 +12,7 @@ promote_when: >-
   as control. Whether Gonnet is right about Luhmann is not asked: that
   needs Luhmann read, not this reading checked.
 title: 'Luhmann integrates conflict as a social system of its own but explains only how conflicts are handled, not why they arise'
+short_label: "Conflict as own system"
 statement: >-
   Gonnet argues that Luhmann integrates conflict into his theory of social
   order as a social system of its own, the communication of a

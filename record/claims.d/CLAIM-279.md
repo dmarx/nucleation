@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgfyls
 title: 'Denoiser, critic, re-noiser are regimes'
+short_label: "Denoiser is a regime"
 statement: >-
   Whether an intervention stabilizes or destabilizes a pattern is relative
   to a policy and a frame, so denoiser, critic and re-noiser are regimes an

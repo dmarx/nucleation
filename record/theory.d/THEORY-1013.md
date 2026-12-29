@@ -15,6 +15,7 @@ promote_when: >-
   unrepresentative minority, or if circuit-level predictions fail under
   edits. More well-chosen examples cannot settle it.
 title: 'Features and circuits are units of understanding'
+short_label: "Features and circuits"
 statement: >-
   In trained vision networks, units or other directions in a layer's
   activation space are typically meaningful features, and the weights

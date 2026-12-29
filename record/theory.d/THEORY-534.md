@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph943x
 title: 'ML optimality was never one theorem'
+short_label: "MLE's optimality proofs"
 statement: >-
   The optimality of maximum likelihood was never one theorem: each
   historical proof holds under conditions its author left implicit, and of

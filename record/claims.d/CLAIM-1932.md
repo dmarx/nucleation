@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpww0q3
 title: 'Advertising judgment can be delegated by domain and revoked without ending the subscription'
+short_label: "Ad judgment is delegable"
 statement: >-
   Beside the relationship of following a creator's content, a viewer or a
   creator can hold a separate, explicitly authorized relationship that

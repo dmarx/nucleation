@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpgdvrd
 title: 'An all-fitting framework explains nothing'
+short_label: "All-fitting framework"
 statement: >-
   An operator framework flexible enough to redescribe any dynamical process
   explains none of them until it forbids some outcome, and the

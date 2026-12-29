@@ -4,6 +4,7 @@ status: Dissolved
 formerly:
 - QUESTION-tmptcvtu
 title: "Should the hyperarticle atlas be filed as an account of the record's argument, or as a manuscript composed of manuscripts"
+short_label: "How to file the atlas?"
 version: 2
 history:
 - version: 2

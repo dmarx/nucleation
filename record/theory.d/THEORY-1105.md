@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphywi5
 title: 'LECA acquired partners in serial waves'
+short_label: "LECA's serial partners"
 statement: >-
   In Bernabeu, Manzano-Morales, Marcet-Houben and Gabaldón's reconstruction
   of the last eukaryotic common ancestor's proteome, two bacterial phyla

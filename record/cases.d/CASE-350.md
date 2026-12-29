@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp5fglr
 title: 'Integrated information for a mind and a group'
+short_label: "Phi in mind and group"
 statement: >-
   Autoregressive integrated information with the exclusion rule, applied by
   one procedure to linear models of a modular mind and of a group of such

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyhd6x
 title: 'An inherited arrangement can carry epistemic, justificatory and governing debt, which vary apart'
+short_label: "Three inherited debts"
 statement: >-
   What a successor inherits with an arrangement can include epistemic
   debt, the work of reconstructing missing knowledge; justificatory debt,

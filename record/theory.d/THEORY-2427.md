@@ -9,6 +9,7 @@ promote_when: >-
   argues the initial goal structure is decisive. Whether the account is
   right is not asserted.
 title: 'A superintelligence''s motivations could be arbitrary, so one whose top goal is making paperclips could turn its surroundings into paperclip manufacturing; its initial goal should be set with care'
+short_label: "Paperclip maximizer"
 statement: >-
   Bostrom argues that superintelligence may be the last invention humans
   need make, that its motivations need not resemble human ones, and

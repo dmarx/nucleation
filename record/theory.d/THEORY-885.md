@@ -18,6 +18,7 @@ promote_when: >-
   since persistence is what both path dependence and persisting causes
   predict.
 title: 'Politics is more path dependent than markets'
+short_label: "Politics sticks to paths"
 statement: >-
   Politics is more prone than markets to increasing returns, and so to path
   dependence, because it is dense with compulsory institutions and policies,

@@ -15,6 +15,7 @@ promote_when: >-
   context-dependent action coding in the striatum cannot settle it: they
   were the basis of the proposal.
 title: 'Brain implements options-based hierarchical RL'
+short_label: "Brain does options RL"
 statement: >-
   The brain implements hierarchical reinforcement learning with options:
   dorsolateral prefrontal cortex represents which option is active,

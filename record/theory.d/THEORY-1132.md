@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9mvg2
 title: 'Multi-marginal FGW is sum of pairwise objectives'
+short_label: "Joint FGW sums pairs"
 statement: >-
   For K networks compared under square loss, the multi-marginal fused
   Gromov–Wasserstein objective of a joint coupling tensor is exactly the sum

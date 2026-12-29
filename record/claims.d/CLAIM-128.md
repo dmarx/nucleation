@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp0d575
 title: 'No single ranking of translations across tasks'
+short_label: "No one best translation"
 statement: >-
   No single ranking of translations holds across tasks: where distortion
   profiles trade off, only a task's priorities rank them, and the theory of

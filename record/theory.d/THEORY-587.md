@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpn5a5a
 title: 'U-turn stopping keeps HMC exact'
+short_label: "U-turn HMC stays exact"
 statement: >-
   A U-turn stopping rule for Hamiltonian Monte Carlo leaves the target
   invariant once the trajectory is built as a random balanced doubling tree

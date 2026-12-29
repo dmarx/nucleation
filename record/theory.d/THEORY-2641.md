@@ -9,6 +9,7 @@ promote_when: >-
   disease, with an account of why eradicating an animal vector is to be
   weighed as the eradication of variola was.
 title: 'Eradicating a disease-vector species is not intrinsically wrong, and its risks give only an extrinsic reason against it'
+short_label: "Eradication may be right"
 statement: >-
   Pugh argues that neither the sanctity of life nor a species' holistic
   moral status shows that eradicating disease-vector mosquitoes with gene

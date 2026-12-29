@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp51mqd
 title: 'Transplanted subnetworks speed subtask learning'
+short_label: "Subnet transplants help"
 statement: >-
   Zhang, Lepori and Pavlick find that a frozen subnetwork computing a shared
   arithmetic subtask, isolated by a weight mask in a small transformer and

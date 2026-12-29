@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpntt8e
 title: 'Eleven open-source successions'
+short_label: "Eleven open-source forks"
 statement: >-
   Eleven open-source successions coded from their public records, timing
   outside verdicts against the move: the earliest outside verdicts were

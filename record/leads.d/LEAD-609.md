@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpow083
 title: Choose between widening the timing and narrowing the scope of the third
+short_label: "Residual control: when?"
   clause of the claim on residual control
 stage: specified
 delegation: human

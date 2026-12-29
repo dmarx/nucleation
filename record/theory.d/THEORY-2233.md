@@ -12,6 +12,7 @@ promote_when: >-
   and alter host development. It is refuted by evidence that bracovirus
   particles are produced by an independently replicating virus.
 title: 'Wasps deliver domesticated viruses to hosts'
+short_label: "Wasps deliver viruses"
 statement: >-
   Strand, Coffman and Burke review how parasitoid wasps transmit large DNA
   viruses to their hosts, from mechanical carriage to domesticated

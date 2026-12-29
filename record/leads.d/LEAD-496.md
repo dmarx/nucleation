@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeumwb
 title: 'Read Taylor, McMahan, Vucetich and Nelson, Faria and Benatar for whether a harmful organism''s innocence protects its kind, and whether preventing the suffering it causes can require its kind''s end'
+short_label: "Read on innocent threats"
 version: 1
 stage: specified
 method:

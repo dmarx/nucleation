@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpo2hqh
 title: 'Independent epistemic institutions make correcting the powerful a path to standing that bypasses incumbent validation'
+short_label: "Critics gain standing"
 statement: >-
   Journalism, science, education and open source can sustain endorsement
   cycles in which people gain resources and standing by discovering

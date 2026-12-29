@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6xzjy
 title: 'Pairwise views can fail around a cycle'
+short_label: "Views fail round a cycle"
 statement: >-
   Views whose correspondences all pass through one source satisfy the
   cocycle condition by construction, as charts of a given space do, while

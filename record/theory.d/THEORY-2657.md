@@ -9,6 +9,7 @@ promote_when: >-
   discipline findings among them, in the contract prisons; or a later
   Inspector General review reporting the same pattern.
 title: 'Federal contract prisons recorded more safety and security incidents per capita than comparable Bureau prisons, under monitoring that let contractor failures pass'
+short_label: "Contract prisons lag"
 statement: >-
   The Justice Department's Inspector General found that, from 2011 to
   2014, the federal Bureau of Prisons' 14 contract prisons recorded more

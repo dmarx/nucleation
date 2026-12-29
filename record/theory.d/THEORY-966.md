@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1bwxc
 title: 'ACDC keeps one input of a redundant OR'
+short_label: "ACDC misses redundancy"
 statement: >-
   Greedy edge pruning of the ACDC kind, which removes each edge whose
   removal changes the output metric by less than a threshold given the edges

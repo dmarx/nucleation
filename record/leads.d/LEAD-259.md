@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphsmng
 title: 'Read the works on associative obligation and fair play, for whether membership in a cooperative scheme grounds obligations of its own'
+short_label: "Read on associative duty"
 version: 2
 stage: idea
 delegation: agent

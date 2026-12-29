@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqpejd
 title: 'Evidence accumulates for inherited trauma marks'
+short_label: "Inherited trauma marks"
 statement: >-
   Youssef and colleagues review two small parent–child studies and three of
   stress in pregnancy, report that Holocaust survivors had higher FKBP5

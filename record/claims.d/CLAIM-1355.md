@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2tzy8
 title: 'Governance can improve and still fall behind what it governs'
+short_label: "Governance falls behind"
 version: 2
 history:
 - version: 2

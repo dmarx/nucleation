@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp56jxv
 title: 'Monotonic mixing allows decentralised greedy'
+short_label: "Monotonic value mixing"
 statement: >-
   A joint action-value that is a non-decreasing function of per-agent
   values, each conditioning only on its agent's own history, makes the

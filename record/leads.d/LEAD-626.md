@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the cost-priced distributional variant computed on the
   scaffolding model meets the promotion condition of the reading that evolved
   individuals are coarse-grained summaries
+short_label: "Does grain variant pass?"
 stage: specified
 delegation: human
 method:

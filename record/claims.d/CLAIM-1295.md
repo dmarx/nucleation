@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplc4m8
 title: 'Unitarism overreaches to conditions of correction'
+short_label: "Unitarism overreaches"
 statement: >-
   Strong unitary executive theory is deficient where it infers, from the
   executive's responsibility for executing the laws, an entitlement to

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgpocu
 title: 'Does a lossy-compression bound on generalisation error give a non-trivial value for an algorithm whose output carries infinite information about its sample, such as deterministic training of a network with continuous weights?'
+short_label: "Lossy bounds nontrivial?"
 version: 1
 tags:
 - learning-theory

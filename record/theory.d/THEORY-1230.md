@@ -16,6 +16,7 @@ promote_when: >-
   in which facts relative to different systems, compared by a physical
   interaction, disagree would refute it.
 title: 'RQM facts never conflict in Wigner''s-friend cases'
+short_label: "RQM facts never conflict"
 statement: >-
   In relational quantum mechanics, with facts fixed by interaction and the
   classical sum rule used only within one context or where facts are stable,

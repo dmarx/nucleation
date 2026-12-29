@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp58u4k
 title: 'Satisfied preferences do not show better lives'
+short_label: "Preference isn't welfare"
 statement: >-
   An arrangement, a technology among them, can satisfy people's preferences
   more fully, and raise the well-being they report, while narrowing their

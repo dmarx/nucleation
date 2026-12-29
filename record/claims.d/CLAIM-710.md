@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuiaop
 title: 'Removing friction can remove interruptibility'
+short_label: "Friction leaves openings"
 statement: >-
   Automation reduces procedural friction, yet procedural friction is where
   an opportunity to intervene in a process is exposed and perhaps what such

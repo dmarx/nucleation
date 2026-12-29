@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpktdh5
 title: 'Training probes certify a property they bound'
+short_label: "Bounding probes certify"
 statement: >-
   A probe family that supplied a system's training signal does certify a
   preserved property when that property is bounded, by a stated inequality,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmps5cfz
 title: "Does greedy layered search on the graph HNSW actually builds take expected O(log N) distance computations to a stated recall, under a stated condition on the data such as bounded doubling dimension?"
+short_label: "Is HNSW search log-time?"
 version: 2
 history:
 - version: 2

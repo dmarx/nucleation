@@ -8,6 +8,7 @@ status_note: >-
   a hypothetical feud; the test that would tell reorganization from an
   added concern has not been run on any conflict.
 title: 'A sustained conflict can reorganize which distinctions carry significance for its members'
+short_label: "Conflict shifts meanings"
 statement: >-
   A sustained conflict can do more than add a concern to its members'
   existing ones: its distinction between allies and enemies can come to

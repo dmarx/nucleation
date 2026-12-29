@@ -9,6 +9,7 @@ promote_when: >-
   diverse chemistry and to achieve catalytic and constraint closure, and
   so to be minimal agents. Whether the account is right is not asserted.
 title: 'Collectively autocatalytic sets are expected to emerge and to be minimal agents'
+short_label: "Autocatalytic agents"
 statement: >-
   Kauffman and Roli argue that once a chemical reaction network is
   diverse enough, collectively autocatalytic sets, in which every

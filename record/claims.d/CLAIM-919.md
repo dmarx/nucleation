@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1jz5w
 title: 'Spare capacity, not competence, decides return'
+short_label: "Spares block specialists"
 statement: >-
   In a population of adaptive operators whose training follows influence,
   whether a rare-context specialist that loses its influence regains it is

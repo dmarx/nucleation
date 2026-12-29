@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpq7rwx
 title: 'Zero Chern numbers can host Floquet edge modes'
+short_label: "Zero-Chern Floquet edges"
 statement: >-
   Rudner, Lindner, Berg and Levin show that in periodically driven,
   non-interacting two-dimensional lattice systems the Chern numbers of the

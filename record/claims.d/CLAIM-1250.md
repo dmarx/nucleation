@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9v9yl
 title: 'Conservative theories can fall short of themselves'
+short_label: "Conservatism falls short"
 statement: >-
   Theories that purport to be originalist, unitary-executive or conservative
   can be shown in the framework's terms to fall short of what they purport,

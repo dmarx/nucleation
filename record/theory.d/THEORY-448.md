@@ -16,6 +16,7 @@ promote_when: >-
   it: the paper adopts Kingma's four criteria as given, and they bear on
   whether the foster is merely contained, which is already conceded.
 title: 'Pregnancy defeats a consistent substance count'
+short_label: "Pregnancy: one or two?"
 statement: >-
   On a substance ontology, a gestated foster that is part of the pregnant
   organism either is no substance, so that mammals begin at birth and the

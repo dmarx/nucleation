@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqgo1h
 title: 'Does linear mode connectivity emerge during training rather than at initialization outside image classification and beyond MLPs: in a language model or transformer, for copies spawned from a shared state and for independent runs aligned under the architecture''s symmetry group, and for standard-width convnets or ResNets after alignment?'
+short_label: "LMC beyond image nets?"
 version: 1
 tags:
 - loss-landscapes

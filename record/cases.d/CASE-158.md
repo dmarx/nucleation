@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjmerx
 title: 'Audited governance against a router'
+short_label: "Governance vs a router"
 statement: >-
   Audited governance against a contextual router after a reversal of
   expertise: specialist denoisers with frozen, separately trained operators

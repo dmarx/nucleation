@@ -9,6 +9,7 @@ promote_when: >-
   Life and uses them to say in what sense, and how far, the glider is
   self-producing. Whether the account is right is not asserted.
 title: 'A glider''s self-producing network of processes and its boundary can be made precise'
+short_label: "A glider's self-making"
 statement: >-
   Beer proposes operational definitions, for a glider in the Game of
   Life, of the network of processes that produces it and of the boundary

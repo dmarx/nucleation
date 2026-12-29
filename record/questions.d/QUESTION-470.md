@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3hvti
 title: 'Under what conditions does an organization''s responsibility to repair a harm survive the absence, uncertainty or dispersion of blameworthiness among the agents who contributed to it, so that causal responsibility, culpability, accountability and remedial responsibility come apart?'
+short_label: "Repair without blame?"
 version: 1
 tags:
 - ethics

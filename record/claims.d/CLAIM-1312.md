@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpqhazs
 title: 'The atlas as an account over accounts'
+short_label: "Atlas as synthesis"
 statement: >-
   The hyperarticle atlas can be an account only as an account over accounts:
   a cross-line SYNTHESIS integrating each scope's account, which needs every

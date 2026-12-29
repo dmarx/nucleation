@@ -10,6 +10,7 @@ promote_when: >-
   reachable node and vᵀb = 0 converging to L†b + (vᵀx₀)1 from several
   starts.
 title: 'Seminorm contraction leaves the kernel free'
+short_label: "Semicontraction's kernel"
 statement: >-
   Jafarpour, Cisneros-Velarde and Bullo show that a continuous-time system
   contracting in a seminorm converges to a translate of the seminorm's

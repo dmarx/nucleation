@@ -10,6 +10,7 @@ promote_when: >-
   and not only reported; and an angle-multiplexed demonstration storing
   about 1000 holograms or more in one volume, such as Mok (1993), is read.
 title: 'Bragg selectivity enables hologram multiplexing'
+short_label: "Bragg selects holograms"
 statement: >-
   Márquez and co-authors review how, in a volume hologram, multi-plane
   diffraction makes reconstruction Bragg-selective in the angle (in

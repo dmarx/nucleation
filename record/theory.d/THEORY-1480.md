@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph35ra
 title: 'Predictable aid undermines local upkeep'
+short_label: "Aid undermines upkeep"
 statement: >-
   Ostrom, Gibson, Shivakumar and Andersson hold that predictable aid weakens
   the recipient's own upkeep, as in the Samaritan's dilemma, so that assets

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdusls
 title: 'Exponent 3/2 from the hitting-time theorem'
+short_label: "3/2 from hitting times"
 statement: >-
   The exponent 3/2 shared by critical branching cascades and first passage
   of a random walk comes from one identity, the hitting-time theorem: the

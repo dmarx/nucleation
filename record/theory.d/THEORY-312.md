@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpijp65
 title: 'InfoNCE upper-bounds a kernel dependence loss'
+short_label: "InfoNCE bounds HSIC"
 statement: >-
   The large-batch InfoNCE loss is the negative HSIC between representations
   and image identity plus a nonnegative log-mean-exp of the centred critic,

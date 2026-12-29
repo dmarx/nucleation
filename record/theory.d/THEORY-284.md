@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsvlpi
 title: 'Manifold paths recover feature metric to scale'
+short_label: "Manifold path lengths"
 statement: >-
   If a feature's values form a compact metric space carried continuously and
   injectively onto the unit sphere, and cosine similarity is locally a C²

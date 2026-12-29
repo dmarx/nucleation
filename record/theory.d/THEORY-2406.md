@@ -10,6 +10,7 @@ promote_when: >-
   us is greatest, and extend by the same principle to the vulnerable
   generally. Whether the account is right is not asserted.
 title: 'Special responsibilities rest on others'' vulnerability to us'
+short_label: "Vulnerability obligates"
 statement: >-
   Goodin argues that our special responsibilities, to family, friends,
   clients, beneficiaries and compatriots, and those we take on by promise

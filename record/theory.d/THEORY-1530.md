@@ -20,6 +20,7 @@ promote_when: >-
   activity with choice do not settle it, and neither does Voigt's model
   being consistent with it.
 title: 'Attention breaks stalemates, forming interests'
+short_label: "Attention breaks ties"
 statement: >-
   Attention is prioritization of processing by a subject that is the whole
   collection of an organism's fixed, formed and fluid interests, separated

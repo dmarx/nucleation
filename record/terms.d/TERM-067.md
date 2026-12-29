@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpf5k7x
 title: 'governance-response profile'
+short_label: "Governance response"
 statement: >-
   governance-response profile, of a state for a declared family of
   interventions on the mechanisms that govern efficacy: the tuple of its

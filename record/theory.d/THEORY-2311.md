@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Scarantino gives emotional expressions expressive, directive, representational and commissive functions on the model of speech acts, and treats them as means of social influence. Whether the account is
   right is not asserted.
 title: 'Emotional expressions do things as speech acts do'
+short_label: "Emotions act like speech"
 statement: >-
   Scarantino proposes that emotional expressions, like utterances, do more than express: beside expressing an emotion, an expression can direct others to act, represent how things are, and commit the expresser to a future course, so that expressions are means of social influence whose functions a pragmatics of emotion should classify, as speech-act theory classifies utterances
 version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuv3u3
 title: 'When a polity is steered by polling, whose reasons do its decisions carry: its members'', its own, or none?'
+short_label: "Polls: whose reasons?"
 version: 2
 history:
 - version: 2

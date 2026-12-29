@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpggk6i
 title: 'Quantum mechanics doesn''t entail agential realism'
+short_label: "Barad not entailed by QM"
 statement: >-
   Quantum mechanics does not entail agential realism: Bohmian mechanics
   reproduces its predictions with an ontology of individual particles on

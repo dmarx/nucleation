@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprf57g
 title: 'Low-loss paths interpolate every layer''s features'
+short_label: "Low-loss feature mixing"
 statement: >-
   Along a low-loss linear path between two networks, every layer's features
   are the interpolation of the endpoints' features

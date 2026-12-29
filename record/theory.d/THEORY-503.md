@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdkgv9
 title: 'Truncated SVD is the best rank-r approximation'
+short_label: "Truncated SVD is best"
 statement: >-
   The nearest rank-r matrix to a real matrix in the least-squares norm keeps
   its r largest singular values and zeroes the rest; it is unique when the

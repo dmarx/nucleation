@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpru0yr
 title: 'OAEI evaluates ontology alignment yearly'
+short_label: "Ontology alignment tests"
 statement: >-
   The OAEI 2026 campaign page sets out a yearly shared evaluation, run since
   2004, of systems that align pairs of separately built ontologies and

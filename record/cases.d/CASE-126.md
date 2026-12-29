@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp60jh6
 title: 'Represented, authorized and self-maintained'
+short_label: "Three one-bit systems"
 statement: >-
   Represented, authorized, self-authorized and self-maintained: three
   one-bit systems that agree while the interpretation is 0 and part under an

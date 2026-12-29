@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyzyqe
 title: 'Self-searched literature speeds hypothesis gains'
+short_label: "LLM self-search helps"
 statement: >-
   Mo, Zheng and colleagues (2026) report that when LLMs must search the
   literature themselves rather than read a supplied set of papers, their

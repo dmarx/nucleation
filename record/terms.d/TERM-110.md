@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpbxjmx
 title: 'ratchet effect'
+short_label: "Ratchet effect"
 statement: >-
   ratchet effect, in the incentive sense: a principal that cannot commit to
   future terms revises them on what an agent's performance reveals, so the

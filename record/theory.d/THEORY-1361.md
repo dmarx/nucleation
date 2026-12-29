@@ -14,6 +14,7 @@ promote_when: >-
   mental-state variables does as well on held-out beliefs and desires
   together. A re-analysis of the 2017 data cannot settle it.
 title: 'Mind reading is inverting a rational planner'
+short_label: "Inverse planning"
 statement: >-
   Baker, Jara-Ettinger, Saxe and Tenenbaum propose that people attribute
   beliefs, desires and percepts to an agent moving through a spatial scene

@@ -9,6 +9,7 @@ promote_when: >-
   autocatalytic network contains one, and classify the cores into five
   types. Whether the account is right is not asserted.
 title: 'Every autocatalytic network contains one of five kinds of minimal autocatalytic core'
+short_label: "Five autocatalytic cores"
 statement: >-
   Blokhuis, Lacoste and Nghe find, from a stoichiometric definition of
   autocatalysis, that every autocatalytic network contains at least

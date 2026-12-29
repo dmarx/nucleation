@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpw9b9j
 title: 'Three sources of a co-created delusion''s themes'
+short_label: "User vs LLM vs culture"
 between:
 - CLAIM-1419
 - CLAIM-1444

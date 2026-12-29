@@ -30,6 +30,7 @@ promote_when: >-
   promised model of community reliability, or further definitions and
   illustrations, cannot settle it.
 title: 'New individuality needs collaboration and closure'
+short_label: "Collective individuality"
 statement: >-
   A collective becomes a new level of individuality, on this sketch, only
   when collaboration toward a shared goal, rather than coordination or

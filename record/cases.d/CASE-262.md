@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpf71w4
 title: 'Assisted learning: doing versus scaffolding'
+short_label: "Assisted learning study"
 statement: >-
   A proposed study of assisted learning: learners matched on starting skill
   practise a skill under an assistant that does the hard step for them or

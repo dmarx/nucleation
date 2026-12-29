@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph11zb
 title: 'Stable classification lets conflations split'
+short_label: "Distinctions fix classes"
 statement: >-
   A distinction advances an inquiry by stabilizing the classification of its
   objects across changes of context, representation or use: operations that

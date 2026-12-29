@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp79584
 title: "Does a systematic review or meta-analysis of experimental and quasi-experimental evaluations in low- and middle-income countries find, for transfers without an employment focus, pooled effects on prime-age adults' employment and hours near zero, with confidence intervals that exclude a reduction of more than a few percent; reduced work among pension-age recipients; and positive effects on work or earnings for transfers tied to job search or business start-up?"
+short_label: "Does cash aid cut work?"
 version: 2
 history:
 - version: 2

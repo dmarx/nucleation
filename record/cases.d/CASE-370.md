@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp7nwhq
 title: 'Noncontextual inequality for pragmatic rendering'
+short_label: "Noncontextual inequality"
 statement: >-
   A noncontextual inequality for a pragmatic rendering experiment, derived
   from its operational equivalences and verified numerically

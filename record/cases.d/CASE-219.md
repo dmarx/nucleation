@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpu0s44
 title: 'Stochastic assembly at fixed expenditure'
+short_label: "Fixed-budget assembly"
 statement: >-
   A proposed stochastic assembly study: hold a target organization fixed,
   vary the relative availability and the strength or arrangement of

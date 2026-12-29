@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpvevob
 title: 'Build a dry-run retention diagnostic for luria: deterministic worklists from declared roots, reachability, cycles, revision chains, cross-tier dependencies, age and size, with an explanation of why each entry is kept'
+short_label: "Build retention dry run"
 version: 1
 stage: idea
 delegation: agent

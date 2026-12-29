@@ -13,6 +13,7 @@ promote_when: >-
   evenly across causes, or the duration gap explained by the coding rule
   that counts overlong SOEs as unlawful.
 title: 'Unlawful emergencies follow turmoil, last longer'
+short_label: "Turmoil breeds emergency"
 statement: >-
   Unlawful states of emergency, in declaration, conduct or duration, follow
   political turmoil far more often than natural disasters, are rarer in

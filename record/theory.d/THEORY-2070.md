@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj5upc
 title: 'Links to missing subreddits precede creation'
+short_label: "Links precede subreddits"
 statement: >-
   Krohn and Weninger find over all Reddit posts and comments from 2005 to
   2019 that links to subreddits that did not yet exist preceded the creation

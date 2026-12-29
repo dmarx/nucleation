@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgbqqs
 title: "Does a replication or recoding of state urban-renewal enabling legislation remove Collins and Shester's city-level effects of federal urban renewal, or show them driven by a confounder of when states legislated?"
+short_label: "Did urban renewal work?"
 version: 2
 history:
 - version: 2

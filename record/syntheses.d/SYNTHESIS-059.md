@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp3urdo
 title: 'Models test frame theory only under controls'
+short_label: "LMs as frame test bed"
 statement: >-
   Reading a language model's response to its context as a parameterized
   frame makes context-conditioned models a controlled test bed for the

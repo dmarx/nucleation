@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp2a9lm
 title: 'Seed sets in kinetic constraint growth'
+short_label: "Kinetic seed-set growth"
 statement: >-
   A kinetic constraint-growth model on random lattices, run to test out of
   sample a non-monotone predictor of productive seed sets generalised from

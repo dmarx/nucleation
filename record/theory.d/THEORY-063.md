@@ -24,6 +24,7 @@ promote_when: >-
   the book adds. More arguments that unity is a datum of introspection
   cannot settle it.
 title: 'Unity of experience needs no self-model'
+short_label: "Unity without self-model"
 statement: >-
   The unity of experience is the integration of one global world-model into
   a single functional cluster, and it does not require a self-model

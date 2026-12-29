@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptjpdh
 title: 'Read the radically open dialectical behaviour therapy works and the organizational flexibility sources'
+short_label: "Read radically open DBT"
 version: 1
 stage: idea
 delegation: agent

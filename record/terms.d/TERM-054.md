@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpzxb0m
 title: 'canvas temperature'
+short_label: "Canvas temperature"
 statement: >-
   canvas temperature: the rate and spatial spread of placements that follow
   no coalition's plan, modelled as a stochastic field on the canvas rather

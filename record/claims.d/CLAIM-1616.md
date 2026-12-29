@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp226pa
 title: 'Formal amendment authority and constitutional reach can diverge'
+short_label: "Right to amend vs reach"
 statement: >-
   The same formal authority to amend a governing configuration can give
   different participants different constitutional reach: the

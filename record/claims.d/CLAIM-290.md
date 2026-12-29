@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpds763
 title: 'Kernel realizations are unique up to unitary'
+short_label: "Kernel map uniqueness"
 statement: >-
   A positive-definite kernel's minimal realizations are unique up to a
   unitary, and two finite representation matrices with the same centred Gram

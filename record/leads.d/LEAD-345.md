@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp9c45a
 title: 'Do handover failures concentrate on interventions that hide their own indications'
+short_label: "Test handover failures"
 version: 2
 history:
 - version: 2

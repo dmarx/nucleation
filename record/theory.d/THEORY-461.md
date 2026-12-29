@@ -17,6 +17,7 @@ promote_when: >-
   themselves cannot settle it, since both realist and anti-realist predict
   them.
 title: 'Chatbots'' bodily self-reports are untrue'
+short_label: "Chatbot body talk untrue"
 statement: >-
   If a substantial class of mental states, interoceptive, affective,
   perceptual and bodily-agentive, depends on an animate body, then today's

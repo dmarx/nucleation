@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpo7zlu
 title: 'Member and non-member, same harm'
+short_label: "Member and non-member"
 statement: >-
   Member and non-member under one arrangement: a person's vulnerability, the
   controlling actors' capacities and the institutional consequences held

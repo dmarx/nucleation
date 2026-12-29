@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp99x1h
 title: 'Sign descent learns skills in sequence'
+short_label: "Sign descent in sequence"
 statement: >-
   In Liu, Liu, Michaud, Gore and Tegmark's Geometry model of independent
   skills with orthogonal task vectors, simulation shows skills progressing

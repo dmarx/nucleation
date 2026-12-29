@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4s0in
 title: 'Stroke programs match humans at one-shot letters'
+short_label: "One-shot stroke programs"
 statement: >-
   Lake, Salakhutdinov and Tenenbaum report that a model representing
   handwritten characters as probabilistic programs, composing strokes from

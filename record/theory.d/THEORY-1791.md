@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprmh1c
 title: 'Explanations don''t beat confidence for teams'
+short_label: "AI explanations: no gain"
 statement: >-
   Bansal et al. (2021) report from studies with 1,626 crowd workers, on
   tasks where the AI was about as accurate as the humans, that human-AI

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmp1at0k
 title: 'will (higher-order attractor)'
+short_label: "Will (attractor sense)"
 statement: >-
   will, as a second- or higher-order attractor
 version: 1

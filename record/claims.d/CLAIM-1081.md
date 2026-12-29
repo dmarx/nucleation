@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdpnid
 title: 'Bound operators delegate only to their own side'
+short_label: "Grants go to own side"
 statement: >-
   In a grant game on a population, operators bound by both grant conditions
   delegate their whole budget and only to operators on their own side of the

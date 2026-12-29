@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpyc4wp
 title: 'AI developers fund rival campaigns over the regulation of AI'
+short_label: "Rival AI campaign funds"
 version: 1
 standing: documented
 kind: specimen

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvdl53
 title: 'Feasible tests are far coarser than statistics'
+short_label: "Feasible tests see less"
 statement: >-
   Equivalence under feasible tests can be much coarser than statistical
   equivalence: there are ensembles almost disjoint from uniform that no

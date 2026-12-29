@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphwlny
 title: "Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation"
+short_label: "Sort why demands change"
 version: 1
 stage: idea
 priority: 10

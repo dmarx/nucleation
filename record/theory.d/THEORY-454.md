@@ -23,6 +23,7 @@ promote_when: >-
   differences between working memory and perception cannot settle it,
   since Block grants that they "do not show a change in format".
 title: 'Percepts enter cognition only when recoded'
+short_label: "Percepts need recoding"
 statement: >-
   Perception is constitutively iconic, nonconceptual and nonpropositional
   and cognition paradigmatically discursive, and percepts are put to

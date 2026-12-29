@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmvcnr
 title: 'Ott–Antonsen manifold reduces Kuramoto to ODEs'
+short_label: "Kuramoto reduces to ODEs"
 statement: >-
   Ott and Antonsen show that for infinitely many globally coupled phase
   oscillators with first-harmonic coupling, the distributions whose phase

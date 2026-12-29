@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpo6ehq
 title: 'Ott–Antonsen invariance needs first harmonic only'
+short_label: "Ott–Antonsen: 1 harmonic"
 statement: >-
   Ott and Antonsen's family of oscillator distributions, with phase Fourier
   coefficients αⁿ, stays invariant only when the coupling carries the first

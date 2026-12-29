@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpv6fxp
 title: 'Do well-separated levels in a chain''s time geometry require separated rates: must a chain whose log commute-time metric has levels spaced well beyond its defect from an ultrametric have rates that differ by large factors between levels, or can the shape and entropy of the state space alone space them?'
+short_label: "Hierarchy from shape?"
 version: 2
 history:
 - version: 2

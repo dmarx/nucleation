@@ -13,6 +13,7 @@ promote_when: >-
   the Spinozan lineage, which show where the definition comes from, not
   that it carves anything.
 title: 'Affect is felt change in capacity to act'
+short_label: "Affect as felt capacity"
 statement: >-
   Affect is the felt transition of a body's power to affect and be affected
   toward a diminished or augmented capacitation

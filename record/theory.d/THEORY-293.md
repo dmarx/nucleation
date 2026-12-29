@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxwps9
 title: 'Facts are learned past a capacity threshold'
+short_label: "Fact capacity threshold"
 statement: >-
   For an optimal capacity-bounded learner on an orthogonal mixture of
   equally frequent random facts and a second domain, the facts are learned

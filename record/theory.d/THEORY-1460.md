@@ -18,6 +18,7 @@ promote_when: >-
   designs finding no effect, or a positive one, would refute it. Further
   bivariate correlations or case narratives cannot settle it.
 title: 'Large sustained aid can weaken institutions'
+short_label: "Aid weakens institutions"
 statement: >-
   Large aid sustained over decades can weaken a recipient state's
   institutions: it substitutes for taxation, grants and not loans going with

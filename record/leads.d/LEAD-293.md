@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpd85zk
 title: "Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn"
+short_label: "Test condensed arguments"
 version: 2
 history:
 - version: 1

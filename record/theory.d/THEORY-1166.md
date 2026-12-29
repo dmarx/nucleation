@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyxw6o
 title: 'Graded norms need adaptivity, not autopoiesis'
+short_label: "Di Paolo on adaptivity"
 statement: >-
   Di Paolo argues that autopoiesis as originally defined entails
   conservation and not active homeostasis, so it gives a system only an

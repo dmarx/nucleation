@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpscv6b
 title: 'T2I-CompBench is not purely object-centered'
+short_label: "CompBench has relations"
 statement: >-
   T2I-CompBench is not purely object-centered: its non-spatial relation
   category already probes interactions, but scores them with CLIPScore and

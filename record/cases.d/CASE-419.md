@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmptzhse
 title: 'Smart touch-scroll interface'
+short_label: "Smart touch-scroll"
 statement: >-
   A smart touch-scroll interface as a testbed for First Contact's
   co-adaptation: the owner's proposal that a scroll interface learn the

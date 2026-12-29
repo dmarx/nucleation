@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0x046
 title: 'Control excludes the clamp, not constancy at rest'
+short_label: "Control excludes clamps"
 statement: >-
   Where a controller senses a load only through the variable x that the load
   disturbs, any feedback that brings x to rest makes supply equal load,

@@ -11,6 +11,7 @@ status_note: >-
   ([CLAIM-1964](../claims.d/CLAIM-1964.md)). The paper takes s_odd as 3 where it is 2. Filed as the
   authors' account so that the record says why it does not hold it.
 title: 'Nine of twenty real-fake face sets reported CbD-contextual'
+short_label: "Contextual face sets"
 statement: >-
   Human judgements of which of two faces, one real and one AI-generated,
   is fake, collected between subjects in a four-context cyclic design for

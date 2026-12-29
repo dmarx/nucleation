@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9lm3d
 title: 'Budget tree changes only at barrier crossings'
+short_label: "Barrier order sets tree"
 statement: >-
   The tree of classes reachable within a budget, the limit of a chain's time
   geometry as time scales separate, keeps its shape while barriers move and

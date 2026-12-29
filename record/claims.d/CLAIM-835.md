@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppkdjz
 title: 'Smallness of a direction depends on the metric'
+short_label: "Metric decides smallness"
 statement: >-
   Whether a direction in a learned model is small depends on the metric it
   is measured in, and the metrics can rank directions in opposite orders: a

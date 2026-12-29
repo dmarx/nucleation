@@ -10,6 +10,7 @@ promote_when: >-
   support of a conservation law. Whether the account is right is not
   asserted.
 title: 'A reaction network whose every siphon contains a conserved set is persistent'
+short_label: "Siphon persistence test"
 statement: >-
   Angeli, De Leenheer and Sontag find that persistence of a chemical
   reaction network, no species tending to extinction from positive

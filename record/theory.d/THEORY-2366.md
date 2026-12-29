@@ -11,6 +11,7 @@ promote_when: >-
   abolished and replaced with material support and community care rather
   than reformed. Whether the account is right is not asserted.
 title: 'The child welfare system polices and separates Black and poor families under a protective mandate, and should be abolished'
+short_label: "Abolish family policing"
 statement: >-
   Roberts argues that the U.S. child welfare system is better described as a
   family-policing system: under a mandate to protect children it

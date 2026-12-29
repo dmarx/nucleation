@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgjhf0
 title: 'What allows a community to survive a change of technical intermediary, and can its governance capabilities be made portable?'
+short_label: "Can communities migrate?"
 version: 1
 tags:
 - society-and-governance

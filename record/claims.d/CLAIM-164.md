@@ -2,6 +2,7 @@
 number: 164
 status: Active
 title: 'A spectral gap fixes a subspace, not a vector'
+short_label: "Spectral gap's subspace"
 statement: >-
   What a spectral gap makes definite is the subspace of the cluster it
   isolates, not a single direction: the gap picks the object, and the object

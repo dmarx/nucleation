@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpom5gw
 title: 'Mid-layer MLPs at the subject recall facts'
+short_label: "Middle MLPs recall facts"
 statement: >-
   In GPT-2 XL, for 1000 facts the model knows, restoring single clean hidden
   states into a run whose subject tokens were noised recovers the most of

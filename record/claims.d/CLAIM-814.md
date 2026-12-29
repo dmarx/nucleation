@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd1shn
 title: 'Reservoir gain does not trade memory for noise'
+short_label: "No memory-noise tradeoff"
 statement: >-
   In the scalar linear reservoir x(t+1) = a x(t) + u(t) + η(t), the gain a
   does not trade memory against noise: the state's signal-to-noise ratio and

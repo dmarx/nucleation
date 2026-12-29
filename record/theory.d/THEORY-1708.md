@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpua5s5
 title: 'Evaluate recommenders per stakeholder outcome'
+short_label: "Multistakeholder scoring"
 statement: >-
   Burke et al. argue that recommender systems should be evaluated by the
   outcomes they produce for each stakeholder group (consumers, providers,

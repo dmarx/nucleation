@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzdcl1
 title: 'Best buffer variable is not the gap block'
+short_label: "Buffer mode isn't block"
 statement: >-
   In a non-lattice coupled-agent system the variable most informative about
   the far environment across a buffer is generically not the gap-isolated

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa0dq9
 title: 'Beyond distances and sparse recovery, whose thresholds share a sufficiency proof and not a necessity proof, when the record meets a random linear map that keeps what a later stage needs, in random features for kernels, the superposition toy model''s bound and phase changes, and the expand-and-threshold codes of sparse distributed memory and the fly, is it one concentration-of-measure fact applied to different families, and does each threshold count the same thing?'
+short_label: "One random-map theorem?"
 version: 6
 history:
 - version: 2

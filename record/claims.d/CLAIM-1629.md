@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc0iug
 title: "Requiring claims in an institution's own categories can disable the standing of claimants who cannot afford the translation"
+short_label: "Imposed terms bar claims"
 statement: >-
   An institution that requires justified claims to be stated in its own
   categories can process them more cheaply while the work of translation

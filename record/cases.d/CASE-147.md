@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpa5fgc
 title: 'Conversation against argument in canvassing'
+short_label: "Conversation vs argument"
 statement: >-
   Conversation against argument: in Kalla and Broockman's field experiments,
   canvassers who exchanged personal narratives nonjudgmentally reduced

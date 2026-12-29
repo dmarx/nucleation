@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2l83d
 title: 'A mathematical delusion is illumination with verification refused or counterfeited'
+short_label: "Math delusion unverified"
 statement: >-
   Mathematics institutionalizes the separation between the felt quality of
   insight and its warrant, as illumination and verification, with proof as

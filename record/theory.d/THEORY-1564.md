@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0lc8z
 title: 'Know an entity through its individuation'
+short_label: "Know by individuation"
 statement: >-
   Bencherki and Iliadis propose that knowledge of an entity should focus on
   its individuation process and reflect on the way that knowledge itself has

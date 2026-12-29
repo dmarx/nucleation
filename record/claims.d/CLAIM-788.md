@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpydua7
 title: 'First Contact forms a channel, not information'
+short_label: "First Contact as channel"
 statement: >-
   First Contact's interface learning is learning occasioned by an
   obstruction whose product is a new channel: the interface cannot know the

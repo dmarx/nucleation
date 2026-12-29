@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnjaik
 title: 'Chaos gives neither indeterminism nor freedom'
+short_label: "Chaos isn't freedom"
 statement: >-
   In Bishop's account, chaos is a property of deterministic dynamics, so
   sensitive dependence is not indeterminism; under determinism it may model

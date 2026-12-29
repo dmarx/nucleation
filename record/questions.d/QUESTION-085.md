@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgjjah
 title: 'Does a maintained r/place artwork feed back into the flow of repair that keeps it, so that it is self-maintaining like a candle flame, or is its defence supplied from outside like the heat under a convection cell, and does the answer change when its coalition starts switching strategies?'
+short_label: "r/place self-sustaining?"
 version: 1
 tags:
 - complex-systems

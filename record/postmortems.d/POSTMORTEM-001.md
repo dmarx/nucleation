@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - POSTMORTEM-tmp5eoc7
 title: 'The batch of 2026-11-19: pull requests 535 to 540, a stacked series folded top-down'
+short_label: "Stacked PRs (refiled)"
 version: 2
 history:
 - version: 2

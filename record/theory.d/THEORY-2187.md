@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpc73s5
 title: 'Turbulent energy causality runs large to small'
+short_label: "Turbulence cascades down"
 statement: >-
   Martínez-Sánchez, Arranz and Lozano-Durán find that decomposing the
   predictive information that the volume-averaged interscale energy fluxes

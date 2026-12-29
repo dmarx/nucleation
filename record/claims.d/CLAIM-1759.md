@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph0r91
 title: 'Intelligence emerges when a learner''s acquired organization begins to support adequate anticipation of what further acquisition will bring about, and its reflexive development begins when those anticipations guide acquisitions that improve them'
+short_label: "How intelligence emerges"
 statement: >-
   Intelligence emerges when a learner's acquired organization begins to
   support adequate anticipation of the consequences of further

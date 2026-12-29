@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp99n89
 title: 'Commutator bound on level-wise acquisition'
+short_label: "Commutator bound test"
 statement: >-
   Commutator bound on level-wise acquisition checked on perturbed tree data,
   in exact kernel flows and trained two-layer ReLU networks

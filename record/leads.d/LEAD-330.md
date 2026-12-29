@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpc2oso
 title: 'Test whether psychological safety is directed, message-conditional and history-dependent, against independent measures of the conditions reported'
+short_label: "Test voice safety"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc0gv3
 title: 'The toy model of mutual production–consumption decay has no trap: its long-run capacity is set by independent maintenance alone'
+short_label: "Mutual decay has no trap"
 version: 2
 role: thesis
 warrant: demonstrated

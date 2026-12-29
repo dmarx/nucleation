@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpee1tv
 title: 'retaliatory conflict'
+short_label: "Retaliatory conflict"
 statement: >-
   retaliatory conflict, between two collectives: opposition maintained by a
   past injury that one party answers, so that redressing the injury, by

@@ -13,6 +13,7 @@ promote_when: >-
   most individuals. Third, the fitted weight on form information exceeds
   the weight on structure information when the two disagree.
 title: 'Interventions also seek causal overhypotheses'
+short_label: "Probing for causal rules"
 statement: >-
   Jiang and Lucas propose that, when people choose interventions across a
   series of related causal-learning tasks, they seek information about

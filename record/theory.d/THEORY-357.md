@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxr7yk
 title: 'Indistinguishable needn''t mean statistically close'
+short_label: "Same to tests, not close"
 statement: >-
   Computational indistinguishability is strictly coarser than statistical
   closeness: without any assumption there are ensembles on at most 2^(n/2)

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpr6p5g
 title: 'authority'
+short_label: "Authority"
 statement: >-
   authority, in an organization, over a declared domain and object: the
   capacity, held in the organization's maintained relations rather than in

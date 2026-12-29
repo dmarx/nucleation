@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqzjvn
 title: 'Fixed-price commitment amplifies aligned interests'
+short_label: "Price locks amplify bias"
 statement: >-
   In one laboratory study of a nine-period game between an infrastructure
   operator, two elected policymakers and three voters (59 groups), letting

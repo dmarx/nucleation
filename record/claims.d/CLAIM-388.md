@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkoi6k
 title: 'Closure needs no nearly decomposable block'
+short_label: "Closure without blocks"
 statement: >-
   Exact dynamical closure of a collective variable does not require a nearly
   decomposable block: in a linear Gaussian VAR(1) with uniform coupling

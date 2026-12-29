@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow134
 title: Choose whether suspending honest members for honest error counts as
   suppression in the adaptive governance arm
+short_label: "Suspension suppressive?"
 stage: specified
 delegation: human
 method:

@@ -14,6 +14,7 @@ promote_when: >-
   confirmed there. The title asserts the authors' partial explanation of
   the paradox only as theirs, so a rival explanation does not defeat it.
 title: 'Flow is higher at work, happiness at leisure'
+short_label: "Flow at work, joy off it"
 statement: >-
   Rheinberg, Manig, Kliegl, Engeser and Vollmeyer find by experience
   sampling of 101 employees, with flow measured by all its components, that

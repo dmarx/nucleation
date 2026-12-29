@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp312de
 title: 'governance'
+short_label: "Governance"
 statement: >-
   governance, of an organization's development: the organization of
   authority over how its activity, its arrangements and its own governing

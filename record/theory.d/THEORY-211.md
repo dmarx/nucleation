@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdsy58
 title: 'SGD noise equalizes noise across symmetric groups'
+short_label: "SGD equalizes its noise"
 statement: >-
   In the stochastic-differential-equation model of SGD, with a
   gradient-noise covariance that depends on the parameters, minibatch noise

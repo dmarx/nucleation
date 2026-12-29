@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpkjzqg
 title: 'Pretraining helps as its structure fits the task'
+short_label: "Pretraining-task fit"
 statement: >-
   McDermott, Yap, Szolovits and Zitnik propose that pre-training helps a
   later per-sample task to the degree that the relational structure it

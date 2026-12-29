@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9wy8u
 title: 'Link farms are self-amplification through cyclic grants, and trust seeds are its remedy'
+short_label: "Link farms self-amplify"
 statement: >-
   Link-based ranking treats a link as a grant of authority and computes
   authority by damped recursive delegation, so link farms, rings of pages

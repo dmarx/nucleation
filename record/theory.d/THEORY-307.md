@@ -16,6 +16,7 @@ promote_when: >-
   probability calculations, which establish the type-cases, and the
   qualitative fit to ablation and interference data he offers.
 title: 'Adaptation needs parts separated by constancies'
+short_label: "Adaptation by parts"
 statement: >-
   Adaptation by trial and error in a large system finishes in a practicable
   time only if partial adaptations are retained, and retention requires that

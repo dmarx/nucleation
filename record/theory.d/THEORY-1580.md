@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7zlqh
 title: 'Anonymity heightens the salient identity'
+short_label: "Anonymity feeds identity"
 statement: >-
   Spears and Postmes state the SIDE model: anonymity and immersion in a
   group do not remove the self but make the salient identity more salient,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpei2nw
 title: 'A performance gate on schema change is governance''s rival, not governance'
+short_label: "Gates aren't governance"
 statement: >-
   A gate that admits a change to a shared schema by the change's measured
   effect on task performance is not governance of schema change in

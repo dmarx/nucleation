@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyk6bi
 title: 'Linear coupling leaves support no role in interest'
+short_label: "Support adds no interest"
 statement: >-
   In the coupled competence–valuation model ċ = αv(1 − c) − μc, v̇ =
   βc(1 − v) − νv + s(t), whether an interest outlasts temporary support

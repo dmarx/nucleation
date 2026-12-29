@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt5gz6
 title: 'Desire judgments track intentionality under luck'
+short_label: "Luck and judged desire"
 statement: >-
   In vignette studies of US online participants, judgements that an outcome
   happened because the agent wanted it move with judgements that it was done

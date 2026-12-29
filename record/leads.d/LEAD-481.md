@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpg6uut
 title: 'Read Porter, Brake, Burgess-Jackson and Palmer on obligations to dependents, for who owes care when one party creates a dependence and another is left to meet it'
+short_label: "Read duty to dependents"
 stage: specified
 method:
 - reading

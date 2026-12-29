@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp62ldm
 title: 'Interrogation is a game only with shared state'
+short_label: "Query games share state"
 statement: >-
   In the robust interrogation game the worst query distribution against any
   fixed response policy is a single query, and when each query can be

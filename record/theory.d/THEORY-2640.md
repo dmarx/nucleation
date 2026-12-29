@@ -10,6 +10,7 @@ promote_when: >-
   a reading confirming that the value of a species is distinct from its
   members' standing.
 title: 'Even a justified eradication of a disease-vector species loses something of moral value in the species and harms beings with moral status'
+short_label: "Eradication's moral cost"
 statement: >-
   Wienhues argues that four kinds of consideration tell in favour of a
   disease-vector mosquito, the moral considerability of each mosquito,

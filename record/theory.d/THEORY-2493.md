@@ -12,6 +12,7 @@ promote_when: >-
   living systems from mere active inference. Whether the account is
   right is not asserted.
 title: 'Living systems are autonomous by active inference within nested Markov blankets'
+short_label: "Life in nested blankets"
 statement: >-
   Kirchhoff, Parr, Palacios, Friston and Kiverstein argue that a living
   system is individuated by a Markov blanket, a statistical boundary of

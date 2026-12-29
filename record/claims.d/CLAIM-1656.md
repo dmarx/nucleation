@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw479y
 title: 'Benign operation cannot show the absence of domination'
+short_label: "Benign rule can dominate"
 statement: >-
   Because domination is a controller's capacity over another's terms, used
   or not, and an arrangement's respect for a protected choice is a property

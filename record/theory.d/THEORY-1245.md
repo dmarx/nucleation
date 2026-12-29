@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvevpl
 title: 'Recursive EFE makes active inference tree search'
+short_label: "Belief-state tree search"
 statement: >-
   Evaluating expected free energy recursively over the beliefs an agent
   would hold after each plausible outcome makes active inference a pruned

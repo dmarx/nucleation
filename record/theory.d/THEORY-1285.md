@@ -15,6 +15,7 @@ promote_when: >-
   further readings of documentaries or meetings chosen because they
   already fit.
 title: 'Whose action it is results from individuation'
+short_label: "Action before its owner"
 statement: >-
   Organizational action can be described as pre-individual, so that whose
   action it is, a person's or an organization's, is an outcome of the

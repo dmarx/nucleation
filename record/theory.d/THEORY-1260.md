@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg84fa
 title: 'Extractable world models needn''t be inside agents'
+short_label: "Extracted world models"
 statement: >-
   Richens et al.'s sense of "an agent contains a world model" is that the
   transition function can be computed from the agent's goal-conditioned

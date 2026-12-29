@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp326zp
 title: 'Online index tuner is not three-competitive'
+short_label: "Index tuner's worst case"
 statement: >-
   For one index with no space limit, Bruno and Chaudhuri's online tuner,
   which builds the index once the savings it would have given have risen by

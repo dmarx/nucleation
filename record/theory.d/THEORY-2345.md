@@ -10,6 +10,7 @@ promote_when: >-
   to management and most work is deskilled. Whether the account is right
   is not asserted.
 title: 'Scientific management degrades work by separating conception from execution'
+short_label: "Taylorism deskills work"
 statement: >-
   Braverman argues that under monopoly capitalism scientific management,
   and the mechanization that follows it, degrades work by gathering the

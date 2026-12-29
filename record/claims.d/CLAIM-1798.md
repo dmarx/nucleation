@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprbjmm
 title: 'Vulnerability to attentional capture is a relation between a regulatory organization and an environment able to recruit it, not a uniform trait'
+short_label: "Attention-capture risk"
 statement: >-
   An individual's vulnerability to having attention captured is a relation
   between their regulatory organization and an environment able to recruit

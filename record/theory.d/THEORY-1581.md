@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp83tvp
 title: 'Self-activation raises fused willingness to die'
+short_label: "Fused selves would die"
 statement: >-
   Swann, Gómez, Seyle, Morales and Huici report that a single pictorial item
   picks out a distinct, group-specific class of Spanish participants fused

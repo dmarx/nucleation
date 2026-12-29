@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3vb9p
 title: 'Group obligations pass to successor agents'
+short_label: "Group duties pass on"
 statement: >-
   Thompson argues that the obligations of states and corporations persist
   through changes of membership and pass to successor group agents, not

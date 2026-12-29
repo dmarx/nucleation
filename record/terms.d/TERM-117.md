@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp3awsy
 title: 'productive nucleus'
+short_label: "Productive nucleus"
 statement: >-
   productive nucleus: a partial organization whose establishment, relative
   to a declared target, context, horizon and comparator, causally improves

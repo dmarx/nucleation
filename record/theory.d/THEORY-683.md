@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyh9bm
 title: 'Example order swings few-shot accuracy widely'
+short_label: "Example order sways ICL"
 statement: >-
   Permuting a fixed set of few-shot examples moves a GPT-family model's
   classification accuracy between near chance and near the supervised state

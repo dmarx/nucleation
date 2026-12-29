@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjylns
 title: 'A cycle that does not resolve is indecision'
+short_label: "Cycling is indecision"
 statement: >-
   A terminal cycle of a negotiation's winning moves is the organization's
   indecision, a regime and not an absence: the system keeps reversing

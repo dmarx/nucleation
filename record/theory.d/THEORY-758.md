@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm2oxc
 title: 'Diffusion-wavelet levels are spectral bands'
+short_label: "Wavelet levels are bands"
 statement: >-
   For a self-adjoint diffusion operator T with spectrum in [0, 1], the
   diffusion-wavelet levels are spectral subspaces spanned by the

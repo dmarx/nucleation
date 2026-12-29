@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprdeic
 title: 'In a distributed agent, is the self-model that makes a regime of valence felt, in the sense of attended and available, the same model that presents a single owner of the response, so that a change in who the owner is taken to be changes what is felt; or can feltness and the attribution of ownership come apart?'
+short_label: "Must feelings be owned?"
 version: 1
 tags:
 - emotion-and-affect

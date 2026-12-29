@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptsl86
 title: 'Collective indispensability with individual substitutability confers no authority'
+short_label: "The replaceable lack say"
 statement: >-
   A whole can depend on a population of parts while each part is one it can
   replace, so that its need is of the population and no one part's

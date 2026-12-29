@@ -24,6 +24,7 @@ promote_when: >-
   reports that one felt one could have stopped cannot settle it, since
   the account says such reports are reconstructions.
 title: 'Mind-wandering hides veto, doesn''t remove it'
+short_label: "Wandering hides the veto"
 statement: >-
   In mind-wandering the capacity for veto over one's own mental processes is
   kept and its representation in the self-model is lost, and on Metzinger's

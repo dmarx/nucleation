@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6mjfc
 title: 'Cone occupancy is not a measure of learning'
+short_label: "Cone fill isn't learning"
 statement: >-
   Occupancy of entailment cones is not a measure of learning: it rises when
   cone boundaries move as well as when representations flow, it rises under

@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpurgpv
 title: 'Write a threshold version of the crowding-out model'
+short_label: "Add crowd-out threshold"
 version: 2
 history:
 - version: 2

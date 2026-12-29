@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5s1lk
 title: 'Attention-based revenue can favour the appetitive effects of journalism over its consummatory, epistemic and developmental effects'
+short_label: "Clicks favour appetite"
 version: 1
 role: thesis
 warrant: interpretive

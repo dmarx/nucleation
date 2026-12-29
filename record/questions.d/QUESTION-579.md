@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp649gi
 title: 'Which of the record''s configuration is knowledge about the record that belongs in entries of its own, and how should the rest be factored so that each declaration is made once?'
+short_label: "What belongs in config?"
 version: 1
 tags:
 - design-rationale

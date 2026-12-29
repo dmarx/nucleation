@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpdg3iz
 title: 'Find evidence on bundling by self-prediction rather than an imposed bundle, and on whether discounting mediates self-control change after mindfulness practice'
+short_label: "Find choice-bundle tests"
 version: 1
 stage: idea
 delegation: agent

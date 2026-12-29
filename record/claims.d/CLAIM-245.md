@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprwo1c
 title: 'Recoding can create or erase contextuality'
+short_label: "Recoding contextuality"
 statement: >-
   Under Contextuality-by-Default, a deterministic context-wise recoding can
   make a noncontextual signalling source maximally contextual, or turn a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpik3z0
 title: 'Making a difference matter costs a separating budget'
+short_label: "Least budget to matter"
 statement: >-
   A23's consequentiality threshold κ_ε(x, x′), the least cost of a
   realizable witness under which the difference between x and x′ produces

@@ -11,6 +11,7 @@ promote_when: >-
   weak emergence and downward causation through constraints both
   accommodate it, so that Synergetics alone does not decide between them.
 title: 'Slaving principle alone is only descriptive'
+short_label: "Slaving only describes"
 statement: >-
   Schmietendorf argues that the slaving principle of synergetics, on which
   near a critical point a separation of time scales lets a few slow order

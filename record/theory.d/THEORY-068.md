@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpinmsm
 title: 'Leaky accumulators optimal only when balanced'
+short_label: "Balanced leak is optimal"
 statement: >-
   In a two-alternative choice made by two competing leaky accumulators, the
   decision is optimal only when leak and mutual inhibition balance, so that

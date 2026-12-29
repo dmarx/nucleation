@@ -12,6 +12,7 @@ promote_when: >-
   independent reading restates the same principle from Goodin's text with
   verifiable pages.
 title: 'Vulnerability to another''s choices grounds that agent''s obligation to protect'
+short_label: "Duty to the vulnerable"
 statement: >-
   Adobor argues, restating Goodin, that where one party's interests are
   vulnerable to another's actions and choices, that vulnerability rather

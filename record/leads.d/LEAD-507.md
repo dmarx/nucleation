@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp72ugd
 title: 'Read Invisible Loyalties, for destructive entitlement as a mechanism by which inherited injury regenerates harm'
+short_label: "Read Invisible Loyalties"
 stage: idea
 delegation: human
 method:

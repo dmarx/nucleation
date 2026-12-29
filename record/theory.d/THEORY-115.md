@@ -30,6 +30,7 @@ promote_when: >-
   will not settle it, because the continual endpoint's own loss on the
   earlier task explains most of the rise.
 title: 'Shared-start connectivity needs shared objectives'
+short_label: "LMC needs shared goals"
 statement: >-
   Linear connectivity from a shared, already-stable start holds only when
   the objectives the runs optimise share structure, and breaks as that

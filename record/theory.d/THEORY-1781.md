@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpol9my
 title: 'GraphRAG preferred by judges, not by claims'
+short_label: "GraphRAG's mixed results"
 statement: >-
   Edge et al. (2024) propose GraphRAG, which answers whole-corpus questions
   by summarizing a hierarchy of communities in an LLM-extracted entity graph

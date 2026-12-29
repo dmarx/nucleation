@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpkm87d
 title: 'recursive misalignment'
+short_label: "Recursive misalignment"
 statement: >-
   recursive misalignment, of an organized agent holding authority
   delegated for a purpose justified independently of it (a contribution

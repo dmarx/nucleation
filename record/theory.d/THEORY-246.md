@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7kkpe
 title: 'Class separation hurts linear transfer'
+short_label: "Separation cuts transfer"
 statement: >-
   Among ResNet-50s trained on ImageNet with nine objectives and stopped
   early, seven of which beat softmax cross-entropy's top-1 by up to 0.9

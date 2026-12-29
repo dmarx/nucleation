@@ -15,6 +15,7 @@ promote_when: >-
   when it fails, so it does not settle this alone; nor do institutional or
   oncological examples.
 title: 'Hierarchy levels vanish when their rates converge'
+short_label: "Equal rates merge levels"
 statement: >-
   In hierarchically organized systems, levels are demarcated by sharp
   discontinuities in characteristic process and relaxation rates, the

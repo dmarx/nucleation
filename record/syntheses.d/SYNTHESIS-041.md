@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpjze56
 title: 'Freedom of will comes in separable degrees'
+short_label: "Freedom of will"
 statement: >-
   Freedom of will comes in degrees along separable dimensions, compared by
   inclusion of what an agent can viably reach, and in the operational sense

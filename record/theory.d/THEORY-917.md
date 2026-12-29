@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphx93a
 title: 'Anxiety types split directed exploration, weakly'
+short_label: "Anxiety type in bandits"
 statement: >-
   Chou, Wilson and Smith read about eight computational studies of
   exploration in reward-based bandit tasks, mostly in sub-clinical samples,

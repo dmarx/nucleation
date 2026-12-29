@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvr0mx
 title: 'Discrepancy to action needs three achievements'
+short_label: "Correction needs 3 steps"
 statement: >-
   For a normatively relevant discrepancy to change what an organization
   does, three distinct achievements are needed and any can fail while the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3x2g4
 title: 'Is knowledge of a made thing a different kind from knowledge of a given one, or the same inquiry with its answer space among realizations: does making an object give access to it, such as knowing which degrees of freedom were set and which left free, that observing it cannot?'
+short_label: "Maker's knowledge?"
 version: 1
 tags:
 - epistemology

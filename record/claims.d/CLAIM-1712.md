@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3e2nc
 title: 'Making oneself more influenceable by chosen others can expand autonomy, since delegating a governing function differs from relinquishing governance of it, and an assistant or apparatus can be either an instrument of a user''s governance or a governor of it while being equally helpful'
+short_label: "Delegating can free you"
 statement: >-
   Delegating a governing function to another party or apparatus differs
   from relinquishing governance of that function: a delegation that keeps

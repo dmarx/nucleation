@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4zg6p
 title: 'r/place art is an imported dissipative structure'
+short_label: "Dissipative r/place art"
 statement: >-
   A maintained r/place artwork copied from an off-canvas design is a
   dissipative structure in Prigogine's structural sense, order held only by

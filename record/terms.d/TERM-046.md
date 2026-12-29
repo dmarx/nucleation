@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpgthc0
 title: 'threshold, drive and unity notation'
+short_label: "Threshold-drive notation"
 statement: >-
   notation for the threshold, drive and unity criteria
 version: 1

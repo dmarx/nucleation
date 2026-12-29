@@ -12,6 +12,7 @@ promote_when: >-
   account is in trouble if recovery tracks exit alone. More illustrative
   cases, of the kind the essay offers, cannot settle it.
 title: 'Exit and voice both aid recovery'
+short_label: "Exit and voice both help"
 statement: >-
   When a firm, public service or other organization deteriorates, its
   members' exit and voice are both recuperation mechanisms: voice carries

@@ -19,6 +19,7 @@ promote_when: >-
   re-scaling can make it a good optimizer with misplaced outliers, and a
   better approximation need not train faster.
 title: 'K-FAC misplaces cross-class Fisher pairings'
+short_label: "K-FAC mispairs classes"
 statement: >-
   A classifier's class-driven Fisher outliers pair each class's feature mean
   with that class's own error mean, so K-FAC's single Kronecker product of

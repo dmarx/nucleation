@@ -10,6 +10,7 @@ promote_when: >-
   check that iteration (15) maps every singular value in (0, √3) to 1 in
   the limit.
 title: 'Duality map orthogonalizes linear-layer gradients'
+short_label: "Orthogonalized gradients"
 statement: >-
   Bernstein and Newhouse construct a duality map for general networks by
   assigning each layer an operator norm and inducing a map recursively

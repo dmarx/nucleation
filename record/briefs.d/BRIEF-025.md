@@ -2,6 +2,7 @@
 number: 25
 status: Active
 title: Put the owner's open choices into leads
+short_label: "Turn choices into leads"
 slug: owner-waits-to-leads
 summary: reading each dated note that puts a choice to the owner, and drafting the
   lead that holds the choice where none does

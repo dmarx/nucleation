@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprq9q5
 title: 'Perspectives overlap by degrees, not partition'
+short_label: "Perspectives overlap"
 statement: >-
   Perspectives given as graded participation functions on a common measure
   overlap by the integral of their pointwise minimum, which is zero exactly

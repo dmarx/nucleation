@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdicvf
 title: 'How can an organization evaluate its own processes so that the evaluation decides authority without being captured by it: when wins among the processes cycle, when no common scale scores them all, when the processes in charge can add, filter or duplicate the tests, and when only the processes heeded are evaluated?'
+short_label: "Capture-proof scoring?"
 version: 5
 history:
 - version: 3

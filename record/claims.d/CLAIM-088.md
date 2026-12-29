@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp8j04
 title: 'Only the sheaf-structured application is new'
+short_label: "Only sheaf use is new"
 statement: >-
   Task-sensitive information preservation is established in semantic and
   goal-oriented communication; what is new is applying it to

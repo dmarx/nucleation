@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqlt2o
 title: 'Jennings''s neural signature does not discriminate'
+short_label: "Jennings's 1/f ambiguous"
 statement: >-
   The neural signature Jennings offers for an emergent subject's constraint
   on its parts, 1/f scaling and phase-amplitude coupling tied to attention,

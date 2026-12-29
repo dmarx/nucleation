@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf71gk
 title: 'Reserve and redesign are complementary'
+short_label: "Reserve plus redesign"
 statement: >-
   Maintaining a reserve and redesigning a transition change different
   components of readiness, one keeping enough capacity to cross an existing

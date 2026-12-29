@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1njmb
 title: 'Competence and valuation can sustain an interest'
+short_label: "Interests self-maintain"
 statement: >-
   An interest can become individuated as an organization of mutually
   supporting capacities, discrimination, valuation, action and learning,

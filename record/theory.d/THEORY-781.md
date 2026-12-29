@@ -16,6 +16,7 @@ promote_when: >-
   or no dependence of the outcome on weight decay and noise where the
   threshold predicts one. More toy factorizations cannot settle it.
 title: 'Strong SGD noise makes symmetric subspaces attract'
+short_label: "SGD noise seeks symmetry"
 statement: >-
   Strong gradient noise in SGD, like weight decay above a threshold, makes
   the subspace fixed by a mirror symmetry of a network's loss attracting

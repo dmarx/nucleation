@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp89zdr
 title: 'When does the scale at which an organization represents harms determine whether those harms can become effective constraints on its operation?'
+short_label: "Do diffuse harms bind?"
 version: 1
 tags:
 - ethics

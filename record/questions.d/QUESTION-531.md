@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpb7fx7
 title: "Do contract formation, persistence and modification need terms of their own in the record's cost model of stored work, or are they already there under other names, ambiguous invocation of a relationship among them?"
+short_label: "Contracts in cost model?"
 version: 1
 tags:
 - operations-research

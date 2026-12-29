@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc3xwx
 title: 'No design tests interlingual translation'
+short_label: "No translation is tested"
 statement: >-
   No design in the programme includes an interlingual translation, and the
   defeat conditions are disjunctive, so English retellings and model chains

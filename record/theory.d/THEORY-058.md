@@ -22,6 +22,7 @@ promote_when: >-
   clinicians' and patients' reports of which symptom causes which, which
   is the evidence the account already has.
 title: 'Disorders are causal loops, not latent causes'
+short_label: "Disorders are loops"
 statement: >-
   Mental disorders are maintained by self-reinforcing causal loops rather
   than expressing a latent common cause, which is how they can outlast their

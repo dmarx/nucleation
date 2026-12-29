@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp817r3
 title: 'Translation preserves what decisions need'
+short_label: "Decision-led translation"
 statement: >-
   Translation is not the transmission of an invariant semantic object but
   the selective preservation of decision-relevant information across

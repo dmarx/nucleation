@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0g74f
 title: 'Numeric check of the reusable-holdout bounds'
+short_label: "Holdout bounds check"
 statement: >-
   At τ = β = 0.05, Thresholdout's proven sufficient holdout is 6.9·10⁷
   points for B = 10 and m = 10³ and grows only by a factor 2.8 to

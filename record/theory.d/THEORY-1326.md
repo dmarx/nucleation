@@ -13,6 +13,7 @@ promote_when: >-
   preference change do not settle it, nor does the model's consistency
   with dissonance studies.
 title: 'Fixation breaks value ties in hard choices'
+short_label: "Fixation breaks ties"
 statement: >-
   In Voigt's model of hard decisions, when two options are valued equally
   the value differential is too small to choose (conflict, dACC), and the

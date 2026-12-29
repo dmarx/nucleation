@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkm2sk
 title: 'Thermodynamic depth rate depends on macrostates'
+short_label: "Depth depends on states"
 statement: >-
   The growth rate of thermodynamic depth is the entropy rate of whichever
   macrostate process it is computed over, so the choice of macrostates sets

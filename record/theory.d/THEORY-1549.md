@@ -13,6 +13,7 @@ promote_when: >-
   TOASST reports on abrupt against gradual withdrawal from
   near-physiologic doses, which would settle or revise the fourth point.
 title: 'Glucocorticoids always suppress the HPA axis'
+short_label: "HPA axis after steroids"
 statement: >-
   Exogenous glucocorticoids at anti-inflammatory doses invariably suppress
   the HPA axis by negative feedback and prolonged use leads to pituitary

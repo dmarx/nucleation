@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnp46m
 title: 'Conserved mean alone doesn''t give a symmetry'
+short_label: "Symmetry needs variance"
 statement: >-
   For a Markov process on a finite state space, an observable commutes with
   the generator exactly when its mean and variance are both conserved in

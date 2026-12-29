@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpuylfq
 title: 'For each closure condition, in a linear Gaussian VAR, construct a case that meets the other four and fails it, or prove that the other four entail it'
+short_label: "Test closure conditions"
 version: 3
 history:
 - version: 2

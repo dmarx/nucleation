@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqwoxz
 title: 'Parameterization allocates rates among modules'
+short_label: "Scaling sets layer rates"
 statement: >-
   A parameterization of a network allocates rates among its modules: it
   fixes the exponent with which each module's effect on its output changes

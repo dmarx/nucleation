@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpy6hv9
 title: 'A memory ablation for revision'
+short_label: "Memory ablation study"
 statement: >-
   A memory ablation for revision: synthetic inquiries with known ground
   truth, run under six kinds of persistent memory, with information and

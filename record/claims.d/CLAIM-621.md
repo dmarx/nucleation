@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnza8k
 title: 'An expression can outlive agreement on its concept'
+short_label: "Words outlive agreement"
 statement: >-
   An expression's reproduction can come apart from agreement on the concept
   it carries: communities that use it against one another, and contest whom

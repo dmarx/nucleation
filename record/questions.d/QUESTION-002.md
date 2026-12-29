@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3lk3n
 title: 'What survives when an utterance is translated, retold or rendered in another medium?'
+short_label: "What survives retelling?"
 version: 2
 history:
 - version: 2

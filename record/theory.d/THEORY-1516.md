@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpylzh6
 title: 'Glucocorticoids invariably suppress the HPA axis'
+short_label: "Steroids curb HPA axis"
 statement: >-
   Beuschlein and colleagues, for the European Society of Endocrinology and
   the Endocrine Society, hold that exogenous glucocorticoids at

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8leli
 title: 'Test executive summaries as transports, scoring readers of a summary, its synthesis and a transcript-derived summary on standing and propagation'
+short_label: "Test executive summaries"
 version: 2
 history:
 - version: 2

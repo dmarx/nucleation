@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpexvc6
 title: 'Motivational integration as demands jointly met'
+short_label: "Will unity: demands met"
 statement: >-
   A plural will's motivational integration, a dimension of freedom of will
   the record names and leaves unanalysed, is the extent to which the demands

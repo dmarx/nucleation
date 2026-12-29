@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpr7w9h
 title: 'Transient growth exceeds what eigenvalues show'
+short_label: "Eigenvalues miss growth"
 statement: >-
   For a fixed linear operator in an inner-product norm, growth over time t
   is the top singular value of the propagator, which the eigenvalues bound

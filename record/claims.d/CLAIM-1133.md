@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpm54la
 title: 'A team: pseudo-self with separable perspectives'
+short_label: "Team as pseudo-self"
 statement: >-
   A team is a pseudo-self whose perspectives are necessarily separable
 version: 3

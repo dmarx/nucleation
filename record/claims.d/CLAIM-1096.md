@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfza2h
 title: 'Graded predicates against concept lattices'
+short_label: "Two perspective lattices"
 statement: >-
   Graded predicates on a measure space, identified almost everywhere and
   ordered pointwise, form a distributive lattice under minimum and maximum

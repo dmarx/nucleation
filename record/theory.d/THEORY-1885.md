@@ -11,6 +11,7 @@ promote_when: >-
   including between anatomically unconnected regions, with Euclidean
   distance the strongest single predictor.
 title: 'Diffusive routes predict evoked potential spread'
+short_label: "Brain signals diffuse"
 statement: >-
   Seguin, Jedynak, David, Mansour L, Sporns and Zalesky find that
   diffusion-like communication measures on the human connectome, search

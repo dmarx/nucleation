@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpa2362
 title: 'Frames act on interpreters, judgements act back'
+short_label: "Frame-judgement loop"
 statement: >-
   A frame acts on an interpreter, and an interpreter's judgements act back
   on what it observes: order dependence among framing operations shows that

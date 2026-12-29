@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6r7lu
 title: "An addictive regime's maintenance can be distributed across person, feed and institution"
+short_label: "Addiction is distributed"
 statement: >-
   Where the rate at which a person interacts with a feed is itself
   conditioned by their readiness toward it, r_i = R_i(z_i^F, c), a loop

@@ -12,6 +12,7 @@ promote_when: >-
   that finds any of these wrong. The Berkeley Smalltalk figures and the
   lifetime premise are not asked.
 title: 'Scavenging young objects from a remembered set and tenuring survivors cuts reclamation cost because a scavenge costs in proportion to survivors and young objects mostly die'
+short_label: "Scavenging young objects"
 statement: >-
   Ungar reports Generation Scavenging in Berkeley Smalltalk: new objects
   are created in an area emptied at each scavenge by copying the live ones,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5tjtg
 title: 'Reflexive self-governance can be seeded'
+short_label: "Self-rule can be seeded"
 statement: >-
   A capacity for reflexive self-governance can itself be seeded by a
   transmissible expression: taking up a representation of how one's

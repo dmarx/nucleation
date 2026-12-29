@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprzyow
 title: 'The doorway effect'
+short_label: "The doorway effect"
 statement: >-
   The doorway effect: memory for an object carried through a doorway into
   another room is worse than after walking as far within one, returning to

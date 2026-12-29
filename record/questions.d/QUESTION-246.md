@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp62dpv
 title: 'In quantum theory, what does a failure of Kochen–Specker noncontextuality refute, as against a failure of Spekkens''s generalized noncontextuality, and which of the two notions is broader?'
+short_label: "KS vs Spekkens failure?"
 version: 1
 tags:
 - contextuality

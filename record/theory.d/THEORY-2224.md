@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzrqm9
 title: 'Burning Man principles don''t split self from gift'
+short_label: "Burning Man's gift ethos"
 statement: >-
   Burning Man's 10 Principles, written by Larry Harvey in 2004 and offered
   as an ethos rather than rules, state gifting as unconditional, ground

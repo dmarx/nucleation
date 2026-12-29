@@ -6,6 +6,7 @@ formerly:
 standing: stipulated
 kind: proposed-study
 title: 'NIMA tolerance: own-maternal vs donor cells'
+short_label: "Own vs donor tolerance"
 statement: >-
   A proposed comparison of own-maternal-cell NIMA tolerance against
   donor-supplied matched tolerogenic cells: supply the same tolerogenic

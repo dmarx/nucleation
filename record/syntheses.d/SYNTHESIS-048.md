@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp4vrjc
 title: 'Interconnection to individuation: a partial order'
+short_label: "Steps to individuation"
 statement: >-
   From interconnection to individuation the record holds distinct
   achievements in a partial order: interconnection makes effective

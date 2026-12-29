@@ -11,6 +11,7 @@ promote_when: >-
   filtered protocol, reports HolE ahead of TransE, TransR, ER-MLP and
   RESCAL on filtered MRR on WN18 and FB15k.
 title: 'Circular correlation scores asymmetric relations'
+short_label: "Scoring asymmetric links"
 statement: >-
   Nickel, Rosasco and Poggio score a knowledge-graph triple by σ(r_pᵀ(e_s ⋆
   e_o)) with circular correlation ⋆, an operator that compresses the

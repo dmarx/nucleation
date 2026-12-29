@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3z96c
 title: 'Softmax fixes representations up to linear map'
+short_label: "Softmax up to linear map"
 statement: >-
   For the final embedding and unembedding of a softmax model, the output
   distribution fixes the representations only up to an invertible linear

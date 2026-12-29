@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpx5yyb
 title: 'Anticipating agents part before execution'
+short_label: "Foresight reveals gating"
 statement: >-
   In the minimal construction of an executive, a reviewer and an enforcer
   whose agents anticipate enforcement, the first difference between the

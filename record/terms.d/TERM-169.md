@@ -26,6 +26,7 @@ line:
 - organizational-normativity
 - dependence-and-domination
 title: 'asymmetric legibility'
+short_label: "Asymmetric legibility"
 statement: >-
   asymmetric legibility, of an institution and those it affects: the
   institution makes their circumstances legible to itself, recognizing and

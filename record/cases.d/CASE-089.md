@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnz3p8
 title: 'The compensating evidence problem'
+short_label: "Compensating evidence"
 statement: >-
   The compensating evidence problem: two records with the same support graph
   in which discounting one support leaves odds of 20:1 or of 1.1:1

@@ -10,6 +10,7 @@ promote_when: >-
   languages at a small cost in performance. Whether the account is right
   is not asserted.
 title: 'A pretrained language model can be retrofitted with dynamic, input-dependent tokenization, shortening its sequences at little cost in performance'
+short_label: "LMs can be re-tokenized"
 statement: >-
   Feher, Vulić and Minixhofer propose retrofitting pretrained language
   models with dynamic tokenization, in which frequent subword sequences

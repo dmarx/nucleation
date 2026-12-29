@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmporxa9
 title: 'Find a documented case in which a rule, right, standard or institution made a history attainable that was not'
+short_label: "Find rules that enable"
 stage: idea
 method:
 - empirical

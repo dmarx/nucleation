@@ -16,6 +16,7 @@ promote_when: >-
   obscured by an unequal share in making shared meanings and yet no
   injustice is done. More secondary summaries cannot settle it.
 title: 'Hermeneutical injustice needs no powerless group'
+short_label: "Hermeneutical injustice"
 statement: >-
   Hermeneutical injustice is having a significant area of one's social
   experience obscured from collective understanding owing to hermeneutical

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgnq7h
 title: 'Incremental reform is viable only while the capability to reform is reproduced'
+short_label: "Reform must renew itself"
 statement: >-
   Where an arrangement's continued operation erodes the capabilities
   needed to reform it (investigative capacity, available alternatives,

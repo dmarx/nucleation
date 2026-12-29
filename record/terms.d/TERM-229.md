@@ -6,6 +6,7 @@ formerly:
 refines:
 - TERM-239
 title: 'practical authority'
+short_label: "Practical authority"
 statement: >-
   practical authority, of a demand or process in an organization: its
   capacity, whether exercised or not, to have its demands in fact settle

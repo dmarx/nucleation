@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp79qro
 title: "Prototype mark-and-review collection with luria patterns and a view: trace the closure of declared working roots, list the material outside it for review without deleting anything, and compare that set with the material history shows to be inactive"
+short_label: "Trace unreached entries"
 version: 2
 history:
 - version: 1

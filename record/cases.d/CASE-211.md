@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpqk2kd
 title: 'Time for peak capacity'
+short_label: "Time for peak capacity"
 statement: >-
   Time for peak capacity: two cells that each need one unit of power for one
   minute need a peak of 2 under a one-minute deadline and a peak of 1 under

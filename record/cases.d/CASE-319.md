@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpd2k95
 title: 'Sign descent against gradient descent'
+short_label: "Sign vs gradient descent"
 statement: >-
   Sign descent derived and run against gradient descent on the same
   unequal-frequency skills

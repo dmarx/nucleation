@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpojgj4
 title: 'Check on a non-lattice system of coupled agents whether variables chosen for informativeness across a buffer match the gap-isolated block'
+short_label: "Test buffer-chosen units"
 version: 3
 history:
 - version: 2

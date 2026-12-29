@@ -18,6 +18,7 @@ status_note: >-
 formerly:
 - CASE-tmpwxgtj
 title: 'A 192-state organization''s closure verdicts'
+short_label: "192-state organization"
 statement: >-
   A 192-state organization on which one kernel gives several closure
   verdicts: the description by agents and phase is informationally closed on

@@ -13,6 +13,7 @@ promote_when: >-
   better fit with a source estimated from the same naming data cannot settle
   it.
 title: 'Colour naming lies near the IB bound'
+short_label: "Colour lexicons compress"
 statement: >-
   The colour-naming systems of the world's languages lie near the
   information-bottleneck bound for compressing perceptual meanings into

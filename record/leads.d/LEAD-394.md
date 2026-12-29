@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpuhkp3
 title: "Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run"
+short_label: "Unify correction results"
 version: 1
 stage: idea
 priority: 25

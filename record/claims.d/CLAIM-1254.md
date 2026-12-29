@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpawbfn
 title: 'Three authorities that conservatism conflates'
+short_label: "Conservatisms conflict"
 statement: >-
   Originalism, strong executive unitarism and preservationist conservatism
   locate authority in different places, the historical specification, the

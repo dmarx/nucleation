@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3wlcq
 title: 'Backprop is functoriality of lens semantics'
+short_label: "Backprop as functor"
 statement: >-
   Gradient descent with backpropagation, weight decay and Newton's method
   are one discrete-time semantics of an operad of potential-carrying lenses,

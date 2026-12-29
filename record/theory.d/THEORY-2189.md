@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpwn1xp
 title: 'CNN representations have low intrinsic dimension'
+short_label: "CNN features are low-dim"
 statement: >-
   Ansuini, Laio, Macke and Zoccolan find that in trained image CNNs the
   TwoNN intrinsic dimension of a layer's representations is orders of

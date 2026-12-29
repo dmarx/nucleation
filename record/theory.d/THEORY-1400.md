@@ -10,6 +10,7 @@ promote_when: >-
   programming done only by the path of an actuator steered by the array's
   own origami logic.
 title: 'Mobile actuator programs origami logic arrays'
+short_label: "Robot-set origami logic"
 statement: >-
   An array of non-volatile bistable origami switches laid out one module per
   minterm can be programmed to any combinational function of its inputs by a

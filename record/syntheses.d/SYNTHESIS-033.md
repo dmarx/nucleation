@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmprtogt
 title: 'What classification leaves in last layers is open'
+short_label: "Last-layer structure"
 statement: >-
   What classification training leaves in a network's last layers, and what
   it costs for tasks it was not trained on, is open: collapse onto class

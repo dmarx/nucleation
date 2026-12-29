@@ -16,6 +16,7 @@ promote_when: >-
   the scale already reported, with γ read off the trained models' own
   n-gram losses, cannot settle it.
 title: 'Data-limited loss falls as context horizon grows'
+short_label: "Data lengthens context"
 statement: >-
   Language models trained on limited data show a test loss falling as
   P^(−γ/(2β)) because P training tokens resolve token correlations only out

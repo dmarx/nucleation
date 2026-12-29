@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7pv9x
 title: 'Budgeted demand implications are antitone'
+short_label: "Budgeted implications"
 statement: >-
   Restricting the demand–configuration Galois connection to the
   configurations affordable at a budget gives implications among demands

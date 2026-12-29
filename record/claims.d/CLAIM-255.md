@@ -14,6 +14,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpwi9o5
 title: 'Intention, act and recognition are distinct'
+short_label: "Intent, act, recognition"
 statement: >-
   Intending to perform an act, performing it and being recognized as having
   performed it are distinct, coupled variables: intended meaning is fixed at

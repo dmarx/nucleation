@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpee04a
 title: 'What would show that an experience is a basic psychological need, something an organism''s functioning requires, rather than something that reliably raises reported well-being, when self-determination theory identifies needs by their effects on well-being and treats well-being as the presence of need satisfaction?'
+short_label: "What makes a need basic?"
 version: 2
 history:
 - version: 2

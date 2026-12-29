@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmiu6o
 title: 'In a second system of near-identical units on a known graph, are the synchronized clusters the symmetry orbits computed in advance, and does each cluster desynchronize in isolation where its own transverse block predicts?'
+short_label: "Does symmetry set sync?"
 version: 2
 history:
 - version: 2

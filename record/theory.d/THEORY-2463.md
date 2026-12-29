@@ -9,6 +9,7 @@ promote_when: >-
   chosen statistical queries, and the gain in how many such queries a
   sample supports. Whether the account is right is not asserted.
 title: 'Answers computed by a differentially private mechanism stay valid for statistical queries chosen adaptively from earlier answers'
+short_label: "Valid adaptive queries"
 statement: >-
   Dwork, Feldman, Hardt, Pitassi, Reingold and Roth show that when each
   answer to a statistical query on a sample is computed by a

@@ -17,6 +17,7 @@ promote_when: >-
   settle it, and neither can surface-temperature contrasts between sites
   that differ in water as well as maturity.
 title: 'Life degrades applied gradients faster'
+short_label: "Life degrades gradients"
 statement: >-
   Systems pushed from equilibrium develop structures that degrade the
   applied gradient faster, and living systems and maturing ecosystems are

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpl1hgv
 title: 'Members are separable sites of intervention'
+short_label: "Members as probe sites"
 statement: >-
   What a team's separable members supply is separable sites of intervention,
   not separable units of perspective: they make a team an experimental model

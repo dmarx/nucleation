@@ -10,6 +10,7 @@ promote_when: >-
   grounds each seem to need supplementing. The title asserts the entry's
   characterization, not its correctness.
 title: 'Human rights are universal, high-priority, plural'
+short_label: "Human rights are plural"
 statement: >-
   Nickel and Etinson characterize human rights as plural, universal,
   high-priority rights held independently of whether local law, practice or

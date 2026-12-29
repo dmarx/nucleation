@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfqtq5
 title: 'Governing organization should add value over routing only where evaluation is incomplete, endogenous or contested'
+short_label: "When routing falls short"
 statement: >-
   Governing organization should outperform a contextual router only where
   evaluation is incomplete, endogenous or contested; under full-

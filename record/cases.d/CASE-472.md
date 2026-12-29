@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpyx1pv
 title: 'Liquid-democratic YouTube advertising: scoped delegation of advertising judgment and an auction confined to the authorized set'
+short_label: "Liquid YouTube ads"
 statement: >-
   A redesign of YouTube advertising in which viewers and creators delegate
   advertising judgment by domain to evaluators they choose, revocably and

@@ -12,6 +12,7 @@ promote_when: >-
   authors or their informants do not settle it, and neither does evidence
   that rivalries make violence likelier, which is a separate finding.
 title: 'Palio rivalries are declared relations between contrade'
+short_label: "Palio rivalries declared"
 statement: >-
   In the Palio di Siena, rivalries between contrade are formally declared
   relations between the two organizations, initiated and terminated by a

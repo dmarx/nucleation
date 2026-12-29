@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpivyc1
 title: 'Learned structure: loose inquiries, may split'
+short_label: "Learned structure"
 statement: >-
   The learned-structure line is several inquiries into what training reaches
   that barely relate: whether a learner's demands are frustrated and whose

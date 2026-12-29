@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4ybsw
 title: 'One adopted line cannot settle the defeater'
+short_label: "Juggernaut proves little"
 statement: >-
   One adopted line from a top-circulated video favours a circulation model
   over a list of identifiable contributions that names the distributors by

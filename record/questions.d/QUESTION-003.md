@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3n9jn
 title: 'For a family of communicative decisions, what is the minimum information rate at which a translation preserves decision performance within a tolerance?'
+short_label: "Least rate to translate?"
 version: 1
 tags:
 - information-theory

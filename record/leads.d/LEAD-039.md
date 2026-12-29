@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3x8zu
 title: 'Find the structural condition on the joint distribution under which information-bottleneck optima are nested, or an example of incomparable optima at finite beta'
+short_label: "Find when IB nests"
 version: 1
 stage: idea
 delegation: agent

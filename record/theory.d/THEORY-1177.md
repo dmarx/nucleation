@@ -10,6 +10,7 @@ promote_when: >-
   is checked together with the 1951 proofs of the two results it quotes.
   Restatements in surveys do not count.
 title: 'Informativeness equals simulability by garbling'
+short_label: "Blackwell equivalence"
 statement: >-
   For experiments on a finite parameter set, being at least as informative
   for every decision problem is the same as being able to simulate the other

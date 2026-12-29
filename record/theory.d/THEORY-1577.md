@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6zxqe
 title: 'What matters depends on others surviving us'
+short_label: "Meaning needs posterity"
 statement: >-
   Scheffler argues that the survival of other people after one's death is a
   condition of much of what matters to us mattering, and matters to us in

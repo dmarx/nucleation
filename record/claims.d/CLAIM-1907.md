@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmflkg
 title: 'Delegated ad curation resembles representative democracy'
+short_label: "Ad curation as democracy"
 statement: >-
   The arrangement of independent advertiser curation, in which publishers
   delegate evaluative work to specialized curators while keeping authority

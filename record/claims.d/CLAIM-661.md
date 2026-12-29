@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu69tn
 title: 'Origin does not settle self-governance'
+short_label: "Origin isn't governance"
 statement: >-
   Where an influence on an organism came from, what governs its practical
   efficacy, and whose interests its effects serve are three separate

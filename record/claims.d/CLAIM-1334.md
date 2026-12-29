@@ -42,6 +42,7 @@ complements:
 grounds:
 - CASE-151
 title: 'A governing metric allocates two powers'
+short_label: "Metrics wield two powers"
 statement: >-
   A metric that governs allocates two powers, to make processes legible and
   to decide what follows from what it makes legible, so an accurate metric

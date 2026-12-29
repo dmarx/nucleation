@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy75jv
 title: 'Rate ratios close levels and space the tree'
+short_label: "Rate gaps build levels"
 statement: >-
   Rate differences between levels, where they exceed the rate differences
   within a level, do two jobs in a hierarchy: the ratio of the rate within a

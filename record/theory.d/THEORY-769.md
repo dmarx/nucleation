@@ -22,6 +22,7 @@ promote_when: >-
   illusions in these terms cannot settle it: the source grants the
   account fits the findings without the findings requiring it.
 title: 'Body ownership is causal inference'
+short_label: "Body ownership inferred"
 statement: >-
   Ownership of a body part is a graded belief that it is the most probable
   common cause of correlated multisensory input, so that synchronous

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp45v6v
 title: 'dACC specifies control by its expected value'
+short_label: "dACC prices control"
 statement: >-
   Shenhav, Botvinick and Cohen propose that control is allocated top-down by
   a dedicated specifying system: dACC computes the expected value of a

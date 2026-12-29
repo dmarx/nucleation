@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt2f8n
 title: 'Onboardability is a maintained capability of an organization'
+short_label: "Onboarding is maintained"
 statement: >-
   Onboarding is not an event in a newcomer's tenure but a capability of an
   organization to render itself intelligible to a competent agent who

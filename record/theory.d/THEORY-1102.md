@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpckv2l
 title: 'Mitochondria arrived late to a chimaeric host'
+short_label: "Stems date mitochondria"
 statement: >-
   On Pittis and Gabaldón's stem-length analysis of the LECA proteome,
   families of alphaproteobacterial origin and mitochondrial location sit

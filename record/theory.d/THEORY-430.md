@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3t9ds
 title: 'Arrangement region counts depend only on poset'
+short_label: "Hyperplane region counts"
 statement: >-
   A real hyperplane arrangement in ℝⁿ has (−1)ⁿχ(−1) regions and (−1)^rank
   χ(1) bounded regions, where χ is the characteristic polynomial of its

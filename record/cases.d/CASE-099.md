@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp8tn9v
 title: 'Coupled model linearized at its symmetric state'
+short_label: "Linearized meaning loop"
 statement: >-
   The two-hypothesis coupled meaning–influence model linearized at its
   symmetric state: a meaning bias m and an authority bias a, each stable

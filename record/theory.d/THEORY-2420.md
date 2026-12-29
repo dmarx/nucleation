@@ -9,6 +9,7 @@ promote_when: >-
   attribute the gap to distribution shift rather than adaptive
   overfitting. Whether the account is right is not asserted.
 title: 'On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting'
+short_label: "New test sets keep ranks"
 statement: >-
   Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10
   and ImageNet by following the original data-collection procedures

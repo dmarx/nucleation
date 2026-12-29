@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpg8c20
 title: 'Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it'
+short_label: "Who pays to be legible"
 statement: >-
   The cost of making a proposal legible to an authority, which CLAIM-1117 says
   an institution distributes as interpretive labour, is cognitive load: it is

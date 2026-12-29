@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpl0ccq
 title: 'Maintained inquiry under lesioned operations'
+short_label: "Inquiry under lesions"
 statement: >-
   A simulation of the organization of the study of maintained inquiry under
   damage, with evidence generation, admission and scoring lesionable one at

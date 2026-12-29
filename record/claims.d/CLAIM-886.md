@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdsv4t
 title: 'No recovery against re-adapting residents'
+short_label: "Lost specialist shut out"
 statement: >-
   Symmetric competition with bounded niche adaptation does not secure
   recovery against residents that re-adapt: in a two-resource trade-off, a

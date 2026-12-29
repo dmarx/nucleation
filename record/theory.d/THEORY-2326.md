@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Fridlund makes facial displays signals of social motives or intentions to an audience, denies that they are readouts of emotional states, and argues that solitary displays are addressed to implicit audiences. Whether the account is
   right is not asserted.
 title: 'Facial displays signal social motives, not emotions'
+short_label: "Faces signal motives"
 statement: >-
   Fridlund proposes that facial displays are social tools that signal the displayer's social motives and intentions to an audience, real or imagined, and are not readouts of an inner emotional state; displays vary with the audience even when the displayer is alone, because the audience is implicit
 version: 1

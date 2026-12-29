@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpu8tif
 title: 'Does the per-step nostalgia of a driven system without feedback fail to bound its dissipation when the drive is not Markov or the kernel does not keep each equilibrium stationary, and does any physical system show dissipation tracking nonpredictive information?'
+short_label: "Nostalgia bound's reach?"
 version: 1
 tags:
 - thermodynamics

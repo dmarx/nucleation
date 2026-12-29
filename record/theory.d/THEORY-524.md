@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg26fz
 title: 'Čech obstruction is exact on cyclic scenarios'
+short_label: "Čech exact on cycles"
 statement: >-
   On cyclic measurement scenarios, where the contexts' overlaps form one
   chordless N-cycle, the ℤ/2 Čech obstruction computed on the (N−1)-th

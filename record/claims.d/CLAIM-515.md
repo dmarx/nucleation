@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp85zgs
 title: 'Cognitive property is four questions, not one'
+short_label: "Four cognitive questions"
 statement: >-
   Whether an organization has a cognitive property is four questions, not
   one: what information about the property can be recovered from its

@@ -13,6 +13,7 @@ promote_when: >-
   are still required is the authors' own statement and needs no further
   result.
 title: 'Ventilation harms diaphragm at both effort ends'
+short_label: "Diaphragm harm both ways"
 statement: >-
   Mechanical ventilation harms the diaphragm at both ends of effort, atrophy
   following low effort from over-assistance or sedation and injury possibly

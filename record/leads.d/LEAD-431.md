@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpulhub
 title: 'Separate advertising-subsidy loss, ownership change and engagement incentives in designs that measure investigative staffing, output and public effects'
+short_label: "Separate press shocks"
 version: 1
 stage: idea
 delegation: human

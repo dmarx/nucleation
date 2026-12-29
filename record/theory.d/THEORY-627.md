@@ -15,6 +15,7 @@ promote_when: >-
   if outcome monitoring catches the side effects as well. Further reports
   of learned policies exploiting known biases cannot settle it.
 title: 'Learned nudges need cognitive inspection'
+short_label: "Inspect learned nudges"
 statement: >-
   A nudge discovered by a learning system, unlike one a person designed,
   comes with no prior theory of why it works and may exploit a cognitive

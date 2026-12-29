@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt3kjd
 title: 'Centralized ad allocation keeps distributed knowledge of advertisers while displacing its authority'
+short_label: "Ads without curators"
 statement: >-
   Where publishers and creators who select their own advertisers have
   situated competence to judge them, authority over admission and exposure

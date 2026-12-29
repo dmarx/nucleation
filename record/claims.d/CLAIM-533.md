@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpex9rg
 title: 'Chaotic sensitivity is not control'
+short_label: "Chaos isn't control"
 statement: >-
   The sensitivity that formal chaos gives a will's dynamics is not control
   over them: in Kane's self-forming actions, chaotic amplification keeps the

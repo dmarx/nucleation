@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpk07np
 title: 'Run a matched-task software experiment with a shared, bounded review budget under displaced, retained and automated assurance'
+short_label: "Test code-review budgets"
 version: 2
 history:
 - version: 2

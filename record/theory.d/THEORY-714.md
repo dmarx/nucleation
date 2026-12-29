@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp65fz9
 title: 'I_ccs fails identity, monotonicity, subsets'
+short_label: "I_ccs fails identity"
 statement: >-
   Ince's I_ccs, the expected local co-information over only those events
   where every source, the joint source and the overlap change the target's

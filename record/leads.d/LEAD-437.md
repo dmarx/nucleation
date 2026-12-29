@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpzpq5g
 title: 'Trace the hypothesized chain from concentrated resources to eroded correctability, link by link'
+short_label: "Trace wealth to capture"
 stage: idea
 method:
 - conceptual

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpx0pvr
 title: 'Under feedback nostalgia depends on policy'
+short_label: "Policy sets nostalgia"
 statement: >-
   In a percept–action loop, the nostalgia of a memory depends on the policy
   that uses it and not only on what it keeps: a memory of the context, used

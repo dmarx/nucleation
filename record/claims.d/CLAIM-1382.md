@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8wv3e
 title: 'A sycophantic chatbot can counterfeit all three basic needs'
+short_label: "Chatbots fake needs met"
 statement: >-
   The felt satisfaction of a basic psychological need is, like the felt
   quality of insight, a signal that can be produced without what it

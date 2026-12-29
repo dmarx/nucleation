@@ -22,6 +22,7 @@ promote_when: >-
   alone cannot settle it, since they test one route, and further
   conceptual synthesis cannot either.
 title: 'Collective emotion needs no group subject'
+short_label: "Shared emotion converges"
 statement: >-
   A collective emotion is the synchronous convergence of individuals'
   affective responses to one event or object, produced bottom-up by shared

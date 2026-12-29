@@ -12,6 +12,7 @@ promote_when: >-
   that effect. A further restatement of Mauss's argument, or another
   single case, does not settle it.
 title: 'Unrepayable international gifts breed resentment'
+short_label: "Unrepayable aid resented"
 statement: >-
   An international gift its recipient cannot repay leaves the recipient
   inferior and the relation resentful, and circular (kula-like) reciprocity

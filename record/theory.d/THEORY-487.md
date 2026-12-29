@@ -14,6 +14,7 @@ promote_when: >-
   survey that organises the field by the distinction, which is what this
   rests on, cannot settle whether the distinction is sharp.
 title: 'Grounding and anchoring are separable questions'
+short_label: "Grounding vs anchoring"
 statement: >-
   Social ontology asks two separable questions about a social category: what
   grounds a fact of that kind, the conditions something must meet, and what

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphjbn9
 title: 'Find out whether the league, the club or its supporters count the 2005 Washington Nationals as the original Senators'' continuation'
+short_label: "Ask if Nats are Senators"
 version: 3
 history:
 - version: 3

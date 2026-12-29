@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1lvwf
 title: 'Broad interpretation admits unconscious processing'
+short_label: "Unconscious interpreting"
 statement: >-
   Under the broad, nonphenomenal definition of interpretation the
   constitutive thesis uses, substantial processing that is not independently

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu5ncy
 title: 'Exact prediction of a choice does not confer the power to make it'
+short_label: "Prediction isn't power"
 statement: >-
   However exactly an agent predicts the choices another would make, its
   accuracy confers no authority to make them: a normative power to decide

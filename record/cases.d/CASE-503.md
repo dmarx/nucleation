@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpeo1iz
 title: 'A blood feud that outlives the harm that began it'
+short_label: "Feud outliving its harm"
 version: 1
 standing: stipulated
 kind: specimen

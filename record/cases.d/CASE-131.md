@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp8jhbm
 title: 'The graph that asserted an unmade inference'
+short_label: "Graph's unmade inference"
 statement: >-
   The graph that asserted an inference nobody made: filing one claim as
   supporting another made the record's link fixer write that the other

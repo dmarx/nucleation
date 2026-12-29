@@ -15,6 +15,7 @@ promote_when: >-
   ranking held. Not met by the same authors' restatement of these two
   years alone.
 title: 'Teacher performance pay raises test scores'
+short_label: "Teacher bonuses work"
 statement: >-
   Muralidharan and Sundararaman find, in a randomized evaluation in 500
   Andhra Pradesh government primary schools, that bonuses paid to teachers

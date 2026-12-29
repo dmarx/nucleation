@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8zdu9
 title: 'Have a human second coder recode the decision census''s random sample of 30 decisions against its fixed codebook, and report agreement with the first coding field by field, to test whether the census''s reliability survives a coder who is not an instance of the same model'
+short_label: "Recode decision census"
 version: 1
 stage: specified
 priority: 25

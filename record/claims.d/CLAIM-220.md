@@ -17,6 +17,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpc1o4m
 title: 'What survives is what receivers recover'
+short_label: "What receivers recover"
 statement: >-
   For a named population of receivers and a stated family of tasks, what
   survives a translation, retelling or rendering is the set of task-relevant

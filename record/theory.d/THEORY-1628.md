@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy399d
 title: 'Researchers individuate into what they study'
+short_label: "Researchers individuate"
 statement: >-
   Bencherki, Brummans and Vézy hold, quoting Simondon, that research into
   individuation consists in following the being in its genesis and

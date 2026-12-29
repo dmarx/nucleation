@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp06pwe
 title: 'pleasantness'
+short_label: "Pleasantness"
 statement: >-
   pleasantness, of a realized encounter for a system: how good the
   encounter is to have, the system's positive hedonic appraisal of it as

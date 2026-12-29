@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmplidg6
 status: Active
 title: 'Rights organize later justification'
+short_label: "Rights structure reasons"
 statement: >-
   Rights organize later justification: once justified, rights and normative
   powers become part of the structure within which further justification

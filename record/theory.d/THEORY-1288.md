@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3pqnm
 title: 'Mutual manipulability is unsatisfiable'
+short_label: "Manipulability fails"
 statement: >-
   If a mechanism's behaviour supervenes on its constituents' behaviours and
   constitution is not causal, every cause of that behaviour is also a cause

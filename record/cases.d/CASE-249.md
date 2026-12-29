@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpz1l6r
 title: 'Tolerance-indexed pass rate for demands'
+short_label: "Demand pass rate"
 statement: >-
   A tolerance-indexed pass rate for a set of demands, the probability that
   one of k sampled courses of action of at most T steps meets every demand

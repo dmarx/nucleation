@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplz7ng
 title: 'Inquiry as an atlas of partial representations'
+short_label: "Inquiry as an atlas"
 statement: >-
   An evolving inquiry can be understood as an atlas of partial
   representations whose objects and relations must stay identifiable across

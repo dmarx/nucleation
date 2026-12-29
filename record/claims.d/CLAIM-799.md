@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5y856
 title: 'Separation, decodability, detectability differ'
+short_label: "Decoding isn't detecting"
 statement: >-
   Geometric separation, decodability and spectral detectability are distinct
   qualities of a learned representation that need not agree: a semantic

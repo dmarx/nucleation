@@ -14,6 +14,7 @@ promote_when: >-
   it: further capacity curves of the kind already shown, which are the
   evidence the claim rests on.
 title: 'Few-shot failures arise at the readout'
+short_label: "Few-shot readout failure"
 statement: >-
   In few-shot classification by a base language model, failures from the
   choice of examples or from relabelled categories leave the class

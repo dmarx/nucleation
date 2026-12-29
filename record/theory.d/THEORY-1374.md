@@ -12,6 +12,7 @@ promote_when: >-
   with the system's constraint space classifies a design correctly as
   exactly, over- or under-constrained.
 title: 'Freedom spaces compose in parallel and series'
+short_label: "Composing freedom spaces"
 statement: >-
   Hopkins (2013) holds that a flexure system's freedom space is the
   intersection of its parallel limbs' freedom spaces and the span of its

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpcsplt
 title: 'Split the CASE scheme, with observations of the world as a scheme of their own'
+short_label: "Split the CASE scheme"
 stage: idea
 delegation: agent
 method:

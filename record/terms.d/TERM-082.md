@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpi9ctf
 title: 'consciousness'
+short_label: "Consciousness"
 statement: >-
   consciousness, and which sense: phenomenal, access, self-consciousness or
   wakefulness

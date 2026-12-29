@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpe18y0
 title: 'Substrates can share process structures'
+short_label: "Shared process structure"
 statement: >-
   Families of constrained systems on different physical substrates may admit
   equivalent resource-bounded process structures under two-way resource

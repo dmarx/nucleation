@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplod57
 title: 'Portage cities stay dense by path dependence'
+short_label: "Portage cities persist"
 statement: >-
   Bleakley and Lin find that US cities at historical portage sites, whose
   transport advantage ended with canals and railroads by about 1900, remain

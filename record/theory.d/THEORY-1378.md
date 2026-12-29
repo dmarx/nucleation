@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6sg3n
 title: 'Short-term contracts force pooling or firing'
+short_label: "Pool or fire workers"
 statement: >-
   Gerardi and Maestri show that when a firm can offer a privately informed
   worker only short-term contracts, then as both become patient the unique

@@ -10,6 +10,7 @@ promote_when: >-
   one designed to recover the signal. Whether the account is right is
   not asserted.
 title: 'A quantizer designed for the downstream estimation task needs far fewer bits than one designed to reconstruct the signal'
+short_label: "Task coding saves bits"
 statement: >-
   Shlezinger, Eldar and Rodrigues propose designing a quantization
   system limited to identical scalar quantizers, with an analog combiner

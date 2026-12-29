@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp42g4m
 title: 'Editable improvers improve at improving'
+short_label: "Editable improvers gain"
 statement: >-
   Zhang and colleagues report that agents whose improvement procedure is
   itself editable (DGM-H) improved both task performance and their ability

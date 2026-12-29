@@ -16,6 +16,7 @@ promote_when: >-
   descent explains that equally well, as the authors concede; neither can
   the analogy with lightning and hurricanes.
 title: 'Geochemistry forced metabolism into existence'
+short_label: "Geochemistry forced life"
 statement: >-
   Life was forced into existence by geochemistry: core metabolism, rooted in
   the reductive citric-acid cycle, formed as a channel relieving the

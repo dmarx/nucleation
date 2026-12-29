@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp59mkr
 title: 'Justificatory responsibility can fall into a many-hands gap'
+short_label: "No one keeps the reasons"
 statement: >-
   In a service that many agents maintain over time, each can discharge the
   part assigned to them while no one is responsible for keeping the reasons

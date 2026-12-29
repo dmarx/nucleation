@@ -20,6 +20,7 @@ promote_when: >-
   between "autonomous goals" and well-being cannot settle either half,
   since they do not test the sequence.
 title: 'Autonomous goals get more effort and well-being'
+short_label: "Self-concordant goals"
 statement: >-
   Goals pursued for identified or intrinsic reasons receive more sustained
   effort, which carries their better attainment, and attaining them raises

@@ -19,6 +19,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpdga80
 title: 'Experience is constituted by interpretation'
+short_label: "Interpretive experience"
 statement: >-
   Experience is constituted by interpretive organization, not produced by
   it: an appropriately organized process in which signals acquire

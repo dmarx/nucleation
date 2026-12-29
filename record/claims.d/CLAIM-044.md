@@ -20,6 +20,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpc7m5v
 title: 'Ambiguity and contextuality differ'
+short_label: "Ambiguity, contextuality"
 statement: >-
   Ambiguity and contextuality are different phenomena: an ambiguous
   utterance admits several compatible global assignments, a contextual one

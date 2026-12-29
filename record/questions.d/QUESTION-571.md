@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4ryze
 title: "Do debate and amplification escape a bounded evaluator's drift toward cheap signals, or move it to the judge and the decomposition?"
+short_label: "Does debate get gamed?"
 version: 1
 tags:
 - epistemology

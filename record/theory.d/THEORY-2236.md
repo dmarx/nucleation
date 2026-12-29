@@ -13,6 +13,7 @@ promote_when: >-
   optimism and lowered anticipated guilt, only as theirs, so a rival
   mechanism for the same pattern does not defeat it.
 title: 'Expecting repeat choices weakens self-control'
+short_label: "Repeats weaken restraint"
 statement: >-
   Khan and Dhar find that knowing the same choice will recur lowers
   self-control in the present choice, which they explain by optimism about

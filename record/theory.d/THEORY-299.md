@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2q47k
 title: 'KG embeddings learn sheaf margins, not sections'
+short_label: "KG embeddings as sheaves"
 statement: >-
   Structured and translational knowledge-graph embeddings are 0-cochains of
   a cellular sheaf of vector spaces pulled back from the schema, each triple

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxpu3p
 title: 'Does transport of evaluative representations between contexts, with the evaluated situation held fixed, admit a connection fixed by independently established relations rather than chosen, and is its holonomy around a loop of contexts ever nontrivial?'
+short_label: "Evaluative holonomy?"
 version: 5
 history:
 - version: 2

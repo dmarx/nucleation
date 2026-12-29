@@ -4,6 +4,7 @@ formerly:
 - TERM-tmp4zjar
 status: Active
 title: 'answerability'
+short_label: "Answerability"
 statement: >-
   answerability, of an actor to a party concerning an action or governing
   power, under a declared standard, and which dimension: the normative

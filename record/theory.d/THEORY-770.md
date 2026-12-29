@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9jqpz
 title: 'Price equation needs only population closure'
+short_label: "Price equation's closure"
 statement: >-
   In a closed population, any mapping of ancestors to descendants gives the
   Price equation: mean fitness times the change in mean character equals the

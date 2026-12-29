@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppxyo3
 title: 'Equal behaviour does not ground a single owner'
+short_label: "Owner not shown by acts"
 statement: >-
   A centralized self-model matched to an accurate one in parameter count and
   reproducing the system's behaviour exactly can still systematically

@@ -21,6 +21,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp7lzto
 title: 'Mindfulness changes which interests may act'
+short_label: "Mindfulness gates urges"
 statement: >-
   Mindfulness integrates a population of interests by changing which of them
   may act, and not only by changing what they value: noticing an impulse as

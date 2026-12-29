@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9jjvs
 title: 'Steroid adrenal suppression is common'
+short_label: "Steroid adrenal deficit"
 statement: >-
   Broersen, Pereira, Jørgensen and Dekkers find, pooling 74 observational
   studies of adult corticosteroid users, that biochemically suppressed

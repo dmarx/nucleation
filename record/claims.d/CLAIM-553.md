@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu69za
 title: 'Intervention is mobilization times legibility'
+short_label: "Dissent must be legible"
 statement: >-
   Give each of an individual's perspectives a scalar intervention threshold
   on its discrepancy from the will it wants effective: the intervention that

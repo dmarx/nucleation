@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp47w4i
 title: 'Coexistence does not make cooperation'
+short_label: "Coexist, not cooperate"
 statement: >-
   Negative frequency dependence that keeps two types in coexistence does not
   make their interaction cooperative: in Hawk–Dove with cost C above value V

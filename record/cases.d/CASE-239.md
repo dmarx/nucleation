@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp5ijqy
 title: 'Forager learning its own failure criteria'
+short_label: "Failure-learning forager"
 statement: >-
   A proposed study: a forager that learns from its own energy dynamics which
   environmental distinctions predict a loss of viability, and revises its

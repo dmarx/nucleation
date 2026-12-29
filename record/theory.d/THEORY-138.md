@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpax4ff
 title: 'Causation is dependence under intervention'
+short_label: "Causal interventionism"
 statement: >-
   X is a cause of Y exactly when some intervention on X with respect to Y
   would change Y, where an intervention is an exogenous causal process that

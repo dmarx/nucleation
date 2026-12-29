@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprxbgv
 title: 'Compare advertising arrangements that vary only the governance of admissibility, by adjudicated misleading claims per impression'
+short_label: "Compare ad admissibility"
 version: 1
 stage: specified
 method:

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpv904w
 title: 'Test-time training matches attention, not recall'
+short_label: "Test-time training's gap"
 statement: >-
   Tandon and colleagues show that a sliding-window Transformer which keeps
   training on its context by next-token prediction at test time, from an

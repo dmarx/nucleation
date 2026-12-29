@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1emmw
 title: 'A collector fixes what may go by a test and leaves only the timing to policy; a record has no such test, so its timing policy decides what goes'
+short_label: "Records lack a drop test"
 statement: >-
   In the garbage collectors and compiler analyses read for the forgetting
   lead, what may be dropped is fixed by a criterion (reachability from

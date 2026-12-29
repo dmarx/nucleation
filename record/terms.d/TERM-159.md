@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - TERM-tmpace0k
 title: 'inquiry frontier (question–answer)'
+short_label: "Inquiry frontier (Q&A)"
 statement: >-
   inquiry frontier, as the boundary of the question–answer processes an
   agent or organization can jointly realize within a declared budget,

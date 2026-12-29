@@ -10,6 +10,7 @@ promote_when: >-
   magnetization at finite temperature for O(n) and ferromagnetic
   Heisenberg models.
 title: 'No magnetic order in D ≤ 2 Heisenberg models'
+short_label: "No 2D Heisenberg order"
 statement: >-
   Gelfert and Nolting show that Mermin and Wagner's exclusion of ferro- and
   antiferromagnetic order in the one- and two-dimensional Heisenberg model

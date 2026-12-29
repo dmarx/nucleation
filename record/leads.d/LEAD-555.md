@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow029
 title: Decide whether the claim that costly filing waits past the second occurrence
   gains a scope clause naming the second-time-rule decision
+short_label: "Narrow the filing claim?"
 stage: specified
 delegation: human
 method:

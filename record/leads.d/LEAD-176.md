@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpvgdvd
 title: 'Read the scaffolding and individuality works'
+short_label: "Read on scaffolding"
 version: 2
 history:
 - version: 2

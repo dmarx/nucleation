@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxx3fy
 title: 'Causal-method share in economics rose to 31.7%'
+short_label: "Causal economics: 31.7%"
 statement: >-
   In Garg and Fetzer's GPT-4o-mini extraction from NBER and CEPR working
   papers, edges kept in at least 4 of 9 passes and never checked against

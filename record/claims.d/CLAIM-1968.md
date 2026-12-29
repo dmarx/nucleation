@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpoc5ie
 title: 'Thresholdout''s reuse guarantee holds as proved, on conditions the record''s statement of it leaves out'
+short_label: "Thresholdout proof holds"
 statement: >-
   Thresholdout's guarantee holds as Theorem 25 of the NeurIPS paper
   proves it: with T = 3τ/4 and σ = τ/(96 ln(4m/β)) fixed in advance, an

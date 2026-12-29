@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpurpwk
 title: 'affective nucleation'
+short_label: "Affective nucleation"
 statement: >-
   affective nucleation: the formation, around an object a curator brought
   to a community, of an organization that can generate, evaluate and

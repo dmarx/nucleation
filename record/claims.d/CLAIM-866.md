@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9jo1z
 title: 'A kept channel is part of will-organization'
+short_label: "Manipulator inside will"
 statement: >-
   An alternative: another party's standing channel into an agent's governing
   relations is itself a relation of its will-organization, so a manipulation

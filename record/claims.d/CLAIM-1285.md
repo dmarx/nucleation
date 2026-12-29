@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjitli
 title: 'Memetic fidelity as preserved relations'
+short_label: "Memes preserve relations"
 statement: >-
   Memes can express characteristic aspects of a perspective's relational
   organization independently of its realization and, through uptake, take

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp95c61
 title: 'Unset scores keep the loop from locking in'
+short_label: "Unset scores bar lock-in"
 statement: >-
   In a simulated judgement–observation loop with action held fixed, what
   keeps it from locking in is a score or weight its own authority does not

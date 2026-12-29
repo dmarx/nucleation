@@ -11,6 +11,7 @@ status_note: >-
   its own, so it is stated in the body and is not a side; making it one
   would need a TERM first.
 title: 'Dividing what an aligned organization achieves is not dividing whether the reference it is aligned to is taken as given'
+short_label: "Alignment: parts vs goal"
 between:
 - CLAIM-1734
 - CLAIM-1606

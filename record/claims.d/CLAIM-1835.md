@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp35uii
 title: 'A topic''s genealogy is not its place in the hierarchy'
+short_label: "Topic origin isn't place"
 statement: >-
   Where a topic came from and what it falls under are different
   relations: a topic can be differentiated from earlier classifications

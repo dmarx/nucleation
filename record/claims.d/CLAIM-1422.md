@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk015q
 title: 'Stability and generativity separate regimes'
+short_label: "Four regimes of entries"
 statement: >-
   Persistent intellectual structures exhibit developmental regimes
   distinguishable through the relationship between internal stability and

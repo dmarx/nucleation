@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpa170k
 title: 'Self-compassion can be read as a regime of cross-level regulation'
+short_label: "Self-compassion"
 statement: >-
   If a person is a composite organization, self-compassion can be read as a
   regime of cross-level regulation in which the conditions of constituent

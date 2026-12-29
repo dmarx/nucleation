@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpygs06
 title: 'A platform for institutional alignment must govern development'
+short_label: "Alignment governs growth"
 statement: >-
   A platform derived from the record's account of organizational
   development, rather than from Luria's features, would aim to let an

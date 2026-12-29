@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmp9vzwl
 title: 'Flourishing and meaning in life'
+short_label: "Flourishing and meaning"
 version: 3
 date: '2026-12-02'
 history:

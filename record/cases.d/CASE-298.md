@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpoqr8p
 title: 'Identity learning across checkpoints'
+short_label: "Identity learning study"
 statement: >-
   A proposed study: track a newly learned identity in a text-to-image model
   across training checkpoints, measuring the best-of-N success of a

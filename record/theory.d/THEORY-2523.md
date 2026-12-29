@@ -10,6 +10,7 @@ promote_when: >-
   modelling than fixed-length pooling. Whether the account is right is
   not asserted.
 title: 'Learning where to segment a sequence makes a hierarchical transformer faster and better than pooling fixed-length segments'
+short_label: "Learned token boundaries"
 statement: >-
   Nawrot and colleagues propose dynamic token pooling: a boundary
   predictor, trained with a hierarchical (hourglass) transformer end to

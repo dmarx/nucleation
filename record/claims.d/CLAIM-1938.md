@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0i4rr
 title: 'Salience at the point of acquisition fills a cache whose contents then govern consumption through availability'
+short_label: "Shop cues steer eating"
 statement: >-
   Where an agent stocks a store of options to amortize the cost of
   acquiring them, as a pantry amortizes trips to the store, salience

@@ -9,6 +9,7 @@ promote_when: >-
   of social subsystems rather than conduct or outcomes. Whether the
   account is right is not asserted.
 title: 'Reflexive law regulates the self-regulation of social systems rather than conduct'
+short_label: "Law for self-regulation"
 statement: >-
   Teubner argues that modern law is developing, beyond formal and
   substantive rationality, a reflexive rationality, in which law no

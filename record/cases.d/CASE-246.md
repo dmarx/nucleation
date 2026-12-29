@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp34j9u
 title: 'Exit-driven drift toy'
+short_label: "Exit-driven drift toy"
 statement: >-
   A toy of exit-driven drift: an organization that sets a practice each
   period by revenue less a penalty for complaints from its present users,

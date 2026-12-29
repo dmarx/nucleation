@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp2aaek
 title: 'Consciousness is affective, born in the brainstem'
+short_label: "Brainstem consciousness"
 statement: >-
   Solms argues that consciousness is generated in the upper brainstem and is
   fundamentally affective, feeling being the precision-weighting by which an

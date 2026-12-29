@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpe2s1g
 title: 'Russian ''hybrid war'' is defined by its objective'
+short_label: "Hybrid war as info war"
 statement: >-
   Russian military writers of 2015–2020 use 'hybrid war' for a category of
   war marked off by its objective, reshaping a target state's governance,

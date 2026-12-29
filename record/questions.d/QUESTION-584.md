@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp56nff
 title: 'Under market competition, does selection among deployed AI systems favour the more autonomous and less constrained, or the bounded and auditable ones that developers'' approval, consumers'' demand and legal liability reward?'
+short_label: "What AI do markets pick?"
 version: 1
 tags:
 - society-and-governance

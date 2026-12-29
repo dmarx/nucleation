@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbo7rd
 title: 'Organized systems can have affective states'
+short_label: "Systems can have affect"
 statement: >-
   Affective states can be properties of organized systems, characterized
   functionally as Frijda characterizes emotions, without implying subjective

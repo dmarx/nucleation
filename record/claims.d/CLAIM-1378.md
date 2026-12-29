@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp887rf
 title: 'A collective can want a transition and lack the readiness for it'
+short_label: "Movements need readiness"
 version: 2
 role: thesis
 warrant: interpretive

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6ve1p
 title: 'The thermostat: Dennett''s knife edge'
+short_label: "Dennett's thermostat"
 statement: >-
   The thermostat: Dennett's knife edge between agent and device
 version: 1

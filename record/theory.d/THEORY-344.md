@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpipw5a
 title: 'RUM three-way trade-off conjecture is unproved'
+short_label: "RUM conjecture unproved"
 statement: >-
   An access method's read, update and memory overheads, each a ratio to the
   base data alone with a floor of 1.0, are conjectured to trade so that

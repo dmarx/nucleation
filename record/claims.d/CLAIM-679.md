@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfrjqq
 title: 'Cutting slack to need freezes the configuration'
+short_label: "No slack, no transitions"
 statement: >-
   For a fixed architecture and one resource that must be held at each
   moment, cutting the resource an organization holds toward what holding its

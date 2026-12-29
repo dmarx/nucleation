@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqboxc
 title: 'A designed alarm''s content can be false'
+short_label: "Alarms can be false"
 statement: >-
   Grice's factivity test shows that a designed alarm's content can be false:
   its sounding means, factively, that the detector crossed its threshold,

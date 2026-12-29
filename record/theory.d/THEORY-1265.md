@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkze5s
 title: 'Diffusion approximations misplace barriers'
+short_label: "Diffusion limit misleads"
 statement: >-
   Approximating a chemical master equation by a Fokker–Planck or nonlinear
   Langevin equation gets the quasi-potential right only at the fixed points:

@@ -17,6 +17,7 @@ promote_when: >-
   another credence assigned under an assumed theory, cannot settle it,
   because both are conditional on the premise in dispute.
 title: 'Evidence cannot settle AI consciousness'
+short_label: "AI consciousness is open"
 statement: >-
   Current evidence cannot settle whether an AI system is conscious: mimicry
   undercuts behavioural evidence and architectural indicators presuppose the

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpauuea
 title: 'Child genital surgery only if strictly necessary'
+short_label: "Genital surgery can wait"
 statement: >-
   The Brussels Collaboration on Bodily Integrity (2024) argues that
   clinicians may perform nonvoluntary genital cutting or surgery on a

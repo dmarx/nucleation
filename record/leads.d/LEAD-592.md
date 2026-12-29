@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow066
 title: Decide how the standing of the distributed-agency conjunction is restated
   now that its components are held
+short_label: "Restate self-correction?"
 stage: specified
 delegation: human
 method:

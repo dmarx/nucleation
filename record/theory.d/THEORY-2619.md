@@ -12,6 +12,7 @@ promote_when: >-
   large outliers have small or non-i.i.d. splits. Whether reuse is as
   harmless outside Kaggle is not asserted.
 title: 'In Kaggle competitions, where the private test split is i.i.d. with the reused public one, adaptive overfitting is small, often detectable but about a percentage point or less'
+short_label: "Kaggle overfits slightly"
 statement: >-
   Roelofs, Shankar, Recht, Fridovich-Keil, Hardt, Miller and Schmidt treat
   the private split of 120 Kaggle classification competitions, scored once

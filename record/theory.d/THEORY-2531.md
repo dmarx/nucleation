@@ -9,6 +9,7 @@ promote_when: >-
   downstream performance, while pre-tokenization and vocabulary
   construction matter. Whether the account is right is not asserted.
 title: 'Minimizing the number of tokens does not by itself make a better tokenizer for language models'
+short_label: "Fewer tokens not better"
 statement: >-
   Schmidt and colleagues test the view that a tokenizer is better the
   fewer tokens it produces: they introduce PathPiece, which segments

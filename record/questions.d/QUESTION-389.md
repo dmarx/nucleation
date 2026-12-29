@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqthix
 title: 'Can some forms of organizational conflict be represented as internally balanced constraint loads, while others appear as missing degrees of freedom or unreachable motions?'
+short_label: "Is conflict self-stress?"
 version: 1
 tags:
 - complex-systems

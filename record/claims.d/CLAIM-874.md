@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsjab8
 title: 'Share-dependent advantage counts as independent'
+short_label: "Share edge is impartial"
 statement: >-
   Read by its wording and its formal anchor, the independent scoring that
   keeps a judgement–observation loop from confirming itself is scoring that

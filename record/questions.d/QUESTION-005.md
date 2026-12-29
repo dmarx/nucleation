@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp713l1
 title: 'How can corresponding communicative environments and responses be operationalized without building the preferred notion of fidelity into the measurement procedure?'
+short_label: "Fidelity tests circular?"
 version: 1
 tags:
 - philosophy-of-language

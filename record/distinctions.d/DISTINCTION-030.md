@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp688fz
 title: 'Fusion and differentiation are both close connection, told apart by whether the relationship sets the terms of response'
+short_label: "Fused vs differentiated"
 between:
 - TERM-264
 - CLAIM-425

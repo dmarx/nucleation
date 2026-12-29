@@ -7,6 +7,7 @@ status_note: >-
   It rests on [CLAIM-2017](CLAIM-2017.md), filed in the same exchange, and on
   [CLAIM-1378](CLAIM-1378.md), both Proposed; no conflict has been examined for it.
 title: 'Ending a self-maintaining conflict can require organizational succession, not only removing its causes'
+short_label: "End feuds by succession"
 statement: >-
   Once a conflict maintains itself as an organization, removing the
   conditions that started it need not end it, and dismantling it can

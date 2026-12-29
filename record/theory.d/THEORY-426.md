@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp38ky3
 title: 'Recursive EFE prunes plans as a tree search'
+short_label: "Recursive EFE on mazes"
 statement: >-
   Evaluating expected free energy recursively over the beliefs an agent
   would hold after each plausible outcome makes active inference a pruned

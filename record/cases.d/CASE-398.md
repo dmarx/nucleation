@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpc7lbu
 title: 'Logit subspaces in GPT-2 small and Pythia-70m'
+short_label: "GPT-2 logit subspaces"
 statement: >-
   GPT-2 small and Pythia-70m measured for the subspaces that enter the
   logits: exactly, both meet the diversity condition, so every relation

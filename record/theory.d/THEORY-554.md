@@ -15,6 +15,7 @@ promote_when: >-
   conditional into a live conclusion or remove it. Further restatements of
   the premises, or of the retreats to moderation, cannot settle it.
 title: 'Standing grounds don''t secure human priority'
+short_label: "Human priority unsecured"
 statement: >-
   On the grounds of moral standing now commonly accepted, together with
   scientific premises that are not unreasonable, the aggregate interests of

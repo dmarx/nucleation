@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbx1ck
 title: 'Transformers embed factored states orthogonally'
+short_label: "Orthogonal factor states"
 statement: >-
   When a sequence generator's latent dynamics factor as a tensor product,
   its predictive state embeds losslessly and linearly in orthogonal

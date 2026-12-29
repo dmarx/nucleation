@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkve75
 title: 'CbD and sheaf criterion agree when consistent'
+short_label: "CbD matches sheaf test"
 statement: >-
   On a consistently connected system, Contextuality-by-Default and the sheaf
   criterion agree: a maximally connected coupling exists exactly when a

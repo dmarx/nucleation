@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2tjpt
 title: 'Current function does not fix learnability'
+short_label: "Function vs learnability"
 statement: >-
   For a network trained by gradient descent, how its parameters are scaled
   belongs to the organization it has acquired: two networks computing the

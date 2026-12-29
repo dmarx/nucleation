@@ -10,6 +10,7 @@ promote_when: >-
   Whether the discovered targets are questions in any further sense is not
   asserted.
 title: 'Meta-learned questions can build a representation alone'
+short_label: "Meta-learned questions"
 statement: >-
   Veeriah and colleagues show that an actor-critic agent can meta-learn the
   cumulants and discounts of on-policy general value functions, by

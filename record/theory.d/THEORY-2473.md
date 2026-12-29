@@ -10,6 +10,7 @@ promote_when: >-
   rather than under one central controller. Whether the account is right
   is not asserted.
 title: 'Organisms integrate their mechanisms through an organized control architecture'
+short_label: "Heterarchical control"
 statement: >-
   Bich and Bechtel argue that an organism functions as an integrated
   whole not because its production mechanisms are coupled to one

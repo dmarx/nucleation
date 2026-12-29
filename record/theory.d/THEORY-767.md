@@ -30,6 +30,7 @@ promote_when: >-
   once suggestibility is controlled. Opinion pieces re-describing these
   studies cannot settle it.
 title: 'Heartbeat signals feed body ownership'
+short_label: "Heartbeat body ownership"
 statement: >-
   Body ownership draws on interoceptive as well as exteroceptive signals: a
   visual cue synchronous with one's heartbeat increases ownership of a

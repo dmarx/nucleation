@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8xj7x
 title: 'Two-valued p(Y|x) gives nested IB optima'
+short_label: "IB nests if two-valued"
 statement: >-
   Information-bottleneck optima are nested at every pair of budgets whenever
   p(Y|x) takes at most two distinct values, for any finite Y: the region

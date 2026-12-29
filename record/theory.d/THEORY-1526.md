@@ -10,6 +10,7 @@ promote_when: >-
   state are disconnected, and that for small negative curvature they are
   connected.
 title: 'Vertex curvature sign decides flat-state split'
+short_label: "Curvature splits origami"
 statement: >-
   Near the flat state a non-intersecting rigid origami vertex with small
   positive Gaussian curvature has a configuration space split into two

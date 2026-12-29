@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpngvdn
 title: 'Tutoring favours more help, not less'
+short_label: "Koedinger-Aleven on help"
 statement: >-
   Koedinger and Aleven argue that instruction faces an assistance dilemma,
   help given buying accuracy and efficiency at the cost of shallow

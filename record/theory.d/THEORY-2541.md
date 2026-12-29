@@ -10,6 +10,7 @@ promote_when: >-
   the same distribution of performance. Whether the account is right is
   not asserted.
 title: 'Averaged over all objective functions, every black-box optimization algorithm performs equally well'
+short_label: "No universal optimizer"
 statement: >-
   Wolpert and Macready prove that, on a finite search space and averaged
   uniformly over all objective functions on it, any two black-box

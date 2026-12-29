@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz45xi
 title: 'No evidence held separates experience from access'
+short_label: "Only access is evidenced"
 statement: >-
   No report, no-report, deficit or architectural evidence the record holds
   separates experience from access: each kind reaches experience through

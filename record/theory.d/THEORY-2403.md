@@ -11,6 +11,7 @@ promote_when: >-
   systems able to draw on that structure. Whether the account is right is
   not asserted.
 title: 'AI misalignment is incomplete contracting, which humans complete with external normative structure'
+short_label: "Norms complete AI goals"
 statement: >-
   Hadfield-Menell and Hadfield argue that the misspecification of an AI
   system's reward or objective is an instance of the incomplete contracting

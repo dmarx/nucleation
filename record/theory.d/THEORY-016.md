@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpw2brf
 title: 'Noncontextual model iff positive quasiprobability'
+short_label: "Noncontextual = positive"
 statement: >-
   An operational theory admits a generalized-noncontextual model exactly
   when its GPT admits a positive quasiprobability representation, and for a

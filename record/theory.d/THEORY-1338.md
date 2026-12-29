@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpr67qi
 title: 'BPNSFS six-factor fit could be item keying'
+short_label: "Six factors or keying?"
 statement: >-
   In the Basic Psychological Need Satisfaction and Frustration Scale as Chen
   et al. built it, the distinction between satisfaction and frustration

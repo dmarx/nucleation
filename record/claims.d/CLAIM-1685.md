@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpeb2tg
 title: 'Controlling access to inherited reasons can dominate'
+short_label: "Hiding reasons dominates"
 statement: >-
   Those who must act within, maintain or administer an arrangement that
   others established are owed access to the reasons that constitute it,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpo8hds
 title: 'Find observable indicators that an arrangement is approaching a threshold past which gradual reform loses its option value'
+short_label: "Find reform's deadline"
 version: 1
 stage: idea
 delegation: human

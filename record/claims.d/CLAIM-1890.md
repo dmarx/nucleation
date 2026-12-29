@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbv0ce
 title: 'Organized interests can sustain pursuits that dispersed publics cannot'
+short_label: "Organized interests last"
 statement: >-
   A dispersed population may endorse enduring collective concerns, but
   realizing them needs coordination among many heterogeneous agents,

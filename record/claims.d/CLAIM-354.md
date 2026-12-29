@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpilfhr
 title: 'Free will and autonomy come in degrees'
+short_label: "Free will has degrees"
 statement: >-
   Freedom of will and autonomy come in degrees along several dimensions,
   among them viable reachability, control cost, robustness to disturbance,

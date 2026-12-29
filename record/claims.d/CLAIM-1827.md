@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpykw8p
 title: 'A context''s organization, not only its content, fixes the practical authority its contributions have over later activity, so two conversations with the same information can organize intellectual activity differently'
+short_label: "Context shape has force"
 statement: >-
   The semantic content of a contribution to a context does not by itself
   determine its practical authority: a context can realize relations of

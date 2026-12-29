@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpamkfw
 title: 'Autopoiesis conserves an organization; self-formation adds a capacity to it'
+short_label: "Autopoiesis vs formation"
 between:
 - TERM-249
 - TERM-099

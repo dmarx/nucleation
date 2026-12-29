@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqkyte
 title: 'Tree islands aid recruitment; pioneers persist'
+short_label: "Tree islands aid forest"
 statement: >-
   In ten southern Costa Rican pasture sites where weeding stopped after 2.5
   years, planting six tree islands (86 trees per 0.25 ha) or a full

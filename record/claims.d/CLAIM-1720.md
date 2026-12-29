@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4li1w
 title: 'Luria can be investigated as an apparatus for governing developmental preconditioning, a persistent counterpart to thinking tokens through which a collaboration''s intelligence may develop without any model changing its weights'
+short_label: "Luria as preconditioning"
 statement: >-
   The record's maintained entries, distinctions, procedures, defeaters and
   grammar do not only supply information to later inquiry but, when

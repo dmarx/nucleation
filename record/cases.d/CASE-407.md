@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjn7jc
 title: 'Function-preserving rescaling before fine-tuning'
+short_label: "Rescale, then fine-tune"
 statement: >-
   Function-preserving rescaling of a pretrained diagonal linear network
   before fine-tuning, run on two main tasks

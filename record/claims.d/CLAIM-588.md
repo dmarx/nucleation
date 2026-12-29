@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvl8j0
 title: 'Relieve, redistribute, exploit: three targets'
+short_label: "Three aims for mismatch"
 statement: >-
   Relieving an incompatibility, redistributing an unavoidable mismatch and
   exploiting a mismatch dynamically are three design targets, which change

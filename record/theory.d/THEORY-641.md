@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptk080
 title: 'Transfer entropy is a likelihood-ratio statistic'
+short_label: "TE is a likelihood ratio"
 statement: >-
   Under a well-specified, identifiable parametric Markov model of the target
   given the joint past, with ergodic lagged states, transfer entropy is the

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3xb9r
 title: 'Successful intentional self-formation can create a new governance problem, as exploratory momentum one set out to develop becomes hard to interrupt, so self-formation is not judged by producing the intended disposition'
+short_label: "Self-making can backfire"
 statement: >-
   Intentional self-formation can succeed in producing the disposition it
   aimed at and thereby create a new governance problem, as when

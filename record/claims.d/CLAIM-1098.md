@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg8m7a
 title: 'Silenced features get exactly zero gradient'
+short_label: "Dead features stay dead"
 statement: >-
   In the toy model of superposition trained by plain SGD on squared error, a
   feature whose output is silenced for every input and whose input excites

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzkgd2
 title: 'Development can change what is owed under an unchanged standard'
+short_label: "New ties change duties"
 statement: >-
   The development of cooperation can change what its participants owe one
   another while the normative standard applied to them stays fixed, by

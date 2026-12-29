@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprejdn
 title: 'A self can be contextual: pairwise-consistent roles with no global presentation'
+short_label: "A self can be contextual"
 statement: >-
   A person's roles can be consistent on every occasion where two of their
   contexts meet and still admit no single presentation that satisfies all

@@ -31,6 +31,7 @@ status_note: >-
 formerly:
 - CLAIM-tmptwfru
 title: 'Preserve accountability, not propositions'
+short_label: "Preserve accountability"
 statement: >-
   What a developing argument should preserve through legitimate revision is
   its accountability structure, what was asserted, why, how it was

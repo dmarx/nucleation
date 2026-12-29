@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp9fsmf
 title: 'Kinds are invariance hypotheses'
+short_label: "Kinds are hypotheses"
 statement: >-
   A proposed relational kind is a hypothesis about invariance across
   admissible changes of measurement and context, not an equivalence class

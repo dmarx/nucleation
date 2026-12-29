@@ -15,6 +15,7 @@ promote_when: >-
   association can be erased. Whether exposure therapy in patients works
   this way is a further claim and is not carried here.
 title: 'Extinction adds inhibition, does not erase'
+short_label: "Extinction as inhibition"
 statement: >-
   In fear conditioning, extinction does not erase the original threat
   association but adds a competing inhibitory one, which is why extinguished

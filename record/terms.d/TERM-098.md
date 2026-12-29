@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp6c38c
 title: 'concept'
+short_label: "Concept"
 statement: >-
   concept, as realized by an organization: a reusable, systematically
   consequential pattern of distinctions, applicable across a stated range of

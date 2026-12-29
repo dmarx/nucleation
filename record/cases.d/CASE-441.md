@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmplu4io
 title: 'Two users whose coarsest adequate schemas are incomparable'
+short_label: "Two users, no one schema"
 statement: >-
   Four histories A, B, C, D and two actions; one user accepts x at A and B
   and y at C and D, another x at A and C and y at B and D; by CLAIM-535's

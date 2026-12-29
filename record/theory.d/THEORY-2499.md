@@ -10,6 +10,7 @@ promote_when: >-
   exogenous distributive variable. Whether the account is right is not
   asserted.
 title: 'In a self-replacing economy, prices follow from the methods of production and one distributive variable'
+short_label: "Prices without demand"
 statement: >-
   Sraffa argues that in an economy that produces its own means of
   production and a surplus, the relative prices of commodities and the

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmp46moy
 title: 'Structuralism about individuals must be historical'
+short_label: "Historical structuralism"
 statement: >-
   An organized individual's identity over time is carried by the causal
   transmission of the relations that keep its repertoire realizable, not by

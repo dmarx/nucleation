@@ -26,6 +26,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp7vmnc
 title: 'Drift is retrieval failure beyond a distance'
+short_label: "Drift is failed recall"
 statement: >-
   Drift is retrieval failure outside a critical distance: a restatement
   close enough to an idea retrieves it, one that has drifted too far is

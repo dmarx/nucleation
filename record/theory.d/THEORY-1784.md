@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppljay
 title: 'Improver gains need matched swap tests'
+short_label: "Improver swap test"
 statement: >-
   Chen, Zhu and Zheng (2026) find that of 26 recursive-self-improvement
   studies claiming a better improvement procedure, only 4 compare earlier

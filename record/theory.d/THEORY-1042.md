@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjdph0
 title: '37% of early-vision units sit in catch-alls'
+short_label: "Early-vision catch-alls"
 statement: >-
   In the Overview of Early Vision's taxonomy of InceptionV1, every one of
   the 1,056 units of conv2d0 to mixed3b is assigned by the authors to

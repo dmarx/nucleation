@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpleugl
 title: 'Read Luhmann on conflict as a social system, with the Loisaba study, for which kinds of persistence a conflict has apart from its parties'
+short_label: "Read Luhmann on conflict"
 stage: specified
 delegation: agent
 method:

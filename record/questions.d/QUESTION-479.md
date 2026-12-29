@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmpcz1ui
 status: Open
 title: 'May a party subject to a justified constraint determine, or strategically raise, the cost another party must bear to make that constraint effective, and if only within limits, which?'
+short_label: "Price out correction?"
 version: 3
 history:
 - version: 2

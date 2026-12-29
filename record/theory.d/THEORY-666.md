@@ -14,6 +14,7 @@ promote_when: >-
   Jonas, or phenomenological reports, cannot settle it, since the account
   already accepts them as its premises.
 title: 'Autopoiesis gives organisms intrinsic purpose'
+short_label: "Purpose from autopoiesis"
 statement: >-
   A system that produces itself, a network of production that regenerates
   the components which produce it and constitute it as a distinguishable

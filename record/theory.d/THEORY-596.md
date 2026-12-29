@@ -14,6 +14,7 @@ promote_when: >-
   recover ordinary ascriptions. Further intuitions about whether a given
   creature "really" believes cannot settle it.
 title: 'Believers are rational-system idealisations'
+short_label: "Believers are idealized"
 statement: >-
   To ascribe beliefs and desires is to predict a system by assuming it is
   rational and its beliefs mostly true, so a wholly false belief system has

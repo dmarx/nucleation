@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx3m7e
 title: 'Sum distortion over both covers'' contexts'
+short_label: "Distortion on both sides"
 statement: >-
   Observational distortion should be summed over the contexts both covers
   can host, with the target's new questions asked of the source too, and the

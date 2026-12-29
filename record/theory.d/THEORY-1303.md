@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2uvxp
 title: 'Adjustable robust LPs are never more conservative'
+short_label: "Adjustable LPs no worse"
 statement: >-
   For an uncertain linear program, a decision fixed before the data are
   revealed must satisfy every realization at once (the robust counterpart, ∃

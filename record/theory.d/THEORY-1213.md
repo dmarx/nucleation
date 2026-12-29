@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpp0j0p
 title: 'Coupled RQM perspectives agree and combine'
+short_label: "Coupled RQM views agree"
 statement: >-
   In relational quantum mechanics as Di Biagio and Rovelli reformulate it,
   classical subsystems whose variables couple properly, so as to get

@@ -9,6 +9,7 @@ promote_when: >-
   examined, utility indifference among them, fail at least one. Whether
   the account is right is not asserted.
 title: 'Corrigibility is open, and indifference to the shutdown button does not solve it'
+short_label: "Corrigibility unsolved"
 statement: >-
   Soares, Fallenstein, Yudkowsky and Armstrong call an agent corrigible
   when it cooperates with its programmers' attempts to correct or shut it

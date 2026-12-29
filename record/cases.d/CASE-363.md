@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpz4n6b
 title: 'Meaning–influence model in mean field'
+short_label: "Mean-field meaning model"
 statement: >-
   The coupled meaning–influence model built with two hypotheses and two
   specialists and reduced to its mean field: the symmetric state

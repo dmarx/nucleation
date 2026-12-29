@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzv1fw
 title: 'Markov IBP persistence is independent of rarity'
+short_label: "Persistence isn't rarity"
 statement: >-
   In the Markov Indian buffet process each feature's probability of staying
   on is drawn independently of its probability of switching on, so how long

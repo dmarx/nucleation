@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9snb1
 title: 'Frames change reachability, not evidence'
+short_label: "Frames change access"
 statement: >-
   A frame can change a judgement by changing which of an interpreter's
   stored distinctions are reachable, without supplying any evidence about

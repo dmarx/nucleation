@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpdwka1
 title: 'One hidden mode over three periods'
+short_label: "Hidden mode, 3 periods"
 statement: >-
   One hidden mode fixed for a run, producing 1, 0, 0 over three periods in
   one setting and 0, 0, 1 in the other: the realizable observations of

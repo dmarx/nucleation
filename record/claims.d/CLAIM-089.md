@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmppqo06
 title: 'Northstar simply prefers speed'
+short_label: "Speed-preference reading"
 statement: >-
   Northstar simply prefers speed: the governing relations are revealed
   preferences of the organization, not a separate organization of efficacy

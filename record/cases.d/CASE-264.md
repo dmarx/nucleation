@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpzh595
 title: 'Two workshops: withdrawal versus discretion'
+short_label: "Two workshops, one exit"
 statement: >-
   Two workshops with the same dependence and the same integration, the part
   able to withdraw and renegotiate in one and its terms set at the

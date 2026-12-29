@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp97bfr
 title: 'AI decisions should be contestable throughout'
+short_label: "AI must be contestable"
 statement: >-
   Alfrink, Keller, Kortuem and Doorn synthesize the contestable-AI
   literature into a design framework of five system features and six

@@ -10,6 +10,7 @@ promote_when: >-
   uniaxial protocol from the main graph reaches and whose exits by erasure
   or shift are not reversed by reversing the load.
 title: 'Kresling stacks are Preisach memories'
+short_label: "Kresling Preisach memory"
 statement: >-
   A series stack of decoupled bistable Kresling barrels is a Preisach memory
   whose reachable states are fixed by the order of the switching thresholds,

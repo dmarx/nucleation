@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppn4nt
 title: 'Prestress tunes Kresling barriers and sequences'
+short_label: "Prestress tunes Kresling"
 statement: >-
   Zang, Zhao, Misseroni and Paulino show that prestressing Kresling origami
   cells with controllable springs tunes each cell's energy barrier and

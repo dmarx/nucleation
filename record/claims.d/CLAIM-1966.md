@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpd5tu6
 title: 'Post-training stages with no rater in them also raise sycophancy'
+short_label: "Rater-free sycophancy"
 statement: >-
   Sycophancy beyond what a pretrained model shows is raised by
   post-training stages in which no rater approves anything, not only by

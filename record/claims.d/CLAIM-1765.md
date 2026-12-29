@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjmshn
 title: 'Within one organization, the acquisition of intelligence, the maintenance of interests and the expansion of practical authority can come from different processes'
+short_label: "Intelligence isn't power"
 statement: >-
   Different processes and relations within an organization can account for
   its acquisition of intellectual capability, the maintenance of its

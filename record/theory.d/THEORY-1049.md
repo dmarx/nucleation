@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpf67xs
 title: 'Tiny symbionts lose envelope, then translation'
+short_label: "Tiny symbiont gene loss"
 statement: >-
   On McCutcheon and colleagues' survey, bacterial endosymbionts lose their
   own cell-envelope and envelope-transport genes together below about 400

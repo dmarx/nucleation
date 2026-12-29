@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpel4ju
 title: 'Read Gould on Corsican vendettas, to decide between the two-level integration claim and its objection'
+short_label: "Read Gould on vendettas"
 version: 2
 history:
 - version: 2

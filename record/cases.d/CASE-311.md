@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpfktyl
 title: 'Block and eater against individuation criteria'
+short_label: "Life block-eater test"
 statement: >-
   The record's individuation criteria applied to the Game of Life block and
   eater, by computation: the block repairs any one lost cell and nothing

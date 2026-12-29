@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpoqh3f
 title: 'Primitive pretraining gives zero-shot rule use'
+short_label: "Rule primitives transfer"
 statement: >-
   Ito and colleagues find that pretraining a small network on rule
   primitives and two-rule combinations of a compositional rule task builds

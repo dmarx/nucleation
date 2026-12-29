@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprbzkv
 title: 'Care theories diverge by paradigm dependency case'
+short_label: "Care theories by case"
 statement: >-
   van der Weele argues that care theorists' conceptions of dependency
   diverge because each rests on a different empirical paradigm case (the

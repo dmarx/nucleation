@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp4gc9h
 title: 'proxy objective'
+short_label: "Proxy objective"
 statement: >-
   proxy objective, in an allocation model: an operational measure optimized
   in place of the outcome it stands for, whose optimum can differ from the

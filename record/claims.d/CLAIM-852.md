@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqy8mq
 title: 'Dual geometry is inverse-covariance rescaling'
+short_label: "Dual geometry rescales"
 statement: >-
   The sign flip that Acharya, Rimal and Dhakal call the dual geometry of
   transformer representations is what Park, Choe and Veitch's map from

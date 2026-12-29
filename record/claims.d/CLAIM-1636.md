@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphcpw2
 title: 'Model alignment is one specialized service the encompassing organization consumes'
+short_label: "Model alignment as input"
 statement: >-
   Model alignment is not an alternative to the alignment of the
   organization that employs the model but one specialized service within

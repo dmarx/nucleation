@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Lewin represents the psychological environment as a life space of regions and assigns regions positive or negative valences that set up forces on the person's locomotion. Whether the account is right
   is not asserted.
 title: 'Regions of the life space carry valences that direct locomotion'
+short_label: "Valences steer behaviour"
 statement: >-
   Lewin proposes that behaviour is a function of the person and the psychological environment, represented as a life space of regions, and that regions have valences, positive or negative, that set up forces drawing the person's locomotion toward or away from them
 version: 1

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpd7a4j
 title: 'Sloppiness is a hyperribbon model manifold'
+short_label: "Hyperribbon sloppiness"
 statement: >-
   Transtrum and colleagues (2015) characterize a sloppy model by Fisher
   eigenvalues roughly evenly spaced in log over many decades with no

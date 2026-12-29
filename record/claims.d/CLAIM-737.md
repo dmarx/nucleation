@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpmeabu
 status: Active
 title: 'Limiting rightly and who may limit are separate'
+short_label: "Limit vs right to limit"
 statement: >-
   That a capability's exercise should be limited and that a given party may
   limit it are separate conclusions on separate grounds, neither entailing

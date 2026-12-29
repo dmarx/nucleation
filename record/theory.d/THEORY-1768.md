@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphxh86
 title: 'WebProtégé logs every change for ICD-11'
+short_label: "WebProtégé logs changes"
 statement: >-
   Tudorache, Nyulas, Noy and Musen (2013) describe WebProtégé, a web
   ontology editor that records every authoring change with author and time

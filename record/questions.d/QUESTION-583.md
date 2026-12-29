@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp1k2qz
 title: 'When the vocabulary budget for one fixed corpus is raised, does the optimal tokenization move token boundaries rather than only add them, under a downstream objective and for vocabularies built by merges?'
+short_label: "Does budget move tokens?"
 version: 1
 tags:
 - representation-learning

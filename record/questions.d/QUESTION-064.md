@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppy48f
 title: 'Does an anchor need endorsement as well as addressability, stable identity and discoverability: are entries the record has not accepted built on less than entries it has?'
+short_label: "Do anchors need backing?"
 version: 1
 tags:
 - design-rationale

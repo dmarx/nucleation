@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyqrq2
 title: 'Construct a case where repairing a recurring obstruction as a class beats repairing each instance'
+short_label: "Test class-level repair"
 version: 3
 history:
 - version: 2

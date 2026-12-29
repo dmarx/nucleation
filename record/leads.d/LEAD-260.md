@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpiktom
 title: 'Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline'
+short_label: "Test memetic nucleation"
 version: 3
 history:
 - version: 2

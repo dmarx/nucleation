@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp3dajs
 title: 'Does temporal information retention track causal propagation, do the ΦID criterion Ψ and dynamical independence agree, and does either of those two detect interaction among the parts or price the size of a feature?'
+short_label: "What does Ψ track?"
 version: 1
 tags:
 - individuation

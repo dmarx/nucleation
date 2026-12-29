@@ -13,6 +13,7 @@ promote_when: >-
   the orthogonal one. Not satisfied by a check that the 2005 report says
   the same, which bears on the attribution, not on this account.
 title: 'Diffusion wavelets extend to directed graphs'
+short_label: "Directed graph wavelets"
 statement: >-
   On a strongly connected directed graph, diffusion wavelets extend to T =
   Π^{1/2}PΠ^{−1/2} by selecting columns of each restricted dyadic power as a

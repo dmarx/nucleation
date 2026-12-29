@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpprgb1
 title: 'Ablations tell resolve only in conjunction'
+short_label: "Resolve needs many tests"
 statement: >-
   Under matched information and capacity, ablating an agent's slow structure
   tells resolve from mere persistence only by what the ablation removes and

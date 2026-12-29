@@ -15,6 +15,7 @@ promote_when: >-
   threatening issues. More facilitator-reported workshop cases cannot
   settle it.
 title: 'Defensive routines block double-loop learning'
+short_label: "Defensive routines"
 statement: >-
   Organizations that espouse revising their governing values
   characteristically fail to, because the theory-in-use people actually act

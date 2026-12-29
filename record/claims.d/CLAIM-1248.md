@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9ia3w
 title: 'Conditioned and negotiated share maintenance'
+short_label: "Unwatched isn't agreed"
 statement: >-
   Conditioned and negotiated coordination share their maintenance
   provenance, since both persist when the supervisor is removed, so the

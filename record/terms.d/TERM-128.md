@@ -4,6 +4,7 @@ formerly:
 - TERM-tmphum9r
 status: Active
 title: 'normative governability'
+short_label: "Normative governability"
 statement: >-
   normative governability, of an organized agent or relationship: its
   maintained, role-appropriate capacity to recognize and respond to

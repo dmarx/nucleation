@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvz8qw
 title: 'A performatively stable ranking can keep its Goodhart effect'
+short_label: "Goodhart survives refits"
 statement: >-
   A ranking retrained to a performatively stable point is optimal for the
   web it induces but need not be accurate on it: where publishers' response

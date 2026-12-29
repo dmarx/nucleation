@@ -17,6 +17,7 @@ promote_when: >-
   plant behaviour, or more intuitions about a self-maintaining car, cannot
   settle it.
 title: 'Insentient self-maintainers have a good'
+short_label: "Welfare needs no feeling"
 statement: >-
   Adaptive self-maintenance across varied conditions is sufficient, without
   sentience, for having a good of one's own, so insentient plants and a

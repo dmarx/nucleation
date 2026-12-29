@@ -9,6 +9,7 @@ promote_when: >-
   gives 1/(1 + kt), and that other priors give non-hyperbolic discount
   functions.
 title: 'Hazard uncertainty yields hyperbolic discounting'
+short_label: "Hazard-based discounting"
 statement: >-
   Fedus and colleagues restate Sozou's result that an agent discounting
   future reward by its probability of surviving to collect it, with a

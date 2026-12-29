@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp6zwbf
 title: 'Test whether endogenous evaluation, authority conversion, dependency and constituent disempowerment predict entrenchment'
+short_label: "Test entrenchment causes"
 version: 1
 stage: idea
 method:

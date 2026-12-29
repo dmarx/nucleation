@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyrj6x
 title: 'Susceptibility can be engineered parametrically, by reweighting distinctions an organization already makes, or constitutively, by forming distinctions through which new considerations become consequential, and the second is not movement on a fixed landscape'
+short_label: "Susceptibility two ways"
 statement: >-
   An organization's susceptibility can be engineered parametrically, by
   changing how strongly distinctions it already makes affect its

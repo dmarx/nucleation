@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9fgji
 title: 'One context flips an odd cycle''s contextuality'
+short_label: "One context flips cycle"
 statement: >-
   Over a scenario of n contexts in an odd cycle, changing the support of one
   context takes the contextual fraction from 1 to 0 while the other n − 1

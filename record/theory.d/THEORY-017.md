@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpscxh5
 title: 'Hilbert-space parts are extra data, not intrinsic'
+short_label: "Hilbert parts are extra"
 statement: >-
   In a Hilbert-space model only unitarily invariant structure is intrinsic;
   a basis or tensor factorisation, and so any parts or features, is extra

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpst09o
 title: 'Postmortems rarely trace causes above the team'
+short_label: "Postmortems stop at team"
 statement: >-
   In a pilot coding, public postmortems of software incidents rarely trace a
   contributing cause to a decision above the engineering team, or target one

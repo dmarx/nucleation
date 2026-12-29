@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp36o5i
 title: 'RLVR can sharpen without expanding'
+short_label: "RLVR may only sharpen"
 statement: >-
   Reinforcement learning on verifiable rewards can make a disposition the
   base model already had cheaper to realize, by moving probability toward

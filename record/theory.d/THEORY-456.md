@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6xq6t
 title: 'Ricci flow separates communities, but weakly'
+short_label: "Ricci flow splits weakly"
 statement: >-
   Iterating Ollivier–Ricci flow on edge weights lengthens edges between
   communities relative to edges within them, so a weight threshold can

@@ -17,6 +17,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp665pn
 title: 'Measurement can establish correspondence'
+short_label: "Measured correspondence"
 statement: >-
   Measurement can establish, and not only estimate, a correspondence among
   local descriptions: some correspondences that measurement estimates can be

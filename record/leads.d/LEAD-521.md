@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpzcxxv
 title: 'Fit relational event models to gang conflict to test whether a rivalry is individuated as a generating relation'
+short_label: "Fit gang event models"
 stage: idea
 delegation: human
 method:

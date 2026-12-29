@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow084
 title: Decide whether the claim that answerability is directed and role-specific
   gains a sixth ground
+short_label: "Sixth ground to answer?"
 stage: specified
 delegation: human
 method:

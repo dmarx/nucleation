@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp15rjw
 title: 'Gene frequencies track inclusive fitness'
+short_label: "Hamilton's rule"
 statement: >-
   In a one-locus model with non-overlapping generations, random mating and
   weak selection, gene frequencies change as if each individual maximized

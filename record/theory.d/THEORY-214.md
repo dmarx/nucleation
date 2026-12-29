@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp07t7w
 title: 'Image-level series predict r/place overthrows'
+short_label: "r/place falls predicted"
 statement: >-
   On the 2022 r/place canvas, the abrupt overthrow of a crowd-built image
   from a stable period is predicted up to hours ahead, on held-out images

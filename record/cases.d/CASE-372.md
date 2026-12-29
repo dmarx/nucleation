@@ -5,6 +5,7 @@ formerly:
 - CASE-tmpkge6r
 
 title: 'Census of filing dispositions in the workbench'
+short_label: "Census of filed moves"
 statement: >-
   A census of filing dispositions in the workbench reconstructions:
   owner-attributed moves filed at a higher rate than the assistant's and

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpej5sl
 title: 'Relationship factors best predict physical IPV'
+short_label: "Relationship IPV risks"
 statement: >-
   Mazinani and O'Connor's review of eight meta-analyses finds the most
   consistent and largest risk markers for physical intimate partner violence

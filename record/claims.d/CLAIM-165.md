@@ -26,6 +26,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpk62ey
 title: 'Entrained dancers are still two subjects'
+short_label: "Entrained but two selves"
 statement: >-
   A combined form constituted by mutual entrainment is not thereby a self in
   the subject sense: two dancers in phase are one coordination, an

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow074
 title: Decide whether the claim on the two-sided split keeps the split and
   tells the three lists as views of it
+short_label: "Keep two-sided split?"
 stage: specified
 delegation: human
 method:

@@ -13,6 +13,7 @@ promote_when: >-
   tables report; or a rerun on the published Edmonton data reproduces
   both.
 title: 'Maximizing survival saves more than coverage'
+short_label: "Survival beats coverage"
 statement: >-
   Erkut, Ingolfsson and Erdoğan show that locating ambulances to maximize
   expected cardiac-arrest survivors, rather than coverage within a time

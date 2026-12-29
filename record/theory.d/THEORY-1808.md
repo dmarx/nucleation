@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy4vu1
 title: 'Groups miss hidden profiles, discuss shared info'
+short_label: "Shared-information bias"
 statement: >-
   Stasser and Titus (1985) found, in 4-person groups choosing among three
   candidates, that when the information favouring the best-supported

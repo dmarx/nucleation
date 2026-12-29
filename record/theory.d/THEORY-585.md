@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmp87h
 title: 'Topos pull-backs fail for tensor composites'
+short_label: "Topos fails on tensors"
 statement: >-
   In the Döring–Isham scheme for realising collections of systems in topoi,
   disjoint sums of quantum systems compose exactly; along a tensor product

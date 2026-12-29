@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj73lm
 title: 'Ceased enactment need not lose a perspective'
+short_label: "Lapse isn't extinction"
 statement: >-
   The cessation of an organizational perspective's enactment need not imply
   the loss of the dispositions, capacities or reproductive relationships

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow071
 title: Decide whether the claim that aligned components need not compose into
   an aligned whole states its monotone-burden premise
+short_label: "State monotone burden?"
 stage: specified
 delegation: human
 method:

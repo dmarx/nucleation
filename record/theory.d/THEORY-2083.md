@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvbozh
 title: 'Random domain order forgets less than ordered'
+short_label: "Random order keeps more"
 statement: >-
   Yıldız and colleagues find that GPT-2 models continually pretrained
   through 159 domains reach lower perplexity on each than when adapted to it

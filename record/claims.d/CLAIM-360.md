@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppk4ya
 title: 'Deep-vs-shallow results conflate three effects'
+short_label: "Three effects of depth"
 statement: >-
   The deep-versus-shallow learning results separate three effects that
   aggregate loss conflates: a larger realizable function class, a larger set

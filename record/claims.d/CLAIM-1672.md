@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr75ah
 title: 'Service responsibility includes keeping the grounds others will need'
+short_label: "Duty to keep reasons"
 statement: >-
   An agent taking part in the collective provision of a service is
   responsible not only for the immediate effects of its actions on the

@@ -32,6 +32,7 @@ formerly:
 complements:
 - TERM-100
 title: 'interpretive capture'
+short_label: "Interpretive capture"
 statement: >-
   interpretive capture, of an organization's evaluation: the condition in
   which the processes that read evidence, score constituents and allocate

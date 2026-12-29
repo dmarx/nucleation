@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpkqwn1
 title: 'Regressive progress, a stipulated pair'
+short_label: "Regressive progress"
 statement: >-
   Regressive progress, a stipulated pair: an innovation that raises national
   output by fifteen per cent while raising economic insecurity,

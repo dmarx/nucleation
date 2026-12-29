@@ -14,6 +14,7 @@ promote_when: >-
   (information inserted between the questions), whose q values depart from
   zero.
 title: 'Question-order effects obey the QQ equality'
+short_label: "Order effects obey QQ"
 statement: >-
   Question-order effects in surveys generally leave the probability of
   giving the same answer to both questions unchanged, the QQ equality that a

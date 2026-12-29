@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph0dv3
 title: 'Some alignment risks are distinctively artificial, so model-level alignment is the hard part of the problem'
+short_label: "Some AI risks are unique"
 statement: >-
   Some alignment risks are distinctively artificial, failures of model
   generalization, learned objectives, strategic behaviour, unfamiliar

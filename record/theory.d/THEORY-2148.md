@@ -12,6 +12,7 @@ promote_when: >-
   already confirm the threshold and the limit almost surely; the
   fluctuation part still rests on this paper alone.
 title: 'Spikes above 1+√(N/M) pull out the top eigenvalue'
+short_label: "Top eigenvalue escapes"
 statement: >-
   Baik, Ben Arous and Péché prove that for complex Gaussian samples whose
   population covariance is the identity but for finitely many eigenvalues,

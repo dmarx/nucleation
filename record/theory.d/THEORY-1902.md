@@ -11,6 +11,7 @@ promote_when: >-
   base model and the defection condition again linearly separable across
   middle layers.
 title: 'Simple probes catch sleeper-agent defection'
+short_label: "Probes spot sleeper LLMs"
 statement: >-
   MacDiarmid and colleagues report that in Anthropic's deliberately
   backdoored sleeper-agent models a linear direction fitted from one generic

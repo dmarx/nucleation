@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7d75i
 title: 'Build benchmark families in which an abstraction gives little present benefit but opens a new family of problems, with decoy abstractions, and test whether learners choose it over more examples'
+short_label: "Test learners' foresight"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpdv5tm
 title: 'The imagined owner, built and run'
+short_label: "The imagined owner, run"
 statement: >-
   The imagined owner, built and run: a distributed-control plant whose
   self-model is either accurate about the division of labour or attributes

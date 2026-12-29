@@ -20,6 +20,7 @@ line:
 - organizational-normativity
 - will-organization
 title: 'greedy agency'
+short_label: "Greedy agency"
 statement: >-
   greedy agency: agency that pursues the improvements its own evaluation
   rewards without due account of what they do beyond it; temporally greedy

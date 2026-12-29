@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpin30w
 title: 'Advance MAID for dementia can''t be operationalized'
+short_label: "Advance MAID unworkable"
 statement: >-
   Nix argues that because Canadian law treats MAID as a medical intervention
   whose provision the duty of care permits only while the patient is

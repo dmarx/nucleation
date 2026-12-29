@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpuk7tx
 title: 'Populations can steer institutions unintended'
+short_label: "Crowds steer unawares"
 statement: >-
   A loosely organized population can change what an outside institution does
   through its members' separately motivated acts of making, selecting and

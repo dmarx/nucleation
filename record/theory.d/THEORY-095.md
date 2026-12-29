@@ -34,6 +34,7 @@ promote_when: >-
   functionalism or physicalism about qualia, which this account leaves
   open by design.
 title: 'Inverted Earth leaves only internal accounts'
+short_label: "Qualia aren't external"
 statement: >-
   Phenomenal character is not fixed by long-arm functional role or by
   externally individuated representational content: on Inverted Earth it

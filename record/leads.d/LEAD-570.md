@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow044
 title: Choose between readings (a) and (b) of a bid-only advertising auction
   against the curation claim's definition of curation
+short_label: "Does an auction curate?"
 stage: specified
 delegation: human
 method:

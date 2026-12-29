@@ -10,6 +10,7 @@ promote_when: >-
   actively and reduce to a POMDP. Whether the account is right is not
   asserted.
 title: 'Assistance is a cooperative game in which the robot learns a fixed human reward'
+short_label: "Assistance as a game"
 statement: >-
   Hadfield-Menell, Dragan, Abbeel and Russell propose cooperative inverse
   reinforcement learning, a two-player game of partial information in

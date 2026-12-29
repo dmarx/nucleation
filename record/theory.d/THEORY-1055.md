@@ -17,6 +17,7 @@ promote_when: >-
   whose fragments do not each determine the pointer outcome, if it is the
   generic case for decoherence dynamics, would defeat the identification.
 title: 'Redundant pointer records mark objectivity'
+short_label: "Objective via redundancy"
 statement: >-
   In models of decoherence, the information a small fraction of the
   environment holds about a system rises steeply to a plateau at the

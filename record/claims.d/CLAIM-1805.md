@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsratr
 title: 'The security problem of in-context learning is that the channels through which a model learns and the channels through which it is governed can be inadequately differentiated, so the remedy is differentiated susceptibility, not insensitivity'
+short_label: "Learning without obeying"
 statement: >-
   A model must stay susceptible to its context to learn in context, but
   not every influence should have the same authority over it: a source's

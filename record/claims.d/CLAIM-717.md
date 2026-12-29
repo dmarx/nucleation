@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmp4o53g
 status: Active
 title: 'Blame and repair do not substitute'
+short_label: "Blame isn't repair"
 statement: >-
   Blame and repair do not substitute for each other: assigning blame for
   creating a harmful condition does not discharge the remedial duties of

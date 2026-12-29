@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9bp04
 title: 'Newly active feature is quiet but consequential'
+short_label: "New features are quiet"
 statement: >-
   A factored feature under weight decay, ŷ = abφ, switches on at a sharp
   threshold: its strength is q* = (s − λ)₊, the origin loses stability

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp56iur
 title: 'Resource-bounded learning trades queries, memory, computation, query language and adaptive rounds against one another, so its object is the frontier of what is jointly achievable'
+short_label: "Learning's Pareto front"
 statement: >-
   The theory of learning under resource bounds, from enriched-query and
   bounded-memory active learning to streaming bandits, active clustering,

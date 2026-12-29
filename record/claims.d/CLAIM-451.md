@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuxcp6
 title: 'Cycling winning moves is nonintegrability'
+short_label: "Nonintegrable win cycles"
 statement: >-
   When an organization's record of winning moves cycles, the failure is
   organizational nonintegrability, a property of the strongly connected

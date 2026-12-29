@@ -11,6 +11,7 @@ promote_when: >-
   re-derived below and does not settle it, nor does a citation of the bound by
   others.
 title: 'RelExp3 regret needs only local constants'
+short_label: "RelExp3 regret is local"
 statement: >-
   For a finite partial-monitoring game in which every two actions whose
   cells meet can estimate their loss difference from their own two signals,

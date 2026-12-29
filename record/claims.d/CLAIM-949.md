@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnookt
 title: 'Specification, model-theoretic and typed'
+short_label: "Specifications as types"
 statement: >-
   The record's account of specification is model-theoretic, a set of tests
   and the versions that pass them all, as an institution pairs sentences

@@ -16,6 +16,7 @@ promote_when: >-
   cannot settle it: further toy models built from a planted causal graph,
   which the authors call privileged by construction.
 title: 'VAR models rarely have exact emergent macros'
+short_label: "VAR macros rarely exact"
 statement: >-
   Dynamical independence, zero information flow from the microscopic history
   into a coarse-graining given its own history, fixes emergent macroscopic

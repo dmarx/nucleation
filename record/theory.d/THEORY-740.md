@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyyddn
 title: 'Deep linear nets learn modes one at a time'
+short_label: "Deep linear mode order"
 statement: >-
   A two-layer linear network trained by gradient flow on white inputs from a
   decoupled, balanced start learns each singular mode of its input–output

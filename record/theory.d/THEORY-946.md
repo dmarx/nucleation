@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzogk3
 title: 'Max-entropy Nash average ignores agent copies'
+short_label: "Copy-proof Nash average"
 statement: >-
   In the zero-sum meta-game on an antisymmetric evaluation matrix the
   maximum-entropy Nash equilibrium is unique; when the meta-game has only

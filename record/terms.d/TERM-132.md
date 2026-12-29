@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp7i7ed
 title: 'local degrees of freedom'
+short_label: "Local degrees of freedom"
 statement: >-
   local degrees of freedom (of an entry)
 version: 4

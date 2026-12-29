@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp1hkt
 title: 'Read the dynamical-systems account of intractable conflict, for whether an attractor makes a conflict one system'
+short_label: "Read conflict attractors"
 stage: specified
 delegation: agent
 method:

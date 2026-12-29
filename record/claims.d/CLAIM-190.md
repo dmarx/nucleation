@@ -6,6 +6,7 @@ superseded_by:
 formerly:
 - CLAIM-tmpkld6a
 title: 'Anchoring measures cannot certify drift fell'
+short_label: "Circular drift measures"
 statement: >-
   The anchoring measures are computed in the grammar that shapes the
   argument, so by themselves they cannot certify that drift fell: drift must

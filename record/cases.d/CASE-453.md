@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjffl6
 title: 'A proposed scheme merge that the record had already rejected, caught at filing by the decision that rejected it'
+short_label: "Re-proposed scheme merge"
 statement: >-
   On 2026-12-05 A, auditing the record's configuration, proposed merging
   POSTMORTEM and RETRO into one review scheme with a kind field; ADR-115

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpgdy8a
 title: 'Lindsey Stone''s Arlington photograph'
+short_label: "Arlington joke photo"
 statement: >-
   Lindsey Stone's Arlington photograph: one post, taken by friends as a
   tasteless in-joke and by strangers as contempt

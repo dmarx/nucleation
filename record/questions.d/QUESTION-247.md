@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpd1e8g
 title: 'If the communicative object is a presheaf of propositions over a category of contexts, is the negation its topos logic gives an orthocomplement or a Heyting pseudo-complement, and what fixes it?'
+short_label: "Presheaf logic Heyting?"
 version: 2
 history:
 - version: 2

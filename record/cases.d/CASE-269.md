@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpubkrl
 title: 'Field testbed: kink, vortices and mediator'
+short_label: "Kink and vortex testbed"
 statement: >-
   A proposed study: a common testbed of continuous fields, a φ⁴ kink,
   abelian Higgs vortices and a coupled field in which a localized nucleus

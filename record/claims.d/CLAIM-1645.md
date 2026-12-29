@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpomjnt
 title: 'An evaluation the evaluated process can detect cannot exclude a policy that complies only when it detects one'
+short_label: "Detectable tests mislead"
 statement: >-
   If an evaluated process can tell when it is being evaluated, an
   evaluation that it always detects observes only what the process does

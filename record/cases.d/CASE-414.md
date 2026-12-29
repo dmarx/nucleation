@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmppqt0f
 title: 'Weak generator paired with a verifier'
+short_label: "Generator plus verifier"
 statement: >-
   A generator that reaches the right answer in about one sample of a
   hundred, paired with a verifier that checks answers but cannot produce

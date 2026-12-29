@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp706lw
 title: 'Vocabulary development needs version control'
+short_label: "Vocabularies need Git"
 statement: >-
   Halilaj, Grangel-González, Coskun and Auer (2016) argue that collaborative
   vocabulary development needs version control at its core and propose

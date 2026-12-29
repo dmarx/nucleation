@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpoy2np
 title: 'Authors will describe contributions structurally'
+short_label: "Structured contributions"
 statement: >-
   Jaradeh et al. (2019) present the Open Research Knowledge Graph, which
   represents a paper's research contribution as a graph relating its

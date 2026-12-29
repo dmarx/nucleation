@@ -12,6 +12,7 @@ promote_when: >-
   the first exposure trial and rate the treatment more acceptable after
   it.
 title: 'Safety behaviours didn''t hurt spider exposure'
+short_label: "Safety aids did no harm"
 statement: >-
   Meckes, Cole, Gee and Lancaster report that, in one session of exposure
   for spider fear, an experimenter-supplied safety behaviour faded, kept or

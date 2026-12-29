@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj6pb6
 title: 'Corrections read beyond the source'
+short_label: "Corrections add sources"
 statement: >-
   The record's later corrections of its single-work readings, in a pilot of
   four, fixed accuracy by reading beyond the source rather than restoring

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4iwgh
 title: 'Does semantic caching keep its ordering against page caching once probe and remainder computation and region upkeep are charged, or in an implemented client-server system?'
+short_label: "Semantic vs page caching"
 version: 2
 history:
 - version: 2

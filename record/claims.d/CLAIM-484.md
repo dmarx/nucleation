@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxb1wf
 title: 'Internal conflict as precedence–authority gap'
+short_label: "Inner conflict as a gap"
 statement: >-
   Internal conflict is the gap between the precedence a motive claims over
   action and the authority the rest of the organization grants it

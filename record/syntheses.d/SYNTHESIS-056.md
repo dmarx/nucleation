@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpvvtbk
 title: 'Seeing, taking up and correcting come apart'
+short_label: "Seeing isn't correcting"
 statement: >-
   An organizational perspective is not thereby an agent, and what an
   organization can see, take up and correct are separate achievements that

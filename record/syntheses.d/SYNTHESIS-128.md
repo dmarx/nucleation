@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmplav9e
 title: 'Gamed evaluators: the account'
+short_label: "Gamed evaluators"
 statement: >-
   A bounded evaluator judges by cheap signals of what it values, and
   whatever is selected against its verdicts acquires the signal where the

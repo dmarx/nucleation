@@ -24,6 +24,7 @@ promote_when: >-
   Further case reports of cancer-like growth cannot settle it, because
   the survey's broad definition of cancer is what makes them count.
 title: 'Multicellularity is a cheater-suppression system'
+short_label: "Multicellular policing"
 statement: >-
   Multicellular cooperation depends on suppressing cells that gain fitness
   at the expense of the organism, across five foundations (proliferation

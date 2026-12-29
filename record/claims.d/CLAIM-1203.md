@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzbytm
 title: 'A longer deadline can favour shallower inquiry'
+short_label: "More time, less inquiry"
 statement: >-
   In the sequential model of inquiry depth the best depth never falls as the
   deadline lengthens when execution readiness is log-concave in the time

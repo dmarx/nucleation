@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpysroz
 title: simple-substrate steps a blocking check down to advisory
+short_label: "Advisory label check"
 version: 1
 standing: documented
 kind: specimen

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp9cgig
 title: 'Anchoring entrenches; filing pays only on reuse'
+short_label: "Anchoring & filing costs"
 statement: >-
   Anchoring has costs and a price: an early anchor can entrench its framing,
   and iterative retrieval can turn a framing into a premise, though adaptive

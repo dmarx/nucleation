@@ -11,6 +11,7 @@ promote_when: >-
   information-bottleneck bound by the measure of LIT-810. The abstract
   alone states these without data and cannot meet this.
 title: 'Nafaanra went from three colour terms to seven'
+short_label: "Nafaanra gains colours"
 statement: >-
   In Zaslavsky, Garvin, Kemp, Tishby and Regier's resurvey, Nafaanra colour
   naming in one village went from three terms in 1978 to seven in 2017, the

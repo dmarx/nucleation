@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmply4g3
 title: 'Easy-to-hard ordering speeds LM pretraining'
+short_label: "Easy-to-hard pretraining"
 statement: >-
   Zhang and colleagues find that ordering pretraining documents from easy to
   hard by a cheap difficulty measure lets small decoder language models

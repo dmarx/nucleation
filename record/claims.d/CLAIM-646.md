@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2u6bs
 title: 'Peak thresholds do not fix cumulative costs'
+short_label: "Peaks don't fix costs"
 statement: >-
   Peak-capacity thresholds do not fix cumulative transition costs: two
   systems can have the same threshold between every pair of configurations,

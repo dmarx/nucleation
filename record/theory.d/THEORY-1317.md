@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9pem2
 title: 'High gamma coupling to 2–5 Hz tracks attention'
+short_label: "High gamma in attention"
 statement: >-
   During held covert spatial attention in human fronto-parietal and visual
   cortex, the amplitude of broadband high gamma (80–250 Hz) is coupled to

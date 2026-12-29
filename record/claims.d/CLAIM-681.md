@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmph4j5r
 title: 'Time surrendered to necessity limits freedom'
+short_label: "Forced time cuts freedom"
 statement: >-
   How much of a person's time is taken by activities they cannot reasonably
   refuse limits what they can viably pursue apart from their income and

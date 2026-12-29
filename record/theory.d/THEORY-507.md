@@ -16,6 +16,7 @@ promote_when: >-
   either direction, cannot settle it, since the argument was built to
   replace those intuitions.
 title: 'Functional isomorphs share experiences'
+short_label: "Isomorphs share qualia"
 statement: >-
   Any system with the same fine-grained functional organisation as a
   conscious system has qualitatively the same experiences, with natural

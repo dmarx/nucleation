@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpg7bca
 title: 'Let a luria vocabulary be derived from a scheme, keeping its values as stable slugs'
+short_label: "Derive vocab from scheme"
 version: 1
 stage: idea
 method:

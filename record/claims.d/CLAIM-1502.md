@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdfttz
 title: 'Curation may be a mechanism of cultural individuation'
+short_label: "Curation makes cultures"
 statement: >-
   A cultural community may be understood less as a population sharing
   preferences, beliefs or affective states than as a historically

@@ -12,6 +12,7 @@ promote_when: >-
   penalised violations is not required, since the title does not assert
   one.
 title: 'On-site monitors cut corporate violations'
+short_label: "Monitors cut violations"
 statement: >-
   Gallo, Lynch and Tomy find that firms under deferred or non-prosecution
   agreements that must take an on-site government-appointed monitor commit

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpdw1un
 title: 'Over-precise harm prior blocks its own correction'
+short_label: "PTSD priors bar evidence"
 statement: >-
   In an active-inference model of post-traumatic context inference, an
   overly precise prior that one is in a harmful context makes exploratory

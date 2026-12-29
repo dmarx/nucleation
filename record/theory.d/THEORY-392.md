@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7nqd6
 title: 'Hilbert extensions cost at most √(log n)'
+short_label: "Hilbert extension cost"
 statement: >-
   Every map from an n-point subset of a metric space into Hilbert space
   extends to the whole space with Lipschitz constant at most K√(log n) times

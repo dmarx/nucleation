@@ -10,6 +10,7 @@ promote_when: >-
   without task reward yields an interface users operate better than a
   random one.
 title: 'Command–transition MI scores assistive interfaces'
+short_label: "Interfaces scored by MI"
 statement: >-
   Reddy, Levine and Dragan propose that an assistive interface can be scored
   and trained, with no knowledge of the user's task, by the mutual

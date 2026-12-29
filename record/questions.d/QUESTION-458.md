@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmps5iou
 title: 'Is what distinguishes luria from ontology and metamodel evolution the coupling of schema change to recorded decision, migration and executable checks, and does that coupling do work that argumentation-governed or performance-gated evolution does not?'
+short_label: "What sets luria apart?"
 version: 2
 history:
 - version: 2

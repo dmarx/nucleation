@@ -9,6 +9,7 @@ status_note: >-
   kinds "a hypothesized entrenchment regime"; [CLAIM-1933](CLAIM-1933.md), its nearest
   premise-like neighbour, is Proposed.
 title: 'Recursive misalignment is partly unwarranted conversion between kinds of authority'
+short_label: "Authority conversion"
 statement: >-
   An institution's authority is of three kinds, epistemic (over what it
   recognizes as true, valuable, successful or necessary), allocative (over

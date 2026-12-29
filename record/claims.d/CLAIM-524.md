@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxz1fa
 title: 'Connectedness of realizations depends on paths'
+short_label: "Paths set connectedness"
 statement: >-
   Whether functionally equivalent realizations are connected depends on
   which paths are admissible: for f = u₁v₁ + u₂v₂ with nonnegative weights,

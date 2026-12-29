@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgetbr
 title: 'Human stance and fidelity ratings share construal'
+short_label: "Human ratings share bias"
 statement: >-
   Human ratings of stance or footing and human ratings of fidelity of the
   same renderings share rater construal, scale use and a general impression,

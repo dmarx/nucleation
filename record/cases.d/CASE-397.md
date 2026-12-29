@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp95f8e
 title: 'Unnamed demand in the matched-performance model'
+short_label: "Unnamed demand mid-run"
 statement: >-
   A demand the specification does not name, introduced into the
   matched-performance model mid-run: an organization that never enters it

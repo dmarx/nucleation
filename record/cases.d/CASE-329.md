@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpl2va4
 title: 'Contextuality-by-default test, pragmatics'
+short_label: "CbD test of pragmatics"
 statement: >-
   A Contextuality-by-Default test of pragmatic judgements: two-pronoun
   Winograd and two-turn indirect-request items with named characters, two

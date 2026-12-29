@@ -6,6 +6,7 @@ formerly:
 title: 'Read whether animal migration routes are socially learned and regenerated
   by use, and whether they are lost when the group''s knowledge is: the empirical
   premise of the migration reading of the pseudo-self question'
+short_label: "Read on migration routes"
 version: 1
 stage: idea
 delegation: agent

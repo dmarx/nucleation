@@ -13,6 +13,7 @@ promote_when: >-
   it. More appeals to how incorporation law treats corporations cannot
   settle either; French himself holds legal personhood irrelevant.
 title: 'CID structures make corporations agents'
+short_label: "CID corporate agents"
 statement: >-
   A corporation whose Corporate Internal Decision (CID) Structure, an
   organizational chart of stations plus recognition rules embedded in

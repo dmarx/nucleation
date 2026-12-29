@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpoe934
 status: Active
 title: 'The 2026 immigrant-visa pause and vacatur'
+short_label: "75-country visa pause"
 statement: >-
   The 2026 immigrant-visa pause for nationals of 75 countries and its
   vacatur: a State Department policy of January 2026 directed consular

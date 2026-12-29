@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphbje3
 title: 'Whole''s success does not establish parts'' good'
+short_label: "Whole's good not parts'"
 statement: >-
   An encompassing organization's success does not establish the well-being,
   viability or autonomy of its constituents — and the converse holds too

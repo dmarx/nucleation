@@ -10,6 +10,7 @@ promote_when: >-
   partial monitoring. The cited lower bounds are not in question here; the upper
   bounds are what is not yet checked.
 title: 'Partial-monitoring approachability at T^-1/3'
+short_label: "Approachability rates"
 statement: >-
   For Blackwell approachability of an approachable polytope under partial
   monitoring with a known signal law, there are efficient algorithms whose

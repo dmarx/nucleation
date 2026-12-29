@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpfe37n
 title: 'Invented cases show only insufficiency'
+short_label: "Limits of invented cases"
 statement: >-
   The footing, compensation and constitution theses ground on invented cases
   whose readings the assistant assigned, and the case filed for the

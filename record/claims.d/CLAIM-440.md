@@ -34,6 +34,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpz8lli
 title: 'Appraisal is negotiation among perspectives'
+short_label: "Appraisal as negotiation"
 statement: >-
   An organization's appraisal is the negotiation among its perspectives, a
   common currency is that negotiation's admitting an ordering of the options

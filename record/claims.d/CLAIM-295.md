@@ -17,6 +17,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp7t44x
 title: 'Records of justification widen sufficiency'
+short_label: "Kept reasons buy options"
 statement: >-
   A record of an inquiry's justifications adds nothing for decisions its
   current state already suffices for: what it can add is a wider family of

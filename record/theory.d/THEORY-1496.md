@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwmqrr
 title: 'Handover lasts with funded, early-linked hosts'
+short_label: "Aid handover needs funds"
 statement: >-
   When two Food for Peace projects in India handed their activities to
   Government of India programmes, activities continued two years after exit

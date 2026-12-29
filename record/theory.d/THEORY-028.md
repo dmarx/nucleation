@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6r1ax
 title: 'Generalisation error ≤ √(2σ²·I)'
+short_label: "Information caps overfit"
 statement: >-
   The expected bias of any data-dependent choice, and the expected
   generalisation error of any learning algorithm, is at most √(2σ²·I) for

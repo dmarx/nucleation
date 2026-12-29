@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpoxf3p
 title: 'Iowa task doesn''t show pre-aware advantage'
+short_label: "Iowa task: hunch first"
 statement: >-
   In the Iowa gambling task, every one of ten controls and none of six
   patients with bilateral ventromedial prefrontal damage developed

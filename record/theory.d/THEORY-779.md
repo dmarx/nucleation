@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpopk8o
 title: 'Momentum SGD''s stationary spread follows Hessian'
+short_label: "Hessian sets SGD spread"
 statement: >-
   In Kunin et al.'s underdamped Langevin model of SGD with momentum on
   linear regression, with gradient-noise covariance σ²H independent of the

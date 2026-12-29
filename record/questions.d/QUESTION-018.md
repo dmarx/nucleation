@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpklyn0
 title: 'When a generator receives several conditions, what determines whether it preserves their conjunction and relational bindings?'
+short_label: "When do prompts compose?"
 version: 1
 tags:
 - compositionality

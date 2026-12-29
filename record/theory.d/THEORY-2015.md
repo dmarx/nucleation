@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8wxgt
 title: 'Pre-training loss misranks fine-tuned models'
+short_label: "Pretrain loss misranks"
 statement: >-
   Han and colleagues show that, in Llama-2 and OLMo-2 language models of
   0.5B-4B parameters pre-trained at 20 or 140 tokens per parameter, AdamW

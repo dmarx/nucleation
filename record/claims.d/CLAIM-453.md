@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfd9lk
 title: 'Collective choice by drift diffusion'
+short_label: "Drift-diffusion choice"
 statement: >-
   A population of perspectives, each advocating one of two interpretations,
   makes its collective choice by drift diffusion when the coordinate the

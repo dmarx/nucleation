@@ -10,6 +10,7 @@ promote_when: >-
   the pre-tokenizer being the setting of largest effect. Whether the
   account is right is not asserted.
 title: 'The best tokenizer differs between tasks that must be robust to language variation and tasks that must be sensitive to it'
+short_label: "Best tokenizer per task"
 statement: >-
   Wegmann, Nguyen and Jurgens find, training BERT-style models that
   differ only in tokenizer settings (pre-tokenizer, vocabulary size and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk33au
 title: 'Three alignment thresholds; BBP warns early'
+short_label: "Alignment's 3 thresholds"
 statement: >-
   The occupancy threshold of a cone holding a fixed share of random
   directions, the BBP threshold and the alignment bifurcation are three

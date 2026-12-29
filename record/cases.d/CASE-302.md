@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpb2gly
 title: 'Two mechanisms that merge'
+short_label: "Merging mechanisms"
 statement: >-
   Two mechanisms that merge: in F(a, b) = (a + b, ab), and in a sum of two
   exponentials with rates u ± v, the predictions depend on the difference v

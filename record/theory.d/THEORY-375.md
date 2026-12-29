@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpghhhx
 title: 'No cache replacement value wins on every workload'
+short_label: "No best cache eviction"
 statement: >-
   In one simulator evicting whole query-shaped cache regions, no replacement
   value function was best on every workload: a value based on distance from
