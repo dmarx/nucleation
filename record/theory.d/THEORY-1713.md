@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpw7q6c
 title: 'LePage wouldn''t have ended IVF; law overreacted'
+short_label: "LePage spared IVF"
 statement: >-
   Greely argues that the Alabama Supreme Court's LePage decision only
   extended a punitive-damages wrongful-death action to negligently destroyed

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1ykjb
 title: 'Typeless neurons still separate nearly all splits'
+short_label: "Neurons without types"
 statement: >-
   During a visual decision task, neurons within a single area of mouse
   cortex rarely form discrete functional types, yet the task conditions the

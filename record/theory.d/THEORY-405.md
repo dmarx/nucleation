@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0iif2
 title: 'Summed guidance composes concepts, not relations'
+short_label: "Guidance sums concepts"
 statement: >-
   Adding one classifier-free guidance term per concept to a diffusion
   model's unconditional noise prediction samples images that satisfy several

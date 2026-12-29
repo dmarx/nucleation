@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzuov4
 title: 'A we is not an enlarged I'
+short_label: "We is not an enlarged I"
 statement: >-
   Zahavi argues, reconstructing Husserl, that seeing oneself as one of us
   requires second-person address and taking over the other's perspective on

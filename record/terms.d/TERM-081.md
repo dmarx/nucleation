@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmphg3oi
 title: 'moral worth'
+short_label: "Moral worth"
 statement: >-
   moral worth, and which sense: intrinsic moral value, status-based dignity,
   or moral merit

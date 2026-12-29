@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkvjih
 title: 'Organelles arise stepwise via protein import'
+short_label: "Symbiont to organelle"
 statement: >-
   On Sørensen and colleagues' scenario, an endosymbiont becomes an organelle
   in steps: the host first targets effector proteins into it; an imported

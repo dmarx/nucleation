@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpgb2lj
 title: 'Linear response: predicting interventions accurately recovers the response operator only on the directions the interventions excite'
+short_label: "Linear response"
 version: 1
 standing: stipulated
 kind: construction

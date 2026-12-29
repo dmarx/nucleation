@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpdj6zs
 title: 'Do the move-by-move reading of identity failures against structure failures on a second exchange, and on one with another owner or another assistant family'
+short_label: "Retest identity failures"
 version: 1
 stage: idea
 delegation: human

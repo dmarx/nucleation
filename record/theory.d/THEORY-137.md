@@ -27,6 +27,7 @@ promote_when: >-
   cannot settle it either way: the claim is stated to hold whichever
   answer is right.
 title: 'Mind attributions shape the institutions'
+short_label: "Mind talk shapes firms"
 statement: >-
   Attributions of mental states to institutions, such as the knowledge that
   the collective knowledge doctrine of corporate criminal law attributes to

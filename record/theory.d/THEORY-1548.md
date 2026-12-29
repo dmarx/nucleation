@@ -18,6 +18,7 @@ promote_when: >-
   (Soto-Crespo, Akhmediev and co-workers) or from a direct simulation,
   not from the review's own statements.
 title: 'Dissipative solitons are attractors, not families'
+short_label: "Gain–loss fixes solitons"
 statement: >-
   A dissipative soliton differs from a conservative one in being a single
   attractor rather than a member of a continuous family: a conservative

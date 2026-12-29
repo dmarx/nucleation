@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf67p3
 title: 'Zero aggregate gradient is not reconciliation'
+short_label: "Stationary isn't settled"
 statement: >-
   A zero aggregate gradient does not show that the demands it aggregates are
   reconciled: with positive weights it holds both when every demand's own

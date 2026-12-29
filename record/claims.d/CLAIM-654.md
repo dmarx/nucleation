@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpff0cq
 title: 'Only budget-blind reach is monotone in budget'
+short_label: "More budget can miss"
 statement: >-
   Reachability by a given process grows with the budget when the process's
   choices do not depend on how much budget remains and success means

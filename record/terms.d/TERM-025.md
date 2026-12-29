@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmporf01
 title: 'frame (family of contexts)'
+short_label: "Frame (context family)"
 statement: >-
   frame, as a parameterized family of contexts
 version: 1

@@ -19,6 +19,7 @@ defeated_if: >-
   because j discards the repair branches that fail, so that the modality,
   and not the system's own production, makes the system closed.
 title: 'Autopoiesis can be defined as viability-localized self-production in a topos'
+short_label: "Viable self-production"
 version: 1
 tags:
 - philosophy-of-biology

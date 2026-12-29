@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp4fkt7
 title: 'Pleasantness, positive appraisal and taste'
+short_label: "Pleasantness and taste"
 statement: >-
   Pleasantness has no account on the record; the filing of 2026-11-28 opened
   one from the owner's operational proposal, that pleasantness is the pull to

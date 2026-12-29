@@ -10,6 +10,7 @@ promote_when: >-
   proxy separates it from its goal. Whether the account is right is not
   asserted.
 title: 'Goodhart''s law divides into regressional, extremal, causal and adversarial variants'
+short_label: "Four Goodhart variants"
 statement: >-
   Manheim and Garrabrant propose that the failures grouped under Goodhart's
   law are four distinct mechanisms by which optimizing a proxy separates it

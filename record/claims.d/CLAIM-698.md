@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpumro8
 title: 'Wave mathematics applies to learning systems'
+short_label: "Wave maths fits learning"
 statement: >-
   The mathematics of waves and distributed modes, which covers harmonic and
   spectral decomposition, multiscale analysis, scattering and response

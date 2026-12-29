@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvw33h
 title: 'Does the spectral contrastive guarantee hold off a finite augmentation space, and is it non-vacuous on a real augmentation graph?'
+short_label: "Spectral bound useful?"
 version: 1
 tags:
 - representation-learning

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp96b3g
 title: 'availability'
+short_label: "Availability"
 statement: >-
   availability (of an entry): how readily an entry the record keeps enters
   its ongoing work, fixed by which retrieval and review operations meet it

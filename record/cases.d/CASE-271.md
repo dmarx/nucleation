@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp6214r
 title: 'Reconstruction channels in associative memory'
+short_label: "Phase-coded memory"
 statement: >-
   Reconstruction channels in a phase-coded associative memory: readdressing,
   readout suppression and deletion of a stored association all read zero at

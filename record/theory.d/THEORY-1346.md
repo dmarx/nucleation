@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvy87o
 title: 'LFP-size fields phase-lock spikes, not counts'
+short_label: "Weak fields time spikes"
 statement: >-
   In rat cortical slices with synapses blocked, extracellular fields of the
   local field potential's size, applied by an electrode, shift the membrane

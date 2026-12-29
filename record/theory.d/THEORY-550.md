@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpiqm1r
 title: 'Clustering is not epistemically superior'
+short_label: "Clustering is no truer"
 statement: >-
   Unsupervised clustering is not made epistemically superior to supervised
   classification by the absence of labels: it is sensitive to sample bias,

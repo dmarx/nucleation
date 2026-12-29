@@ -9,6 +9,7 @@ promote_when: >-
   from a superintelligence whose goals were not carefully specified.
   Whether the account is right is not asserted.
 title: 'Almost any final goal gives a superintelligent agent convergent reasons to gain power'
+short_label: "Any AI goal seeks power"
 statement: >-
   Bostrom argues that intelligence and final goals are orthogonal, so that
   more or less any level of intelligence could be joined to more or less

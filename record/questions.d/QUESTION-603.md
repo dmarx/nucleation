@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6at3h
 title: 'When is taking part in a collective unit of activity rational for a constituent, and does the answer depend on the unit being an agent?'
+short_label: "Is teamwork rational?"
 version: 1
 tags:
 - agency

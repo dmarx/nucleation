@@ -9,6 +9,7 @@ status_note: >-
   the payers cannot exit and are not party to the contract is the
   assistant's premise, the step that makes it an instance of [CLAIM-690](../claims.d/CLAIM-690.md).
 title: 'Captive-market services inside public prisons'
+short_label: "Captive prison markets"
 statement: >-
   Inside publicly operated prisons, commercial providers of
   telecommunications and video calls, commissary sales and financial

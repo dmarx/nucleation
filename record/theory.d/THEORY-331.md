@@ -17,6 +17,7 @@ promote_when: >-
   model family, cannot settle it: those restate the accounting or repeat
   one case.
 title: 'High inference volume shifts compute up front'
+short_label: "Inference shifts compute"
 statement: >-
   Counting the inference a model will serve as well as its training, the
   least-compute way to reach a fixed quality shifts toward up-front compute

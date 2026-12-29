@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2s3h6
 title: 'With V1/V2 and category-selective cortex densely sampled in the same subjects, during clearly seen images held for over a second, is content-specific gamma-band phase or amplitude coupling between them, with the evoked response removed, again brief or absent at a sensitivity that detects it elsewhere, or is it sustained for the duration of the image?'
+short_label: "Is visual sync lasting?"
 version: 1
 tags:
 - consciousness

@@ -8,6 +8,7 @@ promote_when: >-
   with Lemma 5.3 checked, confirming the three statements under
   Definitions 1.1 and 1.2.
 title: 'Metastable exit times are mass over capacity'
+short_label: "Metastable exit times"
 statement: >-
   Bovier, Eckhoff, Gayrard and Klein hold that for a reversible Markov chain
   with generically separated metastable points, minus the logarithm of the

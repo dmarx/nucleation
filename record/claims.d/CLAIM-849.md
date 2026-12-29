@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyxiwv
 title: 'Fisher spectrum sets predictive information'
+short_label: "Fisher sets info growth"
 statement: >-
   When past and future are independent given a shared parameter, the shape
   of the Fisher spectrum fixes how predictive information grows: in a

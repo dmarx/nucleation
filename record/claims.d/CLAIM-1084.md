@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdvgrf
 title: 'Demands can be compatible statically, not in time'
+short_label: "Deadlines split demands"
 statement: >-
   When demands are predicates on histories with deadlines, the sets of them
   an organization can jointly meet under its response architecture and

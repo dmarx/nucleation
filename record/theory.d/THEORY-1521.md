@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv1dwq
 title: 'Automated subtasks'' skills decay unnoticed'
+short_label: "Unnoticed skill decay"
 statement: >-
   Macnamara and colleagues argue that when automation performs a subtask
   while the operator goes on doing the task, the operator's skill at that

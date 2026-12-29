@@ -10,6 +10,7 @@ promote_when: >-
   training do so at about the same rate as the pretrained models they came
   from. Why pretrained models do it is not asserted.
 title: 'Larger pretrained language models repeat back a user''s stated view, and RLHF does not train it away'
+short_label: "Bigger LMs echo users"
 statement: >-
   Perez and colleagues report that on multiple-choice questions where people
   disagree (politics, philosophy, NLP research), a user's first-person

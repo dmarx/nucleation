@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph9g28
 title: 'Intelligence organizes ecological richness'
+short_label: "Organized richness"
 statement: >-
   Intelligence may be understood as the adaptive organization of epistemic
   ecological richness: richness is what an ecology of differentiated

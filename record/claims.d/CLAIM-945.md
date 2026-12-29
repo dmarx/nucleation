@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjmfmd
 title: 'Movement criterion misses shared perspective'
+short_label: "Drift misses shared view"
 statement: >-
   Where members interact only through answers about stimuli a shared world
   supplies, a deviation in some members' interpretation reaches the others'

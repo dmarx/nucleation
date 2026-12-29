@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpp5sty
 title: 'A stimulus''s learned attentional priority can outlast the informational or rewarding value through which it was acquired'
+short_label: "Attention outlives value"
 statement: >-
   A stimulus's learned attentional priority, acquired through its history
   of reward or informational usefulness, can persist and govern attention

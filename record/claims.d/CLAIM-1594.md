@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0eior
 title: 'Retrieval frequency prices one of four grounds for keeping an entry'
+short_label: "Four grounds for keeping"
 statement: >-
   A governed record can have four distinct grounds for keeping an entry:
   recurring economy (it is reused often enough to repay its upkeep),

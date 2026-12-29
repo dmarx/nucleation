@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp186gy
 title: 'Three entailments among five conditions'
+short_label: "Closure: 3 entailments"
 statement: >-
   For a linear coarse-graining of a linear Gaussian VAR, with an external
   target, Mori's projection, excess error against the optimal predictor over

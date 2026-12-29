@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpx4zft
 title: 'Steering gives weak, not strong, self-duality'
+short_label: "Steering: weak self-dual"
 statement: >-
   In a finite-dimensional probabilistic theory with unrestricted effects and
   local tomography, if every system can steer each of its own states from a

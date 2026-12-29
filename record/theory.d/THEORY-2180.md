@@ -13,6 +13,7 @@ promote_when: >-
   by tests of whether real networks are scale free, which bear on the
   proposal's reach and not on what the paper found.
 title: 'Growth plus preferential attachment gives k^−3'
+short_label: "Preferential attachment"
 statement: >-
   Barabási and Albert, growing a network one vertex at a time with links
   attached in proportion to degree, find a stationary power-law degree

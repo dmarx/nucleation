@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp378u2
 title: 'OTOF therapy makes infant genetic testing needed'
+short_label: "Gene-test deaf infants"
 statement: >-
   Reisinger and Cederroth (2026) argue that the FDA's approval of the OTOF
   gene therapy Otarmeni makes genetic diagnosis of infants with bilateral

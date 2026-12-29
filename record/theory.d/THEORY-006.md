@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpl293u
 title: 'InfoNCE bounds MI, never above log batch size'
+short_label: "InfoNCE ≤ log batch size"
 statement: >-
   InfoNCE is a lower bound on mutual information for every critic and can
   never exceed the log of the batch size

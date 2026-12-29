@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpye6xs
 title: 'Integration time moves optimum off criticality'
+short_label: "Subcritical sensing best"
 statement: >-
   Azizpour, Priesemann, Zierenberg and Levina show, analytically in the
   limits and by simulation between them, that in a random network of

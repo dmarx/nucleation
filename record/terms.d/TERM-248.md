@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpyqeyi
 title: 'sovereignty'
+short_label: "Sovereignty"
 statement: >-
   sovereignty, within a declared domain of governance and over a declared
   object, and which sense: effective sovereignty, where ultimate effective

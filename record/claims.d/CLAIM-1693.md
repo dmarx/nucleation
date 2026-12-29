@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvayd6
 title: 'Externalizing a capability does not settle whom it empowers'
+short_label: "Who runs codified skill"
 statement: >-
   Externalizing a capability, by documenting, codifying or automating what
   someone knows how to do, does not settle the normative character of the

@@ -14,6 +14,7 @@ promote_when: >-
   the token gap at matched scale. Wall-clock comparisons do not bear on
   the title, which is about tokens.
 title: 'Hypersphere-normalized GPT trains 4–20× faster'
+short_label: "Hypersphere speeds GPT"
 statement: >-
   In decoder-only transformers of 0.5B and 1B parameters trained on
   OpenWebText, normalizing all embeddings, hidden states and weight rows to

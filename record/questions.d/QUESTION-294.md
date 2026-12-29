@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpxjw51
 title: 'When a network''s architecture can represent a structured system''s renormalization step exactly, must training by distribution fitting make the variables it represents the system''s relevant ones?'
+short_label: "Must training find RG?"
 version: 1
 tags:
 - natural-sciences

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow073
 title: Decide whether the claim on care transfer is related to the claims
   the exchange sets beside it
+short_label: "Relate curation claim?"
 stage: specified
 delegation: human
 method:

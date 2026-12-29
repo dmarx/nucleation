@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgejbg
 title: 'How are the provenance, direction, enabling relationships and organizing criteria of political influence coupled?'
+short_label: "What couples influence?"
 version: 1
 tags:
 - society-and-governance

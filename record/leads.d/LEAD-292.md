@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbyvwu
 title: 'Read Callard''s Aspiration against the record''s self-formation and value-change questions'
+short_label: "Read Callard, Aspiration"
 stage: idea
 delegation: agent
 urgency: high

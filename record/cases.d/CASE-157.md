@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpffs67
 title: 'Boosting the vote (2014 model)'
+short_label: "Boosting the vote"
 statement: >-
   Boosting the vote: in the owner's 2014 model, voters of fixed accuracy
   drawn from Beta(2, 2) vote in a weight-averaged election, and every

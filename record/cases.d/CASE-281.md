@@ -4,6 +4,7 @@ formerly:
 - CASE-tmp07hx9
 status: Active
 title: 'Marshmallow task, reliable and unreliable adult'
+short_label: "Marshmallow test & trust"
 statement: >-
   The marshmallow task under a reliable and an unreliable experimenter:
   children who had seen an adult break a promise waited about a quarter as

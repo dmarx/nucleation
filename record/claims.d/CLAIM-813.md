@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcgvcp
 title: 'Sloppiness is not singularity'
+short_label: "Sloppy isn't singular"
 statement: >-
   Sloppiness and singularity are different properties of a statistical
   model: sloppiness is a spread of small but nonzero Fisher eigenvalues in a

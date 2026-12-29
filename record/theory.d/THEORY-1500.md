@@ -11,6 +11,7 @@ promote_when: >-
   equation (Barashenkov and Smirnov 1996, the paper's ref. 30) confirming
   the window √3 < ζ0 < π²f²/8 under the conditions the paper uses.
 title: 'Kerr solitons exist in a detuning window'
+short_label: "Kerr soliton window"
 statement: >-
   Temporal dissipative solitons in a continuously pumped Kerr
   microresonator, held by the pump against cavity loss, exist only in a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6u7m2
 title: 'GW under cosine is one global linear map'
+short_label: "Cosine GW is linear"
 statement: >-
   Under cosine similarity with unit-norm vectors, Gromov–Wasserstein with
   squared loss is transport under one global linear map of fixed Frobenius

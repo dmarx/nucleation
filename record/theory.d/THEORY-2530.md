@@ -10,6 +10,7 @@ promote_when: >-
   standard code tokenizers. Whether the account is right is not
   asserted.
 title: 'Tokenizing medical codes by their text descriptions and ontology relations improves models of health records'
+short_label: "Richer medical tokens"
 statement: >-
   Su and colleagues propose MedTok, which tokenizes each medical code by
   encoding its text description with a language model and its relations

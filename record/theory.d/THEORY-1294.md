@@ -20,6 +20,7 @@ promote_when: >-
   sterile effects and detached parts as the account says. Agreement of the
   account with intuitions about invented examples does not count.
 title: 'Constitution is inferred only abductively'
+short_label: "No-decoupling criterion"
 statement: >-
   Constitution is best inferred, and only abductively, from the failure to
   break a coupling: a set of parts constitutes a phenomenon when every cause

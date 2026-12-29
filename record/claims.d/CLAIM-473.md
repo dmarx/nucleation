@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpfw510
 title: 'Coupling induces time-scale separation'
+short_label: "Coupling-induced scales"
 statement: >-
   Coupling locally described systems necessarily induces a separation of
   time scales between their collective behaviour and their relative

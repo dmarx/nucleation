@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpwhh30
 title: 'A delusion about a chatbot is not one co-created with it'
+short_label: "Delusion about/with AI"
 between:
 - TERM-191
 - TERM-187

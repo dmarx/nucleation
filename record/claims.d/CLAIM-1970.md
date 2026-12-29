@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprq7ni
 title: 'The moment lemma in the written proofs of the STOC paper''s moment-method transfer theorems is false as stated'
+short_label: "STOC moment lemma false"
 statement: >-
   Lemma 30 of Dwork and colleagues' STOC paper (arXiv:1411.2664v3), that
   the k-th moment of a binomial proportion satisfies M_k[B(n, p)] ≤ p^k +

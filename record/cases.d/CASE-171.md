@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpir76a
 title: 'Mealybugs, Tremblaya and Moranella'
+short_label: "Mealybugs and symbionts"
 statement: >-
   Mealybugs, Tremblaya and Moranella: a bacterium inside a bacterium inside
   an insect, amino-acid pathways patched together from three genomes and

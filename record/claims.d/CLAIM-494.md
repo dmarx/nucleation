@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpybc4k
 title: 'Empathic concern aims at the other''s welfare'
+short_label: "Empathy aims at others"
 statement: >-
   Empathic concern for another produces motivation whose ultimate goal is
   the other's welfare, and it does so when perceived self–other merging is

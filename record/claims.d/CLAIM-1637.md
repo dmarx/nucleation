@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpilo6f
 title: 'The apparatus can move the joint frontier with the model fixed'
+short_label: "Apparatus moves frontier"
 statement: >-
   Two organizations using the same model, with the same cost of answering a
   question once it is supplied, can differ in which questions they can

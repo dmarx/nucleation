@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - CLAIM-tmp4o38w
 title: 'Own will is integrated, answerable commitment'
+short_label: "Own will is integrated"
 statement: >-
   An organized agent's will is its own to the degree that its operative
   commitments arise through, remain integrated with, and are answerable to

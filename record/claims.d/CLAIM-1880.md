@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8nck3
 title: 'Collective autonomy requires reproducing the capabilities through which agents govern their interdependence, and productive arrangements can erode them'
+short_label: "Group autonomy can erode"
 statement: >-
   Collective autonomy is a maintained organizational achievement in which
   heterogeneous agents develop and exercise shared capabilities while

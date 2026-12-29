@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp1j2mq
 title: 'Do records kept of each capacity a response needs identify a reserve''s readiness for a contingency or only bound it, and which verdicts that rise with readiness can they settle?'
+short_label: "Records show readiness?"
 version: 1
 tags:
 - operations-research

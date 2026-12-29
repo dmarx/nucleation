@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7jall
 title: 'Clamping a part tests its componenthood'
+short_label: "Clamping tests parts"
 statement: >-
   In a dynamical model anchored to an identified mechanism, holding one
   part's variable fixed and finding that the phenomenon persists indicates

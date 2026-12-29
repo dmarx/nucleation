@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpattzh
 title: 'Split the conjoined thesis'
+short_label: "Split conjoined theses"
 statement: >-
   A thesis that conjoins relational constitution, statistical recovery,
   transport and receivers' recovery is defeated whole by any one of its

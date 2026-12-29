@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpz825j
 title: 'Covering partitions only coarsen under GD'
+short_label: "GD only coarsens covers"
 statement: >-
   Velarde, Parra, Hashemi and Makse show that in layered networks a covering
   partition of units, units with equal colour-summed input and output

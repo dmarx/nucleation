@@ -11,6 +11,7 @@ promote_when: >-
   domain-adaptive pretraining far more cheaply. Whether the account is
   right is not asserted.
 title: 'Adding domain-specific subword sequences to a pretrained tokenizer recovers most of the gain of domain-adaptive pretraining at a fraction of its cost'
+short_label: "Subwords adapt cheaply"
 statement: >-
   Sachidananda, Kessler and Lai find that adapting a pretrained language
   model's tokenizer to a domain, by adding the subword sequences whose

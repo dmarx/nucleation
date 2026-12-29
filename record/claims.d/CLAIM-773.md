@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphedau
 title: 'Drift splits by how each feature is copied'
+short_label: "Drift splits by copying"
 statement: >-
   In a linear Gaussian restatement step, an idea's drift from its source
   splits by the part of the step each feature lies in: a contracted feature

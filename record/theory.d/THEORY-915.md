@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgos5n
 title: 'Pessimistic planning reproduces anxious avoidance'
+short_label: "Avoidance from pessimism"
 statement: >-
   In Zorowitz, Momennejad and Daw's simulations of a Markov decision
   process, an agent that evaluates actions as if it will fail to avoid

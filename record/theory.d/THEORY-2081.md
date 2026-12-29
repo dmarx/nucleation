@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsewbi
 title: 'Formal first phase never beats all-language'
+short_label: "Formal-first never wins"
 statement: >-
   Stern and colleagues find that in transformers below one billion
   parameters, spending a share of a fixed compute budget on a first phase of

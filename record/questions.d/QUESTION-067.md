@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsbq58
 title: 'For a test of pragmatic judgements, under what probe families do renderings count as operationally equivalent, so that a test of Spekkens''s generalized noncontextuality applies and not only one of the sheaf or Kochen–Specker kind?'
+short_label: "Equivalent renderings?"
 version: 5
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpgyn11
 title: 'Can a party''s ability to activate another''s genuine moral obligations constitute control over the terms of that other''s dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone''s conscientiousness?'
+short_label: "Control through duty?"
 version: 7
 history:
 - version: 6

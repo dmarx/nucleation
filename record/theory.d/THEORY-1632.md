@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpys3nq
 title: 'Relational and collective selves serve two needs'
+short_label: "Two kinds of social self"
 statement: >-
   Brewer argues that close relationships and group memberships are two
   distinct forms of social identification by which the individual self is

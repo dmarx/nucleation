@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpersh3
 title: 'Frame-relative order is coordinates, not gluing'
+short_label: "Relativity isn't gluing"
 statement: >-
   Inertial observers who disagree about temporal order differ in
   coordinates, not in a failure to glue: only spacelike-separated events

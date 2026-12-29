@@ -14,6 +14,7 @@ promote_when: >-
   correction, no more classes lose than chance gives. More per-class
   curves for hand-picked classes cannot settle it.
 title: 'Crop tolerance varies by class; some classes lose'
+short_label: "Crops cost some classes"
 statement: >-
   How much of an ImageNet image a crop must keep for its label to survive
   varies widely by class, with architectures agreeing on which classes are

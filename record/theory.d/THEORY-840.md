@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9m1g4
 title: 'V-information is estimable in high dimension'
+short_label: "V-information estimable"
 statement: >-
   When every log-likelihood a predictive family V can assign lies in [−B,
   B], the V-information estimated from N samples is within 4R_N(G_V) + 2B√(2

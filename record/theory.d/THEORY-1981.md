@@ -11,6 +11,7 @@ promote_when: >-
   of advantage (pp. 119–25, Figure 3). Whether the account is empirically
   right is not asserted.
 title: 'Repeat players make the haves come out ahead'
+short_label: "Repeat litigants' edge"
 statement: >-
   Galanter proposes that repeat players, parties that litigate often with
   low stakes in any one case and the resources to pursue long-run interests,

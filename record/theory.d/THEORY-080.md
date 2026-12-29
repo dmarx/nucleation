@@ -19,6 +19,7 @@ promote_when: >-
   rate. Evidence computed for networks outside the kernel regime cannot
   settle it, since the account is about the linearised model.
 title: 'NTK eigenvalues schedule the Occam penalty'
+short_label: "NTK sets Occam penalty"
 statement: >-
   In a linearised network with a Gaussian prior on its parameters, the Occam
   factor is a sum over the NTK's eigenvalues, so on spherical data each

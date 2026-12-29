@@ -23,6 +23,7 @@ promote_when: >-
   on whether people accept sentences ascribing emotions to groups cannot
   settle it, and neither can further thought experiments.
 title: 'Group emotion is possible, though none is shown'
+short_label: "Group emotion possible"
 statement: >-
   A group can itself be in an emotional state that is not its members'
   states in aggregation, when its distributed routines integrate the

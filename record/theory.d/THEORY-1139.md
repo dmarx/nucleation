@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe8kmr
 title: 'Learned sheaf maps top heterophilic benchmarks'
+short_label: "Learned sheaf maps win"
 statement: >-
   A graph network that learns its sheaf restriction maps from node features
   at each layer reaches the top, mostly within one standard deviation, of

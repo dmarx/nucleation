@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpct68m
 title: 'fidelity (directed transport distortion)'
+short_label: "Fidelity (distortion)"
 statement: >-
   fidelity, as graded, directed transport distortion
 version: 1

@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp2dkgx
 title: 'Does exact dynamical closure of an aggregate require a nearly decomposable block, or can a collective variable be exactly dynamically independent when no partition of the units is weakly coupled?'
+short_label: "Closure without blocks?"
 version: 1
 tags:
 - complex-systems

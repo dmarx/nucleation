@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1l3am
 title: 'Dilemma against the diachronic thesis'
+short_label: "Diachronic norms dilemma"
 statement: >-
   The diachronic thesis faces two objections: a dilemma, that read narrowly
   it fails for judgments not about any organization's continuation, such as

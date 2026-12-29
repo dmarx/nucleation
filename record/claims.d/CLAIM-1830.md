@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzg8be
 title: 'A formal result should be held apart from its mechanism interpretation, its empirical hypothesis and its normative implication'
+short_label: "Separate math from gloss"
 statement: >-
   Each substantive formal result should be stated as four distinguishable
   objects, the mathematical result, its mechanism interpretation, its

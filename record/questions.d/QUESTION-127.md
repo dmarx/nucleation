@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpm1wok
 title: 'Beyond the common-descent verdict and a Euclidean-budgeted residual on the orbits of symmetries that are diffeomorphisms of the parameters, which diagnoses of frustration among a learner''s demands survive quotienting by function-preserving symmetries, which belong only to an update geometry, and which only to a particular training organization with its optimizer?'
+short_label: "Frustration invariants?"
 version: 4
 history:
 - version: 2

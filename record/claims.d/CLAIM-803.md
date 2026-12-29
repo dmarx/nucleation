@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8h6nt
 title: 'A power law does not identify its mechanism'
+short_label: "Power laws hide causes"
 statement: >-
   A power-law distribution does not identify the mechanism that produced it,
   nor does a shared power law show a shared mechanism or universality class;

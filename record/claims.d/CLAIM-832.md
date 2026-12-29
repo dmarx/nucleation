@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpninc2
 title: 'With τ < 2 the typical event misleads'
+short_label: "Typical event misleads"
 statement: >-
   When event sizes fall as s^(−τ) with τ < 2, small events make up most of
   the count and rare large events most of the total, so the typical event

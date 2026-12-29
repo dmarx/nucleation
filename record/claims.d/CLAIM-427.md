@@ -6,6 +6,7 @@ superseded_by:
 formerly:
 - CLAIM-tmpcp1lb
 title: 'Three grades of evidence for perspectives'
+short_label: "Perspective evidence"
 statement: >-
   Evidence for the organizational-perspective framework comes in three
   grades: that different organizations produce the same ordinary behaviour,

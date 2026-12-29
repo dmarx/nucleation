@@ -13,6 +13,7 @@ promote_when: >-
   authors' example assignments is right is not asked, nor whether the
   method improves real ontologies.
 title: 'Meta-properties of rigidity, identity, unity and dependence constrain what may subsume what, and every entity instantiates a unique most general property carrying its identity criterion'
+short_label: "OntoClean constraints"
 version: 1
 warrant: interpretive
 defeated_if: >-

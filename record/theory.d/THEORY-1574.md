@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp60gwu
 title: 'Existential risk reduction is a global priority'
+short_label: "Existential risk first"
 statement: >-
   Bostrom argues that on aggregative, time-neutral views of value reducing
   existential risk is a global priority, and that it is undersupplied for

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfdw8i
 title: 'Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore'
+short_label: "Silencing kills know-how"
 version: 4
 role: thesis
 warrant: interpretive

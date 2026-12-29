@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmacjk
 title: 'Attributions as reliable as the attributing step'
+short_label: "Attribution needs checks"
 statement: >-
   A collaboration record's attributions are only as reliable as the step
   that makes them: this record attributes each contribution by quotation

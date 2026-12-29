@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp32e66
 title: 'Northstar-A and Northstar-B'
+short_label: "Northstar-A and -B"
 statement: >-
   Northstar-A and Northstar-B: same policy, same evidence, different
   escalation authority

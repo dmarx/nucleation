@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsqwu5
 title: 'Does potential measured on the conflicts an organization or an animal actually wins give the same verdicts as potential read as a disposition?'
+short_label: "Do wins show potential?"
 version: 2
 history:
 - version: 2

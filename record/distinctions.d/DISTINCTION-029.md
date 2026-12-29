@@ -8,6 +8,7 @@ status_note: >-
   in the same exchange; the interventions that tell the sides apart are
   designed, not run.
 title: 'Hostility in a conflict can be individual, collective or relational affect'
+short_label: "Three kinds of hostility"
 between:
 - TERM-192
 - CLAIM-039

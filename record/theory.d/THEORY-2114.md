@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpkc8k5
 title: 'Joint commitment falls with AI partners'
+short_label: "AI cuts joint commitment"
 statement: >-
   Cheng, Gao, Tomasello and Kushnir report that in a non-verbal coordination
   game human–human pairs show the highest joint commitment and coordination

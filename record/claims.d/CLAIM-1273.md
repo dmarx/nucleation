@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgli4k
 title: 'Credit attaches where the contribution occurred'
+short_label: "Credit each contribution"
 statement: >-
   Credit should attach to the work that was done, at the level where the
   contribution occurred, so that a claim, method, critique or revision held

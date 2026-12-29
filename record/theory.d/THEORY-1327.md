@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjdp4t
 title: 'SDT meta-evidence is cross-sectional, uneven'
+short_label: "Gaps in SDT evidence"
 statement: >-
   As Ryan and colleagues' 2022 meta-review maps it, the meta-analytic
   evidence for self-determination theory is concentrated in cognitive

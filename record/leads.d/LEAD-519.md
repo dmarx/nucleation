@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpoi2ws
 title: 'Read Beer and Di Paolo on precariousness, for whether it predicts anything the definition of an autonomous individual does not'
+short_label: "Read on precariousness"
 stage: specified
 delegation: agent
 method:

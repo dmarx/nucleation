@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpiq281
 title: 'Settle whether a fixed level and target can have several self-consistent factorizations into agents'
+short_label: "Settle agent splits"
 version: 3
 history:
 - version: 2

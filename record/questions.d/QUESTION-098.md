@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2vbup
 title: 'How do the cost of keeping a filed inferential structure current and the risk of reusing it after it has gone stale change when it is worth filing, and when does the second-occurrence rule fail in each direction?'
+short_label: "Is filing worth upkeep?"
 version: 2
 history:
 - version: 2

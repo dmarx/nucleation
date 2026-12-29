@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpyqfrf
 status: Active
 title: 'Influence alone grounds no duty to answer'
+short_label: "Influence owes no answer"
 statement: >-
   Influence over others does not by itself ground a duty to answer to them:
   a legitimate right can assign a decision to its holder, so that an owner

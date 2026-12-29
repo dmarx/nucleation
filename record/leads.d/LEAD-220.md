@@ -9,6 +9,7 @@ title: Build one model that hosts the four mechanisms of the governance leads
   and scoring apart from agreement, and test whether each is a separate requirement
   for self-correction or whether one entails the others; add a miscalibrated
   protected anchor and a slower survey of it
+short_label: "Unite governance models"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpl9349
 title: 'Build four systems matched on the ordinary course, mere coupling, unilateral dependence, coordinated adaptation and maintained conditional commitment, and test whether the probes for implicit contracts part them as predicted'
+short_label: "Test contract probes"
 version: 3
 history:
 - version: 2

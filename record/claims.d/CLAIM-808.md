@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpa8hb2
 title: 'Watanabe strata connect to hyperribbons'
+short_label: "Strata meet hyperribbons"
 statement: >-
   Watanabe's stratification of a model's parameter space connects to the
   hyperribbon account of sloppy models

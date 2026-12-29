@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbe2gh
 title: 'Hierarchy of structure is not of causation'
+short_label: "Scaling isn't causation"
 statement: >-
   Scale invariance, dependence across scales and transfer across scales are
   three properties, any of which can occur without the others, so a

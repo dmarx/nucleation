@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvka10
 title: "When do constituents' affective communications constitute a composite's own affect, rather than only moving its behaviour?"
+short_label: "What forms group affect?"
 version: 1
 tags:
 - emotion-and-affect

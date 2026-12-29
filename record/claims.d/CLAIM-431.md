@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp4d358
 title: 'Corporate remorse cannot be told from prudence'
+short_label: "Firms' remorse unclear"
 statement: >-
   A corporation's functional remorse cannot be told from prudence: any
   procedure or role duty that makes others' harms its concern was put there

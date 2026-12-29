@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8g26d
 title: 'Choice point unpassable from dynamics alone'
+short_label: "Dynamics can't bind all"
 statement: >-
   Alternative reading (a) of the constitutivism test: applied to the
   record's organizational account, Leffler's choice point cannot be passed

@@ -14,6 +14,7 @@ promote_when: >-
   them. What cannot settle it: further restatements of Harland's
   argument, or criticism of forward-looking accounts on other grounds.
 title: 'Forward-looking blame makes capacity redundant'
+short_label: "Freedom drawn from blame"
 statement: >-
   On a forward-looking justification of blame, a counterfactual capacity
   condition calibrated to what makes blaming effective is redundant: fixing

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9l8jf
 title: 'Where advertisers may protect their brands from content, creators may have a matching claim to protect their work from advertisers'
+short_label: "Creators may vet brands"
 statement: >-
   Where an advertiser and a creator confer influence on each other through
   a placement, the allocation of protective authority over that

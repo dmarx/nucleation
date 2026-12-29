@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpd6l4a
 title: 'Mixing prerequisite skills speeds learning'
+short_label: "Skill mixing saves steps"
 statement: >-
   Chen and colleagues report that at an equal total budget of training
   steps, training a language model on a mixture of a target skill's data

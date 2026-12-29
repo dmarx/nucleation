@@ -10,6 +10,7 @@ promote_when: >-
   levels are resolved toward the species and the system, an individual's
   pain counting there as instrumental.
 title: 'Value lies at the organism, the species and the ecosystem, where it is systemic, and in wild nature conflicts are resolved toward the species and the system, pain there being instrumental and a parasite a bad kind only narrowly'
+short_label: "Nature's levels of value"
 statement: >-
   Rolston holds that duties extend from sentient animals to organisms,
   species and ecosystems; that organisms are amoral normative systems with

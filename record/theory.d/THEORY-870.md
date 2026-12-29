@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9y4pc
 title: 'TM pure-awareness ratings unlinked to EEG'
+short_label: "TM ratings not in EEG"
 statement: >-
   In one study of 33 experienced Transcendental Meditation practitioners and
   33 matched controls who counted instead, the practitioners rated their

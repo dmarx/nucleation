@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp025xj
 title: 'Self-maintainers ought to keep corrigibility'
+short_label: "Duty to stay corrigible"
 statement: >-
   A self-maintaining organization ought to preserve its corrigibility
 version: 5

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2k3a9
 title: 'Observational equivalence leaves effects open'
+short_label: "Data don't fix effects"
 statement: >-
   In a structural causal model of autonomous equations, with intervention
   do(X = x) defined, as Pearl defines it, as a surgery that deletes X's own

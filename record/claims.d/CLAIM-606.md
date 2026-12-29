@@ -20,6 +20,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp5d91s
 title: 'Three ways a localized structure persists'
+short_label: "Three ways to persist"
 statement: >-
   A localized structure can persist by an internal balance that needs no
   supply, by a balance of gain and loss that needs a standing supply, or by

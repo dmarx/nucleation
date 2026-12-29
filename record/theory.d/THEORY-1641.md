@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading confirms, from §§3, 4.2, 4.6 and 6, the single-embedding optimization of a frozen model, the roughly two-hour cost per concept, its reuse across generations and same-base downstream models, and the authors' limits on shape and identity.
 title: 'One token embedding learns a concept''s gist'
+short_label: "Token keeps concept gist"
 statement: >-
   A concept can be learned from 3–5 images as one new token embedding in the
   text-encoder input space of a frozen text-to-image model, at about two

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb1jzc
 title: 'Pleasantness belongs to an encounter, not to the object encountered'
+short_label: "Pleasantness in context"
 statement: >-
   What a consummatory appraisal orders is encounters, an object under an
   organizational state, a context and a temporal extent, e = (x, s, c, τ),

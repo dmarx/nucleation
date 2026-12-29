@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5msck
 title: 'Find a field case of hyperstition with a withdrawal: a representation whose circulation is withdrawn, or stops, after what it describes has formed, with a record of whether the realization persisted'
+short_label: "Find a hyperstition case"
 version: 2
 history:
 - version: 2

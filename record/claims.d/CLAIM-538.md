@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplvc8b
 title: 'Compatible iff no holonomy exceeds tolerance'
+short_label: "Compatibility by cycles"
 statement: >-
   On a finite graph of contexts whose overlaps carry preferred real offsets
   a and tolerances δ_e ≥ 0, an assignment within every tolerance, |Dx − a| ≤

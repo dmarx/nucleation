@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpt34ma
 title: 'Superhuman AI is an ideology devaluing agency'
+short_label: "Superhuman-AI ideology"
 statement: >-
   Vallor holds that calling AI superhuman is an ideology that, by redefining
   intelligence as outperforming humans at economically valuable work,

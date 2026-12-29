@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp6gs5v
 title: 'Four ad-selection arrangements matched on ads, revenue and behaviour'
+short_label: "Four ad-selection setups"
 statement: >-
   Four arrangements deliver exactly the same advertisements, revenue and
   consumer behaviour and differ only in who selects advertisers: the

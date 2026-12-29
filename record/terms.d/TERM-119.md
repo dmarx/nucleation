@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp8deza
 title: 'shared epistemic state'
+short_label: "Shared epistemic state"
 statement: >-
   shared epistemic state, of a record kept by several collaborators: the
   publicly inspectable structure of what is on the table in an inquiry, what

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow065
 title: Decide whether the proposed manuscript on effective volition is a work
   of its own or a sequel to the organization-of-will manuscript
+short_label: "Volition paper a sequel?"
 stage: specified
 delegation: human
 method:

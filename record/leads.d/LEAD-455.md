@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5wtcv
 title: 'Read a standard treatment of kinks and topological solitons, beyond BPS solitons at critical couplings'
+short_label: "Read on kink solitons"
 version: 1
 stage: idea
 delegation: agent

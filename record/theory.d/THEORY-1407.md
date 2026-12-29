@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmcxbv
 title: 'Boolean CSP connectivity: P or PSPACE-complete'
+short_label: "Boolean CSP connectivity"
 statement: >-
   Gopalan, Kolaitis, Maneva and Papadimitriou show that, for Boolean
   constraint languages with constants, deciding whether two solutions are

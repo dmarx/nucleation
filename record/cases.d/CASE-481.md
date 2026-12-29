@@ -7,6 +7,7 @@ status_note: >-
   A's report of Campbell (2003, [LIT-3967](../literature.d/LIT-3967.md)), registered and not read;
   unverified until read.
 title: 'Social Security building the participation of the seniors who sustain it'
+short_label: "Social Security seniors"
 statement: >-
   Social Security in the United States, as A reports Campbell (2003): the
   program helped develop the political participation of senior citizens,

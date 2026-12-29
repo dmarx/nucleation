@@ -15,6 +15,7 @@ promote_when: >-
   largest keeps general ability and edit success above unrestrained
   sequential editing.
 title: 'Edit condition-number growth degrades models'
+short_label: "Edits ill-condition LLMs"
 statement: >-
   On Ma and colleagues, in sequential single-fact editing of a transformer
   MLP output matrix, the growth of the edited matrix's condition number with

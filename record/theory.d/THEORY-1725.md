@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - THEORY-tmp0usde
 title: 'Structure measures alone link models to process'
+short_label: "Team models (dup)"
 statement: >-
   DeChurch and Mesmer-Magnus (2010) find, across 23 studies, that similarity
   of team members' mental models predicts team process only when it is

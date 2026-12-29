@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow111
 title: Decide whether the measured model soups are enough to move the averaging-is-feature-averaging
   claim out of Proposed
+short_label: "Soup evidence enough?"
 stage: specified
 delegation: human
 method:

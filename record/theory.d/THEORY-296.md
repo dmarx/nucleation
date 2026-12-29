@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpztbz7
 title: 'No sustained posterior–visual synchronization'
+short_label: "No sustained visual sync"
 statement: >-
   In a preregistered multimodal test with clearly seen images,
   category-selective posterior cortex showed no sustained content-specific

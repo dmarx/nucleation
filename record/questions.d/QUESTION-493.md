@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpo8ddc
 title: 'What does it take for a learning system to know something, as distinct from storing the information, believing it, or producing the right answer, and where in a system that samples, adapts at test time, uses a verifier or calls a tool does the knowing sit?'
+short_label: "When does a model know?"
 version: 1
 tags:
 - epistemology

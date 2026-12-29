@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7qr7y
 title: 'Kind-sharing is not rendering'
+short_label: "Same kind isn't fidelity"
 statement: >-
   Sharing a kind and being a rendering are different relations: kind-sharing
   is symmetric and says what is to be preserved, while fidelity belongs to a

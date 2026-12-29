@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpabj0z
 title: 'Comply and support may be one duty'
+short_label: "Two civic duties as one"
 statement: >-
   The duties to comply with a justified rule and to support the institution
   that administers it may be one duty, as Rawls's natural duty treats them,

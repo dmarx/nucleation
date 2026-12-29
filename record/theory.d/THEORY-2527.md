@@ -10,6 +10,7 @@ promote_when: >-
   the number of blocks, found exactly by dynamic programming. Whether
   the account is right is not asserted.
 title: 'Bayesian Blocks finds the optimal partition of a series into blocks of data-determined width'
+short_label: "Optimal time-series bins"
 statement: >-
   Scargle and colleagues propose representing a sequential data series
   by a piecewise-constant model whose blocks have unequal widths set by

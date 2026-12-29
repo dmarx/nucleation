@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpklms4
 title: 'Integration is a variable addressed as the whole''s'
+short_label: "Unity members recognize"
 statement: >-
   What marks a plurality of pseudo-selves as integrated, rather than an
   ecosystem, is not a regenerated whole-level slow variable but one its

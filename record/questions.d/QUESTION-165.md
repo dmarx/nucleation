@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbqvmq
 title: "On the Random Hierarchy Model, is the number of examples a deep network needs set by when patch-label correlations become detectable, or by the size of the grammar, once the two are separated by moving the correlations with n_c, m and L fixed?"
+short_label: "Correlation or grammar?"
 version: 1
 tags:
 - learning-theory

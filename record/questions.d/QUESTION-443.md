@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0eghp
 title: 'Does a chat model''s position along a persona axis follow the latest user message in conversations with human users not chosen by domain, and does its previous position add to the prediction once the message is known, so that a sequential model of persona position predicts held-out trajectories better than both an episode-fixed persona and independent per-turn draws?'
+short_label: "Do users steer persona?"
 version: 2
 history:
 - version: 1

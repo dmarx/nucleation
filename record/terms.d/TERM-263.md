@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp19cnn
 title: 'exogenous adaptation'
+short_label: "Exogenous adaptation"
 statement: >-
   exogenous adaptation: a response fitted to an environment that the
   response does not itself change, so that whether it is apt can be judged

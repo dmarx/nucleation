@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxrn16
 title: 'Forgetting the start is not degradation'
+short_label: "Forgetting isn't decay"
 statement: >-
   Retaining information about where a Markov chain started and staying close
   to the starting distribution are different properties: a chain can forget

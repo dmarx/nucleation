@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpizns9
 title: 'Pragmatic fidelity preserves later conditioning'
+short_label: "Fidelity as conditioning"
 statement: >-
   Pragmatic fidelity is approximate preservation of the ways an utterance
   conditions, transforms and constrains later interpretation and

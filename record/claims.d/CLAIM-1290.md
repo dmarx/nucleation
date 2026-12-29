@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk6kcf
 title: 'Code citations resolve to the current version'
+short_label: "Citations track latest"
 statement: >-
   In a luria record a citation by code, read on the branch or from another
   record, resolves to the entry's current version and not to the version

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8jh70
 title: 'Relapse can be a dormant regime reinstated by re-encountering an external memory'
+short_label: "Relapse as reinstatement"
 statement: >-
   What persists of an addictive regime between encounters can be internal
   (learned sensitivities and dispositions), external (content, cues and

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpgk8nb
 title: 'Reasoning data in pretraining beats more SFT'
+short_label: "Early reasoning data"
 statement: >-
   Akter and colleagues find that replacing a fifth of an 8B language model's
   general pretraining data with reasoning-style data raises its accuracy

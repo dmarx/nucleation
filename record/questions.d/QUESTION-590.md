@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpeozpd
 title: 'How can an organization stay receptive to what becomes significant now without losing its capacity to pursue what it recognizes as significant across time?'
+short_label: "Can pursuit stay open?"
 version: 1
 tags:
 - self-governance

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7y7fk
 title: 'BPNSFS items group by keying, not need'
+short_label: "Need items follow keying"
 statement: >-
   In eight samples pooled to 3,692 respondents, the covariance of the BPNSFS
   items is organized more by item keying than by need: factors sharing a

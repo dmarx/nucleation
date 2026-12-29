@@ -35,6 +35,7 @@ promote_when: >-
   the percept in place, and anaesthesia or sleep data, which the review
   itself calls consistent with all four leading theories.
 title: 'Consciousness is global neuronal ignition'
+short_label: "Global neuronal ignition"
 statement: >-
   Perceptual consciousness is global availability: a content becomes
   conscious when the activity it drives into a core of long-range hub

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphgxfm
 title: 'A concern can sustain intense political mobilization without the mobilization realizing it'
+short_label: "Outrage isn't redress"
 statement: >-
   The same political concern (corruption, insecurity, institutional
   dysfunction) can generate salience for several processes, only some of

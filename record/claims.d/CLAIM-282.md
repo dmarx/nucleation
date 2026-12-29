@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppy0ey
 title: 'Self-grant bans do not stop self-amplification'
+short_label: "Grant loops self-amplify"
 statement: >-
   Forbidding self-granting does not stop an operator from amplifying its own
   authority: under damped recursive delegation, reciprocal and cyclic grants

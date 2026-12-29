@@ -15,6 +15,7 @@ promote_when: >-
   interactive-versus-observational contrasts, or conceptual arguments
   about what interaction is, cannot settle it.
 title: 'Interaction effects are mostly social effects that need no interaction'
+short_label: "Interaction adds little"
 statement: >-
   Schönherr and Westra argue that contrasting interactive with
   observational conditions does not isolate an effect of interaction,

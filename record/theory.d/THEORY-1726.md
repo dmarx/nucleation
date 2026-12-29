@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0xnw6
 title: 'Ontology changes need argued board approval'
+short_label: "Argued ontology changes"
 statement: >-
   Tempich, Pinto, Sure and Staab (2005) propose that a shared ontology be
   evolved by a control board that admits a change only once arguments have

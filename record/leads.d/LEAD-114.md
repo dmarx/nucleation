@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpjnlxv
 title: 'Learn a non-abelian task with no matrix representation imposed, and recover its irreducibles from the weights without supplying the group, or show them unrecoverable'
+short_label: "Recover group irreps"
 version: 3
 history:
 - version: 2

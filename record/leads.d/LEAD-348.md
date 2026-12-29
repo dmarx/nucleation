@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0nqmw
 title: 'Compare an open-ended research task with no capture mechanism, an ordinary notes document and a structured record of questions with review, for interruptions, resumption, retained questions, later learning and felt control'
+short_label: "Test question capture"
 version: 2
 history:
 - version: 2

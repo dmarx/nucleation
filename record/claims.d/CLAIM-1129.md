@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpl3ubq
 title: 'The 2005 Nationals do not continue the Senators'
+short_label: "Nationals not Senators"
 statement: >-
   The 2005 Washington Nationals are not a case of a collective counted as
   continuing another with no causal path between their organizations: no

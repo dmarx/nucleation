@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppkmq0
 title: 'Political timescales are not merely nested'
+short_label: "Timescales set authority"
 statement: >-
   In a political collective, components that change at different speeds
   (attention, coalitions, elected terms, administrative careers, law and

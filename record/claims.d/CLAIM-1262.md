@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpcet1g
 title: 'Mobilization scaled by tolerance and horizon'
+short_label: "Mobilize by error budget"
 statement: >-
   An organization's corrective mobilization can be scaled by its
   tolerance and horizon rather than by the bare size of a discrepancy:

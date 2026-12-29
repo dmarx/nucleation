@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpdtd6m
 title: 'Nothing simple identifies a productive nucleus'
+short_label: "Productive nuclei"
 statement: >-
   Neither persistence nor yields nor minimal sets identify a productive or
   generative nucleus: the committor ignores how long a state persists, two

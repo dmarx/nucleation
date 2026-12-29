@@ -11,6 +11,7 @@ promote_when: >-
   answering and multi-session conversation. Whether the account is right is
   not asserted.
 title: 'A language model can page its own context like virtual memory'
+short_label: "LLM virtual memory"
 statement: >-
   Packer and colleagues propose that a language model with a fixed context
   window can be given an effectively larger one by a memory hierarchy on the

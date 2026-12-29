@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphwztt
 title: 'Frijda characterizes emotion as action readiness with control precedence'
+short_label: "Frijda on emotion"
 statement: >-
   Frijda, Ridderinkhof and Rietveld characterize emotion as action
   readiness: actual preparations for action, not representations of

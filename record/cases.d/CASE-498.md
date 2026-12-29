@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmphll8a
 title: 'Pre-registration: realized perspectives against a shared driver'
+short_label: "Perspective vs driver"
 version: 1
 standing: stipulated
 kind: proposed-study

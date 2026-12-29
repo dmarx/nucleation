@@ -18,6 +18,7 @@ promote_when: >-
   their wording or in how they are applied, than rules meeting fewer.
   Cases picked after the fact because a rule changed cannot settle it.
 title: 'Radial categories change as they are applied'
+short_label: "Categories change in use"
 statement: >-
   Organizational categories are radially structured, so applying them to
   nonprototypical cases extends and changes them; this is one source of

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpoj45s
 title: 'Behavioral addiction is an affective regime that reproduces the conditions of its own precedence'
+short_label: "Addiction as a regime"
 version: 2
 role: thesis
 warrant: interpretive

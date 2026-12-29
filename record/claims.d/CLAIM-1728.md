@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6fq1m
 title: 'Engineering a more effective will is not engineering a better one: acquired organization can raise a demand''s efficacy while weakening the capacity to challenge it'
+short_label: "Strong will isn't better"
 statement: >-
   Acquired organization can increase the practical efficacy of a demand
   while reducing the capacity to recognize, challenge, suspend or

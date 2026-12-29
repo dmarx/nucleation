@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp13a2u
 title: 'Oseledets and drift hold with no curvature'
+short_label: "Drift without curvature"
 statement: >-
   For a log-integrable linear cocycle over an ergodic probability-preserving
   system, vectors grow at finitely many exponential rates along an invariant

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdt857
 title: 'Blackwell measures ideal, not real, receivers'
+short_label: "Blackwell's ideal reader"
 statement: >-
   Blackwell's order measures what an ideal decision-maker could do, not what
   a given receiver can reconstruct, and the line's claims that a rendering

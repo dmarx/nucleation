@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbkgep
 title: 'Decide whether the record individuates the Game of Life block and eater, so that the Life constructions meet both halves of the answer to the achievement question'
+short_label: "Is a Life block a unit?"
 version: 2
 history:
 - version: 2

@@ -9,6 +9,7 @@ promote_when: >-
   (6/(n∫f'²))^(1/3), and proposes the normal-reference rule of about
   3.49 s n^(−1/3). Whether the account is right is not asserted.
 title: 'The histogram bin width that minimizes integrated mean squared error shrinks as the cube root of the sample size and is set by the roughness of the density'
+short_label: "Cube-root histogram bins"
 statement: >-
   Scott finds that the asymptotic integrated mean squared error of a
   histogram of n observations with bin width h is minimized at h* =

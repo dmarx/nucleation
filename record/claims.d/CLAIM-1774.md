@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpl1apn
 title: 'Engineering how an organization can investigate and revise its will-organization is distinct from engineering the efficacy of the demands it now maintains'
+short_label: "Will: revision vs power"
 statement: >-
   Engineering the relations through which an organization can investigate,
   contest and revise its own will-organization is distinguishable from

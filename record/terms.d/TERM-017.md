@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpi2xog
 title: 'precedence, jurisdiction and suspension'
+short_label: "Precedence, jurisdiction"
 version: 1
 tags:
 - agency

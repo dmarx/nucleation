@@ -9,6 +9,7 @@ status_note: >-
   [CLAIM-2038](CLAIM-2038.md). It rests on a reading ([THEORY-2687](../theory.d/THEORY-2687.md)) that is
   Proposed, and its cost, stated in the body, is not yet weighed.
 title: 'Each persistence profile is a kind of individual with its own principle of identity, so an organization cannot change its profile and remain itself'
+short_label: "Persistence as essence"
 statement: >-
   If the combinations of TERM-071's kinds of persistence are kinds of
   individual in the full sense, each supplying a principle of identity,

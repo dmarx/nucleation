@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppwjei
 title: 'Constant outcome kernels need item-blind readers'
+short_label: "Constant kernel may fail"
 statement: >-
   Over a finite class of items with finite judgement outcomes, a constant
   outcome kernel fits every item only when the target readers' averaged

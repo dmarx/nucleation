@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8s1ry
 title: 'Abstraction is not enclosure'
+short_label: "Abstraction vs enclosure"
 statement: >-
   Hiding an artifact's or an argument's internals so that ordinary use need
   not inspect them (abstraction) is distinct from leaving no way to recover

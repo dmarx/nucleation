@@ -13,6 +13,7 @@ promote_when: >-
   operator's counterfactual effect on the image. More GPT-4V win rates on
   the same unreported sample do not meet it.
 title: 'LoRA turn schedule matters, not just shares'
+short_label: "LoRA turn timing matters"
 statement: >-
   When several LoRAs take turns over one denoising trajectory, each given
   the same share of steps, the result depends on the schedule and not only

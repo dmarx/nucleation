@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppc921
 title: 'Finite beta–Bernoulli undercounts the IBP'
+short_label: "Finite IBP undercounts"
 statement: >-
   In the finite beta–Bernoulli feature model with prevalences Beta(α/K, 1),
   the expected number of occupied features among N objects is K(1 −

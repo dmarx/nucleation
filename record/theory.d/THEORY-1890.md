@@ -13,6 +13,7 @@ promote_when: >-
   from the interpolated or averaged features by as much as the endpoints'
   features differ from each other.
 title: 'Fine-tunes from one start interpolate features'
+short_label: "Fine-tune features blend"
 statement: >-
   Zhou, Chen, Chen, Zhang and Yan: networks fine-tuned on different tasks
   from one pretrained checkpoint, though not linearly connected in loss,

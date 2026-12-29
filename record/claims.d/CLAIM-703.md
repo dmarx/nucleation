@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd6uxt
 title: 'Manipulation can create a genuine obligation'
+short_label: "Manipulated duties bind"
 statement: >-
   One party can wrongfully bring about circumstances in which another incurs
   a genuine obligation, so that the second does right in discharging it and

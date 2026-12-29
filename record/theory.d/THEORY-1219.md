@@ -15,6 +15,7 @@ promote_when: >-
   divergent genes, or if its essential-amino-acid output does not depend
   on host precursors.
 title: 'Buchnera''s metabolism interlocks with the aphid''s'
+short_label: "Buchnera needs its aphid"
 statement: >-
   Buchnera's metabolism interlocks with its aphid host's: it makes the
   essential amino acids its host cannot from host-supplied glutamate and

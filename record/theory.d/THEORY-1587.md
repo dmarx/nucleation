@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9511r
 title: 'Rodent trauma passes via sperm RNA'
+short_label: "Trauma via sperm RNA"
 statement: >-
   Jawaid and Mansuy argue that in rodents parental trauma, stress and drugs
   pass behavioural phenotypes to offspring through the germline, with

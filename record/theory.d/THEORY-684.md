@@ -16,6 +16,7 @@ promote_when: >-
   it: whether the difference lies in self-experience or in how people
   describe it is exactly what testimony cannot separate.
 title: 'Narrativity isn''t needed for a good life'
+short_label: "Good life without story"
 statement: >-
   Experiencing oneself as a self that was there in the further past, seeking
   pattern in one's life, fitting it to a story and falsifying it in the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjdbth
 title: 'Rule-breaking Airbnbs are 0.16% of London homes'
+short_label: "Airbnb rule-breakers few"
 statement: >-
   In London in 2018, Airbnb listings that were possibly breaking the
   90-night short-let cap, defined as entire homes offered for more than 180

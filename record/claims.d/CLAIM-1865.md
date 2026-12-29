@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0dwr1
 title: 'Commercial selection favors questions with purchasable answers'
+short_label: "Sellable answers favored"
 statement: >-
   A commercially organized encounter environment continually foregrounds
   questions whose answers can be sold (which product to buy, which service

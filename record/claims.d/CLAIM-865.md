@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5hyz1
 title: 'Withdrawal cost is fragility times worth'
+short_label: "Support withdrawal cost"
 statement: >-
   Where a support acts on an assembly only by changing its transition rates
   and is withdrawn for good, the drop in the chance of completing when it is

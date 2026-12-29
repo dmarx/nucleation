@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpn8j1j
 title: 'Failing to persuade does not show worthlessness'
+short_label: "Unproven isn't worthless"
 statement: >-
   Where the evidence that would justify authorizing an inquiry can only be
   produced with resources that need the authorization, the dependency is

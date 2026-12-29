@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpqfgap
 title: 'Rightful power: restriction, answerability and rights'
+short_label: "Rightful power"
 version: 3
 date: '2026-12-02'
 history:

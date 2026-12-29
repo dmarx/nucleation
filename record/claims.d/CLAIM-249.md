@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt76qw
 title: 'Same character is relative to correspondence'
+short_label: "Characters need matching"
 statement: >-
   Comparing characters across realizations needs one group identified on
   both, which is fixed only up to automorphism, and automorphisms permute

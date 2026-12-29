@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpv7rgf
 title: 'Estimate per-step kernels from several independent retellers per generation on held-out and perturbed inputs, in a metric fixed beforehand, and predict end-to-end drift'
+short_label: "Predict retelling drift"
 version: 2
 history:
 - version: 2

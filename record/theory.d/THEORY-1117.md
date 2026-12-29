@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuy1kb
 title: 'Hyperbolic discounting yields bargaining interests'
+short_label: "Bargaining interests"
 statement: >-
   Ainslie proposes that self-control over time needs no faculty of will:
   hyperbolic discounting makes preferences that dominate at different

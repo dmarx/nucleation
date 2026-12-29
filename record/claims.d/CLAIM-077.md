@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplxhnv
 title: 'Admissible transport keeps distinctions apart'
+short_label: "Transport bars collapse"
 statement: >-
   A transport is admissible only if it keeps specified observable
   distinctions apart, which excludes trivial collapse by construction

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfls41
 title: 'No certification without a null'
+short_label: "Certifying needs a null"
 statement: >-
   Evidence that a system has learned a distinction certifies it only when
   scored against what the same measure shows with no learning, a null; a

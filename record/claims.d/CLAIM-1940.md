@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0awtw
 title: 'Conferral is a mechanism of individuation, justice a constraint on it, and alignment the maintenance of justice through it'
+short_label: "Conferral individuates"
 statement: >-
   Through repeated conferral agents make one another's contributions
   consequential and develop relationships of trust, specialization and

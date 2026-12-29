@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpstm9o
 title: 'Ill-structured problems need no new mechanisms'
+short_label: "Ill problems, old tools"
 statement: >-
   Ill structured problems can be handled by an alternation between a solver
   working on a problem that is well structured at each moment and a

@@ -12,6 +12,7 @@ promote_when: >-
   presented as removing the need for represented norms. Whether the
   account is true is not what this asks.
 title: 'Segundo-Ortin holds that norms shape affordance perception through a socially educated intention held as habit, not through represented norms'
+short_label: "Norms educate intention"
 statement: >-
   Segundo-Ortin holds that socio-cultural norms shape which affordances an
   agent perceives by educating which affordances it seeks, not only where

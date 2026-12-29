@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkss5r
 title: 'Commitment alone is not Regime B'
+short_label: "Precommitment can fail"
 statement: >-
   Scoring operators on predictions committed before the evidence is not by
   itself Regime B: in the linearized operator model the coupling of

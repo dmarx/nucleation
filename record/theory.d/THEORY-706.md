@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeogx6
 title: 'PID atoms are Möbius inverses of redundancy'
+short_label: "PID via Möbius inversion"
 statement: >-
   Any redundancy function defined on the lattice of antichains of sources,
   ordered so that a collection precedes another when every source of the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4uhs6
 title: 'As the number of stimuli grows, do the task-averaged readout identities with white-noise tasks have a non-degenerate population form, with (1/M²)Tr(K̂_X K̂_Y) converging to the Hilbert–Schmidt inner product of the kernel operators, and at what rate when the regularizer is estimated?'
+short_label: "Readouts in the limit?"
 version: 1
 tags:
 - representation-learning

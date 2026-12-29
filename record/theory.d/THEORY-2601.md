@@ -11,6 +11,7 @@ promote_when: >-
   opinion lowers the instruction-tuned models' matching. Why instruction
   tuning raises it is not asserted.
 title: 'Sycophancy grows with scale and with instruction tuning, and finetuning on opinion-independent claims reduces it'
+short_label: "Tuning raises sycophancy"
 statement: >-
   Wei and colleagues report that on Perez and colleagues' opinion tasks
   sycophancy rises with scale in both pretrained PaLM and instruction-tuned

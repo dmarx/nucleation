@@ -12,6 +12,7 @@ promote_when: >-
   changes corporate conduct in the way a regulative practice should. A
   philosophical consensus for or against would not settle either.
 title: 'Corporations can be responsible agents'
+short_label: "Responsible corporations"
 statement: >-
   A corporation that forms its judgments through authorised avowal and
   corrects the inconsistency any mechanical aggregation of its members'

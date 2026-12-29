@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0ncly
 title: 'Show your work, for educators'
+short_label: "Show your LLM work"
 statement: >-
   Just show your work is also a proposal for educators: students will use
   LLMs anyway, and a record of the collaboration that keeps which

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpn754o
 title: 'Governance heuristics allocate authority'
+short_label: "Governance heuristics"
 statement: >-
   Beside heuristics that select what to do there are governance heuristics,
   learned priors over which perspective or procedure determines what to do;

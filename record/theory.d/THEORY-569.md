@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkyq9b
 title: 'Coherence explanatory power favours richer sets'
+short_label: "Richer sets explain more"
 statement: >-
   Measured as the contrast between a set of explanantia's CohOG+ coherence
   with the explanandum and with its negation, explanatory power satisfies

@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading confirms, from Table 1 and §4.1, the personalization times, the CLIP-I, DINO and face-similarity ranking of the five methods, and the stated training budget.
 title: 'Stacked ID embeddings personalize in seconds'
+short_label: "Stacked ID embeddings"
 statement: >-
   A tuning-free personalization model for SDXL, trained once on an
   ID-grouped dataset for two weeks on 8 A100s, stacks embeddings of several

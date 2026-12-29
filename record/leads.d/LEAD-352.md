@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp643he
 title: 'Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts'
+short_label: "Formalize susceptibility"
 version: 2
 history:
 - version: 2

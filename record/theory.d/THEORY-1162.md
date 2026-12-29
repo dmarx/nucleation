@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpncu1p
 title: 'Cavity solution destabilizes at ρ² = S*/R*'
+short_label: "Cavity instability point"
 statement: >-
   In a consumer-resource model whose species-resource benefits and impacts
   have correlation rho, the replica-symmetric cavity fixed point loses

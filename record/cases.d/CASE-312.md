@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp7zt9v
 title: 'Incumbent authority against evidence'
+short_label: "Incumbency vs evidence"
 statement: >-
   Share-dependent advantage under interpretation-independent scoring: in the
   replicator walk for two processes with a separate interpretation field

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsrgse
 title: 'Which published models of concept combination reproduce overextension by dropping conjunction-as-meet, and which by dropping an order-preserving membership weight?'
+short_label: "Overextension from what?"
 version: 2
 history:
 - version: 2

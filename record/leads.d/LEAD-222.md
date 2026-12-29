@@ -7,6 +7,7 @@ title: Measure, in one institution with a documented history of a governing rule
   and of the practice it governs, how fast the practice settles after the rule
   changes against how often the rule is revised, to test whether the rule is a
   slow variable in the sense of rate differences
+short_label: "Test if rules are slow"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9in65
 title: 'Equilibrium may be a stabilized query–answer pair'
+short_label: "Equilibrium as Q&A pair"
 statement: >-
   A regulatory equilibrium may be the stabilization of a mutually
   reinforcing question–answer relationship rather than the discovery of an

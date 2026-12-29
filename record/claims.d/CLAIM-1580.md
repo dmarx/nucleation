@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuhaz6
 title: Intelligence is a model of how inquiry moves its questions
+short_label: "Intelligence as forecast"
 statement: >-
   Intelligence is the property of possessing a model that maps, to low
   error, the current distribution of questions an inquiry reaches to the

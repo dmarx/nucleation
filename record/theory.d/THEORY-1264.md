@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjzj2n
 title: 'Escape barriers are bracketed by entropy'
+short_label: "Entropy brackets escape"
 statement: >-
   Far from equilibrium, the weak-noise escape rate from an attractor goes as
   the exponential of minus system size times a barrier in the

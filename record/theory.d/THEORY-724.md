@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8dvpa
 title: 'Destabilization by switching needs non-normality'
+short_label: "Switching instability"
 statement: >-
   For a linear system du/dt = A(t)u, non-normality is necessary for time
   dependence to destabilize an operator that is uniformly stable at every

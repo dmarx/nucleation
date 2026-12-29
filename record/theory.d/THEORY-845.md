@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg79sv
 title: 'Propaganda works best via the smallest studies'
+short_label: "Small-study propaganda"
 statement: >-
   In Weatherall, O'Connor and Bruner's network model a policy maker's
   credence depends on the evidence it has received only through the total

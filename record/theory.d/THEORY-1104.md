@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfoo2c
 title: 'Asgard is the largest eukaryotic gene source'
+short_label: "Asgard is top gene donor"
 statement: >-
   In Tobiasson, Luo, Wolf and Koonin's constrained-tree survey of widespread
   eukaryotic protein families, Asgard archaea are the largest single

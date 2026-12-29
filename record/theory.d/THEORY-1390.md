@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeo94c
 title: 'Flexure freedom–constraint pairs fall in 50 types'
+short_label: "Fifty flexure types"
 statement: >-
   Hopkins (2010) holds that all freedom–constraint space pairs of a
   flexure-guided rigid body fall into 50 types, that only those whose

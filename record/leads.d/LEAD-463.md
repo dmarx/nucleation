@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8gugi
 title: 'Validate the eight candidate leading indicators of unhealthy institutional development against independently assessed outcomes'
+short_label: "Test signs of capture"
 version: 1
 stage: idea
 method:

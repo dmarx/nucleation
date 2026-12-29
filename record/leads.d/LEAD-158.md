@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpt1nhh
 title: 'Read the works on the objectivity of relational norms, with Leffler on constitutivism as the adversarial test'
+short_label: "Read on norm objectivity"
 version: 2
 history:
 - version: 2

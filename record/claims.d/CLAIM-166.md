@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpkdc9t
 title: 'Microbiome can drive behaviour; human data modest'
+short_label: "Microbiome can drive us"
 statement: >-
   A lower-level collective within the composite person, such as the gut
   microbiome, can at times drive higher-level behaviour and even experience:

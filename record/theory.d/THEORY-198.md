@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpc8tc8
 title: 'Info-preserving blocks keep couplings short-range'
+short_label: "Lossless RG stays local"
 statement: >-
   For a finite-range lattice Hamiltonian, a block coarse-graining that keeps
   all the mutual information the block shares with the system beyond a

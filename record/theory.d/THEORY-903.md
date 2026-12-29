@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7wa5n
 title: 'Dropping safety behaviours lowers symptoms'
+short_label: "Safety behaviours hurt"
 statement: >-
   In a 2026 meta-analysis of standalone safety-behaviour manipulations
   outside exposure, mostly with young non-clinical or subclinical adults and

@@ -10,6 +10,7 @@ promote_when: >-
   it, and that relationships matter to duties through the dependencies they
   create. Whether the account is right is not asserted.
 title: 'The core of care ethics is a dependency principle that grounds duties in being well placed to meet another''s important interest'
+short_label: "Dependency principle"
 statement: >-
   Collins argues that care ethics has a defensible core that can be stated
   as a dependency principle: if an important interest of another is unmet

@@ -16,6 +16,7 @@ promote_when: >-
   which a model confabulates or is talked past a refusal cannot settle it,
   since both accounts predict that they happen.
 title: 'Chat models follow narrative, not fixed truth'
+short_label: "Chat models track story"
 statement: >-
   Trained, instruction-tuned and preference-tuned chat models keep the
   nature of the idealized fiction machine: what they assert follows the

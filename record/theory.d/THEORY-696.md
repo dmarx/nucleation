@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzaqyd
 title: 'Pooling under multiplicative noise boosts growth'
+short_label: "Pooling boosts growth"
 statement: >-
   Under multiplicative noise, members that pool their resources and split
   them equally every step each grow faster in the long run than they would

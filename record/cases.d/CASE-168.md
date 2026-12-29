@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpa087v
 title: 'Monocercomonoides'
+short_label: "Monocercomonoides"
 statement: >-
   Monocercomonoides: a eukaryote that lost its mitochondrion entirely after
   the organelle's essential jobs were removed in steps, its Fe–S cluster

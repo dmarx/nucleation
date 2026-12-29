@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - TERM-tmpc9uv8
 title: 'domination'
+short_label: "Domination"
 statement: >-
   domination, of a party within an arrangement, relative to a declared
   standard of answerability: an agent's or role's capacity, used or not, to

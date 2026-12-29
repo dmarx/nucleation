@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpu1fef
 title: 'Keeping an entry costs its retrieval, not only its storage'
+short_label: "Kept entries cost search"
 statement: >-
   Keeping an entry costs its retrieval, not only its storage: retired and
   superseded entries still add to the cost of retrieval and lower

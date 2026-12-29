@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmppgkuw
 title: 'Sort attempted gradual reforms by which capabilities were still present when they began'
+short_label: "Sort reforms by capacity"
 stage: idea
 method:
 - empirical

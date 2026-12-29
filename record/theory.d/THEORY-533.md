@@ -16,6 +16,7 @@ promote_when: >-
   Congress reasserts purpose control. Commentary on a single shutdown
   cannot settle it.
 title: 'Selective shutdown pay hands the President power'
+short_label: "Shutdown pay as power"
 statement: >-
   When a President can end a funding lapse selectively, paying the parts of
   government he favours from funds named by no appropriation, a shutdown

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpevmkz
 title: 'Base category, not global sections, fixes logic'
+short_label: "Base category sets logic"
 statement: >-
   For any presheaf of propositions over a small category of contexts, a
   sieve-valued valuation satisfies the generalized functional-composition

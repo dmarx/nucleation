@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpcr47n
 title: 'Write up constraint accumulation as stored work as a bounded paper, with the search for its precursors'
+short_label: "Write stored-work paper"
 version: 1
 stage: idea
 delegation: agent

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpvpzy0
 title: 'fidelity (observational equivalence)'
+short_label: "Fidelity (observational)"
 statement: >-
   fidelity, as observational equivalence over response trajectories
 version: 1

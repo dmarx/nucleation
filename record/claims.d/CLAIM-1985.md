@@ -9,6 +9,7 @@ status_note: >-
   a reading would ground it or show the schemes do not move the cost off
   the learner.
 title: 'The resources that make a system correctable need not be held by the system'
+short_label: "Shared correction memory"
 statement: >-
   What a system must keep to support a declared family of corrections can
   be split between the system and others: part of the revision-enabling

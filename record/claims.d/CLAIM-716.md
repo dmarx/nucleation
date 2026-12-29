@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmp3t16f
 status: Active
 title: 'A breach can give leverage over its resolution'
+short_label: "Breach gives leverage"
 statement: >-
   A breach can lower the injured party's position if it refuses to settle,
   so that the breaching party gains leverage over the resolution of its own

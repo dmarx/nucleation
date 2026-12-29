@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp8nuak
 title: 'potential consequentiality'
+short_label: "Potential consequence"
 statement: >-
   potential consequentiality: of a difference between two configurations,
   to a party, the extent to which that difference could come to produce a

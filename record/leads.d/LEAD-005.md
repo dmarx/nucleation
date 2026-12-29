@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpe9tzc
 title: 'Reproduce a known result on the thermodynamics of prediction without feedback, as the first milestone toward asking which memory a costed agent with feedback keeps'
+short_label: "Check nostalgia bound"
 version: 2
 history:
 - version: 2

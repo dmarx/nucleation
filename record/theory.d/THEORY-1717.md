@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyuy3t
 title: 'Mature helminths make hosts easier prey'
+short_label: "Helminths expose hosts"
 statement: >-
   Hafer-Hahmann's phylogenetic meta-analysis of 1,635 observations on
   trophically transmitted helminths finds that mature parasites consistently

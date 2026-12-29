@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfwwfy
 title: 'High-D concentration matters for active matter'
+short_label: "Active matter in high D"
 statement: >-
   Concentration of measure, such as a Gaussian vector's concentration on a
   thin annulus, is an important consideration in modelling a deep network's

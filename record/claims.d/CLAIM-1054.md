@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9o6yv
 title: 'Routine queries can set a capability trap'
+short_label: "Routine queries entrap"
 statement: >-
   Repeated questioning from a routine family can set a query-induced
   capability trap: of two ecosystems equivalent under the routine queries,

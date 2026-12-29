@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9hy40
 title: 'Minimal incompatibilities are excess cycles'
+short_label: "Conflict sets are cycles"
 statement: >-
   For demands that two contexts' local values differ by a preferred real
   offset within a tolerance, the minimal sets of demands that cannot be met

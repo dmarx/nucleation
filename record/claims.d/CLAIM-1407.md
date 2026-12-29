@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgnw0o
 title: 'An engine steers toward a stable point by lowering publishers'' responsiveness'
+short_label: "Engines slow publishers"
 statement: >-
   On the convergence condition for repeated retraining, the engine's lever
   is the sensitivity of the web to its ranking, ε, more than its own loss;

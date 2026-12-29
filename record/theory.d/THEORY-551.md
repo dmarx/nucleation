@@ -16,6 +16,7 @@ promote_when: >-
   parallels between theorists and doctrine cannot settle it; they fit
   either direction.
 title: 'Russian info-war narrative isn''t Kremlin-made'
+short_label: "Russia's info-war story"
 statement: >-
   The Russian narrative of a Western information war waged against Russia
   since the Cold War was politicised by academics, politicians and the

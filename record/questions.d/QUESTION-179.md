@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpc9vuq
 title: 'Is the latent-variable MDL bound of Theorem 4 in Sefidgaran et al. non-vacuous for a trained encoder, with a type-III symmetric prior that does not use the ghost data?'
+short_label: "Encoder bound vacuous?"
 version: 1
 tags:
 - learning-theory

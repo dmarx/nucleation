@@ -9,6 +9,7 @@ promote_when: >-
   modest and shrinks substantially once family background, the early home
   environment and early cognitive ability are controlled.
 title: 'Marshmallow wait weakly predicts later achievement'
+short_label: "Marshmallow link is weak"
 statement: >-
   In a larger and more diverse sample than the original studies, preschool
   marshmallow-test wait-time predicts adolescent achievement only modestly,

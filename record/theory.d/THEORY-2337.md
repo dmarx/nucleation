@@ -11,6 +11,7 @@ promote_when: >-
   responsibility to close it. Whether the account is right is not
   asserted.
 title: 'The problem of many hands is a gap in the distribution of responsibility'
+short_label: "Many-hands gap"
 statement: >-
   Van de Poel, Royakkers and Zwart characterize the problem of many hands
   as a morally problematic gap in the distribution of responsibility in a

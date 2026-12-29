@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptmk90
 title: 'Carnap''s explication is conceptual engineering'
+short_label: "Conceptual engineering"
 statement: >-
   Leitgeb and Carus (SEP, 2020, revised 2026) present Carnap's philosophy as
   conceptual engineering, in which concepts are replaced by explication

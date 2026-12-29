@@ -10,6 +10,7 @@ promote_when: >-
   found again in another task or in a non-stationary version of these
   mazes. Whether biological forgetting serves this end is not asked.
 title: 'A capped episodic memory that forgets its least recently used entries can outperform an unbounded one, when its states are stored with structure'
+short_label: "Capping memory can help"
 statement: >-
   Yalnizyan-Carson and Richards find that an episodic-control agent
   foraging in gridworld mazes, its memory capped and overwriting the least

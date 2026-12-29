@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxig9c
 title: 'Find or run a transmission chain whose endpoint is compared with a prior measured on its own transmitters before transmission, and chains started from different stances'
+short_label: "Run transmission chains"
 version: 3
 history:
 - version: 2

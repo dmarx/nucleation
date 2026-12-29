@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpp8ue3
 title: "Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can?"
+short_label: "Are relationships kinds?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp6mbx8
 title: 'Appetitive curation changes what is pursued; consummatory curation changes what consuming it accomplishes'
+short_label: "Curating pursuit vs use"
 between:
 - TERM-199
 - TERM-201

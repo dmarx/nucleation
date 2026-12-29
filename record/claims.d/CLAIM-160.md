@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpdfqoo
 title: 'Intended meaning is fixed at the write'
+short_label: "Writing fixes meaning"
 statement: >-
   Data written for a potential future receiver has its intended meaning
   fixed by the write: even if it is never read, what it was meant to say was

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj2dgd
 title: 'A community''s generational development can be measured by how fast the least cost of a fixed target falls, kept apart from capability expansion and developmental acceleration'
+short_label: "Progress as falling cost"
 statement: >-
   A research community's development can be measured by g = −d ln C*(q,
   t)/dt, the rate at which the least resource cost of reaching a fixed

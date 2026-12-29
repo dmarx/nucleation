@@ -14,6 +14,7 @@ promote_when: >-
   reads them, so neither a remeasurement nor a rival reading of those
   routes meets or defeats it.
 title: 'BA model needs growth and linear attachment'
+short_label: "BA model's ingredients"
 statement: >-
   Barabási's Network Science chapter on the Barabási–Albert model derives a
   degree exponent of 3 from arrival at equal steps and the exact degree

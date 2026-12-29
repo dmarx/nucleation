@@ -13,6 +13,7 @@ promote_when: >-
   the empowerment maxima. A replot of the paper's figures does not settle
   it, and neither does a system where the empowerment maximum is reachable.
 title: 'Empowerment-greedy cart-pole balances upright'
+short_label: "Empowerment cart-pole"
 statement: >-
   In a cart-pole whose only given utility is 10-step empowerment, a
   controller that greedily picks the action leading to the more empowered

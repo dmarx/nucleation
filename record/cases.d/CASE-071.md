@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpt860v
 title: 'Metric bias in MBR decoding'
+short_label: "MBR decoding metric bias"
 statement: >-
   Kovacs, Deutsch and Freitag's metric bias in MBR decoding: translations a
   metric selects, that the metric and its neighbours rate better and human

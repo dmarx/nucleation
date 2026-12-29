@@ -10,6 +10,7 @@ promote_when: >-
   curiosity going with tighter networks. Whether the account is right is
   not asserted.
 title: 'People''s information seeking builds knowledge networks of different shapes: hunters build tight networks, busybodies loose ones, and deprivation curiosity goes with the former'
+short_label: "Curiosity's two styles"
 statement: >-
   Lydon-Staley and colleagues follow participants browsing Wikipedia over
   several weeks, represent each person's browsing as a knowledge network,

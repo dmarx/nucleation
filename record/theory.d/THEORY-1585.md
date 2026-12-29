@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8p65p
 title: 'Generativity is not altruism'
+short_label: "Generativity's motives"
 statement: >-
   Kruse and Schmitt, following McAdams, hold that generativity springs from
   cultural demand and an inner desire that includes a need for symbolic

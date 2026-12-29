@@ -12,6 +12,7 @@ promote_when: >-
   by new digital classification institutions. Whether the account is right
   is not asserted.
 title: 'AI agents are aligned by taking part in a dynamic normative order, not by encoding its values'
+short_label: "Align AI by taking part"
 statement: >-
   Hadfield, Trivedi and Hadfield-Menell argue that because a democracy is
   a dynamic normative social order, sustained by classification

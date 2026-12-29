@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpytqmw
 title: 'The thermostat and the adaptive controller'
+short_label: "Thermostat & controller"
 version: 1
 standing: fictional
 kind: thought-experiment

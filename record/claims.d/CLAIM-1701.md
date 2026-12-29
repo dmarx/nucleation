@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9rkb9
 title: 'That a risk is new in kind does not place its remedy at the model'
+short_label: "Novelty sets no remedy"
 statement: >-
   That a family of alignment risks is distinctively artificial does not by
   itself make model-level alignment its hard part: a model's intentional

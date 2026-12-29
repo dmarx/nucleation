@@ -13,6 +13,7 @@ promote_when: >-
   than statements (pp. 58, 64–65). Whether the coincidence holds in detail
   is not asserted: Kolmogorov omits the derivations.
 title: 'Intuitionistic logic is a calculus of problems'
+short_label: "Calculus of problems"
 statement: >-
   Kolmogorov holds that beside the logic of theoretical statements there is
   a calculus of problems, whose formulas are problems to be solved and not

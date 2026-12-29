@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow118
 title: Decide whether the holonomy question is split into an Answered child
   for its first part and a narrowed Open parent
+short_label: "Split holonomy question?"
 stage: specified
 delegation: human
 method:

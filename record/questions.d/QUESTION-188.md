@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp5fubd
 title: 'Is delete-and-rederive correct for recursive Datalog views with stratified negation and aggregation, and how large is its overestimate of deletions against the deletions actually needed?'
+short_label: "Datalog view deletions?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpsvok2
 title: 'Test whether sustained ad exposure changes responsiveness to later commercial influence, not only immediate purchases'
+short_label: "Test long ad exposure"
 version: 1
 stage: idea
 method:

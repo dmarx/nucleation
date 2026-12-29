@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpm85pz
 title: 'Do post-delisting census data for the Kirtland''s Warbler show breeding-male numbers tracking the area of plantation habitat supplied, holding at a lower level when that area is reduced and not returning to the earlier level without the area being restored, with winter conditions accounted for?'
+short_label: "Warblers track habitat?"
 version: 4
 history:
 - version: 4

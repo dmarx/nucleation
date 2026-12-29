@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppa8l7
 title: 'Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another?'
+short_label: "Meaning, action aligned?"
 version: 4
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8y1fr
 title: 'Plans work only with strong goal intentions'
+short_label: "Plans need strong goals"
 statement: >-
   Gollwitzer and Sheeran (2006) conclude, narratively from a handful of
   studies that measured or manipulated the goal intention, that

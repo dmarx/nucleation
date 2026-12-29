@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp8spbn
 title: 'provenance'
+short_label: "Provenance"
 statement: >-
   provenance, of a capacity or an organization, and which sense: formation
   provenance (whose process produced it), maintenance provenance (whose

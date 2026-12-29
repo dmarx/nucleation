@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3exnv
 title: "Specify an organization's order of amendment and order of precedence among its constitutional layers, and how the two interact"
+short_label: "Specify amendment order"
 version: 1
 stage: idea
 priority: 25

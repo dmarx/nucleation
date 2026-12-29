@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpp428a
 title: 'Who has rightful authority to allocate influence that emerges from a relationship to which several parties contributed?'
+short_label: "Who governs shared sway?"
 version: 1
 tags:
 - society-and-governance

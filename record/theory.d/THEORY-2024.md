@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpeaw52
 title: 'Damage in training makes NCAs regenerate'
+short_label: "Damage trains NCA repair"
 statement: >-
   Mordvintsev and colleagues show that a neural cellular automaton trained
   only to grow a target pattern from a seed grows it but does not reliably

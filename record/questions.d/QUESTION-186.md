@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbr2ll
 title: "In a second system with a known reciprocal coupling and one unit driven at graded strengths, does the measured transfer-entropy asymmetry grow to one-way flow under strong drive while the coupling stays symmetric?"
+short_label: "Drive skews info flow?"
 version: 1
 tags:
 - information-theory

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5ocix
 title: 'Independent attributes make analogies exact'
+short_label: "Exact word analogies"
 statement: >-
   When each binary attribute of a word affects its co-occurrence
   independently and multiplicatively, the PMI is affine in the attributes

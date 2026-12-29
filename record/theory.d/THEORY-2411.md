@@ -12,6 +12,7 @@ promote_when: >-
   polynomial-time judge decide problems in PSPACE. Whether the account is
   right is not asserted.
 title: 'Debate between two systems before a human judge can let a bounded judge supervise questions beyond it'
+short_label: "Debate aids weak judges"
 statement: >-
   Irving, Christiano and Amodei propose training AI systems by self-play in
   a zero-sum debate judged by a human, on the hypothesis that it is harder

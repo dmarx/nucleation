@@ -8,6 +8,7 @@ status_note: >-
 formerly:
 - CLAIM-tmphrp1s
 title: 'Matched-score loss supports endogenous revision'
+short_label: "Forager's norms its own"
 statement: >-
   That the forager's gains vanish when its energy account is replaced by a
   matched score does not count against endogenous revision: it shows the

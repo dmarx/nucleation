@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5v6r5
 title: 'Asset threshold creates an ultra-poor trap'
+short_label: "Ultra-poor asset trap"
 statement: >-
   Balboni, Bandiera, Burgess, Ghatak and Heil hold that ultra-poor
   households in rural Bangladesh face an S-shaped asset transition with an

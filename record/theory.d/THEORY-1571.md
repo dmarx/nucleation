@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3g7jd
 title: 'Undiscounted saving closes the gap to Bliss'
+short_label: "Save without discounting"
 statement: >-
   Ramsey argues that a community that lives for ever and does not discount
   later enjoyments should save at the rate at which saving times the

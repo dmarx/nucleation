@@ -6,6 +6,7 @@ formerly:
 complements:
 - TERM-097
 title: 'correspondence structure'
+short_label: "Correspondence structure"
 statement: >-
   correspondence structure, and how it is held: the maps that say which
   local states or descriptions of interacting systems count as agreeing,

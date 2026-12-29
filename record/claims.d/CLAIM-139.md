@@ -6,6 +6,7 @@ superseded_by:
 formerly:
 - CLAIM-tmpb0jfe
 title: 'Identity in relations; fidelity as what persists'
+short_label: "Relational act identity"
 statement: >-
   A communicative kind's identity is grounded in its relational organization
   rather than in any expression or encoding; statistical methods recover

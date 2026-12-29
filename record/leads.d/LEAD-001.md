@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp46zy0
 title: 'Construct cases that separate reliable performance from non-accidental epistemic competence in a learning system'
+short_label: "Build knowledge cases"
 version: 3
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpiv765
 title: 'Read the work on heightened meaningfulness under psychedelics, against apophany: meaning attribution, the noetic quality and false insights, relaxed beliefs, and psilocybin as a model of early psychosis'
+short_label: "Read on psychedelics"
 stage: idea
 delegation: agent
 urgency: medium

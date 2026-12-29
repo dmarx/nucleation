@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv2de0
 title: 'Lattice co-occurrence gives Fourier embeddings'
+short_label: "Lattice word embeddings"
 statement: >-
   For an embedding whose Gram matrix is the absolute co-occurrence deviation
   matrix at full rank, words on a periodic lattice whose positive and

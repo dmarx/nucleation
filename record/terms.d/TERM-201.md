@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpjilth
 title: 'consummatory curation'
+short_label: "Consummatory curation"
 version: 1
 tags:
 - information-retrieval

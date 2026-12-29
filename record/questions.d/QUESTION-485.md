@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmplax2r
 status: Open
 title: 'From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy?'
+short_label: "Source of legitimacy?"
 version: 2
 history:
 - version: 2

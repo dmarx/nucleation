@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpqm9c0
 title: 'developmental causal resolution'
+short_label: "Causal resolution"
 statement: >-
   developmental causal resolution: of a learner, relative to a declared
   class of causal models of how formative interventions transform its

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpx7oaj
 title: 'Gain alone has no comfortable optimum'
+short_label: "No optimum in gain alone"
 statement: >-
   With the user's commands held fixed, the information between a scroll
   gesture and the displacement it produces under a gain k does not prefer a

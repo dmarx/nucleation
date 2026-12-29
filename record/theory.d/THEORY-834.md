@@ -15,6 +15,7 @@ promote_when: >-
   non-members' reports are taken up as readily. Further argument from
   the stranger's position cannot settle it.
 title: 'Trained outsiders-within best spot anomalies'
+short_label: "Outsiders see anomalies"
 statement: >-
   A member of a discipline who has been trained into its paradigms yet
   remains rooted in experience those paradigms omit or distort is better

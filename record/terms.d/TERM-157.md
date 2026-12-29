@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp7kf60
 title: 'epistemic ecological intelligence'
+short_label: "Ecological intelligence"
 statement: >-
   epistemic ecological intelligence: the maintained capacity of an
   organization of differentiated perspectives to recognize, investigate and

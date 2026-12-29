@@ -11,6 +11,7 @@ promote_when: >-
   under the same threat. A finding in PTSD, after recall, or about
   disambiguating context is not what this title asserts and is not needed.
 title: 'Instructed threat search widens scanning of neutral scenes'
+short_label: "Vigilance widens gaze"
 statement: >-
   Kimble and colleagues found that 25 undergraduates told to search thirty
   neutral, complex scenes for threatening targets, or hear a loud noise,

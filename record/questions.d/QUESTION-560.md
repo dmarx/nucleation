@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsphvk
 title: 'Can phenomenal experience be given an organizational account'
+short_label: "Qualia as organization?"
 statement: >-
   Can what it is for a state to be felt, in the phenomenal sense and not
   only the functional one, be stated as a property of how a system is

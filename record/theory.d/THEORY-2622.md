@@ -11,6 +11,7 @@ promote_when: >-
   afterwards, and no return of fear at an avoidance-free test, against a
   no-intervention group whose fear returns.
 title: 'Incentives and an instruction to test one''s expectancy end avoidance before fear falls, and the approach that follows extinguishes it'
+short_label: "Incentives end avoidance"
 version: 1
 warrant: empirical
 defeated_if: >-

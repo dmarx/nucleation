@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptx3gm
 title: 'Run the language-model experiments on frame commutation and on in-context learning against test-time training'
+short_label: "Test frame order in LMs"
 version: 2
 history:
 - version: 2

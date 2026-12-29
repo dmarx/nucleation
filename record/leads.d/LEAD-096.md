@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphd916
 title: 'Give receivers a report task and a re-performance task on the same renderings, and classify the line''s central cases as reports or re-performances'
+short_label: "Test report vs redoing"
 version: 2
 history:
 - version: 2

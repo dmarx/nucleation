@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp57bxg
 title: 'NP-complete reconfiguration is PSPACE-complete'
+short_label: "Reconfiguration is hard"
 statement: >-
   Ito, Demaine, Harvey, Papadimitriou, Sideri, Uehara and Uno show that
   deciding whether one feasible solution can be turned into another through

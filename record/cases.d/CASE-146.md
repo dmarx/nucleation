@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6z1ew
 title: 'Two friendships across a group line'
+short_label: "Cross-group friendships"
 statement: >-
   Two friendships across a group line: in one, the friend becomes an
   exception and the person's view of the friend's group is unchanged; in the

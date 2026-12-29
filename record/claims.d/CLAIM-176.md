@@ -24,6 +24,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp2jolp
 title: 'Recurrence triggers persistence'
+short_label: "Recurrence earns a code"
 statement: >-
   Recurrence is the trigger of persistence this record is built around:
   coding a thing the second time it turns up captures exactly the drift that

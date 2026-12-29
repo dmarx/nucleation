@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbypt7
 title: 'Technology can become compulsory without a rule'
+short_label: "Compulsory technology"
 statement: >-
   A technology can become practically compulsory without any rule requiring
   it: as infrastructures, competitors and expectations adapt to its

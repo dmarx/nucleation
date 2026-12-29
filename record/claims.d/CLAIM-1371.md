@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6xxuc
 title: 'A purpose can govern its own reconsideration'
+short_label: "Purposes resist review"
 statement: >-
   A purpose an institution adopts can come to govern the mechanisms by
   which it could be reconsidered, which evidence counts, what is

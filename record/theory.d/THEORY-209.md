@@ -17,6 +17,7 @@ promote_when: >-
   instantaneous speed that does not scale as η²/(S(1 − β²)) across a sweep.
   More two-dimensional projections of the same ResNet cannot settle it.
 title: 'Converged SGD samples a modified Gibbs law'
+short_label: "SGD's modified Gibbs law"
 statement: >-
   A converged network trained with SGD is not at a point and does not sample
   its training loss: under a quadratic approximation it samples a Gibbs

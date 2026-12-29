@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7n00e
 title: 'Rescaling changes what fine-tuning learns'
+short_label: "Rescaling alters tuning"
 statement: >-
   In Lippl and Lindsey's pretraining and fine-tuning of a diagonal linear
   network, scaling the first layer by c and the auxiliary readout by 1/c

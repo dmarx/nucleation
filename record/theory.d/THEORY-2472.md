@@ -11,6 +11,7 @@ promote_when: >-
   persistence, which is the origin of biological ends. Whether the
   account is right is not asserted.
 title: 'Constraints preserved through self-reconstitution represent the ends they serve'
+short_label: "Ends held in constraints"
 statement: >-
   García-Valdecasas and Deacon argue that biological teleology begins
   when self-organizing processes are coupled so that each produces the

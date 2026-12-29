@@ -8,6 +8,7 @@ promote_when: >-
   decoder family showing the same profile, and the stage signatures
   replicated by an independent group.
 title: 'Single middle layers are removable; first isn''t'
+short_label: "Middle layers removable"
 statement: >-
   Lad, Lee, Gurnee and Tegmark find that in GPT-2 and Pythia models deleting
   or swapping a single middle layer at inference leaves most top-1

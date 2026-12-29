@@ -11,6 +11,7 @@ promote_when: >-
   its risk of entrenching a bad order, treating it as a plausible eventual
   outcome. Whether the account is right is not asserted.
 title: 'A singleton, a world order with one decision-making agency at the highest level, is a coherent and plausible long-run outcome that could arise by several routes'
+short_label: "A singleton is plausible"
 statement: >-
   Bostrom defines a singleton as a world order with one decision-making
   agency at the highest level, able to prevent threats to its own supremacy

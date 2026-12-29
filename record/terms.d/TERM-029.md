@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmptzu1i
 title: 'frame (delivery position)'
+short_label: "Frame (position)"
 statement: >-
   frame, as the position a rendering is delivered from
 version: 1

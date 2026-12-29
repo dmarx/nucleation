@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpo6hrx
 title: 'Numeric check of siphons, self-replicable siphons and RAF sets on the production-cycle model'
+short_label: "Siphon and RAF check"
 statement: >-
   Over 300 random production graphs of two to seven capacities, written as
   reaction networks with one catalytic reaction per production edge and a

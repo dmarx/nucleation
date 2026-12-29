@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpibq0b
 title: 'Paternal odour fear passes as odour sensitivity'
+short_label: "Inherited odour response"
 statement: >-
   Dias and Ressler report that male mice fear-conditioned to an odour before
   mating had sons and grandsons more sensitive to that odour, and not to

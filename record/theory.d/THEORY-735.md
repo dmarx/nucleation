@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgjhho
 title: 'Batch size trades steps against examples'
+short_label: "Batch size trades steps"
 statement: >-
   Under a local quadratic model of the loss with the greedy optimal step,
   per-step progress at batch size B is ΔL_max/(1 + B_noise/B), and at fixed

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6zm3v
 title: 'A motive can act without expecting success'
+short_label: "Motives act without hope"
 statement: >-
   A motivational process can become active, and act, without any expectation
   that its response will succeed: its activation, the authority the

@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpm95mo
 status: Active
 title: 'Controlled incapacity marks contained opposition'
+short_label: "Controlled opposition"
 statement: >-
   An opposition can be independent as an actor, in its leadership, aims and
   speech, while its capacity to change the arrangement it opposes depends on

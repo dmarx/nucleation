@@ -19,6 +19,7 @@ promote_when: >-
   stationary distribution concentrates, as infima of the action functional
   over the relevant paths.
 title: 'Action functionals govern small-noise long times'
+short_label: "Least action sets exits"
 statement: >-
   Freidlin and Wentzell hold that for a dynamical system under small random
   perturbations, the behaviour over long times, exit from a domain of

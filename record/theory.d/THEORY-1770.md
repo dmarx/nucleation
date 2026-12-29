@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpjt57l
 title: 'Agents nearly never ace hypothesis revision'
+short_label: "AI seldom revises well"
 statement: >-
   Huang et al. (2026) report that on DISCERN, a 203-task life-science
   benchmark scored separately for data integrity, analysis verification and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5ul7m
 title: 'S¹ model is self-similar under coarse-graining'
+short_label: "S¹ model self-similarity"
 statement: >-
   Under geometric coarse-graining of the S¹ hidden-metric network model,
   which merges blocks of r angular neighbours into supernodes linked if any

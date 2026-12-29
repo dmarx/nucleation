@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8my3p
 title: 'Fibration breaking is imposed, not predicted'
+short_label: "Fibration break imposed"
 statement: >-
   Gili and colleagues infer, for a literature-based eleven-region language
   connectome, the subnetworks whose coarsest balanced colourings equal the

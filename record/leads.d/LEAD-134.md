@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpny0s9
 title: 'Run the imagined owner: a case with cause and report recorded apart, in which a unified self-model misdescribes who controls what'
+short_label: "Run imagined-owner case"
 version: 4
 history:
 - version: 3

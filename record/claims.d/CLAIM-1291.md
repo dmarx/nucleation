@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk6vy2
 title: 'Publishing is a set of separable guarantees'
+short_label: "Publishing as guarantees"
 statement: >-
   Publishing is a set of separable guarantees, persistent access, stable
   identifiers, versioned records, metadata, attribution, discoverability and

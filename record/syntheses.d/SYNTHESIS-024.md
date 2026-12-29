@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp1m0vj
 title: 'Transitions need a peak resource budgets miss'
+short_label: "What transitions cost"
 statement: >-
   Reaching a configuration has a resource threshold of its own, the least
   peak over admissible paths, which can exceed what holding either end takes

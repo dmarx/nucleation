@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpothd4
 title: 'A fanbase''s reputation outlasting its behaviour'
+short_label: "Fanbase's old reputation"
 statement: >-
   A fanbase keeps a reputation, for hostility or loyalty or knowledge, after
   the behaviour that earned it has changed, and outsiders and members both

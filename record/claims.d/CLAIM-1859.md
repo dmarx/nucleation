@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz2mwg
 title: 'Minimizing a resolution-weighted residual cost under a fixed budget allocates resolution in proportion to a power of the weight'
+short_label: "Weight sets resolution"
 statement: >-
   If a resource density ρ over a domain has fixed total B and the
   residual cost is ∫ a(x) ρ(x)^(−α) dx with a > 0 and α > 0, the

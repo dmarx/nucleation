@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpytg92
 title: 'Layered FSMs control a robot without a model'
+short_label: "Robot without a model"
 statement: >-
   A mobile robot built from parallel layers of simple finite-state machines,
   each linking sensing to action by itself and combined only by one layer

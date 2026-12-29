@@ -11,6 +11,7 @@ promote_when: >-
   heeded, while partnership and delegated arrangements give a share in
   decisions.
 title: 'Participation is meaningful as it shifts power'
+short_label: "Participation is power"
 statement: >-
   Citizen participation is meaningful to the degree that it redistributes
   power over outcomes: an eight-rung ladder runs from non-participation

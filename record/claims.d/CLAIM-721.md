@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmp8wki5
 status: Active
 title: 'Competence restrictions confirm themselves'
+short_label: "Bans breed incompetence"
 statement: >-
   Where competence is kept by use and lost with disuse, and a restriction is
   to be lifted when competence is shown, a restriction justified by a lack

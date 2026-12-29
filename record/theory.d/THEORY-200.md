@@ -18,6 +18,7 @@ promote_when: >-
   cannot settle it, because in that model displaced and synonymous
   variants share their parent's statistics by construction.
 title: 'Deep nets gain synonym invariance as they learn'
+short_label: "Synonym invariance"
 statement: >-
   On sparse hierarchical data, deep networks become insensitive to swapping
   synonymous parts and to small displacements of informative features at the

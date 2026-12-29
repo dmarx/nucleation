@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgv8bs
 title: 'Syrian study isolates the germline route'
+short_label: "Syrian germline evidence"
 statement: >-
   The Syrian three-generation study separates the germline route from one
   route the other designs leave open, the care of a parent who lived through

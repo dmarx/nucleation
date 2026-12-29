@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4ltq5
 title: 'Can an authority condition the continued existence of the capabilities needed to evaluate its own conduct?'
+short_label: "Can power gut oversight?"
 version: 1
 tags:
 - society-and-governance

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyakra
 title: 'Conserve capabilities, not current performers'
+short_label: "Conserve capabilities"
 statement: >-
   What regulation should conserve in an industrial ecosystem is often a
   capability and the conditions of its reproduction, its infrastructure,

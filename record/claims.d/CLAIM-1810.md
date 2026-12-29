@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu6hg7
 title: 'An attention market trades in access to the processes through which other people''s knowledge, curiosity and commitments develop, not only in attention'
+short_label: "Market in self-formation"
 statement: >-
   What an attention market sells can be access to the processes through
   which people acquire knowledge, form curiosity, develop motivational

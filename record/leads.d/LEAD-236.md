@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0w114
 title: 'Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person''s response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds'
+short_label: "Flip social attributions"
 version: 3
 stage: idea
 delegation: human

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzj6at
 title: 'Compatibility and SLT geometry share one object'
+short_label: "Compatibility meets SLT"
 statement: >-
   In statistical learning, the compatibility complex of the demands a
   training distribution presents and the singular geometry singular learning

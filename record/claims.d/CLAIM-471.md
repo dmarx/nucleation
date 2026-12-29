@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdjt64
 title: 'Gluing alone yields no physical relations'
+short_label: "Gluing isn't physics"
 statement: >-
   Physical interconnection can generate effective constraints on joint
   behaviour; measurement can estimate correspondences among local

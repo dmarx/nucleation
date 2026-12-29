@@ -12,6 +12,7 @@ promote_when: >-
   cases, there is one aim and an external obstacle. Restating the
   analogies does not settle it.
 title: 'Indeterminism hinders effort, not responsibility'
+short_label: "Kane on the luck problem"
 statement: >-
   Kane answers the luck objection by making indeterminism a hindrance inside
   goal-directed effort rather than a cause on its own: in a self-forming

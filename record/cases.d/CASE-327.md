@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpo5jhq
 title: 'Effective-description conditions in linear VAR'
+short_label: "Closure in linear VARs"
 statement: >-
   The five conditions on an effective description, computed exactly for
   linear coarse-grainings of linear Gaussian VAR(1) and VAR(2) models under

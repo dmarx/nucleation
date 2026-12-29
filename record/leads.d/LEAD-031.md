@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp39nhz
 title: 'Read the works on obligation and repair'
+short_label: "Read on duty and repair"
 version: 1
 stage: idea
 delegation: agent

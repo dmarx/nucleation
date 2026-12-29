@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpwtoad
 title: 'V1 eigenspectrum follows a 1/n power law'
+short_label: "V1 spectrum falls as 1/n"
 statement: >-
   Stringer, Pachitariu, Steinmetz, Carandini and Harris find that the
   stimulus-related responses of about 10,000 mouse V1 neurons to natural

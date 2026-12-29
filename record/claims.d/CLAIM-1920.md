@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsfq8j
 title: 'Patronage expands a recipient''s autonomy only while the recipient can contest, renegotiate or replace it'
+short_label: "Patronage needs exit"
 statement: >-
   External support expands a recipient organization's collective autonomy
   when it develops the recipient's productive and constitutional

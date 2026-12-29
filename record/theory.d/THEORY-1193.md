@@ -12,6 +12,7 @@ promote_when: >-
   well-powered clinical sample in which fear reduction during exposure
   reliably predicts follow-up outcome after initial fear is controlled.
 title: 'Fear reduction in session doesn''t forecast relapse'
+short_label: "Fear drop vs relapse"
 statement: >-
   How far fear falls during an extinction or exposure session, or across
   sessions, does not predict how much fear is expressed at follow-up, in

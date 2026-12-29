@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp442o6
 title: 'Pre-grokked parts can hinder polynomial grokking'
+short_label: "Pre-grokking can hinder"
 statement: >-
   Furuta and colleagues find that in one-layer transformers learning modular
   arithmetic, a frozen embedding or body pre-grokked on an elementary

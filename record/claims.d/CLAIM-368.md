@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyk3it
 title: 'Frustration, not distress, is the primitive'
+short_label: "Frustration is primitive"
 statement: >-
   The primitive for an organization's regulatory difficulty is frustration,
   not distress: a relation between maintained, consequential demands and the

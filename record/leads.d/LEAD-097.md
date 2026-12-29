@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphh65q
 title: 'State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test'
+short_label: "Name the wrong of hiding"
 version: 2
 history:
 - version: 2

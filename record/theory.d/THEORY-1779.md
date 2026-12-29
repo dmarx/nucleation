@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpo3bsd
 title: 'Grounding updates common ground, varies by medium'
+short_label: "Updating common ground"
 statement: >-
   Clark and Brennan propose that collective action rests on common ground
   that participants must update by grounding — the collective process of

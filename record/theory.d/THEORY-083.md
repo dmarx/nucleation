@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpi6wt0
 title: 'Neural collapse forms, only partly on ImageNet'
+short_label: "Neural collapse forms"
 statement: >-
   In Papyan, Han and Donoho's runs of VGG, ResNet and DenseNet trained with
   cross-entropy on seven balanced datasets without augmentation, training

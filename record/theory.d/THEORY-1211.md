@@ -17,6 +17,7 @@ promote_when: >-
   targeting, or genetic integration is found in a horizontally acquired
   symbiosis.
 title: 'Endosymbionts become organelles in steps'
+short_label: "Organelles in steps"
 statement: >-
   An endosymbiont becomes an organelle in steps: the host first targets
   effector proteins into it; an imported host protein redundant with one of

@@ -8,6 +8,7 @@ promote_when: >-
   from 1-in-3 SAT for foldability with optional creases, checked in the
   journal version or confirmed by an independent proof.
 title: 'Rigid foldability from flat is NP-hard'
+short_label: "Rigid folding is NP-hard"
 statement: >-
   Akitaya, Demaine, Horiyama, Hull, Ku and Tachi prove that deciding whether
   a crease pattern can fold rigidly from flat is NP-hard: weakly when every

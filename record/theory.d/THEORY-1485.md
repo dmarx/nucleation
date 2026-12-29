@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm618c
 title: 'Bistability tests are rare and mostly lab-based'
+short_label: "Bistability tests rare"
 statement: >-
   On Schröder, Persson and De Roos, of 35 manipulation experiments testing
   for alternative stable states, 21 were conclusive over at least one

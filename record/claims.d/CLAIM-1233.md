@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5atd3
 title: 'Many biases, one organizational constraint'
+short_label: "Many biases, one cause"
 statement: >-
   Several conventionally distinct cognitive biases can be observable marks
   of one organizational constraint, such as a protective regime that governs

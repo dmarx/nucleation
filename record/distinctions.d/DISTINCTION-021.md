@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp5vzyh
 title: 'A productive constraint redirects the answer to a misfit; an enabling one stores work for later activity'
+short_label: "Productive vs enabling"
 between:
 - TERM-251
 - TERM-234

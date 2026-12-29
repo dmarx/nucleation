@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv5kyd
 title: 'Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem'
+short_label: "One curatorial problem"
 version: 2
 history:
 - version: 2

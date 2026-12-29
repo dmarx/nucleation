@@ -20,6 +20,7 @@ promote_when: >-
   or the bare assertion that distributed harm is "nobody's
   responsibility" cannot settle it.
 title: 'Network harms can be allocated without fault'
+short_label: "Every node responsible"
 statement: >-
   Responsibility for a morally loaded outcome that emerges from morally
   neutral interactions in a network of agents can be allocated without fault

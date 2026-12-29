@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvcusw
 title: 'Do networks trained with orthogonalized updates, steepest descent in the spectral norm, learn the structure of their data in a different order from networks trained by gradient descent: is the coarse-to-fine progressive differentiation that gradient descent shows on hierarchically structured data weaker, absent or reversed?'
+short_label: "Spectral descent order?"
 version: 1
 tags:
 - learning-theory

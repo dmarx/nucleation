@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphjqbg
 title: 'Efficacy is not evidence for a theory of change'
+short_label: "Efficacy isn't mechanism"
 statement: >-
   A treatment's efficacy is not evidence for its theory of change: only
   change in the theorised process that is specific and comes before the

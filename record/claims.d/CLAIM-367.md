@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpw4w7a
 title: 'Training regulation belongs to the unit governed'
+short_label: "Training unit beyond net"
 statement: >-
   Whether a training-time regulatory condition belongs to a network depends
   on which unit is individuated for the training dynamics and whose

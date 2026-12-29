@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7v848
 title: 'Look for a frame-independent truth variable in chat models, by reading the truth-probe literature and testing a probe across frames'
+short_label: "Probe LLMs for truth"
 version: 1
 stage: idea
 delegation: agent

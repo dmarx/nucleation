@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp85eq8
 title: 'Phase transition as singularity resolution'
+short_label: "Phase change as blow-up"
 statement: >-
   Alternative reading (a) of the owner's suggestion on singularities: a
   phase transition in learning is the network carrying out a resolution of a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9xli3
 title: 'An obstruction is individuated by a generating relation that outlasts its manifestations'
+short_label: "Obstruction as relation"
 statement: >-
   A recurring obstruction among an organization's demands is individuated,
   and is more than a series of local failures, when a distinguishable

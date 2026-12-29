@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpkcffa
 title: 'Under what conditions do systems on different substrates implement the same algebra of constrained realizability, up to a stated resource overhead and level of observation, and which of its properties depend on a substrate''s geometry rather than on the pattern of constrained interaction?'
+short_label: "Substrate-free reach?"
 version: 1
 tags:
 - complex-systems

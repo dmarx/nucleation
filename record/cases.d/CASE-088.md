@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpi5poq
 title: 'The repeated objection and the unreused argument'
+short_label: "Reused vs unused filing"
 statement: >-
   The repeated objection and the argument nobody reuses: filing pays for
   itself after a few recurrences in one case, and never in the other

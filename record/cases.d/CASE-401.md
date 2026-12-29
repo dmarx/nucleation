@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpd80em
 title: 'Evaluator and evaluated party, coupled'
+short_label: "Evaluator-party coupling"
 statement: >-
   Two of the built meaning–influence institutions, an evaluator and an
   evaluated party, coupled through the evidence and resources the party

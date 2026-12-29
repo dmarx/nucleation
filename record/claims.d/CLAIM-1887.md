@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb6ofu
 title: 'Liquid delegation fits decisions about shared institutions, revocable delegation fits individual authorizations, and empirical validity fits neither'
+short_label: "Liquid democracy's scope"
 statement: >-
   In a liquid-democratic arrangement, decisions about shared institutions
   (how an assurance body spends, how a protocol is amended) suit

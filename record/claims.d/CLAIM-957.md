@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppgdad
 title: 'Teaching gain alone decides succession'
+short_label: "Teaching sustains nuclei"
 statement: >-
   Where each nucleus formed by a teacher becomes a teacher, the succession
   replaces every outside teacher at one generation per teacher lifetime plus

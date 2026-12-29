@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - THEORY-tmp4dpbp
 title: 'Global sections restore classical Boolean logic'
+short_label: "Sheafified Boolean logic"
 statement: >-
   Classical Boolean logic is restored when a presheaf of contextual data
   acquires a global section or is sheafified

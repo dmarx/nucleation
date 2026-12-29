@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqlcgm
 title: 'Yields can''t tell a nucleus from a head start'
+short_label: "Yields can't tell nuclei"
 statement: >-
   Yields cannot tell a generative nucleus from one that only gives a head
   start: two assemblies can have the same chance of success with the nucleus

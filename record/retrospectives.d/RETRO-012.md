@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmpd9oti
 title: 'The retitle batch, 2026-11-25'
+short_label: "Retitle batch, 25 Nov"
 tags:
 - record
 date: '2026-11-25'

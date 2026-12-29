@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpic4aw
 title: 'Organizational affect: seven parts on one root'
+short_label: "Org affect: seven parts"
 statement: >-
   The organizational-affect line asks whether, and in what sense, an
   organization bears affect, and answers in seven parts that rest on one

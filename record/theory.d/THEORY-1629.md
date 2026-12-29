@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy94oh
 title: 'Mortality-salience effects shrink under correction'
+short_label: "Mortality effect shrinks"
 statement: >-
   Chen and colleagues report that the mortality-salience literature, which
   uncorrected reproduces Burke and colleagues' average effect, shrinks under

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvmmpz
 title: 'Eigenfunctions are memoryless in mean only'
+short_label: "Eigenfunctions' memory"
 statement: >-
   For a reversible diffusion dX = −∇U dt + √2 dW in equilibrium, an
   eigenfunction ψ of its generator with eigenvalue −λ is closed in

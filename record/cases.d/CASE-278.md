@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmproiqs
 title: 'East Potomac Golf Links tree cutting, 2026'
+short_label: "East Potomac trees cut"
 statement: >-
   East Potomac Golf Links at Hains Point, 2026: about 430 trees cut with
   less than a day's notice while the government told the court no final

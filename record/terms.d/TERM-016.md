@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmpdb2i3
 title: 'frame (pragmatic reference)'
+short_label: "Frame (of reference)"
 statement: >-
   frame, as a pragmatic frame of reference
 version: 1

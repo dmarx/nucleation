@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpo48w1
 title: 'Equally adequate, incomparably discerning'
+short_label: "Rival views both suffice"
 statement: >-
   Two organizations facing the same circumstances with the same acceptable
   actions can each be minimally adequate while telling apart different and

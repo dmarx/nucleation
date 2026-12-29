@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptfuky
 title: 'A second-order duty of answerability'
+short_label: "Duty to stay answerable"
 statement: >-
   The wrong beyond violation that an organization commits by reproducing
   representations and allocations of authority that keep a justified

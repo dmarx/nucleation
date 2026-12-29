@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptpqtg
 title: 'Two-level type theory is conservative over HoTT'
+short_label: "Conservative over HoTT"
 statement: >-
   Basic two-level type theory, an inner homotopy type theory with an outer
   level of strict equality, is conservative over homotopy type theory, so an

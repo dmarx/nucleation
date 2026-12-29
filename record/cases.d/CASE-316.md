@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp8riid
 title: 'Oversight against acting speed, queueing run'
+short_label: "Oversight queueing run"
 statement: >-
   Same oversight, the acting institution's speed varied, in a queueing model
   run over twenty seeds: at ten times the speed the share of objectionable

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpgfgy2
 title: 'Bourrat''s individuality measures computed'
+short_label: "Bourrat scaffold model"
 statement: >-
   Bourrat's interventional and coarse-graining individuality measures
   computed exactly on a minimal ecological-scaffolding model: the variance

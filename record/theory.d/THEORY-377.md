@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph9339
 title: 'Adaptive interval widths near the best fixed one'
+short_label: "Adaptive interval widths"
 statement: >-
   In Olston, Loo and Widom's simulations, a rule that multiplies a cached
   interval's width by 1 + α on a pushed refresh with probability min{ρ, 1},

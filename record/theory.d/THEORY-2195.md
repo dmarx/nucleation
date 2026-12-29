@@ -9,6 +9,7 @@ promote_when: >-
   symmetry at finite temperature in d ≤ 2 for couplings of finite second
   moment, without translation invariance.
 title: 'No continuous symmetry breaking in 1D or 2D'
+short_label: "No 2D continuous order"
 statement: >-
   Nachtergaele proves, by energy-entropy balance on equilibrium states, that
   a continuous symmetry is not spontaneously broken at finite temperature in

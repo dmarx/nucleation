@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpa694z
 title: 'Ott–Antonsen does not meet the first defeater'
+short_label: "Ott–Antonsen no defeater"
 statement: >-
   Ott and Antonsen's reduction does not meet the rate-difference claim's
   first defeater: its closed order-parameter law holds on a manifold that is

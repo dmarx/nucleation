@@ -28,6 +28,7 @@ promote_when: "A first-hand reading of a rubber hand study in which participants
 # The claim. Repeat it as the body's `# THEORY-827:` heading; the lint checks
 # that the two agree.
 title: 'Rubber hand illusion isn''t driven by expectation'
+short_label: "Rubber hand is sensory"
 statement: >-
   The rubber hand illusion is a perceptual illusion driven by multisensory
   integration: the difference in reports between synchronous and

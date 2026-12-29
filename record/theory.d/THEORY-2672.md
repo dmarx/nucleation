@@ -14,6 +14,7 @@ promote_when: >-
   keeping dependencies to working hypotheses in an open inquiry; and that
   chapter 6 excludes forgetting from the measure of change.
 title: 'A bounded reasoner should keep no record of the justifications of what it fully accepts, and drop a belief only when it positively believes its reasons were no good'
+short_label: "Reasons may be forgotten"
 statement: >-
   Harman argues that a reasoner with limited memory should not keep track of
   the justifications of the beliefs it fully accepts, because recording them

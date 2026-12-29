@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptkyw9
 title: 'An assistant that certifies the feeling of insight takes illumination for verification'
+short_label: "Insight isn't proof"
 statement: >-
   Since the felt quality of insight misleads whenever precision rises
   for another reason, and a mathematical delusion is illumination taken

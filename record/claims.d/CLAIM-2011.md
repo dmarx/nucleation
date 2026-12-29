@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8255a
 title: 'A collective organized around a harm can lack the capacity to survive the harm''s repair'
+short_label: "Healing threatens groups"
 statement: >-
   A collective formed in response to a real harm, whose members come to hold
   relationships, institutions and identities through it, faces two problems

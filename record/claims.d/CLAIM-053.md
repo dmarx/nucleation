@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpf2wmc
 title: 'Manuscript omits the unnecessity argument'
+short_label: "Missing unnecessity case"
 statement: >-
   The manuscript argues only that preserving the proposition is
   insufficient; that it is also unnecessary rests on an argument the

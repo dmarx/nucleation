@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpttfgp
 title: 'Macrostates are causal states of observables'
+short_label: "Macrostates predict best"
 statement: >-
   Shalizi and Moore propose that, for a chosen set of observables of a
   system with Markov microdynamics, the macrostates are the causal states of

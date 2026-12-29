@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbzopm
 title: 'Many SAE directions persist across width and data'
+short_label: "SAE directions persist"
 statement: >-
   In TopK sparse autoencoders of width 512 to 131,072 on two text
   embedding models, a large share of the directions learned at one width

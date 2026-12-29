@@ -11,6 +11,7 @@ promote_when: >-
   model, so that the growing library and trained search solve more
   tasks, and faster. Whether the account is right is not asserted.
 title: 'A program learner that alternates solving tasks with compressing its solutions into a library grows a language in which later tasks are easier to solve'
+short_label: "Program library learning"
 statement: >-
   Ellis and colleagues propose DreamCoder, a wake-sleep program learner
   that alternates solving tasks by neurally guided search in its current

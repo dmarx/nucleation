@@ -12,6 +12,7 @@ promote_when: >-
   examples, singleton lists and bitstrings in standard form, without
   annotations.
 title: 'Refinement types keep ML inference decidable'
+short_label: "Decidable refinements"
 statement: >-
   Freeman and Pfenning propose refinement types for ML: subtypes of a
   datatype that the programmer declares as recursive types, closed under

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcvuyr
 title: 'Transformer depth: coarse stages, robust middle'
+short_label: "Transformer depth stages"
 statement: >-
   A transformer's depth orders its processing in coarse stages around a
   broad middle that is robust to intervention but not redundant, refining

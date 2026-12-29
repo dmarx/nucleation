@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppht9k
 title: 'Coupling strength hides maintenance stability'
+short_label: "Coupling hides fragility"
 statement: >-
   An organization's present coupling strength need not reveal the stability
   of the process maintaining it: in a constructed system whose maintained

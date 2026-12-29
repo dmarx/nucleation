@@ -11,6 +11,7 @@ promote_when: >-
   templating show no reliable association. Whether the index measures
   adaptive overfitting is not asserted.
 title: 'Measured as score compression among top models, saturation of language-model benchmarks goes with their age and small test sets, not with private test data'
+short_label: "Old benchmarks saturate"
 statement: >-
   Akhtar, Reuel and colleagues score 60 text benchmarks for language
   models with an index of how closely the top five scores of one

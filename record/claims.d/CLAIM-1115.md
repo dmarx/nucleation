@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj15c6
 title: 'Question and answer sets need a composition rule'
+short_label: "Q&A sets need a rule"
 statement: >-
   At one budget, the questions an agent can formulate and the answers it can
   attain once a question is supplied do not fix which question–answer pairs

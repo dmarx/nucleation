@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow004
 title: Decide whether the co-development thesis replaces the temporal-response
   thesis as the central thesis of the governance-of-possibility manuscript
+short_label: "Swap timescale thesis?"
 stage: specified
 delegation: human
 method:

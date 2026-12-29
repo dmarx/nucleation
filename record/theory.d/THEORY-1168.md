@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplmes0
 title: 'Symmetric LV invasion graphs have no cycles'
+short_label: "Acyclic invasion graphs"
 statement: >-
   In a Lotka–Volterra community with a symmetric interaction matrix, the
   growth-weighted biomass rᵀx strictly increases along every edge of the

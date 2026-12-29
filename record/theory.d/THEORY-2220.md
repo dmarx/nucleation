@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpaygr8
 title: 'A flame self-maintains without closure'
+short_label: "Flames lack closure"
 statement: >-
   Mossio and Moreno (2010) hold that a flame maintains itself through a
   single constraint acting on its own boundary conditions, while an organism

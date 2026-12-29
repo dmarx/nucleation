@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpsomlg
 title: 'Banning self-grants leaves authority amplifiable'
+short_label: "Self-grant ban's limits"
 statement: >-
   Forbidding self-grants does not stop an operator from amplifying its own
   authority under damped recursive delegation, one-hop allocation within an

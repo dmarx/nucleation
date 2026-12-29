@@ -12,6 +12,7 @@ promote_when: >-
   rather than an interest in assurance or reliance. Whether the account is
   right is not asserted.
 title: 'Normative powers serve normative interests, an interest in controlling obligations by declaration, not in their effects'
+short_label: "Normative interests"
 statement: >-
   Owens argues that normative powers, promising, consenting, commanding and
   forgiving among them, exist because people have normative interests,

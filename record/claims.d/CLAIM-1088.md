@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpervl4
 title: 'Phase mixing closes without rate differences'
+short_label: "Phase mixing closes too"
 statement: >-
   Within large populations of phase oscillators coupled through the first
   harmonic with spread frequencies, Ott and Antonsen's reduction meets the

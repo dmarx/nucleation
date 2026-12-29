@@ -32,6 +32,7 @@ promote_when: >-
   reliability. What cannot settle it: more demonstrations that habits
   form with over-training, which every account predicts.
 title: 'Reliability, not a supervisor, arbitrates control'
+short_label: "Reliability sets control"
 statement: >-
   Model-based and model-free predictions both operate in instrumental and in
   Pavlovian learning, and which one controls behaviour follows their

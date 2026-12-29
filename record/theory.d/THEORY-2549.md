@@ -15,6 +15,7 @@ promote_when: >-
   inside one model, with model-level alignment kept as a complement.
   Whether the account is right is not asserted.
 title: 'Advanced AI is better understood as a resource harnessed into ecosystems of task-bounded services than as a creature or a unitary rational agent'
+short_label: "AI as harnessed resource"
 statement: >-
   Krier argues, developing Drexler's Comprehensive AI Services and Miller
   and Drexler's agoric open systems, that advanced AI is better understood

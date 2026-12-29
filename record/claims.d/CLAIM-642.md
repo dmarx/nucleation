@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqmfkl
 title: 'Observer efficiency is not indistinguishability'
+short_label: "Two observer gaps differ"
 statement: >-
   Ideal-observer efficiency is not the empirical measure of the gap
   computational indistinguishability describes: a constrained ideal observer

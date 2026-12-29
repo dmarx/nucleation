@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpsff7q
 title: 'Justificatory debt'
+short_label: "Justificatory debt"
 statement: >-
   justificatory debt, of a practice or system at a time: the future
   epistemic burden imposed on later agents by failures to keep the grounds

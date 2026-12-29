@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn1400
 title: 'In a brain, is conscious access one exclusive broadcast that reaches every specialised processor at once, or can a content be accessed by some consumers and not others?'
+short_label: "Is access one broadcast?"
 version: 5
 history:
 - version: 2

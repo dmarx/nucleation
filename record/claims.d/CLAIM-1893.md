@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpe1f8v
 title: "An interruption's resumption cost is an externality the interrupter does not bear"
+short_label: "Interrupters don't pay"
 statement: >-
   The cost of an interruption to an extended pursuit is not exhausted by
   its duration: the interrupted process may have to reconstruct context,

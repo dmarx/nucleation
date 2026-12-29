@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpeep5e
 title: 'For finitely many states, does "at least as informative in every bounded decision problem" imply simulation by a Markov kernel when the simulated experiment''s outcome space is not standard Borel?'
+short_label: "Blackwell beyond Borel?"
 version: 1
 tags:
 - mathematical-statistics

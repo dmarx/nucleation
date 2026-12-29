@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmptjo0d
 title: 'Inter-level affective communication translates significance between action repertoires'
+short_label: "Levels translate affect"
 statement: >-
   Affective communication between levels constitutes rather than
   transmits: a constituent's communicated state takes part in constituting

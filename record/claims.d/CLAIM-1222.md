@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2kfwd
 title: 'Four separate achievements of inquiry'
+short_label: "Inquiry's four hurdles"
 statement: >-
   Within an organization, being able to formulate a question, having
   standing to pursue it, having the resources to pursue it and being able to

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxrd44
 title: "Trace the manuscript's claims back through their premises and grounds to the literature its borrowed ideas come from"
+short_label: "Trace borrowed ideas"
 version: 1
 stage: specified
 delegation: agent

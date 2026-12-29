@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcpzrq
 title: 'Recommenders both erode and aid authenticity'
+short_label: "Feeds and authenticity"
 statement: >-
   Brown (2025) argues that recommender systems bear on authenticity in two
   opposed ways: by ranking content on behavioural signals that cannot reveal

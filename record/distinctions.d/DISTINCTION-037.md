@@ -7,6 +7,7 @@ status_note: >-
   Its tells_apart is shown in a model ([CLAIM-2008](../claims.d/CLAIM-2008.md)), not yet on an
   organization the record has examined.
 title: 'Persistence explained by selection differs from persistence explained by self-maintenance'
+short_label: "Selection vs self-upkeep"
 between:
 - CLAIM-2008
 - CLAIM-566

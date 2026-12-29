@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdn5sb
 title: 'An apparent objective can have four different sources'
+short_label: "Objectives: four sources"
 statement: >-
   The objective an organization appears to pursue can come from four
   sources that may overlap and should not be conflated: an explicit

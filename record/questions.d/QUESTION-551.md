@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsgbj7
 title: "Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose?"
+short_label: "Are skill fears Luddite?"
 version: 1
 tags:
 - society-and-governance

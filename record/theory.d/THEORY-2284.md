@@ -12,6 +12,7 @@ promote_when: >-
   records gaze after the trauma is recalled or across treatment. A
   meta-analytic effect size is not required.
 title: 'PTSD gaze lingers on trauma; rest is thin'
+short_label: "Trauma holds PTSD gaze"
 statement: >-
   Diotaiuti and colleagues' scoping review of 17 eye-tracking studies of
   PTSD published from 2010 to 2025 finds longer sustained gaze on negative

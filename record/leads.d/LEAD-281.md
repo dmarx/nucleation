@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpx9p54
 title: "Define a metric on the record's argument graph and compute routes through it, testing whether the routes an editor proposes are walks on the graph's typed edges and how far they are from the shortest"
+short_label: "Measure argument routes"
 version: 1
 stage: specified
 delegation: agent

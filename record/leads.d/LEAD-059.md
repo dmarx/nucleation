@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpa2mqc
 title: 'File the demonstrated corollary that answers part of the question on reinforcing loops'
+short_label: "File descent corollary"
 version: 2
 history:
 - version: 2

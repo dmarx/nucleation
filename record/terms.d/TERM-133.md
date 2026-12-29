@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp0g123
 title: 'stabilization'
+short_label: "Stabilization"
 statement: >-
   stabilization, in the control-theoretic sense: the damping of
   perturbations and convergence to what is expected, an equilibrium, a set

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkaexo
 title: 'An important contribution of intelligence is anticipating where developmental returns increase, so that a locally attractive acquisition is worse than an investment in enabling organization'
+short_label: "Foresee rising returns"
 statement: >-
   Because acquiring one capability can raise the marginal value of
   acquiring another, contrary to the diminishing returns under which

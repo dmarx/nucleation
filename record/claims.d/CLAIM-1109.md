@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphm1g8
 title: 'Knowledge can belong to generator-verifier pair'
+short_label: "AI composites can know"
 statement: >-
   Where a learning system samples and checks, knowledge can belong to the
   declared composite of generator and verifier under a sampling budget and

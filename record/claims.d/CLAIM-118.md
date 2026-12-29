@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxrgp3
 title: 'Context and interpreter are separate sources'
+short_label: "Context vs interpreter"
 statement: >-
   Context and interpreter are separate sources of interpretive change, told
   apart by what each carries and not by mechanism: what the current context

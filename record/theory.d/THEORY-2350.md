@@ -8,6 +8,7 @@ promote_when: >-
   where values are enacted and remade rather than settled at design.
   Whether the account is right is not asserted.
 title: 'Values are enacted and remade in repair, not fixed at design'
+short_label: "Values remade in repair"
 statement: >-
   Houston, Jackson, Rosner and colleagues argue, from studies of repair
   practice in several settings, that repair is a site where values such as

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpf3jtf
 title: 'Frame symmetry leaves only holonomy invariants'
+short_label: "Holonomy-only invariants"
 statement: >-
   If every entity's O(d) frame may change independently and relation
   transports change as Tᵢⱼ ↦ gᵢTᵢⱼgⱼ⁻¹, then functions of the transports

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9ak24
 title: A capability's utility is coverage under its own future
+short_label: "Utility of a capability"
 statement: >-
   The utility of a new capability for an inquiry is the coverage it adds
   under the distribution of questions the inquiry will reach once it has

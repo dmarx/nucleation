@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpel2n2
 title: 'Under smooth invertible changes of the parameter coordinates, which first-order frustration diagnoses among a learner''s demands are invariant: pairwise Euclidean gradient angles, common strict first-order descent, or budgeted feasibility with the update geometry transported?'
+short_label: "Coordinate-free descent?"
 version: 1
 tags:
 - information-geometry

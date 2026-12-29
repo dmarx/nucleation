@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvi4bd
 title: 'STIX holds disinformation, losing most detail'
+short_label: "STIX flattens disinfo"
 statement: >-
   Disinformation incidents labelled with DISARM techniques can be carried in
   standard STIX 2.1 without extending it, as an intrusion set that uses

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbmbqq
 title: 'Capability is what an organization can do, knowledge a truth-connected kind of capability, and intelligence concerns how acquiring capabilities would change its inquiry'
+short_label: "Knowledge vs capability"
 statement: >-
   Capability is what an organization can reliably realize under given
   conditions, knowledge is a capability qualified by a truth-connected and

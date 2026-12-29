@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbogvi
 title: 'A record can engineer a developmental prior in two distinguishable ways, by changing which states its predicates favour and by changing how readily corrective activity reaches them'
+short_label: "Record priors, two ways"
 statement: >-
   Given predicates whose soft energy E(x) = Σλ_i d(x, A_i)² and a base
   measure define a distributional prior p(x) ∝ p_0(x)e^(−E(x)), the

@@ -18,6 +18,7 @@ defeated_if: >-
   reaction. Not defeated by a RAF that does not persist dynamically, which
   the note says can happen.
 title: 'A RAF set is found by pruning to the largest set whose reactions all have food-generated reactants and catalysts'
+short_label: "Pruning finds RAF sets"
 statement: >-
   Hordijk, restating Hordijk and Steel (2004), defines a set of reactions
   as reflexively autocatalytic and food-generated (RAF) when each of its

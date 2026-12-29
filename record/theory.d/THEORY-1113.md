@@ -15,6 +15,7 @@ promote_when: >-
   further cross-sectional survey with the same model cannot settle it,
   since the causal order is what is in question.
 title: 'Rivalry boosts cohesion via reciprocity'
+short_label: "Rivalry bonds fans"
 statement: >-
   In team-sport fandom, perceived rivalry intensity lowers fans' sense of
   being respected by the rival's fans but raises their sense of in-group

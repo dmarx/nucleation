@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpdgdmt
 title: 'Translation, LMs and T2I are one process'
+short_label: "One transport process"
 statement: >-
   Communication transports structures of observational constraints rather
   than invariant semantic objects, and translation, language-model

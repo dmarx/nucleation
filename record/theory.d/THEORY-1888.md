@@ -10,6 +10,7 @@ promote_when: >-
   above-chance probe accuracy for the property at layers after the one
   where INLP was applied.
 title: 'Probe accuracy doesn''t predict removal effect'
+short_label: "Probing doesn't show use"
 statement: >-
   On Elazar and colleagues, in BERT-base how accurately a linear probe
   decodes a linguistic property does not predict how much masked-word

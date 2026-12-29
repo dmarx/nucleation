@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppvumr
 title: "An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance"
+short_label: "Loyalty as the only test"
 version: 2
 role: thesis
 warrant: interpretive

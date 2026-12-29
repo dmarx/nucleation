@@ -13,6 +13,7 @@ promote_when: >-
   literature beyond Le Doussal's summary; Takeuchi and Sano (LIT-2982)
   already confirm the one-dimensional exponents in experiment.
 title: 'KPZ nonlinearity is relevant in one dimension'
+short_label: "KPZ term relevant in 1D"
 statement: >-
   Kardar, Parisi and Zhang propose ∂h/∂t = ν∇²h + (λ/2)(∇h)² + η, invariant
   under a shift of h and a small tilt, as the simplest local equation for a

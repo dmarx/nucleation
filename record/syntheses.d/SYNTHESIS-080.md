@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpemzd4
 title: 'Present stability does not show persistence'
+short_label: "Stability vs persistence"
 statement: >-
   Present stability does not show persistence: a system can hold a stable
   regime while it has no trajectory that keeps meeting its constraints, the

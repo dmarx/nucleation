@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyhrr2
 title: 'Read Godfrey-Smith on Darwinian space, for whether classifying individuals by their profile across several dimensions already states the persistence-profile hypothesis'
+short_label: "Read on Darwinian space"
 stage: specified
 delegation: agent
 method:

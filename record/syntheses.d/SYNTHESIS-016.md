@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpllsy7
 title: 'Nucleating-argument: three accounts, one rule'
+short_label: "Nucleation in 3 accounts"
 statement: >-
   The nucleating-argument line is three accounts that meet at the question
   of when to code an argument: what fails when an argument is restated, and

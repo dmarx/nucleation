@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv7b05
 title: 'Juggernaut redub dated; line''s reason untold'
+short_label: "Juggernaut redub's date"
 statement: >-
   Siegel's oral history of the Juggernaut redub dates its making to November
   2005 and its posting to 14 February 2006, and relays the film's cowriter's

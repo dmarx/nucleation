@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow080
 title: Decide whether the claim on settled relations still rests on its premise
   under the chosen wording
+short_label: "Drop rate claim premise?"
 stage: specified
 delegation: human
 method:

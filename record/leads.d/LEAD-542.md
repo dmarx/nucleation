@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow016
 title: Decide whether to file pursuit-supporting against consumption-optimizing
   curation as a distinction of its own
+short_label: "Split curation by aim?"
 stage: specified
 delegation: human
 method:

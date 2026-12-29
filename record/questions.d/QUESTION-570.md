@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6ki2l
 title: 'On what ground is justificatory stewardship owed'
+short_label: "Why owe others reasons?"
 statement: >-
   On what ground is a duty to preserve and make accessible the grounds of
   one's decisions owed to those who must act on them: the rational

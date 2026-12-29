@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpskhuc
 title: 'Does aligning independently trained networks over the architecture''s full symmetry group remove most of the linear barrier at standard width, on ImageNet or a language corpus, with an alignment computed without data; is the barrier that remains a difference in what the endpoints compute; and does it rise with depth?'
+short_label: "Barrier after aligning?"
 version: 1
 tags:
 - loss-landscapes

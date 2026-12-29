@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpojysa
 title: 'An activity can make itself indispensable by producing the demand it relieves'
+short_label: "Relief breeds its demand"
 version: 2
 history:
 - version: 2

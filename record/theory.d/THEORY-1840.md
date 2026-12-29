@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8mi75
 title: 'Technological change is an uneven trade-off'
+short_label: "Technology as trade-off"
 statement: >-
   Postman holds that technological change is a trade-off whose costs and
   benefits fall unevenly, that each technology carries an ideological bias

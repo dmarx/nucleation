@@ -11,6 +11,7 @@ promote_when: >-
   title reports what the court found; whether the court was right is not
   asserted and not asked.
 title: 'Court found 12 of 14 Depp assaults proved'
+short_label: "Depp assault findings"
 statement: >-
   The High Court found, on the balance of probabilities and incident by
   incident, that 12 of the 14 assaults pleaded against Mr Depp were proved,

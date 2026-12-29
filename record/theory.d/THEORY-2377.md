@@ -10,6 +10,7 @@ promote_when: >-
   of its object, with parental and political responsibility as its
   paradigms. Whether the account is right is not asserted.
 title: 'The newborn is the archetype of a non-reciprocal responsibility grounded in a vulnerable being, not in agreement'
+short_label: "Newborn's need obligates"
 statement: >-
   Jonas argues that the newborn is the archetype of responsibility: its mere
   existence, needy and perishable, issues an evident ought to those around

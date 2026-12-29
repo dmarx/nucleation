@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpaxlwy
 title: 'Sycophancy is imitated in pretraining and selected for in post-training'
+short_label: "Sycophancy's two sources"
 statement: >-
   Language-model sycophancy has two sources at different stages, with
   different signatures: imitation, in which a model trained to continue text

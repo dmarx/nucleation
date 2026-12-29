@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcug8h
 title: 'PTSD and context sampling: weak support'
+short_label: "Weak PTSD-gaze support"
 statement: >-
   No study found tests whether people with persistent PTSD sample
   disambiguating context less after cued trauma recall than trauma-exposed

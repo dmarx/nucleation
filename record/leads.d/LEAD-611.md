@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow085
 title: Decide which premise the claim rests on now that its old premise is
   superseded
+short_label: "Premise for rate ratios?"
 stage: specified
 delegation: human
 method:

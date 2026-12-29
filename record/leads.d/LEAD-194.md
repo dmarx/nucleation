@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpysmtx
 title: 'Resolve the tension between the claims on curation as revision and on admission'
+short_label: "Resolve curation tension"
 version: 1
 stage: idea
 delegation: human

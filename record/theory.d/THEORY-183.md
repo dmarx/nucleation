@@ -15,6 +15,7 @@ promote_when: >-
   unedited models, and further fits of the kernel to unedited corpora,
   cannot settle it, because they are what the account was built to match.
 title: 'Translation symmetry puts words on Fourier modes'
+short_label: "Words on Fourier modes"
 statement: >-
   When the co-occurrence of words on a latent continuum depends only on
   their separation, a spectral word embedding places them on the Fourier

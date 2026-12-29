@@ -13,6 +13,7 @@ promote_when: >-
   entry concerns a network trained with Adam outside it. Experiments in
   other settings bear on a wider claim, not on this one.
 title: 'Network fits low frequencies first regardless'
+short_label: "Low frequencies first"
 statement: >-
   A six-layer, 256-unit ReLU network trained by full-batch Adam to regress a
   sum of sinusoids at 5 to 50 cycles on [0, 1] fits the components in order

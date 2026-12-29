@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzc8y4
 title: 'Adjunctions restrict to dual equivalences'
+short_label: "Adjunctions to dualities"
 statement: >-
   An adjunction between a category and the opposite of another restricts to
   a dual equivalence between the full subcategories on which its unit and

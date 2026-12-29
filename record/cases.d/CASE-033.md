@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpym30r
 title: 'Driving home while daydreaming'
+short_label: "Daydreaming driver"
 version: 1
 standing: fictional
 kind: thought-experiment

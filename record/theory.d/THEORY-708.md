@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpim3f9
 title: 'I_min overcounts redundancy of independent bits'
+short_label: "I_min overcounts sharing"
 statement: >-
   The I_min redundancy credits two independent sources with shared
   information whenever each reduces surprise about the same target outcomes,

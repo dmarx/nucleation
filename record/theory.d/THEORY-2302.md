@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprs9n9
 title: 'Blameless postmortems target systems, not people'
+short_label: "Fix systems, not people"
 statement: >-
   Google's blameless postmortem practice aims at what failed and not who,
   with action items that improve systems rather than people; leaders keep it

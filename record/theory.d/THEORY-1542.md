@@ -12,6 +12,7 @@ promote_when: >-
   by recovery after the stated biotic manipulation. It does not need a
   test of alternative stable states, which the title does not assert.
 title: 'Degraded-phase legacies need biotic manipulation'
+short_label: "Legacies need biotic fix"
 statement: >-
   Restoring the pressure-free conditions of a degraded ecosystem can fail
   because the degraded phase leaves a reinforcing legacy of its own, such as

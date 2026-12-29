@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow062
 title: Decide whether the verifier-quality theory takes the reader's revised
   statement and promote_when from the note of 2026-11-22
+short_label: "Revise verifier theory?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgjsxj
 title: 'Causal game graphs recoverable by intervention'
+short_label: "Causal games recoverable"
 statement: >-
   If agents are the systems that would adapt their policy were their actions
   to affect the world differently, then in mechanised causal games meeting

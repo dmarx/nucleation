@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpfkv5u
 title: 'collective intention'
+short_label: "Collective intention"
 statement: >-
   collective intention, and which sense: participatory shared intention,
   institutionally constituted intention, or attributed collective intention

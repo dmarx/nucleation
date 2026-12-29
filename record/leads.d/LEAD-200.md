@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp7rohc
 title: 'Check whether a hierarchy of time scales, seen from one level, decays hyperbolically rather than exponentially: whether relaxation summed over the levels of an ultrametric tree gives a power law, and whether hyperbolic discounting is exponential discounting averaged over a spread of hazard rates, which would tie Ainslie''s account of will to the time geometry of a hierarchy'
+short_label: "Test hyperbolic decay"
 version: 2
 history:
 - version: 2

@@ -20,6 +20,7 @@ promote_when: >-
   tropical moist forest, and that the outward spread of planted nuclei,
   measured beyond their edges, is slow and variable across sites.
 title: 'Tree nuclei keep facilitating; perches decay'
+short_label: "Tree nuclei beat perches"
 statement: >-
   Planted tree nuclei facilitate forest recovery because, once established,
   they keep attracting seed dispersers and improving microsites, whereas

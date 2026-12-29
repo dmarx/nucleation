@@ -40,6 +40,7 @@ promote_when: "A test of whether the macro advantage depends on the uniform inte
 # The claim. Repeat it as the body's `# THEORY-787:` heading; the lint checks
 # that the two agree.
 title: 'Macro scales can beat micro causally'
+short_label: "Causal emergence"
 statement: >-
   A system's causal structure can be most effective at a macro scale, so
   that causation emerges at a coarse-grained level and the macro description

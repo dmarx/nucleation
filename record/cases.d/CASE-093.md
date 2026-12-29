@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpziral
 title: 'Same marginal, different updates'
+short_label: "Same belief, two updates"
 statement: >-
   Same marginal, different updates: two joint distributions over a
   hypothesis and a condition that agree on the hypothesis and disagree on

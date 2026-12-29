@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpa7ef9
 title: 'An effective description is adequate per regime'
+short_label: "Effective descriptions"
 statement: >-
   An effective description is adequate only relative to a declared regime:
   sufficiency holds for a target, a model and a family of decisions and can

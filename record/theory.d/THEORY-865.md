@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp111ci
 title: 'Verbalizable directions carry verbal report'
+short_label: "J-space carries report"
 statement: >-
   In Gurnee, Sofroniew et al.'s experiments on Claude Sonnet 4.5, Haiku 4.5,
   Opus 4.5 and Opus 4.6, the residual-stream directions a corpus-averaged

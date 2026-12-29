@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpr3enc
 title: 'Two engineers, one automates'
+short_label: "Engineer who automates"
 statement: >-
   Two engineers, matched in competence, contractual obligations,
   compensation, performance, employment security and other

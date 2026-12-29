@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp83ge2
 title: 'Common currency and override as two regimes'
+short_label: "Valence's two regimes"
 statement: >-
   Veit's common currency and ALARM's override are two regimes of one
   ordering serving as the negotiation's potential, compensatory and

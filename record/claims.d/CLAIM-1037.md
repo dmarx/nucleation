@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6sa56
 title: 'Constructor theory meets the second defeater'
+short_label: "Constructor objection"
 statement: >-
   If constructor theory's programme holds, Deutsch and Marletto's
   possibility facts meet the relata–realization frame's second defeater:

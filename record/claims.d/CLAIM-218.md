@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbi9eb
 title: 'Task-paired D_Q is not Blackwell''s order'
+short_label: "Risk gap isn't Blackwell"
 statement: >-
   The task-paired risk difference the record uses in place of Blackwell's
   order, D_Q = sup_q |R_q(U) − R_τ(q)(V)|, is a different quantity: it

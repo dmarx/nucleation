@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpwj1k2
 title: 'Executive, reviewer and enforcer arrangements'
+short_label: "Gated enforcement model"
 statement: >-
   An executive, a reviewer and an enforcer in two arrangements that differ
   only in whether the executive's signal gates the execution of corrective

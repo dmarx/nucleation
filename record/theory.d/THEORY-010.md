@@ -9,6 +9,7 @@ promote_when: >-
   or Spekkens-type no-go, or a published comparison of contextual objectivity
   with either formal notion. A restatement of the position cannot settle it.
 title: 'Contextual objectivity is not formal contextuality'
+short_label: "Contextual objectivity"
 statement: >-
   Grangier and Auffèves's contextual objectivity is an ontological
   postulate, not contextuality in either formal sense: its one argued

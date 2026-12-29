@@ -10,6 +10,7 @@ status_note: >-
   pain is intrinsically bad, and Gould, the voice for "nonmoral nature",
   could not be read.
 title: 'Harm built into a way of life, as in parasitoidism, is an evil in the axiological sense, bad without anyone who chose it, though no one''s wrong'
+short_label: "Parasitoidism is an evil"
 statement: >-
   The suffering that a way of life such as parasitoidism necessarily
   imposes is an evil in the axiological sense, the intrinsic badness of

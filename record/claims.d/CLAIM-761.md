@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqpd2p
 title: 'Stabilized constraints as stored work'
+short_label: "Constraints store work"
 statement: >-
   A stabilized constraint can be stored work: by replacing later work with
   cheaper operations it changes which activities are realizable within a

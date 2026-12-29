@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmand1
 title: 'Relata are to relations as realizations to specs'
+short_label: "Relata realize relations"
 statement: >-
   Relata stand to relations as realizations stand to specifications: what an
   entity is, is partly fixed by the constraints on the configurations of

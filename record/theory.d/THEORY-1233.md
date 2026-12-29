@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9386m
 title: 'Stable replicator sinks hold better-response sinks'
+short_label: "Nested replicator sinks"
 statement: >-
   For the replicator flow of a finite game, every asymptotically stable sink
   chain component contains at least one sink strongly connected component of

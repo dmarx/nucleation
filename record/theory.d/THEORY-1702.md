@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprxaa7
 title: 'Maternal dysbiosis linked to pup brain changes'
+short_label: "Dysbiosis and pup brains"
 statement: >-
   Nakhal and colleagues (2026) report that in mice, vancomycin-induced gut
   dysbiosis during pregnancy was associated with reduced

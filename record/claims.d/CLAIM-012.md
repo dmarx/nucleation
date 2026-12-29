@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp2xzhw
 title: 'Will is a higher-order attractor'
+short_label: "Will as an attractor"
 statement: >-
   Will is a second- or higher-order attractor in an agent's dynamics
 version: 1

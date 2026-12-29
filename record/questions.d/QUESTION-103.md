@@ -7,6 +7,7 @@ title: Is computational indistinguishability the bounded-observer form of signal
   detection's chance ROC, and is ideal-observer efficiency its empirical measure,
   so that the record's formal results on bounded observers can be tested on real
   ones?
+short_label: "ROC for bounded tests?"
 version: 1
 tags:
 - probabilistic-modeling

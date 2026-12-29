@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdhfpb
 title: 'Strong stabilization bounds tangential adaptation'
+short_label: "Stability bounds change"
 statement: >-
   In the linear tangent–transverse model with a coupling C x∥ in the
   transverse equation, the deviation from the defining relations is at most

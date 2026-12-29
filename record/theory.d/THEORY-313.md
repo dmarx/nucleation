@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpiu6h1
 title: 'Kernel quantum relative entropy lower-bounds KL'
+short_label: "Kernel entropy bounds KL"
 statement: >-
   With a kernel normalised to k(x,x) = 1, the covariance operator of a
   distribution is a density operator, and its quantum relative entropy is a

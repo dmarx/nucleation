@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn0znj
 title: 'When influence decides access to learning opportunities, does the resulting feedback make a marginalized specialist lose its competence, so that it cannot recover influence even when its former niche becomes relevant again?'
+short_label: "Sidelined experts fade?"
 version: 4
 history:
 - version: 3

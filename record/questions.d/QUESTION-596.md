@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpud371
 title: 'When does delegation increase rather than reduce distributed intelligence?'
+short_label: "Does delegation help?"
 version: 1
 tags:
 - society-and-governance

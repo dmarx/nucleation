@@ -18,6 +18,7 @@ promote_when: >-
   (Otto, Tetris, the phone), or intuitions that a phone is or is not part
   of one's mind.
 title: 'Extended mind can reach belief, not consciousness'
+short_label: "Extended belief at most"
 statement: >-
   The extended-mind thesis worth disputing is that external entities partly
   constitute a subject's mental states in virtue of the subject's

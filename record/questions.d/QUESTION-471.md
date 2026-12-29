@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9n1ac
 title: 'How can a record of inquiry that automates the incorporation of new material keep the speed of incorporation from outrunning its capacity to evaluate what it incorporates, and which of its checks are points at which an incorporation can still be stopped rather than reviewed after it has taken effect?'
+short_label: "Can review keep pace?"
 version: 5
 history:
 - version: 5

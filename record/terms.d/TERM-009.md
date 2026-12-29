@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp8j1kl
 title: 'levels (of observables)'
+short_label: "Levels (of observables)"
 statement: >-
   levels, as levels at which observables exist
 version: 2

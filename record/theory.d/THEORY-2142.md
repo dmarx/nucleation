@@ -8,6 +8,7 @@ promote_when: >-
   Theorems 29–30 as stated, and that the paper places no constraint on the
   kernel component beyond the invariance or conservation property.
 title: 'Ergodicity coefficients are induced seminorms'
+short_label: "Ergodicity as seminorms"
 statement: >-
   De Pasquale, Smith, Bullo and Valcher show that ergodicity coefficients
   are induced matrix seminorms and that projection and distance seminorms

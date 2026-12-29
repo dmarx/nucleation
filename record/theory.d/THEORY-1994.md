@@ -8,6 +8,7 @@ promote_when: >-
   transcription, or another official text, confirms the quotations. The
   title asserts what the Declaration says, not that it is true.
 title: 'Governments rest on consent and may be abolished'
+short_label: "Consent of the governed"
 statement: >-
   The Declaration of Independence asserts that all men are endowed with
   unalienable rights, that governments are instituted to secure them and

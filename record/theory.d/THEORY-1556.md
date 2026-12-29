@@ -12,6 +12,7 @@ promote_when: >-
   motions without parasitic error shifts with the flexures' stiffness as
   the twist–wrench stiffness matrix predicts.
 title: 'Freedom–constraint pairs fall into 50 types'
+short_label: "When flexures must stack"
 statement: >-
   All freedom–constraint space pairs of a flexure-guided rigid body fall
   into 50 types, only those whose constraint space holds enough pure-force

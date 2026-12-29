@@ -14,6 +14,7 @@ promote_when: >-
   that the criterion applies to groups does not settle it, and neither do
   verdicts on cases that every rival account also gets right.
 title: 'Group agents are operationally closed, precarious systems'
+short_label: "Closure unifies groups"
 statement: >-
   A group is an individual, and so a candidate agent, only when its
   constituent processes together produce and sustain one another

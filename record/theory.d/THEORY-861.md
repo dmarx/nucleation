@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwl9bj
 title: 'Repeated retraining converges if ε < γ/β'
+short_label: "Retraining can converge"
 statement: >-
   When a deployed model changes the distribution it is scored on, retraining
   on the distribution the last model induced contracts at rate εβ/γ, for a

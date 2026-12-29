@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptfpf7
 title: 'Regulation governs possibility'
+short_label: "Rules govern possibility"
 statement: >-
   Regulation governs possibility: it shapes which actions, relationships,
   capabilities and forms of coexistence are admissible, attainable,

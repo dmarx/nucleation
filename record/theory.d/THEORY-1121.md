@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0q3yi
 title: 'GW barycenters can shrink or lose input structure'
+short_label: "GW means lose structure"
 statement: >-
   With the couplings fixed, the square-loss Gromov–Wasserstein barycenter of
   several similarity matrices is their realigned average weighted by the

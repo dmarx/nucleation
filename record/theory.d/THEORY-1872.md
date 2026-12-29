@@ -17,6 +17,7 @@ promote_when: >-
   depends on the arbitrary index order and the title's "low frequencies"
   name nothing about the updates themselves.
 title: 'Low-frequency update gaps hurt merging'
+short_label: "Low-frequency merge gaps"
 statement: >-
   Zheng and Wang: for models fine-tuned from one pretrained start, the 2D
   Fourier spectra, taken over the row and column order of each weight

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpt7lzm
 title: 'Is there a frame-independent communicative act that translations approximate, or is the act''s identity constituted by a family of frame-relative realizations?'
+short_label: "Frame-independent act?"
 version: 2
 history:
 - version: 2

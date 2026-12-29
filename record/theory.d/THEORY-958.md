@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt2q0g
 title: 'MultiDiffusion step is a per-pixel weighted mean'
+short_label: "MultiDiffusion averages"
 statement: >-
   When each view takes pixels directly (a crop of a larger canvas, or the
   whole image under a region mask), MultiDiffusion's step, the least-squares

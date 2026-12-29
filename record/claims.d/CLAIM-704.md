@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpffmpr
 title: 'Under overload, scheduling distributes rights'
+short_label: "Queue order sets rights"
 statement: >-
   In an idealized overloaded review process (homogeneous challenges arriving
   at rate λ, one service time s = 1/μ each with μ < λ, a common window F ≥

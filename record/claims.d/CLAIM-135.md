@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp59oav
 title: 'Recovering structure is three achievements'
+short_label: "Latent recovery is three"
 statement: >-
   Recovering latent structure from relational data is three achievements,
   reconstruction, identification up to stated ambiguities, and constitution

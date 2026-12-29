@@ -13,6 +13,7 @@ promote_when: >-
   and that for r = 1 the left singular vector's squared overlap tends to
   1 − c(1 + θ²)/(θ²(θ² + c)) above the threshold and to zero below.
 title: 'Low-rank signal outlies above a fourth-root bar'
+short_label: "Low-rank signal outliers"
 statement: >-
   Benaych-Georges and Nadakuditi show that a large Gaussian rectangular
   matrix plus a fixed-rank deterministic perturbation has an outlying

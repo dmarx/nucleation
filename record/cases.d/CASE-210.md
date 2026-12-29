@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpoo2tj
 title: 'Two departments, one deadline extrication'
+short_label: "Two rescue departments"
 statement: >-
   Two departments perform no extrications during ordinary operation, but
   only one can satisfy a deadline-constrained extrication demand under

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmppd6yi
 title: 'Work out the linear-readout capacity for typical sparse inputs: a lower bound, and nonnegative features with a bias'
+short_label: "Bound typical readout"
 stage: specified
 delegation: agent
 method:

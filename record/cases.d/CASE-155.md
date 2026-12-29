@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpw4r7u
 title: 'Authority as a replicator population'
+short_label: "Authority as replicator"
 statement: >-
   Authority as a replicator population: for a distribution π of control over
   processes with mean qualities q, the expected Maynard-Cross update is π_a

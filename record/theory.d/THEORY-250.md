@@ -18,6 +18,7 @@ promote_when: >-
   scoring by a vision-language model, which the paper finds tracks human
   judgement poorly.
 title: 'DALL-E 3 isn''t robustly compositional'
+short_label: "DALL-E 3 swaps relations"
 statement: >-
   DALL-E 3 renders single familiar relations well but is not robustly
   compositional: human-judged agreement falls when subject and object of an

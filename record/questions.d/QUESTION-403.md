@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpw7xm2
 title: 'Does an independent review of procedural skill retention among emergency physicians report the same gaps Oskar and colleagues found: decay seldom the primary outcome, few follow-ups beyond one year, reliance on simulation or checklist assessment, underrepresentation of attending physicians, and required procedures left unstudied?'
+short_label: "Skill-decay gaps hold?"
 version: 1
 tags:
 - learning-and-conditioning

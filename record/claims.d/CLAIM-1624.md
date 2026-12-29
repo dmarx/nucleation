@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp94qd8
 title: 'Raising recognition can lower timely correction at fixed review capacity, depending on the order of review'
+short_label: "Seeing more, fixing less"
 statement: >-
   At a fixed capacity to review, raising the rate at which an organization
   recognizes discrepancies can lower the share of all discrepancies

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpy4orj
 title: 'Nuclei that make their own teachers'
+short_label: "Teacher-making nuclei"
 statement: >-
   A kinetic construction in which nuclei form fast only on a teacher and,
   once formed, make teachers from material: the loop closes, keeping its

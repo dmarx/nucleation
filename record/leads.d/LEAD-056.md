@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp9cg3n
 title: 'Find studies in which a term is added to, lost from or merged in a language''s inventory and the use of its neighbours is measured against terms outside the field'
+short_label: "Track gained, lost words"
 version: 1
 stage: idea
 delegation: agent

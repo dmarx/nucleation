@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp038mh
 title: 'making oneself unnecessary'
+short_label: "Making oneself unneeded"
 statement: >-
   making oneself unnecessary: an agent's reducing what others need of its
   continuing participation, said in four senses that do not imply one

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpom30b
 title: 'Weight redundancy lies in the float exponent'
+short_label: "Redundant float exponent"
 statement: >-
   In trained neural-network weights stored as BF16 or FP32, nearly all the
   redundancy a lossless coder can remove lies in the floating-point

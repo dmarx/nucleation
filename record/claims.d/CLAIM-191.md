@@ -18,6 +18,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnf0d8
 title: 'Restatements drift toward collaborators'' framings'
+short_label: "Retellers bend arguments"
 statement: >-
   Restating an argument across memoryless sessions is iterated transport
   with only a weak channel back to the source: without anchors, restatements

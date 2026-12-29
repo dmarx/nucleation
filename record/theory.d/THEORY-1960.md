@@ -10,6 +10,7 @@ promote_when: >-
   individualized, unconditioned and efficacious influence, and says what
   "unconditioned" requires. Whether the theory is right is not asserted.
 title: 'Legitimacy requires popular control of the state'
+short_label: "Popular control of state"
 statement: >-
   Pettit proposes that a state is legitimate insofar as it imposes its order
   under popular control, and that the people control the state insofar as

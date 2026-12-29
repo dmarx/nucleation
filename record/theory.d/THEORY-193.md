@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpp6w9v
 title: 'Combinatorial growth yields hyperbolic geometry'
+short_label: "Hyperbolic by growth"
 statement: >-
   A simplicial complex grown by gluing each new d-simplex to one (d −
   1)-face, by a rule that uses no geometry, has a 1-skeleton whose geodesic

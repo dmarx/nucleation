@@ -19,6 +19,7 @@ promote_when: >-
   More pattern-fitting meta-analyses, or studies without the
   feedback-matched no-reward control, cannot settle it.
 title: 'Controlling reward feedback lowers motivation'
+short_label: "Controlling reward style"
 statement: >-
   In Ryan, Mims and Koestner's experiment, the same expected reward for
   doing well left less later free-choice engagement when given with

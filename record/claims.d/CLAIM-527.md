@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptb7y2
 title: 'Viable reach, valence and emotion are three'
+short_label: "Reach, valence, emotion"
 statement: >-
   Viable reach, valence and emotion are three quantities in an organization,
   not one: an emotion is a claim to precedence, system valence is movement

@@ -15,6 +15,7 @@ promote_when: >-
   code or an independent reimplementation will do. It does not need
   MuEdit's recipe to be the best editor, which the title does not assert.
 title: 'Null-space misalignment breaks multi-domain edits'
+short_label: "Editing null-space clash"
 statement: >-
   On Liang and colleagues, an edit to an LLM's MLP projection that must
   leave several domains' preserved key representations unchanged is confined

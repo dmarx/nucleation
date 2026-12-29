@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp26exz
 title: 'Jurisdiction-limited audit stops both attacks'
+short_label: "Scoped audit bars attack"
 statement: >-
   In a simulated federated learner with honest evaluators, audit by
   evaluators who hold validation evidence of their own and vote only on the

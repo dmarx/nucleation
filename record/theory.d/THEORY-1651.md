@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp2v3ym
 title: 'Up to 17% of ML reviews were LLM-modified'
+short_label: "LLM-modified peer review"
 statement: >-
   Liang and colleagues estimate, with a corpus-level maximum-likelihood
   method, that after ChatGPT's release between 6.5% and 16.9% of peer-review

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp343c3
 title: 'Mutual-information individuality is association'
+short_label: "Individuality confounded"
 statement: >-
   Mutual-information measures of individuality that read a system's next
   state off its present one measure association, not propagation: I(S_{t+1};

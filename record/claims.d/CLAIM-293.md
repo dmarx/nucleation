@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2deky
 title: 'Support topology does not fix revision'
+short_label: "Edges don't fix revision"
 statement: >-
   The topology of a support graph does not fix how a conclusion should be
   revised when one of its supports fails: two records with the same edges

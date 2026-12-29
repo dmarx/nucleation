@@ -6,6 +6,7 @@ formerly:
 title: Operationalize harmonious integration's three conjuncts, viability, accommodation
   and correctability, for one declared plurality and horizon, with a measure of
   accommodation not reducible to the other two
+short_label: "Measure harmony's parts"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp4nzjz
 title: 'Robust governance under internal compromise'
+short_label: "Governance vs insiders"
 statement: >-
   Robust governance under internal compromise: four governance architectures
   over cooperative, honestly dissenting and adversarial specialists, scored

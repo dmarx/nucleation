@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpprt7l
 title: 'Compare the record''s formal account of closure and production cycles with the recent formal and experimental work on organizational closure'
+short_label: "Compare closure accounts"
 version: 1
 stage: idea
 delegation: human

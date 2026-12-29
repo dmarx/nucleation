@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjpe7s
 title: 'Does the coarse-graining that maximizes mutual information with the system beyond a buffer find the renormalization-group variables of a system where they were not known beforehand, and does it give short-ranged effective Hamiltonians in two or more dimensions?'
+short_label: "Info finds unknown RG?"
 version: 1
 tags:
 - natural-sciences

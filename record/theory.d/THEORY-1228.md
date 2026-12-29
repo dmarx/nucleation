@@ -17,6 +17,7 @@ promote_when: >-
   the endosymbiont, or if no EGT in Braarudosphaera proves to be a
   failure of detection.
 title: 'Organelles need imported host proteins, not EGT'
+short_label: "Organelles need imports"
 statement: >-
   A bacterial endosymbiont becomes genetically integrated, an organelle,
   when host proteins imported into it replace genes it has lost, and this

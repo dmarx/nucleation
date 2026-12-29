@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdzcj6
 title: 'Conservatism is a presumption under uncertainty'
+short_label: "Conservatism as caution"
 statement: >-
   Conservatism as its theorists state it is a presumption under uncertainty,
   not a conflation of persistence with value: it rests on premises the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg69cm
 title: 'Normative judgments can depend on histories'
+short_label: "Judging takes history"
 statement: >-
   Normative judgments about an organization's continuity, reform or
   obligations can depend on diachronic relations that descriptions of

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv1jgv
 title: 'Bare arrangements add no constituent duties'
+short_label: "Bare ties add no duties"
 statement: >-
   For a whole that is a bare relational arrangement, being a constituent
   adds no obligation beyond those grounded in the constituent's

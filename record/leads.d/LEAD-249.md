@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpb2w1a
 title: 'Model a second realizer with the Northstar construction''s variables, a person such as the reluctant writer, whose relations of precedence, jurisdiction, suspension and override decide which regime becomes effective, and price it against the best model of that realizer''s own field by the same log-evidence test'
+short_label: "Model a reluctant writer"
 version: 2
 history:
 - version: 2

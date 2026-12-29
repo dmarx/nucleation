@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpyoenf
 title: 'A minimal coupled meaning–influence model'
+short_label: "Meaning–influence model"
 statement: >-
   A minimal coupled meaning–influence model: two hypotheses, two retrieval
   specialists, a fixed balanced corpus, queries set by the dominant

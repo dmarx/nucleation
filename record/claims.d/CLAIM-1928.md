@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpuhokx
 title: 'Commercial influence can redirect the realization of an already formed intention without changing the intention'
+short_label: "Intention interception"
 statement: >-
   An intermediary that sits where an agent's already-formed pursuit is
   being turned into activity (a search for a named service, destination or

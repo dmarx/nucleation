@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgi8hw
 title: 'Under abundance, richer appraisal thins as one over the population, and vanishes only where assurance has budget priority'
+short_label: "Plenty thins appraisal"
 statement: >-
   In A18's budget model, with N candidates, a fixed budget B, an adequacy
   check costing 2 per candidate, a pass rate a and richer appraisal costing

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpo4t0w
 title: 'Constraints may not govern their own authority'
+short_label: "Rules don't self-govern"
 statement: >-
   A constraint may govern conduct without governing the conditions under
   which it remains authoritative

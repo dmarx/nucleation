@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmp7w2
 title: 'Closed vocabulary lets description be inferred'
+short_label: "Closed specs inferable"
 statement: >-
   Whether a specification can be read off what it specifies or must be
   stated in advance depends on whether its vocabulary of tests is closed:

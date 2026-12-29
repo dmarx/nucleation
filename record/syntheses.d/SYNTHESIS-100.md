@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpnj844
 title: 'Depp Heard exchange: rightful power mostly recap'
+short_label: "Depp Heard exchange"
 statement: >-
   The argument filed from the exchange Assess Depp Heard Abuse, both shares,
   mapped: A's last thesis, the organization of rightful power, is mostly a

@@ -11,6 +11,7 @@ promote_when: >-
   blame keeps people from bringing issues to light. Whether the practice
   achieves this is not asserted.
 title: 'Blameless postmortems aim correction at systems'
+short_label: "Blameless postmortems"
 statement: >-
   Lunney and Lueder state Google's blameless postmortem as a review that
   records an incident's contributing causes and the follow-up actions to

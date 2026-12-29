@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8v921
 title: 'Small-batch class counts hurt joint-embedding SSL'
+short_label: "SSL hurt by few classes"
 statement: >-
   MSN's objective penalizes unequal cluster sizes explicitly and SwAV's
   enforces equal sizes, and in one study with mini-batches of two to eight

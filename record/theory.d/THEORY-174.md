@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprxblg
 title: 'Classical simulations never create contextuality'
+short_label: "No contextuality created"
 statement: >-
   Classical simulations between no-signalling empirical models on different
   scenarios never create contextuality, and a convex map between two

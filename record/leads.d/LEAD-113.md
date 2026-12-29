@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpj7wct
 title: 'Run the perspective-transplantation simulation, to tell numerical continuation, branching descent and reconstitution apart'
+short_label: "Transplant perspectives"
 version: 3
 stage: specified
 delegation: agent

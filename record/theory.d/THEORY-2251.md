@@ -9,6 +9,7 @@ promote_when: >-
   unique coarsest element, and a pair of balanced partitions whose
   intersection is not balanced is exhibited (Example 5·5 or another).
 title: 'Balanced synchrony patterns form a lattice'
+short_label: "Lattice of synchronies"
 statement: >-
   Stewart shows that on any coupled cell network of finite type the balanced
   equivalence relations, the patterns of synchrony invariant under every

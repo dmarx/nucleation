@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp7a8x
 title: 'Sufficiency voids history until it lapses'
+short_label: "Sufficiency can lapse"
 statement: >-
   A state sufficient for a family of decisions under a model makes the rest
   of an inquiry's history worthless for those decisions, and it can stop

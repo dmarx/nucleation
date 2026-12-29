@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzujm1
 title: 'Kernels and linear nets order levels differently'
+short_label: "Learner sets level order"
 statement: >-
   On data whose inputs and targets are each written in a tree's levels with
   a strength per level, every kernel of inner products and norms commutes

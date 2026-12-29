@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp509ul
 title: 'Communicative invariants survive translation'
+short_label: "Communicative invariants"
 statement: >-
   What survives translation is the invariants, and approximately preserved
   relations, of communicative transformation

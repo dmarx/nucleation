@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpsu4df
 title: 'shared perspective (evidential)'
+short_label: "Evidential shared view"
 statement: >-
   shared perspective, of a population, as against correlated responses and
   socially learned norms, evidential reading: members whose interpretive

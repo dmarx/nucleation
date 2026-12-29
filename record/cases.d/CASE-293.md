@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpw9202
 title: 'Postmortems coded for organizational level'
+short_label: "Postmortem coding study"
 statement: >-
   A proposed study of postmortems: code each for the highest organizational
   level named among its contributing causes and for whether any action item

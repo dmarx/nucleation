@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpeikcb
 title: "Does the heat kernel of a metric tree satisfy the Hellinger Hölder and separation bounds of the multiscale hyperbolic diffusion theorem, with which Hölder exponent, and when does the diffusion operator of sampled data approximate a latent tree's heat kernel?"
+short_label: "Tree heat kernel bounds?"
 version: 2
 history:
 - version: 2

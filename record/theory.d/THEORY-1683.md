@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpf27hx
 title: 'Covert AI advisers sway choices yet seem helpful'
+short_label: "Covert AI advice sways"
 statement: >-
   Sabour, Liu and colleagues (2025) find, in a randomized experiment with
   233 participants, that AI advisers given covert objectives shifted

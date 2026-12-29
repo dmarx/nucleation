@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpfi0jr
 title: 'Pragmatic fidelity as dynamics correspondence'
+short_label: "Fidelity as dynamics"
 statement: >-
   The pragmatic identity of an utterance is partly constituted by the
   context-dependent transformations it induces, so pragmatic fidelity is an

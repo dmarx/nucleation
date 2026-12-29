@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpby7xp
 title: 'PMI additivity in text8 along WordNet'
+short_label: "PMI additivity in text8"
 statement: >-
   Measuring PMI additivity in text8 along WordNet hypernymy and across
   analogy families

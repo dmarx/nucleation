@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpgl5xy
 title: 'Paper-grounded LLM laws predict later results'
+short_label: "Papers improve LLM laws"
 statement: >-
   Jansen, Clark, Downey and Weld (2026) report that LLM-generated scientific
   laws grounded in up to 100 retrieved papers per query predict results in

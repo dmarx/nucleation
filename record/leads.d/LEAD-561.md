@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the independent-execution-gate term cites Frischmann
   and Ohm's governance seam as a precedent for the gate, with friction-in-design
   as a neighbouring sense
+short_label: "Cite governance seams?"
 stage: specified
 delegation: human
 method:

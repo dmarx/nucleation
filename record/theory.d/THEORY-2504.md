@@ -9,6 +9,7 @@ promote_when: >-
   the critical siphons through which species can go extinct with
   autocatalytic sets. Whether the account is right is not asserted.
 title: 'In reaction networks, the species sets that can go extinct together are autocatalytic'
+short_label: "Autocatalytic extinction"
 statement: >-
   Deshpande and Gopalkrishnan propose a structural definition of
   autocatalysis for chemical reaction networks and find that it is the

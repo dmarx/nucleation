@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp4gw3m
 title: 'The fail-safe relay'
+short_label: "The fail-safe relay"
 statement: >-
   A fail-safe relay: a valve held closed only while current energizes a
   relay opens by spring when the current stops, so an absence of input has

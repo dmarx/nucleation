@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow088
 title: Decide whether the term for persistence gains conditional persistence
   as a sense
+short_label: "Add a persistence sense?"
 stage: specified
 delegation: human
 method:

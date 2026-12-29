@@ -2,6 +2,7 @@
 number: 16
 status: Active
 title: A promotion review, one shard
+short_label: "Promotion review shard"
 slug: promotion-look
 summary: 'reading one shard of a promotion review ([ADR-187](../decisions.d/ADR-187.md)): a verdict, promote
   or leave, on each Proposed entry a manuscript cites'

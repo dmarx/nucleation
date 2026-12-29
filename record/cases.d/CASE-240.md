@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpaky45
 title: 'The debugger''s test with test smoke'
+short_label: "Debugger's silent alarm"
 statement: >-
   The debugger's test: a detector that stays silent when test smoke is put
   to it

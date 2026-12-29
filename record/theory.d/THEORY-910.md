@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpf8za8
 title: 'Avoiding uncertainty perpetuates avoidance'
+short_label: "Avoidance feeds itself"
 statement: >-
   Brown, Price and Dombrovski propose, without a model run or data, that in
   aversive environments avoiding uncertain states keeps their uncertainty

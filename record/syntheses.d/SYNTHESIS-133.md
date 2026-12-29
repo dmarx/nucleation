@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpmh2jz
 title: 'Capture and addiction as precedence regimes'
+short_label: "Capture and addiction"
 statement: >-
   A stimulus can capture regulatory precedence without falsifying the
   signals it outweighs, as hyper-palatable food may outweigh an intact

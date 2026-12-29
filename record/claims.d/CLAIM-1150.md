@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppm30v
 title: 'Role-indexed grants follow competence'
+short_label: "Role grants track skill"
 statement: >-
   When critics are scored by observed relevance alone and sources' items
   lean by their side and not by their own meanings, a population's shared

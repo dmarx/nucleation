@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5zt7f
 title: 'Standing, availability and fidelity are separate'
+short_label: "Standing, access, detail"
 statement: >-
   An entry's standing (whether the record endorses it), its availability
   (how readily it enters ongoing work) and its fidelity (at what level of

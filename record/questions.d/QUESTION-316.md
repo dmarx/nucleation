@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp32xm6
 title: 'Is it the difference in task, and not depth and initialisation alone, that leaves features with no counterpart in the other model and makes merging fail: at matched width, do models trained from different initialisations on disjoint tasks lose cross-model feature correlation faster with depth than models trained on the same task, with merging failing at that depth?'
+short_label: "Task gap blocks merging?"
 version: 1
 tags:
 - loss-landscapes

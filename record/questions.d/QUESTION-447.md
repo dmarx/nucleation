@@ -4,6 +4,7 @@ status: 'Open'
 formerly:
 - QUESTION-tmpwo0r9
 title: 'Does an independent experiment or calculation on finite Miura-ori sheets find soft deformations decaying from the boundaries with the predicted wavenumber-dependent decay length, and a count of degrees of freedom that scales with the perimeter rather than the area?'
+short_label: "Miura edge modes hold?"
 version: 1
 tags:
 - natural-sciences

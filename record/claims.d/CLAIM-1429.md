@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpoh8gm
 title: 'Luria keeps apart what misaligned institutions couple'
+short_label: "Luria decouples standing"
 statement: >-
   Luria keeps apart, as separate mechanisms, properties that the
   institutional misalignment the record studies couples: an entry's

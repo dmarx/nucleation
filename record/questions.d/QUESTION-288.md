@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpgjyn2
 title: 'Can preserving an inquiry''s justificatory history improve decisions beyond a current state that is sufficient for those decisions, and can such a state stop being sufficient when a source, the model or the decision family changes?'
+short_label: "Do past reasons help?"
 version: 2
 history:
 - version: 2

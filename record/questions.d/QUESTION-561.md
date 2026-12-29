@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0l2z7
 title: 'Are protective lock-in and behavioural addiction one organizational kind, a regime whose own activity reproduces the conditions of its precedence, or two kinds that only resemble each other?'
+short_label: "Is addiction lock-in?"
 version: 1
 tags:
 - psychopathology-and-treatment

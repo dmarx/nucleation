@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp947v0
 title: 'Governance change rate bounds tracking error'
+short_label: "Slow rule change tracks"
 statement: >-
   If an organization's operation relaxes at rate γ toward a configuration
   h(θ) set by a governance parameter θ that changes at rate at most V, with

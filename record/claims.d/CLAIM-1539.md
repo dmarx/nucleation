@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsu10j
 title: 'Cheaper generation can set a reinforcing loop in which shallower review makes upstream diligence less rewarding'
+short_label: "Weak review feeds itself"
 version: 1
 role: thesis
 warrant: interpretive

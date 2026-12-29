@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmh3yq
 title: 'Do the semantic rate–distortion frameworks beyond Zhao et al. and Chai et al., Liu, Zhang and Poor''s among them, also treat meaning as a latent variable with a known joint law with the observation, or does any limit depend on a property of meaning beyond that law?'
+short_label: "Meaning always latent?"
 version: 1
 tags:
 - information-theory

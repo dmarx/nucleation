@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqd8dd
 title: 'Across checkpoints, separate using, constructing, selecting and foreseeing intermediate organization, from direct answers to predictions of later benefit'
+short_label: "Track intermediate steps"
 version: 2
 history:
 - version: 2

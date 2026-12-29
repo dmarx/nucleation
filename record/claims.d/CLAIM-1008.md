@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2dr12
 title: 'Optimal inquiry depth depends on deadline'
+short_label: "Deadline shapes inquiry"
 statement: >-
   Where inquiry of depth k must finish before execution can start within a
   deadline H, the chance of success p(k)F(H − t(k)) is greatest at an

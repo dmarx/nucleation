@@ -12,6 +12,7 @@ promote_when: >-
   dependent on further supply and relief of the threat together with
   supply did not.
 title: 'Reliance ends only if all threats are relieved'
+short_label: "Ending species reliance"
 statement: >-
   Supplying individuals by translocation while the habitat threat persists
   gives only ambiguous or transitory gains and perpetuates conservation

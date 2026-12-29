@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpn75cv
 title: 'US federal science cuts, 2025–2026'
+short_label: "US science cuts, 2025–26"
 statement: >-
   Federal science and education in the United States, 2025–2026: grants
   cancelled, frozen and in part reinstated, staff departures, advisory

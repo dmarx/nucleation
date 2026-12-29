@@ -12,6 +12,7 @@ promote_when: >-
   gives. Whether storage strength is literally never lost, and whether the
   arrangement is adaptive, are not asked.
 title: 'Disuse costs an item its retrieval strength, not its storage strength, and the loss of access is caused by the use of its competitors'
+short_label: "Disuse costs access only"
 statement: >-
   Bjork and Bjork propose that each item in memory has a storage strength,
   how well learned it is, which only accumulates, and a retrieval strength,

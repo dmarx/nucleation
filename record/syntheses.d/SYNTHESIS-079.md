@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpe15k3
 title: 'Operational agreement hides intervention response'
+short_label: "Closure vs intervention"
 statement: >-
   Agreement in ordinary operation does not fix how a system responds to an
   intervention on its mechanism: a coarse-graining exactly closed under its

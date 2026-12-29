@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow120
 title: Decide whether the record-as-apparatus line gets one account that integrates
   its two syntheses
+short_label: "One apparatus account?"
 stage: specified
 delegation: human
 method:

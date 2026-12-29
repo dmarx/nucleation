@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpahrqb
 title: 'A delusional aha is closure reached on an unfinished Gestalt'
+short_label: "Apophany closes early"
 statement: >-
   On Conrad's account of apophany, the delusional "aha" is the relief of
   closure reached at an arrested stage of perceptual and conceptual

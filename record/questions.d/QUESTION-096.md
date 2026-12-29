@@ -6,6 +6,7 @@ formerly:
 title: When does a communicative cue change what an interpreter can recover from
   an unchanged internal state, and how can such an addressing effect be told apart
   from new information, added computation or a changed policy?
+short_label: "Cue: access or new info?"
 version: 1
 tags:
 - pragmatics

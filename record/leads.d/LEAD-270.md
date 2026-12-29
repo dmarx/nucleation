@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqn4dk
 title: 'Price the recurrence of learned accommodation: two populations meeting one recurring conflict, one settling it locally and one escalating every instance at the per-encounter price already fitted, with the break-even counted against the cost of forming the relation and a population whose conflict admits no stable accommodation as the control'
+short_label: "Price recurring conflict"
 version: 2
 history:
 - version: 2

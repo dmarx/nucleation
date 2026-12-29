@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5c7t8
 title: 'Industry funding biases science with no corruption'
+short_label: "Bias without corruption"
 statement: >-
   Industry can bias a scientific community toward a worse treatment without
   corrupting any individual, by selectively funding researchers whose

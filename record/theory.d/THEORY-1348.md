@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpx0kxz
 title: 'Irruptions loosen behaviour but don''t direct it'
+short_label: "Irruptions undirected"
 statement: >-
   In Froese's Irruption Theory an agent's motivations make a difference to
   behaviour only as an increase in its material underdetermination,

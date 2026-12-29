@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjc252
 title: "Affective governance can transform its members' concerns, not only select among them"
+short_label: "Sanctions alter concerns"
 version: 1
 role: thesis
 warrant: interpretive

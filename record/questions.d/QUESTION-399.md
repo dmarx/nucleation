@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpesr9t
 title: 'Under what conditions does a productive partial organization become a self-maintaining nucleus, one whose continued operation contributes to regenerating the very constraints that make its productive influence possible?'
+short_label: "Self-maintaining nuclei?"
 version: 2
 history:
 - version: 2

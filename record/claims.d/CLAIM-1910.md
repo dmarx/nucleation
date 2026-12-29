@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnawjr
 title: "An advertising placement needs the creator's and the viewer's authorization independently"
+short_label: "Ads need two consents"
 statement: >-
   A creator's standing over what their work confers on an advertiser and a
   viewer's standing over what reaches them are two claims that neither

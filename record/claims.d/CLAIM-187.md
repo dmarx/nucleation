@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp82c4f
 title: 'Same computation tested by quotienting symmetry'
+short_label: "Quotient tests mechanism"
 statement: >-
   Whether two systems compute the same way can be tested by quotienting the
   full admissible symmetry group and measuring what remains: a residual

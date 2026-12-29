@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmp6m3wy
 title: 'Achievements form a partial order, not a nesting'
+short_label: "Order of individuation"
 statement: >-
   From interconnection to individuation, the relationships are distinct
   achievements that form a partial order, not a nested sequence: none

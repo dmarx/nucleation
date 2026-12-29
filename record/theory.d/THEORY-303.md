@@ -14,6 +14,7 @@ promote_when: >-
   cyclic scenarios such as CHSH or KCBS, which the claim does not
   cover.
 title: 'Acyclic scenarios admit no contextuality'
+short_label: "Acyclic = noncontextual"
 statement: >-
   A measurement scenario whose compatibility hypergraph is acyclic admits no
   contextuality: locally consistent context distributions always glue to a

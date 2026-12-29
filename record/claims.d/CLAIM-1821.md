@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwqvrv
 title: 'Intelligence can enlarge the regulatory burden it helps to carry, by making more competing inquiries recognizably valuable'
+short_label: "Intelligence adds burden"
 statement: >-
   Intelligence can increase the number and significance of competing
   inquiries an organization recognizes as valuable while also improving

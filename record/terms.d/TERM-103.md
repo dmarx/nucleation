@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmplu4ih
 title: 'conferral'
+short_label: "Conferral"
 statement: >-
   conferral, between an organization's processes: any effect one process has
   on another's share of future influence, of which an explicit vote is one

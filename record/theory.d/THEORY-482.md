@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpagav0
 title: 'Two-point work obeys classical fluctuation laws'
+short_label: "Quantum Jarzynski holds"
 statement: >-
   For a closed quantum system that starts thermal and is measured
   projectively in energy before and after a unitary drive, the

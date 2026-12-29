@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpugw2q
 title: 'A requirement can already be met'
+short_label: "Requirement already met"
 statement: >-
   A requirement can already be met: checking a term against a type given
   holds the term to the type, world to word, and moves nothing whether it

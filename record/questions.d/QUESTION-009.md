@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - QUESTION-tmp9w0qe
 title: 'When does a pattern of coordination constitute an additional agent?'
+short_label: "When are groups agents?"
 version: 4
 history:
 - version: 2

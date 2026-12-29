@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow128
 title: Choose between organizational closure and autocatalysis as the reading
   of the closing-nucleus loop
+short_label: "Is nucleus loop closure?"
 stage: specified
 delegation: human
 method:

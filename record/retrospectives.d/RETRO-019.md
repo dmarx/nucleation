@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmpaqqjj
 title: 'The session of 2026-12-08: an exchange filed, two reading batches, and fourteen LEAD runs by delegated workers'
+short_label: "Session of 8 Dec"
 tags:
 - record
 - mechanism

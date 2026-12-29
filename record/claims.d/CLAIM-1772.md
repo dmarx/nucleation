@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpke9uz
 title: 'The program''s remaining difficulties lie at the bridges between its developed theories, so consolidation and discrimination are now worth more than further expansion'
+short_label: "Theory bridges are weak"
 statement: >-
   The program's principal remaining difficulties concentrate at the
   bridges between theories it has already developed, so relating those

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzuzeh
 title: 'Distributed pathologies map onto organizations'
+short_label: "Groups can deadlock too"
 statement: >-
   The coordination pathologies of distributed computing, among them
   deadlock, livelock, starvation, priority inversion, races, thrashing,

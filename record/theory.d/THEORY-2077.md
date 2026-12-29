@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppm9la
 title: 'Init scales set four fine-tuning regimes'
+short_label: "Four fine-tuning regimes"
 statement: >-
   Anguita and colleagues show in two-layer diagonal linear networks trained
   to convergence that the initialization's absolute scale, its relative

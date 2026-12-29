@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwycut
 title: 'Justificatory stewardship can ground positive repair obligations'
+short_label: "Duty to enable repair"
 statement: >-
   A manufacturer's obligation toward those who keep its artifact working
   need not be exhausted by not interfering with repair: where independent

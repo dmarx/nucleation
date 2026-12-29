@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkvgmj
 title: 'One configuration serves an indistinct class'
+short_label: "Selectable compatibility"
 statement: >-
   In tolerance-bounded compatibility on a graph with disturbed offsets, one
   configuration serves every disturbance in a class the agent cannot tell

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxrybg
 title: 'Read the blameless post-incident practice and check the Tempe prosecution'
+short_label: "Read on blameless review"
 version: 2
 history:
 - version: 2

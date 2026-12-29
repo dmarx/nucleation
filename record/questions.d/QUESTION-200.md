@@ -11,6 +11,7 @@ formerly:
 
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: "Is the subspace-patching effect measured in GPT-2 Small's layer-8 MLP an instance of the dormant-direction construction, rather than two cancelling subspaces in that component, and does its dependence on the disconnected component replicate in a second model family?"
+short_label: "GPT-2 patching illusion?"
 
 version: 1
 tags:

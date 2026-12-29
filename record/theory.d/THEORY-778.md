@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnxcxo
 title: 'Level-ℓ correlations need P ≈ v m^(2ℓ−1) samples'
+short_label: "Sample cost of hierarchy"
 statement: >-
   In the Random Hierarchy Model with v symbols per level, m rules per symbol
   and s-tuples, the covariance between two tokens whose lowest common

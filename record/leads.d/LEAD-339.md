@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqr4ci
 title: 'Test whether a governed record widens the set of tasks an agent can complete under a fixed context budget, against a transcript and a summary of the same work'
+short_label: "Test record under budget"
 version: 2
 history:
 - version: 2

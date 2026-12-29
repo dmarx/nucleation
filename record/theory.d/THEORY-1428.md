@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv4i3y
 title: 'Miura-ori soft modes are edge modes'
+short_label: "Miura-ori edge modes"
 statement: >-
   Evans, Silverberg and Santangelo show that a lattice theory of origami
   tessellations predicts that the inhomogeneous soft deformations of a

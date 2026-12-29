@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyp5bu
 title: 'Hyperstition success is not memetic fitness'
+short_label: "Hyperstition: not spread"
 statement: >-
   A hyperstition's success is not its representation's memetic fitness: what
   a representation helps bring about can come to be maintained by processes

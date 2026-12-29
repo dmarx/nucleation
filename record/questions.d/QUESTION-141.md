@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmph1bq0
 title: 'For an asymmetric self-supervised objective, such as BYOL or SimSiam with a predictor and stop-gradient, does the eigenfunction characterization of spectral methods fail, or is it replaced by the singular functions of a non-self-adjoint operator?'
+short_label: "Spectral view of BYOL?"
 version: 1
 tags:
 - representation-learning

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprsknh
 title: 'Maximal frustration isn''t where sync breaks'
+short_label: "Where remote sync breaks"
 statement: >-
   In the symmetric Sakaguchi–Kuramoto model on a triangle and a pentagon
   sharing one vertex, the lag α gives each ℓ-cycle a phase-independent path

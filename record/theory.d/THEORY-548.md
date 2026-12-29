@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpimkz9
 title: 'Delay destabilizes Lotka–Volterra at τ_c'
+short_label: "Critical ecosystem delay"
 statement: >-
   In generalised Lotka–Volterra dynamics with every interaction delayed by
   τ, a feasible equilibrium that is stable without delay loses stability at

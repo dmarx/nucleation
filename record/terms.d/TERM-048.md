@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpllrr1
 title: 'willed agent'
+short_label: "Willed agent"
 version: 1
 tags:
 - agency

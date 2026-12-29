@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5cr8u
 title: 'Measure across Pythia checkpoints when in-context learning, cross-capability developmental transfer, the prediction of that transfer, and its use in choosing formative experiences each emerge'
+short_label: "Time foresight in Pythia"
 version: 2
 history:
 - version: 2

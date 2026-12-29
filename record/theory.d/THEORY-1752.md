@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcfp6p
 title: 'Announced replacement erodes transactive memory'
+short_label: "Transactive memory loss"
 statement: >-
   Blanchet and Michinov (2017) found, in 32 small groups trained together on
   a Meccano assembly task, that warning a group that one member would be

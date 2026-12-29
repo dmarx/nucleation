@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjgjtj
 title: 'Blind irreducible recovery on S3 and S4'
+short_label: "Blind recovery on S3, S4"
 statement: >-
   Blind irreducible recovery from a group-composition network trained on S3
   and S4

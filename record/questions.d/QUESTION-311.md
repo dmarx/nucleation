@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpq6owc
 title: 'Do synaptic eligibility traces on the scale of seconds carry learning from delayed outcomes in behaving animals, so that interfering with the trace between action and outcome abolishes learning from the delayed outcome but not from immediate ones?'
+short_label: "Can synapses span delay?"
 version: 1
 tags:
 - neuroscience

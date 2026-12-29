@@ -14,6 +14,7 @@ promote_when: >-
   specialised models on most task pairs, or negation costs the control
   task about as much as the target.
 title: 'Task vectors add and negate task skills'
+short_label: "Task vectors add skills"
 statement: >-
   Ilharco et al.: for CLIP, GPT-2 and T5 models fine-tuned from one
   pretrained start, adding the weight differences that fine-tuning on

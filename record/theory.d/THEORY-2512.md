@@ -10,6 +10,7 @@ promote_when: >-
   constructions with local rules that achieve it. Whether the account is
   right is not asserted.
 title: 'A distributed system can return to legitimate states from any state by local rules alone'
+short_label: "Local self-stabilization"
 statement: >-
   Dijkstra defines a distributed system as self-stabilizing when, from
   any initial state and whatever order its machines move in, it reaches

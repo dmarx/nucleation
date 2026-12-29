@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpr0sfe
 title: 'Possibility facts are not a second defeater'
+short_label: "Possibility no exception"
 statement: >-
   A possibility fact in Deutsch and Marletto's sense is not a further
   candidate for the relata–realization frame's second defeater: it is a fact

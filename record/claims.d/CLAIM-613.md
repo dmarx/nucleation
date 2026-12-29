@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp7fzb9
 title: 'A fork can empower a suppressed disposition'
+short_label: "Forks empower dissent"
 statement: >-
   A fork can be the construction of a new organization through which a
   disposition that the parent's governance kept ineffective gains efficacy,

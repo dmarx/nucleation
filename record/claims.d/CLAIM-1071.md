@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpcbdgm
 title: 'Effortlessness as predictive economy'
+short_label: "Effortless by prediction"
 statement: >-
   Computational mechanics gives effortless action a cost reading: for a
   system driven without feedback, the average work it dissipates at each

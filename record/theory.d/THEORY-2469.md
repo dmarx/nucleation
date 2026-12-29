@@ -11,6 +11,7 @@ promote_when: >-
   utility's ancestors exactly for generic parameters, and a no-false-edge
   subgraph with parameter error linear in small δ otherwise.
 title: 'Robustness to every local intervention fixes a causal model of the utility''s ancestors, at the level of the policy'
+short_label: "Robustness needs causes"
 statement: >-
   Richens and Everitt prove that in a finite, unmediated, single-decision
   causal influence diagram with domain dependence, a policy that keeps

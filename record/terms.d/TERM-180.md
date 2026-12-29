@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp35z0s
 title: 'constitutional capability'
+short_label: "Constitutional capacity"
 version: 1
 tags:
 - society-and-governance

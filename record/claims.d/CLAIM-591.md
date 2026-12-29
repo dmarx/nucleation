@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpy685m
 title: 'Affordable connectivity does not settle reach'
+short_label: "Linked isn't reachable"
 statement: >-
   Connectivity of the configurations affordable at a budget does not settle
   reachability among them: under directed moves a state can share a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpye6gw
 title: 'Lazy training leaves NC1 where it started'
+short_label: "Lazy nets keep NC1"
 statement: >-
   For a wide two-layer ReLU network with zero bias on one-dimensional data
   whose two classes lie on opposite sides of the origin, the tangent kernel

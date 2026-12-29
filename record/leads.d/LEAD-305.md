@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpn6mi2
 title: "Build a temporal dependency graph of the record from its git history: an event log of every entry's substantive revisions, standing changes and typed relation additions and removals, kept apart from mechanical edits, and a developmental profile for every claim"
+short_label: "Graph entries over time"
 version: 1
 history:
 - version: 1

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp93fmg
 title: 'The culture''s narratives of machines can be the dyad''s attractor'
+short_label: "Culture shapes delusions"
 statement: >-
   The themes that delusions co-created with a chatbot converge on can come
   from the culture's narratives about its current technology, carried both

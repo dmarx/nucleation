@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpku991
 title: 'A delegation network is forkable only if the relationships that compose it can be reconstituted elsewhere'
+short_label: "Forks need delegations"
 statement: >-
   A governance arrangement built from delegations, shared assessments and
   funding relationships, if held only inside one platform's

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuowt1
 title: 'Linear-invariant similarity fails at full rank'
+short_label: "Similarity at full rank"
 statement: >-
   A representational similarity index that is invariant to every invertible
   linear map takes the same value on all representations whose rank equals

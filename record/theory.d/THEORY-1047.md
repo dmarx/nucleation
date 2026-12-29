@@ -18,6 +18,7 @@ promote_when: >-
   synthetic-curve responses or weight patterns cannot settle it: they are
   the evidence it already rests on.
 title: 'Curve circuit is a readable, simple algorithm'
+short_label: "Curve circuit is simple"
 statement: >-
   The curve units of InceptionV1's mixed3b implement a simple algorithm that
   can be read off their weights and written down in a few sentences:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp3rbue
 title: 'optimization jurisdiction'
+short_label: "Optimizer jurisdiction"
 version: 1
 tags:
 - society-and-governance

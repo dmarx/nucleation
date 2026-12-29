@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxwo9k
 title: 'Past a watershed, tools become counterproductive'
+short_label: "Counterproductive tools"
 statement: >-
   Cayley reads Illich as holding that tools, institutions included, become
   counterproductive past a second watershed and tend toward radical

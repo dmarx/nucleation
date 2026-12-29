@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqkoh1
 title: 'Developmental foresight comes in levels, from a specific acquisition to a formative arrangement and its governability, and the higher levels can remain adequate where the specific acquisitions cannot be predicted'
+short_label: "Levels of foresight"
 statement: >-
   Intelligence can anticipate the value of a specific acquisition, of a
   class of acquisitions, of a formative arrangement such as sustained

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpq6opl
 title: 'Governed self-formation is not self-optimization, because when the process changes the evaluator there is no neutral standpoint from which to rank the trajectories'
+short_label: "No neutral self to judge"
 statement: >-
   When a developmental process changes the values by which its outcomes
   would be judged, it cannot in general be cast as optimization of a fixed

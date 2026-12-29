@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpuv9yj
 title: 'Productive nuclei need not be upward closed'
+short_label: "Joined nuclei can trap"
 statement: >-
   Because establishing more relations can lower the chance of forming a
   target, the sets of relations that are productive nuclei need not be

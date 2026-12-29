@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp33nos
 title: 'Repeated self-distillation collapses to zero'
+short_label: "Self-distilling to zero"
 statement: >-
   In ℓ2-regularized regression held to a fixed training-error tolerance,
   refitting to one's own predictions on the same inputs shrinks each

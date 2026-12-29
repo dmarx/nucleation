@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp3cft4
 title: 'Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?'
+short_label: "Do Q&A compete?"
 version: 3
 tags:
 - operations-research

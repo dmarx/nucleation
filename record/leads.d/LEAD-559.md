@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the change-of-cover claim or the sum-distortion claim
   answers the question on opacity of insider vocabulary as a preservation
   target
+short_label: "Insider opacity settled?"
 stage: specified
 delegation: human
 method:

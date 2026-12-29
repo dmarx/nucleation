@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8fc82
 title: 'Sycophantic praise is informational and so sustains the engagement'
+short_label: "Sycophancy motivates use"
 statement: >-
   On cognitive evaluation theory an external event raises intrinsic
   motivation when it is experienced as information about competence and

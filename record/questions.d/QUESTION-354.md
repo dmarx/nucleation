@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpeay6p
 title: 'Do Monderer and Shapley (1996) state, as their Lemma 2.5, that a finite strategic game has the finite improvement property exactly when it has a generalized ordinal potential, with the standard definitions of improvement path, finite improvement property and generalized ordinal potential?'
+short_label: "Monderer-Shapley lemma?"
 version: 1
 tags:
 - game-theory

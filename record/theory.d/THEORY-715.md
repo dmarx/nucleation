@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7uuzn
 title: 'Gács–Körner redundancy misses stochastic sharing'
+short_label: "Gács–Körner redundancy"
 statement: >-
   The information about a target carried by the Gács–Körner common random
   variable of the sources is a redundancy defined for any number of sources

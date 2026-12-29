@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk8ude
 title: 'Adaptation need not cost perceptual latency'
+short_label: "Adaptation without lag"
 statement: >-
   An adaptive interface need not trade inference latency against perceptual
   latency: if its learning runs off the input and rendering path and changes

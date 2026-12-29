@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkplf4
 title: 'Procedural skill decay span is still unknown'
+short_label: "Skill decay span unknown"
 statement: >-
   Oskar and colleagues find that the evidence on procedural skill decay
   among emergency physicians cannot yet say how long a procedural skill

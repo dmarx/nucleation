@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4hu4p
 title: 'A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which'
+short_label: "Low cost hides its cause"
 version: 3
 role: thesis
 warrant: interpretive

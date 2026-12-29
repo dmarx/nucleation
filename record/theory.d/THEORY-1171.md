@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpjlg7h
 title: 'Larger groups build more systematic languages'
+short_label: "Group size aids language"
 statement: >-
   In groups that build a new communication system, larger groups make it
   more systematic, and the greater variety of input they face drives the

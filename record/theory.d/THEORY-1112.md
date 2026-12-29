@@ -18,6 +18,7 @@ promote_when: >-
   settle it, and neither can studies where the mental-state and
   similarity manipulations are confounded.
 title: 'Groupness needs inferred collective intention'
+short_label: "Groupness needs intent"
 statement: >-
   Perceiving people as a group entity, rather than as members of a common
   category, requires detecting or inferring collective intentionality among

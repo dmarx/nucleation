@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp7b5rt
 title: 'The language-model experiments'
+short_label: "LM framing experiments"
 statement: >-
   The language-model experiments: frame commutator, trajectory-preserving
   selection, ICL against TTT

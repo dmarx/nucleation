@@ -14,6 +14,7 @@ promote_when: >-
   absolute facts cannot promote it, since other views also deny their
   premise.
 title: 'Relative facts resolve Wigner''s friend'
+short_label: "RQM solves Wigner friend"
 statement: >-
   Indexing each quantum fact to the system it is a fact for, and computing
   probabilities only between facts relative to the same system, removes the

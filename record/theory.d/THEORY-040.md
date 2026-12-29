@@ -36,6 +36,7 @@ promote_when: >-
   (reasons-responsiveness, hierarchical desires), not a named historical
   one.
 title: 'Manipulation cases have no shown historical escape'
+short_label: "Manipulation unanswered"
 statement: >-
   A condition on free agency stated only in present psychological structure
   is met by a manipulated agent, so the account must count that agent free

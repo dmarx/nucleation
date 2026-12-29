@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptv3bo
 title: 'Porn content escalation is multidimensional'
+short_label: "Porn escalates many ways"
 statement: >-
   de Roos and Willkomm (2026) find, in a cross-sectional survey of 228 young
   men, that viewing pornography beyond one's reported arousal is low in

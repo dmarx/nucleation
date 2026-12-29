@@ -14,6 +14,7 @@ status_note: >-
   Until a case or argument separates them, "none follows from another"
   is not carried for that pair. The objection is filed as [CLAIM-752](CLAIM-752.md).
 title: 'Comply, support, establish: three duties'
+short_label: "Civic duties come apart"
 statement: >-
   The duties to comply with a justified rule, to support a justified
   institution and to help establish a needed one are distinct and none

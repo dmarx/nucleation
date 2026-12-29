@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpkd4kn
 title: 'Wrongness and blame judgments barely differ'
+short_label: "Wrongness tracks blame"
 statement: >-
   Gaboriaud and colleagues find, in a preregistered mouse-tracking
   experiment, that intent, outcome and the agent's causal role each make

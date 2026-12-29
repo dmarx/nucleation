@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdkwbk
 title: 'Cooling must leave dependencies visible'
+short_label: "Keep cold entries linked"
 statement: >-
   A governed record may take an entry out of ordinary discovery but not out
   of accountability: a cooled or condensed entry must still be found by the

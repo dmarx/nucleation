@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpn460i
 title: 'VAE slowness prior gives SFA only when whitened'
+short_label: "VAE as SFA if whitened"
 statement: >-
   With a Gaussian random-walk prior and an instantaneous unit-variance
   Gaussian encoder, the KL half of the evidence lower bound is the unordered

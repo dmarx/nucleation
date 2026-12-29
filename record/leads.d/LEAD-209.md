@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpng7or
 title: 'Write and try a protocol that reads which mechanism maintains an observed power law from how its cutoff, its rescaled distributions, its dynamics and its response to a symmetry-breaking field behave'
+short_label: "Trace power-law causes"
 version: 4
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpseu89
 title: 'Stewardship would sustain a wrongful service'
+short_label: "Stewardship aids wrongs"
 statement: >-
   A duty to preserve the grounds that let co-providers continue a service
   would oblige agents to help sustain a service that is itself wrongful

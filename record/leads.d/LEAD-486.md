@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpkuwlc
 title: 'Read McMahan, Olson and Heirman on many small takings by one agent, for whether those each slightly harmed may jointly resist it'
+short_label: "Read on micropredation"
 stage: specified
 method:
 - reading

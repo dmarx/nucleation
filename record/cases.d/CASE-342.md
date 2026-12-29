@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6mcpv
 title: 'The dependence rule on the record''s cases'
+short_label: "Dependence-rule test"
 statement: >-
   The dependence rule tested on the record's cases: on Northstar the
   operative trajectory leaves K while the regime and its criteria hold and a

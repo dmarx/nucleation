@@ -6,6 +6,7 @@ superseded_by:
 formerly:
 - CLAIM-tmpigdl0
 title: '"Synchronization" lacks a mechanism'
+short_label: "Synchrony as analogy"
 statement: >-
   "Synchronization" is an analogy without a mechanism: phase synchrony among
   coupled oscillators has a coupling, an order parameter and transitions,

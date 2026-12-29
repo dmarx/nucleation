@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpv9vjj
 title: 'Lowered priority need not weaken the ordering'
+short_label: "Coasting keeps the order"
 statement: >-
   A goal's lowered priority under positive affect need not be a weaker hold
   of the prevailing ordering: on Carver's satisficing account the effort

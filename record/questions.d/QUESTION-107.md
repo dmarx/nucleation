@@ -6,6 +6,7 @@ formerly:
 title: When does iterative query reformulation improve access to relevant evidence,
   and when does it entrench an initial interpretation by narrowing what is encountered
   next?
+short_label: "Do requeries entrench?"
 version: 2
 history:
 - version: 2

@@ -14,6 +14,7 @@ promote_when: >-
   to fail on such data would also bear on it. More vignettes and thought
   experiments cannot settle it.
 title: 'Emotions are resource selections, like thinking'
+short_label: "Emotion picks resources"
 statement: >-
   An emotional state is a large-scale selection of mental resources,
   switched on and off by Selectors that Critics trigger on recognising a

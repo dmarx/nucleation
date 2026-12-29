@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9wyar
 title: 'Question-order equality doesn''t favour quantum'
+short_label: "QQ equality is neutral"
 statement: >-
   In the 66 Pew surveys of 2001–2011 that varied the order of two
   back-to-back binary questions, question order changed the answers but not

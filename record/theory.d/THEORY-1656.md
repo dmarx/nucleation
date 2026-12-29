@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5zp11
 title: 'LLM documents crowd out human sources in retrieval'
+short_label: "LLM text floods search"
 statement: >-
   Yu, Kim and Kim (2026) report that when LLM-written, search-optimized
   documents are added to fixed per-query pools of real web documents,

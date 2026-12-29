@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbc3nl
 title: "When does the information bottleneck's first global transition between a lattice block and its far environment coincide with the point where the uninformative encoder loses stability, and is the first feature the leading excited transfer-matrix mode beyond the Ising check?"
+short_label: "When does IB transition?"
 version: 1
 tags:
 - information-theory

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvkzx3
 title: 'Complaint procedures can turn on complainants'
+short_label: "Complaints backfire"
 statement: >-
   Ahmed holds, from the testimony of university complainants, that an
   institution's complaint procedures can reproduce the problems they are

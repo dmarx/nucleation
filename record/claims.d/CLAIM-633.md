@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmrnnq
 title: 'Disconnected realizations share a symmetry orbit'
+short_label: "Symmetry rejoins minima"
 statement: >-
   In the two-path construction where a resource budget below √2 disconnects
   two zero-loss realizations, the two lie on one orbit of the symmetry that

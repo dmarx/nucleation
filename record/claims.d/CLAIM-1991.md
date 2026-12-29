@@ -9,6 +9,7 @@ status_note: >-
   to Holmes Rolston III, unregistered. Without it the claim is only that
   the functionalist answer is contestable.
 title: 'Conserving a capability need not conserve what is valuable in a lineage'
+short_label: "Lineages exceed function"
 statement: >-
   Conserving a capability and the conditions of its reproduction, rather
   than its present performer, need not conserve what is valuable in a

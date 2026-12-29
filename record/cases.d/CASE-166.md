@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprl1px
 title: 'Northstar as a multilevel simulation'
+short_label: "Northstar simulation"
 statement: >-
   Northstar as a multilevel simulation: twelve employees with fixed frames
   in four departments form overlapping working groups that keep records and

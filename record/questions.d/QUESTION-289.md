@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpiu50n
 title: 'Is an inquiry''s current set of conclusions, or its logically closed belief set, enough to retain to fix its future revisions, and if not, what must a single AGM change of a closed theory have besides the theory?'
+short_label: "Do beliefs fix revision?"
 version: 2
 history:
 - version: 2

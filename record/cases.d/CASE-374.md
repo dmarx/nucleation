@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpndpz3
 title: 'Assembly chain with two alternative seams'
+short_label: "Two-seam assembly chain"
 statement: >-
   A stochastic assembly Markov chain with two alternative seams, a shared
   body and two kinetic traps, run and scored by committor: each seam alone

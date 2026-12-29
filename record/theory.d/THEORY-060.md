@@ -24,6 +24,7 @@ promote_when: >-
   lacks. More correlations between redemptive stories and generativity in
   the same interview cannot settle either half.
 title: 'Life story is the form of diachronic identity'
+short_label: "Identity as life story"
 statement: >-
   A life story constructed from adolescence on is the form a person's
   diachronic identity takes, and its content shapes later well-being

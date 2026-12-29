@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpx361j
 title: 'Build AI agents up from coordination'
+short_label: "Coordination-first AI"
 statement: >-
   Tomasello holds that agency is an organization of perception, goals and
   decision for acting where the environment is unpredictable, that learning

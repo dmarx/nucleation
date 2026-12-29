@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpu3iio
 title: 'Low-amplified directions sway predictions most'
+short_label: "Small axes sway output"
 statement: >-
   Xu finds that in ten trained language models, replacing the final hidden
   state's component along the 5% of directions the centred, norm-folded

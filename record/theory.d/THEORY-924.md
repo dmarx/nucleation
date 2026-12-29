@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0fsks
 title: 'Elo fits exactly only acyclic log-odds'
+short_label: "Elo can't fit cycles"
 statement: >-
   When Elo ratings generate a win-probability matrix they are the row means
   of its log-odds; some set of Elo ratings reproduces a win-probability

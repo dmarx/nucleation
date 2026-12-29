@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwqcx4
 title: 'Contemporary advertising is a kind of community appropriation'
+short_label: "Ads seize communities"
 statement: >-
   Content creators are hubs of the communities that consume their content,
   and a community, like an open-source project, is not reproduced by

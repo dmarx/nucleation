@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwog1c
 title: 'Does the structure of the problem permit incremental reform?'
+short_label: "Can reform be gradual?"
 version: 1
 tags:
 - society-and-governance

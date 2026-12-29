@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq93ug
 title: "The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility"
+short_label: "Voice model recovers"
 statement: >-
   Run as its widget implements it, the recursive voice model of A16 §15
   shows three things its verbal reading does not: after a long punitive

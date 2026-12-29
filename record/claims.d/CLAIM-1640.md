@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjw1i0
 title: 'Distributing alignment differentiates the problem into separately governable relations rather than relocating it'
+short_label: "Governable alignment"
 statement: >-
   That a governing apparatus can itself fail does not make distributing
   alignment a relocation of the problem: distribution concedes that no

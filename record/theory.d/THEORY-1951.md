@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzrp4c
 title: 'Welfare burdens fell but grew more unequal'
+short_label: "Welfare burdens diverge"
 statement: >-
   Herd and Moynihan find that over the thirty years after welfare reform
   administrative burden fell on average in the large US means-tested

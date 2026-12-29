@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpe05jc
 title: 'At what interface, and under which interactions, is a system individuated as one component rather than another, when black-boxing erases internal distinctions that composition preserves and creates relations the parts lacked, and when does equivalence at an interface fail once implementation cost, maintenance or internal control is counted?'
+short_label: "What bounds a component?"
 version: 1
 tags:
 - individuation

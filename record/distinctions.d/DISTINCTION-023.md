@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpd1gdq
 title: 'Conferral appropriation is not community appropriation'
+short_label: "Taking sway vs community"
 between:
 - CLAIM-1869
 - CLAIM-1931

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpx4y6g
 title: "Curation distributes confirmation feedback, one perspective's judgement selecting another's evidence"
+short_label: "Curated feeds confirm"
 statement: >-
   A node's feed is its local observational apparatus for the wider network
   and is not a neutral sample of it: what reaches the node's position is

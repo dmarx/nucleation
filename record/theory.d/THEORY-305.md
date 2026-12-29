@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7rs2e
 title: 'InfoNCE isn''t spectral clustering proper'
+short_label: "InfoNCE isn't spectral"
 statement: >-
   SimCLR's InfoNCE loss, over all n objects with a Gaussian kernel on the
   unit sphere, equals a graph-Laplacian quadratic form on the augmentation

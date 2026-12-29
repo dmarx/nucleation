@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptym87
 title: 'Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples'
+short_label: "Test toddler commitment"
 version: 1
 stage: idea
 delegation: human

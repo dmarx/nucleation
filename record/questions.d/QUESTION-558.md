@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplsgfs
 title: Is intelligence the capability to infer the momentum of an inquiry
+short_label: "Intelligence: foresight?"
 statement: >-
   Is intelligence the capability to infer the momentum of an inquiry, that
   is, to predict the neighbourhood of questions it will end up in, and so

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpepdzg
 title: 'Does categorical compositional semantics constrain transport between context-indexed empirical models, so that how a whole utterance''s observables are carried is fixed by how its parts'' are, and does the constraint reach past propositional content?'
+short_label: "Transport compositional?"
 version: 3
 history:
 - version: 2

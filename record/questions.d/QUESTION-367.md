@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp7czq0
 title: "Is an agent's representation of its own capacity to control a process a condition of that capacity's efficacy, and so one of the relations a will-organization maintains, or only its accompaniment, and what intervention would tell the two apart?"
+short_label: "Must control be modeled?"
 version: 1
 tags:
 - agency

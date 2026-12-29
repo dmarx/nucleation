@@ -6,6 +6,7 @@ formerly:
 title: Extend the four-mechanism governance model with a protected anchor placed
   by a party with interests in what it reads, and measure how far correction answers
   to the anchor's placement rather than to the world
+short_label: "Test a partisan anchor"
 version: 2
 history:
 - version: 2

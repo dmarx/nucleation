@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpp6hib
 title: 'Moral luck is a genuine paradox'
+short_label: "Moral luck is a paradox"
 statement: >-
   Nagel argues that the condition that we are morally assessable only for
   what we control, applied consistently through four kinds of luck

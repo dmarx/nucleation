@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe97rb
 title: 'Low self-esteem doesn''t drive discrimination'
+short_label: "Bias not from low esteem"
 statement: >-
   Rubin and Hewstone report, from a count of experiments on social identity
   theory's self-esteem hypothesis, that intergroup discrimination tends to

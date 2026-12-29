@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4xg7u
 title: "How common is signalling in language data, once it is estimated without the bias that makes plug-in signalling positive when the true marginals agree?"
+short_label: "Signalling in language?"
 version: 1
 tags:
 - linguistics

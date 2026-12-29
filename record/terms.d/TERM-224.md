@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp4d909
 title: 'developmental metacognition'
+short_label: "Learning metacognition"
 statement: >-
   A learner's predictions of how an acquisition would change its own
   competence: what would enable it to answer a question, how acquiring a

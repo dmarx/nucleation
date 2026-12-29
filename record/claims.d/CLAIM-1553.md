@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpx4v58
 title: "A response's effect on the problem reported and its effect on future reporting are separate"
+short_label: "Replies shape reporting"
 statement: >-
   An organization's response to a constituent's report has two
   consequences that can come apart: a first-order one, whether the problem

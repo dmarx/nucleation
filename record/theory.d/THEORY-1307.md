@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4q289
 title: 'Need supports are need-specific only jointly'
+short_label: "Need supports overlap"
 statement: >-
   In Slemp et al.'s meta-analysis of 881 mostly cross-sectional samples,
   perceived support for autonomy, competence and relatedness each correlated

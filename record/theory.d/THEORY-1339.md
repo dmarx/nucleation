@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprb3rb
 title: 'Assistant-axis drift follows latest user message'
+short_label: "Persona drift by message"
 statement: >-
   In Lu et al.'s synthetic multi-turn conversations, with frontier models
   playing the user (100 conversations of up to 15 turns per domain, three

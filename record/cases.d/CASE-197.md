@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmps4kry
 title: 'Toy model of superposition, six features'
+short_label: "Toy superposition model"
 statement: >-
   The toy model of superposition with six features in two dimensions, with
   each feature's reconstruction loss taken as a demand: at the 5-gon

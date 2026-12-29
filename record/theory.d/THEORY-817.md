@@ -28,6 +28,7 @@ promote_when: "A proof, for a stated class of percept-action channels with feedb
 # The claim. Repeat it as the body's `# THEORY-817:` heading; the lint checks
 # that the two agree.
 title: 'Max prediction isn''t max work under feedback'
+short_label: "Prediction ≠ max work"
 statement: >-
   Once an agent's actions affect the percepts it receives, maximal
   prediction of those percepts is generally not what thermodynamic

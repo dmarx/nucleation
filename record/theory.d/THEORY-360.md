@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzye1b
 title: 'Tetris players rotate early and probe the wall'
+short_label: "Early Tetris rotation"
 statement: >-
   In Kirsh and Maglio's Tetris keystroke data, rotation began in earnest by
   400 to 600 ms after a piece appeared, sometimes before it was fully in

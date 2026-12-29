@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpkhubu
 title: 'Two satisfaction questions across a rendering'
+short_label: "Reversed order effect"
 statement: >-
   Two satisfaction questions in German and in a back-translated Chinese
   version: an order effect that reverses across a rendering, with the

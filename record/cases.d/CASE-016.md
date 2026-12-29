@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpee7eo
 title: 'The Dual State'
+short_label: "The Dual State"
 statement: >-
   The Dual State: normative and prerogative authority in National Socialist
   Germany

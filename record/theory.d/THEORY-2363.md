@@ -10,6 +10,7 @@ promote_when: >-
   technological hope or despair, under the figure of the Chthulucene.
   Whether the account is right is not asserted.
 title: 'Ecological trouble calls for response-ability and multispecies kin-making rather than hope in fixes or despair'
+short_label: "Make kin, not tech fixes"
 statement: >-
   Haraway argues that the present ecological crisis calls neither for faith
   in technological fixes nor for despair but for staying with the trouble:

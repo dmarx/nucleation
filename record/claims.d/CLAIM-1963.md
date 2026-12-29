@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp02pi0
 title: 'Induced reliance makes notice owed; continuation needs an undertaking or the decision'
+short_label: "Notice owed for reliance"
 statement: >-
   Where one party has come to rely on another's regular conduct, the
   grounds the literature on reliance, assurance and legitimate expectations

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyf8s0
 title: 'Optimizer and network share conflict regulation'
+short_label: "Network also regulates"
 statement: >-
   The crossed intervention on a small conventionally trained network shows
   the regulation of conflict shared between the network's learned state and

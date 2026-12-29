@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp09e3b
 title: 'Mechanist experiments don''t fix boundaries'
+short_label: "Mechanism bounds unfixed"
 statement: >-
   The experiments mechanists use to find a mechanism's components
   (correlation, lesion, stimulation, and intervening on the whole while

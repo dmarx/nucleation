@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4lcfp
 title: 'Curators can pool evaluative knowledge without pooling the authority to act on it'
+short_label: "Pool reviews, not power"
 statement: >-
   The functions an advertising-curation body might perform (investigating
   advertisers, sharing evidence, setting standards, certifying, allocating

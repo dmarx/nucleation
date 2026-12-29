@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2b8au
 title: 'Does cumulative advantage shape the upper tail of the city-size distribution even where relative city sizes return to their prior paths after a large temporary shock?'
+short_label: "Rich-get-richer cities?"
 version: 1
 tags:
 - network-science

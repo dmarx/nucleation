@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpfzx2c
 title: 'Price the provider''s side of the decaying fallback: with the supplier''s cost of supply in the model, find whether it prefers to supply past the party''s capacity deadline, and under which supply rules'
+short_label: "Model supplier's choice"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp14n26
 title: 'Extend the stored-work cost model with a store that its own use updates, and test whether contract invocation needs new cost terms or only a richer state'
+short_label: "Test self-updating store"
 version: 2
 history:
 - version: 2

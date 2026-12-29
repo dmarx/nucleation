@@ -16,6 +16,7 @@ promote_when: >-
   author's reflective-equilibrium judgements, and more statements of the
   replies, cannot settle it.
 title: 'Rule-consequentialism doesn''t collapse into act'
+short_label: "Collapse objection fails"
 statement: >-
   Rule-consequentialism that ranks codes by the expected good of teaching
   them to, and having them accepted by, new generations does not collapse

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8ypuh
 title: 'Sheaf diffusion permits stable polarization'
+short_label: "Polarization on sheaves"
 statement: >-
   On a discourse sheaf, where each agent expresses a private opinion through
   a linear map into each edge's space of topics, sheaf-Laplacian opinion

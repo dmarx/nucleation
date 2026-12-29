@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp05y8u
 title: 'Catalysis cycles aren''t thermodynamic cycles'
+short_label: "Catalysts only set rates"
 statement: >-
   Catalysts cancel out of the stoichiometric matrix, so a cycle of mutual
   catalytic production among species is not a stoichiometric cycle: the

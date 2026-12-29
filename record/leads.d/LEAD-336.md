@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpn5932
 title: 'Read a primary wanting-liking dissociation study and an outside replication'
+short_label: "Check wanting vs liking"
 version: 1
 stage: specified
 delegation: agent

@@ -14,6 +14,7 @@ promote_when: >-
   Not met by a restatement that cites this paper, and not defeated by a
   model with fitness or aging, which the title does not cover.
 title: 'Only linear attachment gives a power law'
+short_label: "Linear attachment only"
 statement: >-
   Krapivsky, Redner and Leyvraz, solving the rate equations of a growing
   tree whose new sites attach with probability proportional to a kernel A_k,

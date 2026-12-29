@@ -14,6 +14,7 @@ promote_when: >-
   gifting should be, nor by evidence that the placement reform worked,
   which the account does not assert.
 title: 'Unreciprocated gifts circulate through gratitude'
+short_label: "Gratitude moves gifts"
 statement: >-
   Burning Man's gifting carries no obligation on the recipient to
   reciprocate, yet sustains circulation through gratitude that recipients

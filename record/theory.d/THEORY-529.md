@@ -17,6 +17,7 @@ promote_when: >-
   grounds of compression or linear decodability cannot settle it, since
   they were selected to fit.
 title: 'Representation is efficient transmission'
+short_label: "Representation is coding"
 statement: >-
   A state is shown to be a representation by adaptation for transmitting
   information efficiently, near the optimal trade-off of rate, distortion

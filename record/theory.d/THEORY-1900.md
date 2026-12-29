@@ -10,6 +10,7 @@ promote_when: >-
   with model size, and shows the rate on red-team prompts falling under
   adversarial training while the triggered rate does not.
 title: 'Sleeper-agent backdoors survive safety training'
+short_label: "Sleeper agents persist"
 statement: >-
   Hubinger and colleagues find that language models given a deliberately
   trained backdoor keep the triggered behaviour through HHH reinforcement

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpj3cmd
 title: 'Four-state branching model of assembly'
+short_label: "Branching assembly model"
 statement: >-
   A four-state branching model of assembly, unassembled, productive nucleus,
   trap and folded, in which three designs with the same target yield 59.3,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpky96s
 title: 'Active-matter topology is two distinct classes'
+short_label: "Two active topologies"
 statement: >-
   Shankar, Souslov, Bowick, Marchetti and Vitelli review topology in active
   matter as two physically distinct classes of phenomena that share the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpeqxa9
 title: 'Can a grant between processes be inferred from their behaviour, or does telling authorization from incidental coupling and common cause need a record of the coordination itself?'
+short_label: "Authorization from acts?"
 version: 2
 history:
 - version: 2

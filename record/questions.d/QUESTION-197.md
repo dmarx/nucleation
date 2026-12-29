@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpucqdf
 title: "Is there a variant of the Döring–Isham rules, or of the context category, under which tensor-product composites of quantum systems satisfy the translation condition?"
+short_label: "Topos rules for tensors?"
 version: 1
 tags:
 - quantum-foundations

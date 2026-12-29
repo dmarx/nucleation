@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu6fff
 title: 'False insight has no optimizer, so it is a miscalibrated cue, not a gamed evaluator'
+short_label: "False insight: cue error"
 statement: >-
   Against CLAIM-1393: nothing is selected against the felt quality of
   insight in an unaided mind, so false insight and apophany are a cue

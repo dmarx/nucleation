@@ -6,6 +6,7 @@ formerly:
 superseded_by:
 - DISTINCTION-025
 title: 'Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first'
+short_label: "Two senses of wanting"
 between:
 - CLAIM-437
 - CLAIM-447

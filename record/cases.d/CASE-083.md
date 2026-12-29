@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp51hxx
 title: 'Pseudorandom output against uniform strings'
+short_label: "Pseudorandom strings"
 statement: >-
   A pseudorandom generator's output against uniform strings: almost disjoint
   in total variation, indistinguishable to every efficient test if the

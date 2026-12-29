@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpazmsq
 title: 'Measuring the dancing couple''s decomposability'
+short_label: "Dancing-couple study"
 statement: >-
   Measuring the dancing couple: is the pair a nearly decomposable block
   during the dance and not after it?

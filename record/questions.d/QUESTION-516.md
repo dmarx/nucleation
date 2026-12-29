@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpyqohh
 title: 'Is the scale-free behaviour found at transitions related to chaos, and is it self-similarity?'
+short_label: "Scale-free from chaos?"
 version: 1
 tags:
 - complex-systems

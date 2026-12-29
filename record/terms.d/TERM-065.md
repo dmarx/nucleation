@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpdxajb
 title: 'effective-description regime'
+short_label: "Description regime"
 statement: >-
   effective-description regime: the system, query family, intervention
   family, resource bounds, tolerance and horizon under which a candidate

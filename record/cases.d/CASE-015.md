@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpe61ww
 title: 'The telephone game'
+short_label: "The telephone game"
 version: 1
 standing: documented
 kind: specimen

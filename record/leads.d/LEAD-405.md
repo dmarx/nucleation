@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0w1ma
 title: 'Construct cases in which density-adaptive, error-adaptive and utility-adaptive allocation of resolution put resources in different places'
+short_label: "Compare resolution rules"
 stage: idea
 delegation: agent
 urgency: low

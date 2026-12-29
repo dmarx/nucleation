@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuz3py
 title: 'Which of predictive autonomy, interventional autonomy, organizational closure and self-individuation must a coalition of processes have before it is a higher-level agent and not a convenient aggregate, and, beyond an effective-information advantage without closure or self-individuation, which of them can it have without the others?'
+short_label: "Agent or mere aggregate?"
 version: 4
 history:
 - version: 2

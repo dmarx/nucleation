@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - QUESTION-tmpjq32e
 title: 'Can the integration that marks a will-organization as the agent''s own be detected apart from the agent''s own avowal that her commitments are hers?'
+short_label: "Own will without avowal?"
 version: 1
 tags:
 - psychometrics

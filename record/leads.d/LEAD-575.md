@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow049
 title: Decide whether the three-obstructions claim's "What it does not say"
   gains the epistemic case of recoding, after A52 §4.9.5
+short_label: "Add epistemic recoding?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpmvkpj
 title: 'Find a comparison of constrained systems that a process repertoire makes and a costed configuration space with its moves does not'
+short_label: "Test process repertoires"
 version: 1
 stage: idea
 delegation: agent

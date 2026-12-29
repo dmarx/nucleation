@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpapk2z
 title: 'Anxiety goes with less exploration in foraging'
+short_label: "Anxiety curbs foraging"
 statement: >-
   As Chou, Wilson and Smith review them, in about six foraging studies,
   mostly sub-clinical, higher stress or anxiety went with less exploration,

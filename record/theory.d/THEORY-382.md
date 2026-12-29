@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqvlyg
 title: 'Greedy fragment materialization tracks freshness'
+short_label: "Greedy page freshness"
 statement: >-
   When a web server keeps each page fragment either cached and invalidated
   by updates or stored and refreshed after them, materializing trades

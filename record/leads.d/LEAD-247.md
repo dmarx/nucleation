@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8nbac
 title: 'Measure whether a demand is still maintained before a clarification and after it, by withheld probes in which meeting it costs nothing, apart from whether it presses again, to tell a settlement that drops a demand from one that only quiets it'
+short_label: "Probe if demands persist"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpi5t5f
 title: 'Two jurisdictions and unanimity cannot choose'
+short_label: "Sen's paradox for wills"
 statement: >-
   A will-organization that gives two operators decisive jurisdiction over a
   pair of options each, respects unanimous preference and admits any profile

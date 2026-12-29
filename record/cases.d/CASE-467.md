@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpo3hwz
 title: "YouTube creators' advertiser controls, 2026"
+short_label: "YouTube ad controls"
 statement: >-
   As A reports from YouTube's help pages in December 2026, eligible
   Partner Program creators can block up to 500 advertiser URLs and 200

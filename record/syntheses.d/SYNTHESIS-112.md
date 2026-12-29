@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpgvvtn
 title: 'Forming, keeping and moving into a capacity differ'
+short_label: "Capacity's three costs"
 statement: >-
   Forming, keeping and moving into a capacity are separate resource
   requirements in the record, reaching a configuration can cost more than

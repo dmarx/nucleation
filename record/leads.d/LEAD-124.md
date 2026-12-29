@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpm6axy
 title: 'Read the meta-analysis of procedural skill retention and decay'
+short_label: "Read on skill decay"
 version: 1
 stage: idea
 delegation: agent

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6r6t6
 title: 'Human judges cannot test a probe-outrunning kind'
+short_label: "Hidden kinds untestable"
 statement: >-
   If a communicative kind can outrun every probe, human same-kind
   judgements, themselves one probe family, can neither confirm nor defeat

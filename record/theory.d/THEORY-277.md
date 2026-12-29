@@ -32,6 +32,7 @@ promote_when: >-
   theorem is about, and the authors say the result does not transfer
   directly.
 title: 'Shortest two-part code gives best-fit model'
+short_label: "Shortest code fits best"
 statement: >-
   For individual data, at every bound on model complexity, the model with
   the shortest two-part code is, to within O(log n), the best-fitting model

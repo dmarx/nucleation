@@ -9,6 +9,7 @@ promote_when: >-
   questions and can be trained to predict whether they know an answer.
   Whether the account is right is not asserted.
 title: 'Large language models are largely calibrated on well-formatted multiple-choice questions and can be trained to predict whether they know an answer'
+short_label: "LLMs mostly calibrated"
 statement: >-
   Kadavath and colleagues find that large language models are well
   calibrated on multiple-choice and true/false questions posed in a

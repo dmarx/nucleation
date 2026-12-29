@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpkhlh1
 title: 'Build organizations that behave alike and differ in affective architecture, perturb them, and test the distinction against standard models of action selection'
+short_label: "Test affect architecture"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpblgxz
 title: 'Causal scrubbing can''t tell correlated features'
+short_label: "Scrubbing's blind spot"
 statement: >-
   Causal scrubbing scores a hypothesis through the partitions of the dataset
   that its interpretation nodes induce, so two hypotheses that assign

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg43pg
 title: 'Exact view answerability is NP-complete'
+short_label: "Exact answers from views"
 statement: >-
   Given views with conjunctive definitions, deciding that they answer a
   conjunctive query exactly is NP-complete in the size of the query and

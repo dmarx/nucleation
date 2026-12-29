@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdx6l8
 title: 'Forgetting and anchoring are one contraction'
+short_label: "Forgetting is anchoring"
 statement: >-
   Forgetting a source and anchoring to it are one contraction, told apart by
   what each restatement step conserves exactly: a chain that contracts

@@ -37,6 +37,7 @@ complements:
 - CLAIM-283
 - CLAIM-1296
 title: 'Sociopathy: legibility without standing'
+short_label: "Legible without standing"
 statement: >-
   An institution can make others' circumstances highly legible to itself,
   recognizing and predicting their needs and vulnerabilities, and use that

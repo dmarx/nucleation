@@ -14,6 +14,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp3gvbj
 title: 'Organized by a judgement no collective holds'
+short_label: "Imagined group judgement"
 statement: >-
   A person can be organized by a judgement they attribute to a collective
   that does not hold it: the audience in a self-model can be a false unity,

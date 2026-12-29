@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzj3tb
 title: 'Can a pragmatic frame be induced from examples of communicative behaviour, and does the induced frame transfer across different wordings?'
+short_label: "Frames from examples?"
 version: 1
 tags:
 - philosophy-of-language

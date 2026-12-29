@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpw7swg
 title: "A presented self's coherence is relative to a cover the person partly controls"
+short_label: "Self hangs on audiences"
 statement: >-
   Whether a person's presented self holds together is a property of their
   roles together with the cover, the arrangement of which of their contexts

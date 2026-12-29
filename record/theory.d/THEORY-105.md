@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5fzhc
 title: 'Fine-tuned hull points beat their own members'
+short_label: "Hull beats fine-tunes"
 statement: >-
   For RoBERTa-base fine-tuned on English classification data, with loss
   measured by a linear probe refitted on the frozen encoder, points sampled

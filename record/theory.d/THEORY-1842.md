@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbgf6v
 title: 'Surveillance capitalism rivals democratic rule'
+short_label: "Surveillance capitalism"
 statement: >-
   Zuboff argues that surveillance capitalism is an institutional order that
   commodifies behaviour, concentrating knowledge about people in a few

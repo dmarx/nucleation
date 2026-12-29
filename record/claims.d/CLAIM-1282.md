@@ -8,6 +8,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpjdml5
 title: 'Correction is relative to its anchors'
+short_label: "Anchors bound correction"
 statement: >-
   Correction is relative to the anchors it answers to: an anchor a system
   can neither rewrite nor reject imports its own errors whole, and the

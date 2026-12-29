@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmptxwdu
 title: 'What share of conscious time is unintentional mind-wandering, once sampling across the waking day and sleep separates it from deliberate task-unrelated thought?'
+short_label: "How much mind-wandering?"
 version: 1
 tags:
 - cognition

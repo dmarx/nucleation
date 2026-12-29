@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmps2rzp
 title: 'Global realizability must be found, not assumed'
+short_label: "Global reading not given"
 statement: >-
   A communicative object is a context-indexed system of empirical
   constraints whose global realizability is to be found out, not assumed:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4r4mi
 title: 'Causal abstraction misses governance response'
+short_label: "Causal abstraction gap"
 statement: >-
   Causal abstraction in the senses of Rubenstein et al., Beckers and
   Halpern, and Beckers, Eberhardt and Halpern does not secure

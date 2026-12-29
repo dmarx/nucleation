@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp4kekv
 title: 'SGD can be attracted to symmetry-induced sets'
+short_label: "SGD drawn to symmetry"
 statement: >-
   Chen, Kunin, Yamamura and Ganguli show that the symmetry-generated affine
   sets where a hidden neuron vanishes or two neurons in a layer are

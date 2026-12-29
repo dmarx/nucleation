@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2ngm5
 title: 'Hyperbolic radius only partly reads hierarchy'
+short_label: "Hyperbolic radius limits"
 statement: >-
   In HGCN embeddings of two synthetic 3-ary trees trained for link
   prediction or node classification, distance from the origin is only a

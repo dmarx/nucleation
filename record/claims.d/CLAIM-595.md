@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpiyvk1
 title: 'Residence and committor vary independently'
+short_label: "Lasting isn't nucleating"
 statement: >-
   Persistence and nucleating productivity in the committor sense vary
   independently: two intermediates of an assembly can have the same expected

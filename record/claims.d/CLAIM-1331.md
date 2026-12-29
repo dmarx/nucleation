@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv5sry
 title: 'Pathologies can come from success'
+short_label: "Success breeds pathology"
 statement: >-
   Pathologies of organized agency need not be failures of achievement:
   reliable provision, cooperation that works and optimization that meets its

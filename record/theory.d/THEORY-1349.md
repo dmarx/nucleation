@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpymwd8
 title: 'Need frustration predicts later depression'
+short_label: "Thwarted needs, low mood"
 statement: >-
   In two cross-lagged panel studies of university students, a negatively
   worded self-report of need frustration predicted later depressive symptoms

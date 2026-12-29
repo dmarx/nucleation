@@ -7,6 +7,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnc1mf
 title: 'Forager''s gains track a supplied variable'
+short_label: "Forager's norms supplied"
 statement: >-
   Read as the proposed forager study words its second defeater, the run
   counts against endogenous revision of criteria: the learner's gains vanish

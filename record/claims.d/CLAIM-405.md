@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpoxkub
 title: 'Fixed criteria make individuation non-arbitrary'
+short_label: "Criteria fix individuals"
 statement: >-
   An individuation is well defined only once its criterion is fixed (the
   target it serves, the transformations its unity must survive, the scale),

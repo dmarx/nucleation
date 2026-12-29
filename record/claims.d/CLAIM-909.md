@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpduscr
 title: 'Discrimination needs the holder''s use fixed'
+short_label: "Hold use of power fixed"
 statement: >-
   Matched constructions discriminate between contractualism and an account
   of rightful power only when they hold fixed what a power's holder would do

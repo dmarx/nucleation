@@ -16,6 +16,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp0jfuz
 title: 'Emotion claims precedence; valence is granted'
+short_label: "Valence is granted"
 statement: >-
   Frijda's emotion and the potential account's system valence sit on
   opposite sides of the gap between the precedence a motive claims and the

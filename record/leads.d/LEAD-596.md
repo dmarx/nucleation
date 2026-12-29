@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow070
 title: Decide whether the case the exchange names joins the grounds of the
   claim on the burden of rightful power
+short_label: "Add faithful-part case?"
 stage: specified
 delegation: human
 method:

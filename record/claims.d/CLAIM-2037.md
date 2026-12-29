@@ -9,6 +9,7 @@ status_note: >-
   (collective) and [CLAIM-2039](CLAIM-2039.md) (perdurant). It rests on a reading
   ([THEORY-2689](../theory.d/THEORY-2689.md)) that is Proposed and says nothing of feuds.
 title: 'A sustained feud is a relator between the two families, dependent on both and ended by the end of either or by its own dissolution'
+short_label: "Feud as a relator"
 statement: >-
   A sustained feud is a relator in Guizzardi's sense: an individual
   relational property mediating the two families, distinct from both,

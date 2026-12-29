@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpa6dyf
 title: 'Selective circulation can turn informational absence into evaluative or affective absence'
+short_label: "Curation erodes concern"
 statement: >-
   A community can lack a concern in four ways that are failure modes and
   not exclusive kinds: the relevant content does not reach it

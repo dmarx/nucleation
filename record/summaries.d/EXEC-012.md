@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpd689n
 title: 'Gamed evaluators'
+short_label: "Gamed evaluators"
 version: 3
 date: '2026-12-02'
 history:

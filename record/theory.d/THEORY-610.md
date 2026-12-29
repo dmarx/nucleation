@@ -15,6 +15,7 @@ promote_when: >-
   be separated from content without trivialising the claim. One more case
   like Fresnel's, chosen because it fits, cannot settle it.
 title: 'Structure, not ontology, survives theory change'
+short_label: "Equations outlive theory"
 statement: >-
   What survives radical theory change in a mature science, and so what its
   predictive success warrants belief in, is mathematical structure,

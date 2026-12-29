@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpb4xka
 title: 'Two-layer induction heads compose via keys'
+short_label: "Induction heads use keys"
 statement: >-
   In the two-layer attention-only transformer that Elhage et al.
   reverse-engineer, the second-layer heads that compose substantially with

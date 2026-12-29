@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp661yu
 title: 'Agency can be recruited into the erosion of autonomy: a person can act intelligently and deliberately within an arrangement whose governance of their activity lies elsewhere'
+short_label: "Agency without autonomy"
 statement: >-
   An agent can retain goal-directed agency, intelligence, knowledge of
   their circumstances and endorsement of particular choices while the

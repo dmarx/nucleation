@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5vg7p
 title: 'Relief''s deadline turns on how capacity is lost'
+short_label: "Relief may have deadline"
 statement: >-
   Whether relief from overconsolidation has a deadline depends on how the
   capacity to acquire is lost: if it is sustained by use and decays with

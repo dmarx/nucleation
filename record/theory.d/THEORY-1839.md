@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8m1e4
 title: 'Attention is a commons to protect'
+short_label: "Attentional commons"
 statement: >-
   Crawford holds that attention has become a collective, cultural problem
   because shared spaces treat people as a captive audience whose mental

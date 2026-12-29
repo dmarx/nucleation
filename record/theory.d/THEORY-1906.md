@@ -12,6 +12,7 @@ promote_when: >-
   on MNIST with an SVM, 0.2% on CUReT with PCA) are reproduced with the
   authors' released software or an independent implementation.
 title: 'Scattering transform is deformation-stable'
+short_label: "Scattering resists warps"
 statement: >-
   Bruna and Mallat define a windowed scattering transform, a cascade of
   fixed wavelet convolutions, complex modulus and local averaging, which is

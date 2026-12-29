@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplxi60
 title: 'Possibility is shaped by affordable legibility'
+short_label: "Legibility gates options"
 statement: >-
   An organization's possibility space is shaped not only by what its members
   know how to do but by what they can afford to make intelligible to those

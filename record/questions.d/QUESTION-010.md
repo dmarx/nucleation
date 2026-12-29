@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpayxxf
 title: 'Can a reconstruction chain preserve information sufficient for one family of pragmatic tasks while progressively destroying the relations needed to support another?'
+short_label: "Do chains lose unevenly?"
 version: 4
 history:
 - version: 2

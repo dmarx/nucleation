@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1lvzk
 title: 'COTA''s causal term is constant on its feasible set'
+short_label: "COTA causal term is idle"
 statement: >-
   In COTA's formulation of causal abstraction learning as multi-marginal
   optimal transport, the term meant to impose do-calculus relations between

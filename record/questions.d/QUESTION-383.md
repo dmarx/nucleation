@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphk9w2
 title: 'Which aspects of FACT''s freedom–constraint duality survive in nonlinear, stochastic, hybrid systems with endogenous constraints?'
+short_label: "Nonlinear FACT duality?"
 version: 1
 tags:
 - mathematics

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkl67r
 title: 'Uniform recovery in the superposition toy model needs about k² dimensions'
+short_label: "Superposition needs k²"
 statement: >-
   In the toy model of superposition, n features are written into m
   dimensions and read back as ReLU(WᵀWx + b). If it recovers every

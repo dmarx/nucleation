@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxup0v
 title: 'Bracket-spanning driftless systems are steerable'
+short_label: "Steering by Lie brackets"
 statement: >-
   Murray and Sastry show, with Chow's theorem as they recall it, that
   locally, where the bracket distributions have constant rank, a driftless

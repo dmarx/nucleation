@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcdshj
 title: 'Identity is carried by causal transmission'
+short_label: "Identity by transmission"
 statement: >-
   An organized individual's identity over time is carried by the causal
   transmission of the relations that keep its repertoire realizable, not by

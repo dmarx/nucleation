@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpsejrp
 title: 'Drawing new distinctions: parts held, stages open'
+short_label: "Drawing new distinctions"
 statement: >-
   In the record, how a high-dimensional representation comes to draw a new
   distinction is held in parts: concentration of measure sets a null that

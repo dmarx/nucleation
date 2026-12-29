@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0p9xm
 title: 'Is there a relational signature of a communicative kind that is stable under admissible transformations, sufficient for a family of decisions and discriminating on designated contrasts, and can it be identified from the available probes, for decisions outside them, when the full latent model cannot?'
+short_label: "Stable act signature?"
 version: 3
 history:
 - version: 2

@@ -19,6 +19,7 @@ promote_when: >-
   settle it. The method contains trimming, election and rescaling
   together, and the ablation finds rescaling matters most.
 title: 'Merging loses accuracy through interference'
+short_label: "Merge interference"
 statement: >-
   Merging models fine-tuned from one pretrained start loses accuracy through
   interference in parameter coordinates: redundant small updates dilute the

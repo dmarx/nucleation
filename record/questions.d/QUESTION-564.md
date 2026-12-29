@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpicnor
 title: "Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations?"
+short_label: "Is schema change costly?"
 version: 1
 tags:
 - design-rationale

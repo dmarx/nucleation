@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2m74h
 title: 'Rectangular weights'' small singular values matter'
+short_label: "Rectangular tails matter"
 statement: >-
   In trained transformers, zeroing a decile of a weight matrix's singular
   values does damage that falls monotonically with their size in square

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpcgevo
 title: 'Read White, Pagano and Volpin, Jung, Cellini and Turner, Mettler, the Ferguson investigation and Wilhite and Fong for whether authority warranted by a contribution comes to shape its own evaluation'
+short_label: "Check authority cases"
 version: 1
 stage: specified
 delegation: agent

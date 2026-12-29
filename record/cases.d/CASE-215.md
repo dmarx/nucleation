@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp7oe6s
 title: 'Supply placement in a branching assembly model'
+short_label: "Supply placement toy"
 statement: >-
   In A's branching assembly model, one unit of supply placed on the
   nucleating step or on the completing step gives yields 71.1 and 62.7 %,

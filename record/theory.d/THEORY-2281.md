@@ -11,6 +11,7 @@ promote_when: >-
   difference agree, and that their stated uncertainties are each
   evaluated from their own channel.
 title: 'Satellite clock comparisons agree with fibre'
+short_label: "Remote clock links agree"
 statement: >-
   Frequency differences between remote clocks estimated by two satellite
   techniques agree with each other and with a simultaneous optical-fibre

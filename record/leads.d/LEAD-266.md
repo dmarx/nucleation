@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpni7tu
 title: 'Read Octopus and the research-assessment statements DORA and CoARA as prior art for maintained, attributable research records, to see what the hyperarticle proposal adds to them'
+short_label: "Read Octopus and DORA"
 version: 2
 history:
 - version: 2

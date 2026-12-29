@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpx8hzz
 title: 'Is there a map from an empirical model''s signed global sections to a quasiprobability or frame representation of the corresponding GPT fragment, and if so does it preserve positivity both ways?'
+short_label: "Sheaf-to-GPT map?"
 version: 1
 tags:
 - contextuality

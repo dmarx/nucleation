@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7qfc2
 title: 'Staple concentration moves nucleation site'
+short_label: "Movable DNA nucleation"
 statement: >-
   Lee Tin Wah and colleagues show, from AFM snapshots of Rothemund's tall
   rectangle adsorbed out of solution along a slow cooling ramp, that with 52

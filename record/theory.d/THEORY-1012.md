@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwm0kx
 title: 'Category-shared features never suppress each other'
+short_label: "Features never suppress"
 statement: >-
   Latent features made dependent through a layer of categories, each
   observation's features being a function of how many of its categories

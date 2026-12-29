@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmponjie
 title: 'When can an organization hold an evaluation that is accurate, a consummatory process registering that an outcome no longer pleases or a process whose belief keeps predicting well, and still deny it the authority to revise pursuit or the collective judgement, and how is that told apart from the evaluation''s not being recognized at all?'
+short_label: "True appraisals ignored?"
 version: 5
 history:
 - version: 4

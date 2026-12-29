@@ -15,6 +15,7 @@ promote_when: >-
   above chance on trials rated as no experience, over enough trials to
   tell.
 title: 'Graded report restores the link between awareness and accuracy in blindsight'
+short_label: "Graded blindsight report"
 statement: >-
   In a hemianopic patient who shows blindsight under binary report, rating
   awareness on a four-point scale restores in the blind field the

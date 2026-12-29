@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp3uhl1
 title: 'Barrier after alignment marks another mechanism'
+short_label: "Barrier tells nets apart"
 statement: >-
   Whether two trained networks compute the same way can be tested by
   quotienting the architecture's full symmetry group and measuring what

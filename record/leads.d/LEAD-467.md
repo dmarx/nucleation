@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpismrr
 title: 'Read the democratic-resilience works for the split between onset and breakdown resilience'
+short_label: "Read backsliding studies"
 version: 1
 stage: idea
 delegation: agent

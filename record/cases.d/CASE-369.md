@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmprh6pl
 title: 'Self-consistent factorizations, enumerated'
+short_label: "Agent splits enumerated"
 statement: >-
   An executed enumeration shows the self-consistent factorizations of a
   fixed coupling matrix are single-linkage dendrogram cuts, hence a nested

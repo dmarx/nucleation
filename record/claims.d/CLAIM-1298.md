@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm76n5
 title: 'Misunderstandings date relevance, not existence'
+short_label: "When ambiguity matters"
 statement: >-
   An ambiguity becomes consequential only when a case first gives its
   readings different consequences, so a misunderstanding dates the

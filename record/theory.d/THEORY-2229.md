@@ -11,6 +11,7 @@ promote_when: >-
   response type, and that the authors, from both sides of the debate,
   hold the evidence insufficient to say whether consciousness is split.
 title: 'Split-brain splits perception, not responses'
+short_label: "Split-brain perception"
 statement: >-
   After callosotomy, perception and attention are largely split between the
   hemispheres while detection, localisation and response selection stay

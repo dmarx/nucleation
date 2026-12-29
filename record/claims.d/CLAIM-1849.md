@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0znl1
 title: 'A mismatch between the resolutions of two processes makes one the bottleneck of the other'
+short_label: "Coarsest process binds"
 statement: >-
   Where one of an organization's processes resolves more finely than
   another it feeds or is judged by (observation finer than

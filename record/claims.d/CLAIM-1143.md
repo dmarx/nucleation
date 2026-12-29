@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnl4xk
 title: 'A witness never certifies the common mode'
+short_label: "Shared error goes unseen"
 statement: >-
   An independent physical witness certifies every difference among the
   channels that read it and never their common mode: if k channels each read

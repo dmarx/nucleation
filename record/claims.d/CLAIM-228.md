@@ -14,6 +14,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpeqvy4
 title: 'Procedure-level D_obs is informative'
+short_label: "Fidelity per procedure"
 statement: >-
   D_obs restated over a rendering procedure, with one kernel family fitted
   on some source items and scored on held-out ones and the target term the

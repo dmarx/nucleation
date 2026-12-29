@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpadqie
 title: 'The discourse on alignment is myopic and overdue for a course correction'
+short_label: "Alignment talk is myopic"
 statement: >-
   The broader discourse around "alignment" is myopic and overdue for a
   course correction, and the correction takes the form of the record's

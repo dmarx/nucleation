@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkf8pe
 title: 'First open problem of directed transport unposed'
+short_label: "Cover problem unposed"
 statement: >-
   The first open problem of directed transport is not yet posed: a
   contextual model is a menu of incompatible experiments, and under the

@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpseqwl
 title: 'Can entailment cones help reason about progressive learning dynamics, the order in which a network comes to draw finer distinctions?'
+short_label: "Do cones track learning?"
 version: 2
 history:
 - version: 2

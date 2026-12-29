@@ -12,6 +12,7 @@ promote_when: >-
   bias toward ordered motifs that grows with dissipation. The
   interpretation as proofreading is not required.
 title: 'Less nonreciprocity turns embryo flocks crystal'
+short_label: "Embryo flock to crystal"
 statement: >-
   Lee and colleagues report that mixtures of starfish embryos at two
   developmental ages, whose fluid-mediated interactions grow less

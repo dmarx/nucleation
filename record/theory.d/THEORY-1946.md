@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpuga36
 title: 'Agency laundering wrongs accountability'
+short_label: "Laundering hides agency"
 statement: >-
   Rubel, Castro and Pham argue that agency laundering is a distinct wrong of
   accountability: an agent responsible for a domain makes a process, person

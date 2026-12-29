@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvajjd
 title: 'Cybernetic totalism is dogma, not technology'
+short_label: "Cybernetic totalism"
 statement: >-
   Lanier argues that cybernetic totalism, the cluster of beliefs that people
   are information patterns, that subjective experience does not matter, that

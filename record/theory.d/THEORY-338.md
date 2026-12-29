@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpb49hk
 title: 'Move-to-front is 2-competitive; LRU is optimal'
+short_label: "Move-to-front and LRU"
 statement: >-
   For a list searched from the front, where reaching the i-th item costs i,
   moving each found item to the front costs at most twice what any rule

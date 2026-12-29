@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmph4reb
 title: 'r/place content is decided off the canvas'
+short_label: "r/place planned off-site"
 statement: >-
   The content of a crowd-built r/place artwork is decided off the canvas, in
   negotiation through shared design images, where a few central members

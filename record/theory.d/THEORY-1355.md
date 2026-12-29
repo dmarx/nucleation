@@ -10,6 +10,7 @@ promote_when: >-
   manipulation preventing the inference of new causes (a hippocampal
   lesion or immaturity) removes those effects as the model predicts.
 title: 'Extinction is learned as a new latent cause'
+short_label: "Extinction as new cause"
 statement: >-
   Gershman, Blei and Niv propose that animals in conditioning experiments
   assign trials to latent causes under a prior admitting an unbounded number

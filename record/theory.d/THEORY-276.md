@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpov2tm
 title: 'Symmetry orbits are synchronization clusters'
+short_label: "Symmetry orbits sync"
 statement: >-
   In a network of identical units with identical couplings, the orbits of
   the graph's symmetry group are synchronization clusters, and a cluster

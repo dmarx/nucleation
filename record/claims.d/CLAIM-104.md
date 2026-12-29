@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - CLAIM-tmpuaqoi
 title: 'Authenticity grounds normativity downward only'
+short_label: "Authenticity binds parts"
 statement: >-
   Authenticity grounds normativity downward, from an encompassing agent to
   its constituents, but not across agents at one level

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjw473
 title: 'Judging succession helps make succession'
+short_label: "Judging makes successors"
 statement: >-
   When a project's continuities part at a change of steward, participants'
   judgements of which successor continues it are causally productive of that

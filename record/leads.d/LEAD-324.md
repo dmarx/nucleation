@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptlfes
 title: 'Test whether curation develops evaluative capability rather than transmitting preference, by transfer to new objects after the curator is withdrawn'
+short_label: "Test if curation teaches"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyndan
 title: 'Measure the record''s dated notes as events, then decide whether to digest them or move them to objects of their own'
+short_label: "Measure dated notes"
 stage: underway
 delegation: agent
 method:

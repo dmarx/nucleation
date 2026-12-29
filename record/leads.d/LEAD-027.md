@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2x677
 title: 'Read the works on remedies and correction, Levinson first'
+short_label: "Read works on remedies"
 version: 2
 stage: idea
 delegation: agent

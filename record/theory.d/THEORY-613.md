@@ -23,6 +23,7 @@ promote_when: >-
   networks. Further online samples from the same consortium cannot settle
   it.
 title: 'MFQ-2''s six foundations fit across 19 nations'
+short_label: "Six moral foundations"
 statement: >-
   The Moral Foundations Questionnaire-2's six factors, Care, Equality,
   Proportionality, Loyalty, Authority and Purity, fit across 19 nations,

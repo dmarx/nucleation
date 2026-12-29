@@ -14,6 +14,7 @@ promote_when: >-
   state, or if a strictly positive Markov category is found in which a
   statistic meets Theorem 14.5's conditions and is not sufficient.
 title: 'Sufficiency theorems hold in Markov categories'
+short_label: "Categorical sufficiency"
 statement: >-
   The classical theorems on sufficient statistics need only the copy/discard
   structure of Markov kernels: Basu's theorem holds in every Markov

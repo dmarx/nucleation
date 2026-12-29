@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpaztqn
 title: 'emergence (predictive efficiency)'
+short_label: "Emergence (predictive)"
 statement: >-
   emergence by predictive efficiency, of one causal description from
   another: the first is a coarse-graining of the second and is predicted

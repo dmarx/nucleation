@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpseu33
 title: 'Institution theories glue wherever signatures do'
+short_label: "Gluing logical theories"
 statement: >-
   In any logical system presented as an institution, theories can be glued
   wherever their vocabularies can: if the category of signatures has

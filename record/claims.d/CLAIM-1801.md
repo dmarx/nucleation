@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmps4yvk
 title: 'A benchmark is part of the organization its community develops around, and its history superimposes capability development, evaluative depreciation and resolution exhaustion'
+short_label: "Benchmarks shape fields"
 statement: >-
   A benchmark participates in organizing the research activity it
   measures, and its performance history superimposes the community's

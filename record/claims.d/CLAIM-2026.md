@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpubpyv
 title: 'Individuation at one organizational level can come at the expense of individuation at another'
+short_label: "Cohesion can cost selves"
 statement: >-
   A whole can become more integrated while its constituents become less
   individuated, as a group grows more cohesive while its members grow less

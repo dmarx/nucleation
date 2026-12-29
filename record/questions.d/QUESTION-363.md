@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpiir0l
 title: 'When does the order in which stochastic gradient descent comes to occupy a network''s organizations over training time follow the order in which they come to dominate the Bayesian posterior as the sample grows, and what fixes the correspondence where it holds: an effective temperature set by learning rate and batch size, the accessibility of regions and the barriers between them, or the time allowed to equilibrate?'
+short_label: "Is SGD order Bayesian?"
 version: 1
 tags:
 - learning-theory

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1nlm6
 title: 'Read the rest of the dynamics batch: synchrony, sheaves and time-varying data'
+short_label: "Read on sync and sheaves"
 version: 2
 history:
 - version: 2

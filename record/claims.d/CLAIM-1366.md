@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp650up
 title: 'A would-prevail relation always has a potential over its cycles'
+short_label: "Cycles collapse to order"
 statement: >-
   Collapsing each strongly connected component of a negotiation's relation
   of winning moves to one node always leaves an acyclic relation, so on a

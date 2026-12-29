@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpyeqlj
 title: 'Corrective capacity kept or used up'
+short_label: "Correction used up"
 statement: >-
   Two organizations with the same rules, appeal rights, decision rate and
   initial corrective capacity, one whose decisions leave that capacity

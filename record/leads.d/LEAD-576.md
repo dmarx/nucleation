@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the appraisal-as-negotiation claim's first defeater
   reads "in a system whose rankings agree on every pair" to match version
   8's concession
+short_label: "Amend valence defeater?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpew698
 title: 'Bayes-risk increase on finite states and outcomes'
+short_label: "Finite Bayes-risk rise"
 statement: >-
   With finitely many states and finitely many outcomes, the positive part of
   the Bayes-risk increase on the same decision problem is directed, is zero

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4r1x8
 title: 'Inquiry, representation and governance form a loop'
+short_label: "Inquiry-governance loop"
 statement: >-
   Inquiry, representation, legibility, governance and learning form a loop:
   inquiry yields what is to be represented, representation fixes what can be

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpduhhr
 title: 'RQM''s relata precede the relations'
+short_label: "RQM relata come first"
 statement: >-
   In the founding statement of relational quantum mechanics the states and
   values of systems are relative to other systems, but the systems are not:

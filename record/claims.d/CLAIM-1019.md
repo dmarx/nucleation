@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3xo35
 title: 'Self-like unity needs no singular perspective'
+short_label: "Self without one view"
 statement: >-
   Self-like organizational unity does not require perspectival singularity:
   a historically sustained, causally integrated plurality of perspectives

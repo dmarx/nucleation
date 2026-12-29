@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpd0hyp
 status: Active
 title: 'Identical harm, different remedies'
+short_label: "Same harm, two remedies"
 statement: >-
   Identical harm, different remedial assignments: two institutions produce
   the same wrongful outcome through the same defective procedure with

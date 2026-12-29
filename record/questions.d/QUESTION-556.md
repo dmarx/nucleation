@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwgvc2
 title: 'Are supply–demand games the same relation as production–consumption, and can the wanting–liking distinction tell them apart?'
+short_label: "Is demand consumption?"
 version: 1
 tags:
 - economics

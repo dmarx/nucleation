@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwsbib
 title: 'Drift marked by a pragmatic phase change'
+short_label: "Drift by phase change"
 statement: >-
   Drift along a reconstruction chain can be marked by a pragmatic phase
   change, the first generation at which a different communicative

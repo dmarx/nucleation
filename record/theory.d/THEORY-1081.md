@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo4ob4
 title: 'FR paradox misuses unstable relative facts'
+short_label: "FR paradox misuses facts"
 statement: >-
   Di Biagio and Rovelli locate the Frauchiger–Renner contradiction and the
   violation of the Local Friendliness inequalities in one step, a

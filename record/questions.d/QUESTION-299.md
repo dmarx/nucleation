@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmx9ha
 title: "What, if anything, do the living owe people who will live in the far future, and does that obligation rest on the good of those people, on an impersonal good, or on what the living themselves value?"
+short_label: "What is the future owed?"
 version: 3
 history:
 - version: 2

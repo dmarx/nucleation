@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpoxld9
 title: 'Pre-emptive testimonial injustice is a trust loop'
+short_label: "Testimonial trust loop"
 statement: >-
   Structural, pre-emptive testimonial injustice has the form of the record's
   trust loop: an arrangement that decides whose word is sought can keep an

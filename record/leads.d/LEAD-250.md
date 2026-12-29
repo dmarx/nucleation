@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbqj9u
 title: 'Build a contract-governed distributed agent under matched architectures, from fixed priority to a reflexive contract ecology, and test whether revising contracts enlarges the set of jointly realizable demands and the joint inquiry frontier or only suppresses the demands that interfere'
+short_label: "Build a contract agent"
 version: 3
 history:
 - version: 2

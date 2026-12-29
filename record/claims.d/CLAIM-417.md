@@ -23,6 +23,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp8lheg
 title: 'Organizational perspectives explain the self'
+short_label: "Selves as perspectives"
 statement: >-
   What the record explained by "self" in its dispositional, persisting,
   self-governing and integrated senses is better explained by organizational

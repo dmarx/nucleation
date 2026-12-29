@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpkzu6g
 title: 'Does an organization''s actual allocation of authority track the demands that bind its feasible adaptation, or does it systematically privilege something else?'
+short_label: "Authority tracks need?"
 version: 2
 history:
 - version: 2

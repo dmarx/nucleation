@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpoa9h4
 title: 'Aphids and Buchnera'
+short_label: "Aphids and Buchnera"
 statement: >-
   Aphids and Buchnera: an obligate nutritional symbiosis in which neither
   partner reproduces alone, and the symbiont's genome reduced to a seventh

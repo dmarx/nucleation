@@ -14,6 +14,7 @@ status_note: >-
 formerly:
 - CLAIM-tmptkgd9
 title: 'An influential node has several centralities that can come apart'
+short_label: "Centralities come apart"
 statement: >-
   An influential node in a curatorial network can be central in several
   separable ways, over what others encounter (exposure), over their

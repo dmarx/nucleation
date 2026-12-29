@@ -9,6 +9,7 @@ status_note: >-
   already hold between them; what it adds is the general form, for any
   evaluation of a relationship by its parties' interests.
 title: 'A relationship can transform the parties whose interests supply its evaluation'
+short_label: "Ties remake their judges"
 statement: >-
   A relationship can change what its participants require, can do
   independently, can become, take an interest in and are, so it cannot

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp07gio
 title: 'Is the positive interaction of R&D intensity with distance to the productivity frontier on productivity growth replicated in an independent industry or firm panel, or under an external instrument for R&D, with absorption still near or above half of R&D''s return at about half the frontier''s productivity?'
+short_label: "R&D catch-up replicates?"
 version: 3
 history:
 - version: 3

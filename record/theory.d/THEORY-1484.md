@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplj3t9
 title: 'Scarcity borrowing replicates, but smaller'
+short_label: "Scarcity borrowing holds"
 statement: >-
   In pre-registered replications of all five experiments of their 2012
   paper, with 876 to 997 online participants analysed in each, Shah,

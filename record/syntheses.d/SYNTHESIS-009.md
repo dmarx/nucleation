@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmpfp6zi
 title: 'Capacity records bound reserve readiness'
+short_label: "Readiness from records"
 statement: >-
   Records kept of each capacity a response needs bound a reserve's readiness
   for a contingency between the sum of their probabilities less one less

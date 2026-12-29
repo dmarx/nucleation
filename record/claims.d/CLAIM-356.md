@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkb2i9
 title: 'Exogenous objectives can become own goals'
+short_label: "Outside goals become own"
 statement: >-
   An objective that originates outside a learning system can become a goal
   of the training organization, through its causal role in selecting,

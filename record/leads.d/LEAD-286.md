@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2592n
 title: 'Read Geirhos and colleagues on shortcut learning, and test whether shortcuts are the earliest-learnable reliable correlates'
+short_label: "Read shortcut learning"
 version: 2
 history:
 - version: 2

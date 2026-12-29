@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpg57wu
 title: 'Can the transport structure fitted to single transformations predict what receivers recover under a composition of transformations no data were fitted on, within the conditions under which approximate transports compose?'
+short_label: "Transport to new chains?"
 version: 2
 history:
 - version: 2

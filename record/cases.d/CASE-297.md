@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6idy5
 title: 'Subcommunities forming on Reddit'
+short_label: "Subreddit formation"
 statement: >-
   Communities forming subcommunities on Reddit, the owner's example of
   learned abstractions becoming operative structures that change later

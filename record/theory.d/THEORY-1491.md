@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptef2i
 title: 'Place-based gains rarely outlast incentives'
+short_label: "Place-based gains fade"
 statement: >-
   Neumark and Simpson's review finds that the US and European evidence on
   place-based policy shows gains at most while incentives are in force,

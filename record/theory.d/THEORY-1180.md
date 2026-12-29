@@ -17,6 +17,7 @@ promote_when: >-
   equated. Further correlational studies with a single anxiety measure
   cannot settle the mechanism.
 title: 'Stress and anxiety go with less exploration'
+short_label: "Stressed explore less"
 statement: >-
   In foraging tasks, higher stress or anxiety goes consistently with less
   exploration, and in one task with a predator to check for, people higher

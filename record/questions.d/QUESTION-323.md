@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwz0fb
 title: 'After an anchoring comparison, is anchor-consistent knowledge more accessible on a measure first shown sensitive to direct priming, and does the difference go with the size of the estimate shift?'
+short_label: "Do anchors prime access?"
 version: 2
 history:
 - version: 2

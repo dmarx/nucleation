@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpung4p
 title: 'Context construction should aim to keep a learner appropriately responsive to future evidence, not only to maximize immediate task performance'
+short_label: "Context to keep learning"
 statement: >-
   Two contexts containing the same factual material can organize a
   learner's susceptibility differently, and the difference can matter

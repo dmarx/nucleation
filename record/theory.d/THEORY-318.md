@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqnhih
 title: 'DP bounds max-information, hence overfitting'
+short_label: "DP bounds overfitting"
 statement: >-
   A bound k on the max-information between a dataset and an analyst's chosen
   statistic multiplies by at most 2^k the probability that the statistic

@@ -32,6 +32,7 @@ promote_when: >-
   neither can more reports that subjects see everything, since both sides
   accept those data and dispute only whether the surplus is experienced.
 title: 'Phenomenal experience overflows access'
+short_label: "Phenomenal overflow"
 statement: >-
   Perceptual consciousness overflows cognitive access: in partial-report
   tasks more items are experienced than the roughly four that working memory

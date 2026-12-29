@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmppu0yx
 title: 'Whether info criteria find RG variables is open'
+short_label: "Info criteria for RG"
 statement: >-
   Whether a criterion on a coarse-graining picks out the variables
   renormalization keeps is open in three settings: on a lattice slab the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg6jfa
 title: 'Bayesian design averages local criteria over prior'
+short_label: "Prior-averaged design"
 statement: >-
   When the information a design yields depends on the unknown parameter, as
   in nonlinear models or nonlinear functions of linear ones, Bayesian design

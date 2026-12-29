@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpz9eq4
 title: 'Eliminating disagreement is not evidence of alignment'
+short_label: "Assent isn't alignment"
 statement: >-
   A delegate, curator, assistant or representative can come to agree ever
   more closely with those it serves by making alternatives invisible,

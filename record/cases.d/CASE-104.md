@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpq90dm
 title: 'A fanbase said to hate its owner or GM'
+short_label: "Fans said to hate owner"
 statement: >-
   A fanbase is said to hate its owner or general manager, though it has no
   procedure for forming a view, some fans approve of the person, and nobody

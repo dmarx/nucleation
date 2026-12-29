@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmplu79q
 title: 'Police treat Black crime reporters as suspects'
+short_label: "Black victims suspected"
 statement: >-
   Long finds, in interviews with twenty Black and Black mixed-race people in
   England, that police often treat Black people who report crime as

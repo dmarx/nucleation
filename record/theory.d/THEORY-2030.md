@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphw7hd
 title: 'Collective capabilities matter intrinsically'
+short_label: "Group capabilities count"
 statement: >-
   Ibrahim argues that collective capabilities, those that result from
   collective agency and that no individual alone could have or achieve, are

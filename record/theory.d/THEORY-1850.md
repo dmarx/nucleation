@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpo67z2
 title: 'Comparing injustices needs a standard of justice'
+short_label: "Justice needs a standard"
 statement: >-
   Gardner argues that Sen's contrast between transcendental and comparative
   theories of justice is overdrawn, since ranking injustices needs a

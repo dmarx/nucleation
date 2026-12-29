@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpomlt0
 title: 'Metabolite–brain evidence is mostly preclinical'
+short_label: "Thin gut–brain evidence"
 statement: >-
   Ahmed et al. review evidence that gut-microbial metabolites act on brain
   function through immune, neural and endocrine routes, including

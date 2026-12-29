@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpcpijj
 status: Active
 title: 'Authority over decision is not over challenge'
+short_label: "Deciding isn't final say"
 statement: >-
   Authority over a decision does not carry authority over the conditions on
   which it may be challenged: control of the cost, timing, evidence, forum

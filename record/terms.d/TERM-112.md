@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpexd3x
 title: 'unit of last resort'
+short_label: "Unit of last resort"
 statement: >-
   unit of last resort: a response unit kept out of routine assignment and
   dispatched only when every regular unit is busy, so its record of use

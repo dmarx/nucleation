@@ -14,6 +14,7 @@ promote_when: >-
   than asserted. Sorting further interpretations into the scheme cannot
   settle it, since the scheme fits any of them by construction.
 title: 'Wave-function realism leaves physics closed'
+short_label: "No quantum causal gap"
 statement: >-
   Wave-function realism falsifies causal closure restricted to spacetime but
   is compatible with closure relative to fundamental physics, so quantum

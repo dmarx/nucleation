@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc4chg
 title: 'Distributions help loops, not contextuality'
+short_label: "Distributions fix loops"
 statement: >-
   Causal-loop consistency and sheaf contextuality are both local-to-global
   problems, but passing to distributions affects them oppositely: a loop

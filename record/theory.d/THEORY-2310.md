@@ -12,6 +12,7 @@ promote_when: >-
   that change direction. Restatements in other surveys or textbooks do
   not count.
 title: 'Bidirectional typing splits checking and synthesis'
+short_label: "Type checking, synthesis"
 statement: >-
   Dunfield and Krishnaswami show that bidirectional typing splits typing
   into checking a term against a type given as input and synthesizing a type

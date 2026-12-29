@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmplsvee
 title: 'Scaffold withdrawn from a small assembly model'
+short_label: "Scaffold removal model"
 statement: >-
   A small assembly model whose scaffold forms and holds a nucleus, withdrawn
   for good at chosen states: the drop in the chance of completing falls to

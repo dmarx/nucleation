@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpk1xud
 title: 'Analyse the coupled hostility-capacity model across its parameters, and fit it to a feud with a documented truce'
+short_label: "Fit a feud model to data"
 version: 1
 stage: idea
 method:

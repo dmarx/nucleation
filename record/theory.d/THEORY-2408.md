@@ -10,6 +10,7 @@ promote_when: >-
   carrying a perturbation of the reduced flow, with its stable and unstable
   fibrations. Whether the account is right is not asserted.
 title: 'Normally hyperbolic critical manifolds persist as slow manifolds'
+short_label: "Slow manifolds persist"
 statement: >-
   Fenichel proves that, in a fast-slow system of ordinary differential
   equations, a compact manifold of equilibria of the fast subsystem that is

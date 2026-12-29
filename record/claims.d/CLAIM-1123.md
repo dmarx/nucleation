@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk8x2j
 title: 'With feedback, nostalgia can be negative'
+short_label: "Negative nostalgia"
 statement: >-
   When a driven system feeds back on its drive, the per-switch identity and
   the summed lower bound of the thermodynamics of prediction still hold, but

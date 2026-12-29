@@ -19,6 +19,7 @@ promote_when: >-
   It is in trouble if the extra donors vanish under the stricter filter,
   or if an independent clock puts their genes after the mitochondrion's.
 title: 'Myxococcota, Planctomycetota gave genes in waves'
+short_label: "Eukaryote genes in waves"
 statement: >-
   Besides Asgard archaea and the alphaproteobacterial ancestor of
   mitochondria, Myxococcota and Planctomycetota were major donors of genes

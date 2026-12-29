@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9n226
 title: 'Does reducing safety behaviours lower symptoms, and instructed increases raise them, in diagnosed anxiety disorders, in pre-registered trials with active controls and masked rationale or a larger meta-analysis, once publication bias and expectancy are accounted for?'
+short_label: "Cut safety behaviours?"
 version: 1
 tags:
 - psychopathology-and-treatment

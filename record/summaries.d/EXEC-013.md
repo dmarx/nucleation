@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpepxbr
 title: 'Withdrawing transient support'
+short_label: "Withdrawing support"
 version: 3
 date: '2026-12-02'
 history:

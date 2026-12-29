@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqmsav
 title: 'Le Cam deficiency and Wyner-Ziv for translation'
+short_label: "Le Cam for translation"
 statement: >-
   Le Cam deficiency, after Torgersen, would quantify the approximate case of
   the Blackwell order for translation, and decoder-only audience knowledge

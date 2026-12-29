@@ -18,6 +18,7 @@ promote_when: >-
   as the centre's own loss rises, so that the centre is not a solution.
   Larger relative improvements over the pairwise baseline cannot settle it.
 title: 'Solution sets are star domains'
+short_label: "Solutions form a star"
 statement: >-
   A set of trained solutions has a centre that is linearly connected, after
   alignment, to the rest of them: the solution set is a star domain even

@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp5o5m0
 title: 'For linear decisions at the population level, if a kind''s admissible transformations are given as a distribution over pairs of its realizations, is the top eigenspace of the pair operator a stable, decision-sufficient span, and what span takes that role when the pairs are directed?'
+short_label: "Eigenspace, linear case?"
 version: 1
 tags:
 - representation-learning

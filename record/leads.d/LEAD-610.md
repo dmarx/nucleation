@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpow084
 title: Decide whether the claim on grounds of domination gains a sixth ground
+short_label: "Sixth ground to answer?"
 stage: specified
 delegation: human
 method:

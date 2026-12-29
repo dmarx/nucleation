@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpqixg8
 title: 'adaptive inquiry readiness'
+short_label: "Inquiry readiness"
 statement: >-
   adaptive inquiry readiness, of an institution for a declared family of
   future epistemic demands: the condition of meeting its current epistemic

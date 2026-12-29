@@ -9,6 +9,7 @@ promote_when: >-
   instance of the will's self-variance without moral blame, and that
   "bad" in the passive sense is relative to a striving will.
 title: 'Schopenhauer reads the ichneumon as the will to live preying upon itself, bad only relative to a striving will and blameworthy only in a conscious agent, with compassion arising from recognizing one will in sufferer and inflicter'
+short_label: "Will preys upon itself"
 statement: >-
   Schopenhauer holds that all nature is strife among the appearances of
   one will, essentially at variance with itself, so that the will to live

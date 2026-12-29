@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbaoyn
 title: 'Barlow Twins learns eigenvectors in order'
+short_label: "Aligned Barlow Twins"
 statement: >-
   For a symmetrized Barlow Twins loss on a linear or fixed-kernel model,
   gradient flow from a small initialization of common scale aligned with the

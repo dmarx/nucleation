@@ -4,6 +4,7 @@ status: 'Open'
 formerly:
 - QUESTION-tmpttlk1
 title: "Is Ince's common change in surprisal a correct redundancy measure: is it continuous, does it agree with a redundancy fixed by mechanism where rivals with non-negative atoms do not, may unique information depend on the source-source marginal, and can a modified sign rule restore subset equality?"
+short_label: "Is I_ccs correct?"
 version: 1
 tags:
 - information-theory

@@ -19,6 +19,7 @@ promote_when: >-
   Inspection of a picture of CIELAB, which is what the source offers,
   cannot promote it.
 title: 'Colour space geometry misses unique hues'
+short_label: "Unique hues objection"
 statement: >-
   The geometry of the colour similarity space does not mark the four unique
   hues, nor the difference between the black–white axis, along which every

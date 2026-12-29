@@ -4,6 +4,7 @@ status: Active
 formerly:
 - DISTINCTION-tmp3mblv
 title: 'Moral, relational and operational standing differ in what grounds them'
+short_label: "Three kinds of standing"
 between:
 - TERM-083
 - TERM-210

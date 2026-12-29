@@ -17,6 +17,7 @@ promote_when: >-
   sparsity does not predict sharing. Further solved toy models, or the
   phase diagrams of six-feature models, cannot settle it.
 title: 'Polysemanticity is loss-optimal capacity sharing'
+short_label: "Optimal polysemanticity"
 statement: >-
   In trained neural networks, polysemantic neurons arise from the
   loss-optimal allocation of a layer's limited capacity among features: a

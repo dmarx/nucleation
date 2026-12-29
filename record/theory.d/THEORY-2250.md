@@ -10,6 +10,7 @@ promote_when: >-
   single-cell and signal response functions, where cells that do not adapt
   (no phase lead) do not oscillate at any density.
 title: 'Adaptive cells oscillate via a shared signal'
+short_label: "Adaptive cells oscillate"
 statement: >-
   Wang and Tang show that cells coupled through a shared dissipative signal
   begin a collective oscillation when loop gain and phase match,

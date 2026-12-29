@@ -21,6 +21,7 @@ promote_when: >-
   data. Even if promoted it would be an account of which contents are
   accessed in humans, not of what makes a system experience (QUESTION-048).
 title: 'Conscious contents are policy-informing posteriors'
+short_label: "Conscious posteriors"
 statement: >-
   Under active inference, the contents of consciousness are posterior
   beliefs about the hidden states of world, body or brain, and a posterior

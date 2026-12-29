@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp5vp94
 title: "A founder who induces the children's careers in the family firm gives them claims neither held before"
+short_label: "Family-firm founder"
 version: 1
 standing: stipulated
 kind: thought-experiment

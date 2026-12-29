@@ -10,6 +10,7 @@ promote_when: >-
   able to serve recognition or control. Whether the account is right is
   not asserted.
 title: 'Work''s visibility is made by its organization, and making it visible cuts both ways'
+short_label: "Making work visible"
 statement: >-
   Star and Strauss argue that whether work is visible depends on how it is
   organized, represented and indicated, not on the work alone; they

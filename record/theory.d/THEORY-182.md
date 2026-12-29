@@ -11,6 +11,7 @@ promote_when: >-
   eigenspace of the deviation-from-independence matrix in eigenvalue order.
   Further runs under the symmetric, tied setting cannot settle it.
 title: 'Contrastive embeddings learn eigenvectors serially'
+short_label: "Stepwise word embedding"
 statement: >-
   A rank-limited contrastive word embedding trained from small
   initialisation learns the top eigenvectors of the co-occurrence matrix's

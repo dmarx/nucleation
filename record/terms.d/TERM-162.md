@@ -8,6 +8,7 @@ status_note: >-
 formerly:
 - TERM-tmppvlfi
 title: 'harmonious integration'
+short_label: "Harmonious integration"
 statement: >-
   harmonious integration, of a plurality of constituents over a horizon:
   viability, accommodation and correctability together, as distinct from

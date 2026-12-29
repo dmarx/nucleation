@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3uarw
 title: 'The regulator and two accounts'
+short_label: "Regulator, two accounts"
 statement: >-
   The regulator and two accounts: a formally independent regulator weighs
   two parties' accounts of a risk, one party comes to supply more of the

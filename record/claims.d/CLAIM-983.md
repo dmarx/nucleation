@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5koor
 title: 'Maintainer is channel, not content transmitted'
+short_label: "Maintainer as channel"
 statement: >-
   In the transmission criterion of identity over time, a maintainer that
   restores an individual from the organization it finds in it is a channel

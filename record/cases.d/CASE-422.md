@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3euq0
 title: 'US race-based power after abolition'
+short_label: "US race power after 1865"
 statement: >-
   Race-based power in the United States after abolition: the Thirteenth
   Amendment ends chattel slavery in 1865, a system of segregation and

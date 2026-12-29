@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmp1x9zh
 title: 'The session of 2026-12-03 to 04'
+short_label: "Session of 3–4 Dec"
 tags:
 - record
 date: '2026-12-04'

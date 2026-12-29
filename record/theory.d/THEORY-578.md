@@ -14,6 +14,7 @@ promote_when: >-
   functionally similar minima whose distribution-space geodesic crosses a
   barrier. One more pair of weight-matched networks cannot settle it.
 title: 'Fisher–Rao geodesics can be low-loss paths'
+short_label: "Fisher–Rao mode paths"
 statement: >-
   Between two trained networks that compute nearly the same function, a
   chain of models minimising the summed Jensen–Shannon divergence between

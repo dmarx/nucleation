@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpczttv
 title: 'Read the dynamic-streaming, deletion-robust and learning-unlearning literature for memory bounds under deletion'
+short_label: "Read on deletion bounds"
 version: 2
 stage: specified
 delegation: agent

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1d0lj
 title: 'Run diagnose-before-repair under a probe budget'
+short_label: "Test budgeted diagnosis"
 version: 2
 history:
 - version: 2

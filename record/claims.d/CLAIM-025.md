@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7wkss
 title: 'Regime, governance and capacity fail separately'
+short_label: "Regimes fail three ways"
 statement: >-
   An operative regime, the governing organization among regimes, and the
   capacity to transform that organization can persist or fail separately

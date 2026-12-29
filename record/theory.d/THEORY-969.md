@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5t37f
 title: 'hLDA documents draw from a single tree path'
+short_label: "hLDA: one path per doc"
 statement: >-
   In hierarchical LDA every document draws all its words from the topics on
   one root-to-leaf path of a tree drawn from the nested Chinese restaurant

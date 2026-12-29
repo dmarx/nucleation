@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpugz1x
 title: 'Is the revision closure of Aevyra''s The Ledger of Will, Proposition 4, the Moore–Nerode minimal-machine construction applied to the expanded target family {T_d ∘ J_u}, under the same hypotheses, as its authors say?'
+short_label: "Moore–Nerode revision?"
 version: 1
 tags:
 - information-theory

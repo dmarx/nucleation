@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzryz3
 title: 'Dark patterns join a trick to a wrong-maker'
+short_label: "Dark patterns do wrong"
 statement: >-
   Sax (2026) argues that a coherent concept of dark patterns must make
   explicit the entwinement of a descriptive dimension (the interface trick)

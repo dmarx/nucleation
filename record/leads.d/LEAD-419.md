@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpdpb3j
 title: 'Study what lets online communities survive a change of platform'
+short_label: "Study platform migration"
 version: 1
 stage: idea
 method:

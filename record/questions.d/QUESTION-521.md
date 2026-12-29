@@ -6,6 +6,7 @@ formerly:
 title: Is there a principled distinction between a collective that is a pseudo-self
   and an ecosystem of such collectives that is not one, or is the difference a function
   of the order or scale from which the system is analyzed?
+short_label: "Group self or ecosystem?"
 version: 1
 tags:
 - self

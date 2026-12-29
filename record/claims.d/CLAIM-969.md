@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7stqi
 title: 'Committor can rank a nucleus above a trap'
+short_label: "Committor exposes traps"
 statement: >-
   In a stochastic assembly process modelled as a Markov chain, the committor
   of an intermediate measures its future and need not rise with how much of

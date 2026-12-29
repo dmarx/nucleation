@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0h57p
 title: 'ReLU nets compress tree-level acquisition times'
+short_label: "ReLU bunches tree levels"
 statement: >-
   In a small two-layer ReLU network trained from small initial weights on a
   tree whose levels carry independently set strengths, the levels are

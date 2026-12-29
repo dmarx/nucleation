@@ -14,6 +14,7 @@ promote_when: >-
   that stays interior. Results for other learning rules (with exploration,
   aspiration levels or softmax choice) neither promote nor refute it.
 title: 'Cross learning converges to pure profiles'
+short_label: "Cross learning goes pure"
 statement: >-
   Cross learning has the expected motion of the replicator dynamic and
   follows it on any finite horizon in the continuous-time limit, but for

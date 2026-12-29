@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbkjpi
 title: 'Burden framing raises legacy concern'
+short_label: "Burdens evoke legacy"
 statement: >-
   Wade-Benzoni, Sondak and Galinsky report that framing an intergenerational
   decision as leaving burdens rather than using up benefits raised legacy

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7mors
 title: 'Answerability duty falls on controllers'
+short_label: "Controllers must answer"
 statement: >-
   The organization whose reproduction of occluding representations and
   allocations of authority breaches the second-order duty of answerability

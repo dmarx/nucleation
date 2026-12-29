@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcbm69
 title: 'Survival is recovery; showing it is probing'
+short_label: "Probes reveal fidelity"
 statement: >-
   Whether a distinction survived is fixed by what the receivers can recover,
   and whether it can be shown to have survived is fixed by what the

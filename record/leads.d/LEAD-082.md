@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeb6u7
 title: 'Run the suppressed-against-removed capability study with a benign sleeper-agent stand-in'
+short_label: "Test capability removal"
 version: 1
 stage: specified
 delegation: agent

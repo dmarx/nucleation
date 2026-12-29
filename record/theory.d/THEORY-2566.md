@@ -18,6 +18,7 @@ promote_when: >-
   unless it shows that the changed experiment shows constitution and not
   only causal betweenness.
 title: 'The extension of cognition cannot be settled experimentally'
+short_label: "Extended mind untestable"
 statement: >-
   Mutual manipulability cannot settle whether cognition extends beyond the
   brain: with ideal, surgical interventions it entails that cognitive

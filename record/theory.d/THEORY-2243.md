@@ -12,6 +12,7 @@ promote_when: >-
   series is long; or a published version of the paper whose results stand
   as the preprint gives them.
 title: 'Threshold autoregression can detect hysteresis'
+short_label: "Testing for hysteresis"
 statement: >-
   de Jong, Ryan, van der Maas and Hamaker propose the hysteretic threshold
   autoregressive model to detect hysteresis in one person's time series, as

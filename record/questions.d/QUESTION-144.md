@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpnm9ml
 title: 'Beyond a finite state space, does an observable commute with a Markov generator exactly when its mean and second moment are conserved in every state, and is there a component form of that condition on general state spaces?'
+short_label: "Markov Noether, general?"
 version: 1
 tags:
 - mathematics

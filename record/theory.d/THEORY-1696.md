@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppsy9d
 title: 'Abortion''s wrongness is apart from its legality'
+short_label: "Abortion morals vs law"
 statement: >-
   Harman's survey treats the moral question whether abortion is wrong apart
   from whether it should be legally restricted, and organises the debate as

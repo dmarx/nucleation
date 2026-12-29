@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7qas0
 title: 'Pooled trials show no cash-transfer work effect'
+short_label: "Cash aid: no work effect"
 statement: >-
   Banerjee, Hanna, Kreindler and Olken find, re-analysing seven randomized
   evaluations of government-run cash transfer programs in six countries, no

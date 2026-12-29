@@ -14,6 +14,7 @@ promote_when: >-
   arguments about the three roles, or further reports of the same
   experiment, cannot settle it.
 title: 'Social interaction can be constitutive of social cognition, not only its context or enabling condition'
+short_label: "Interaction part of mind"
 statement: >-
   De Jaegher, Di Paolo and Gallagher distinguish three roles an element can
   play in a phenomenon, contextual (varying it varies the phenomenon),

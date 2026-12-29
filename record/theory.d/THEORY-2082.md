@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpshgvo
 title: 'Complexity curricula don''t help BabyLM grammar'
+short_label: "BabyLM curricula fail"
 statement: >-
   Opper, Morrison and Siddharth find that a small masked language model
   trained for a fixed step budget on the BabyLM strict-small corpora

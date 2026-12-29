@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmpj2lnj
 title: 'Agency and autonomy organize one individuated unit'
+short_label: "Agency–autonomy unit"
 statement: >-
   If the record's hypotheses held, agency and autonomy would be further
   organizations of the same individuated unit: the relations deciding which

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqjpx1
 title: 'No ΦID for three or more parts'
+short_label: "No ΦID beyond two parts"
 statement: >-
   For three or more parts, no ΦID can use a redundancy function that both
   satisfies the identity axiom and yields nonnegative atoms, because on the

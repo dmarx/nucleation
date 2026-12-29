@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpie7zi
 title: 'An intermediary can charge for access to demand that other processes produced'
+short_label: "Ads toll earned demand"
 statement: >-
   Where people seek an organization by name because of the reputation,
   products and relationships it built elsewhere, an intermediary that

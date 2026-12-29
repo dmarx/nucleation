@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpccqh1
 title: 'The retracted finding and its descendants'
+short_label: "Heirs of a retraction"
 statement: >-
   The retracted finding and its descendants: an experiment fails to
   replicate years after three conclusions were built on it

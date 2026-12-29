@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpi29l7
 title: 'Segal condition makes types category-like'
+short_label: "Types as ∞-categories"
 statement: >-
   In homotopy type theory extended with a strict directed interval and a
   layer of shapes, one contractibility condition, the Segal condition, gives

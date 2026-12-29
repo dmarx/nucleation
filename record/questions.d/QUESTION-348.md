@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp87hf7
 title: 'In groups that discuss a sequence of issues under a stable network of relative influence, measured independently of the members'' self-weights, does each member''s influence over outcomes come to order as the network''s eigenvector centralities and concentrate above them, as the DeGroot–Friedkin model proves for its own dynamics?'
+short_label: "Centrality rules groups?"
 version: 1
 tags:
 - social-science

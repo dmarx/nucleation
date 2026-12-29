@@ -5,6 +5,7 @@ formerly:
 - CLAIM-tmp6x6bd
 title: 'Frontal stimulation that leaves meta-awareness unchanged has not blocked the agent
   model'
+short_label: "tDCS spares agent model"
 statement: >-
   An intervention tests whether blocking the agent model of one's own
   control lets other regimes take over only if it is shown to block that

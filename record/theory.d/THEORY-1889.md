@@ -11,6 +11,7 @@ promote_when: >-
   Fano resonance at the BIC point is shown in the same source or
   calculation.
 title: 'Bound states in continuum need zero coupling'
+short_label: "Decoupling traps waves"
 statement: >-
   Sadreev reviews that a wave stays perfectly confined in an open cavity at
   a frequency inside the continuum exactly when its coupling to every

@@ -2,6 +2,7 @@
 number: 12
 status: Active
 title: A membership sweep of one work
+short_label: "Sweep a work's members"
 slug: membership-sweep
 summary: 'applying [ADR-178](../decisions.d/ADR-178.md) (a citation is membership) to one work''s manuscript:
   members added (claims filed for it included), mispairings noted, a curation entry'

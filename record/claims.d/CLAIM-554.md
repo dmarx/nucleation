@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv67b2
 title: 'Niche differentiation relieves frustration'
+short_label: "Niches ease frustration"
 statement: >-
   Niche differentiation matters to an organization's development as possible
   relief of structural frustration among its constituents' persistence

@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the self-maintaining protective regimes claim's body
   adds the integration route, a group whose integration comes to depend on
   the threat
+short_label: "Add threat-unity route?"
 stage: specified
 delegation: human
 method:

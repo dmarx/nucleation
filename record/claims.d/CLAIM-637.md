@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpol63b
 title: 'Kernel fit runs in the garbling direction'
+short_label: "Kernel fit ignores loss"
 statement: >-
   The kernel fit of the restated observational distortion, and the Le Cam
   deficiency computed beside it, run in the garbling direction: in each

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8bttd
 title: "When the effects of trauma reach descendants who did not live through it, by which route do they travel: germline epigenetics, the womb, parenting, or a group's narrative and identity; and on the identity route, does an ancestor's injury become part of the descendant's self?"
+short_label: "How is trauma inherited?"
 version: 4
 history:
 - version: 2

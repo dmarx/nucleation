@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjf44i
 title: 'Publish the work, not the paper'
+short_label: "Publish work, not papers"
 statement: >-
   Scientific publishing should publish the work and not only the paper, as a
   hyperarticle, a living, versioned body of the work attributed at the level

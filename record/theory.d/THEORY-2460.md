@@ -9,6 +9,7 @@ promote_when: >-
   choosing by projected subjective value, and proposes choosing for
   revelation instead. Whether the account is right is not asserted.
 title: 'Some experiences transform what one knows and what one values, so choosing them cannot be done rationally by the standard model of projecting one''s present preferences'
+short_label: "Transformative choices"
 statement: >-
   Paul argues that some experiences, such as becoming a parent, are
   epistemically transformative, since what they are like can be known only

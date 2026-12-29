@@ -13,6 +13,7 @@ promote_when: >-
   developers, consumers and liability set. Whether the account is right is
   not asserted.
 title: 'Recursive improvement has no self, and selection on AI systems takes its direction from the fitness criteria people set'
+short_label: "Improvement has no self"
 statement: >-
   Krier argues that recursive self-improvement is an AI-accelerated
   socio-technical R&D process with no persistent self, located in the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnrxpi
 title: 'Uber automated-vehicle crash, Tempe 2018'
+short_label: "Uber Tempe crash"
 statement: >-
   Tempe, Arizona, 18 March 2018: an Uber test vehicle whose developmental
   automated driving system relied on its sole operator to brake killed a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptw11r
 title: 'Anchors entrench early framings'
+short_label: "Early framings lock in"
 statement: >-
   Anchors entrench: a structure that persists early can lock in its framing,
   so that later structure grows on it and alternatives become hard to reach,

@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp476gw
 title: 'Costly filing waits past the second occurrence'
+short_label: "Costly filing waits"
 statement: >-
   Where filing an argument costs at least twice what one reconstruction
   overpays, the break-even filing rule files it later than its second

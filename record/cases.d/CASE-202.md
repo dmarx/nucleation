@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp2p3i2
 title: 'Two mechanisms alike under restricted probes'
+short_label: "Look-alike mechanisms"
 statement: >-
   A proposed study: two small constrained mechanisms that agree under a
   restricted family of probes and differ internally, probed at rising

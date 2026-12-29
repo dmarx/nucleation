@@ -12,6 +12,7 @@ status_note: >-
   half: Choroszewicz reports no such use of scrutiny (note of
   2026-11-17).
 title: 'Thinking-friction is not answerability'
+short_label: "Friction isn't redress"
 statement: >-
   Friction that makes the people in a process think before accepting an
   output differs from friction that makes the institution answerable to

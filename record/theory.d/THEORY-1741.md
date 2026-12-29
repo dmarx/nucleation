@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp6koy4
 title: 'Diagnoses are minimal hitting sets of conflicts'
+short_label: "Diagnosis as hitting set"
 statement: >-
   Reiter (1987) defines a diagnosis as a minimal set of components whose
   abnormality, with all other components normal, is consistent with a

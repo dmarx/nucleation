@@ -11,6 +11,7 @@ promote_when: >-
   in the species itself, and that defenders of a species' own value allow
   exceptions for disease vectors.
 title: 'Most accounts of why extinction is bad put the value lost somewhere other than the species, and disease vectors are the case the field accepts as a possible exception'
+short_label: "Why extinction is bad"
 statement: >-
   Wienhues, Baard, Donoso and Oksanen find that the literature grounds
   the badness of anthropogenic extinction in four ways, the value of

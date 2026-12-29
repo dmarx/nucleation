@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphslyk
 title: 'Diffusion can destabilise a stable steady state'
+short_label: "Diffusion makes patterns"
 statement: >-
   Diffusion can destabilise a homogeneous steady state of reacting chemicals
   that is stable without it: a disturbance of one finite wave-length grows

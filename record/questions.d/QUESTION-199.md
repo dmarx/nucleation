@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp322q5
 title: "Does the training fraction at which networks summing two learned embeddings generalise follow the fraction at which the training set's same-answer equations leave only translation and scale free, across group sizes?"
+short_label: "Grokking onset by size?"
 version: 1
 tags:
 - representation-learning

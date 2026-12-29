@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpuyvpv
 title: 'Children invent iconic signs that conventionalize'
+short_label: "Iconic signs settle fast"
 statement: >-
   Bohn, Kachel and Tomasello report that when speech is blocked young
   children create iconic gestural signs within one 30-minute reference game,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpmj9fc
 title: 'Test whether engagement-based curation selects outputs high in acquisition propensity relative to independently rated epistemic usefulness'
+short_label: "Test feeds for appetite"
 version: 2
 history:
 - version: 2

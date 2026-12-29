@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjwshe
 title: 'Can a population of operators whose demands are jointly infeasible under one functional organization develop a differentiated or compositional repertoire that makes them jointly feasible, without suppressing, weakening or deleting any of those demands?'
+short_label: "Reconcile clashing aims?"
 version: 3
 history:
 - version: 3

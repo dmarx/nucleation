@@ -10,6 +10,7 @@ promote_when: >-
   problem and on deep-learning benchmarks. Whether the account is right
   is not asserted.
 title: 'Adaptive gradient methods can converge to solutions that generalize worse than those of gradient descent'
+short_label: "Adam generalizes worse"
 statement: >-
   Wilson and colleagues find that adaptive gradient methods such as
   AdaGrad, RMSProp and Adam can converge to different solutions from

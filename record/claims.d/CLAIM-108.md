@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpvim0a
 title: 'Identity as invariance, fidelity as preservation'
+short_label: "Identity as invariance"
 statement: >-
   Communicative identity is characterized by the observational structures
   and relations invariant or equivariant under specified classes of

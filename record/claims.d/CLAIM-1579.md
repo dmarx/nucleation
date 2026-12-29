@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbhlwx
 title: Low error should be measured in utility, not distribution
+short_label: "Measure error in utility"
 statement: >-
   For choosing which capability to acquire, a model of how an inquiry's
   question distribution will move is in error only so far as it

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjg5gx
 title: 'Reliance can stabilize a norm'
+short_label: "Reliance steadies norms"
 statement: >-
   A norm can be stabilized by the reliance it attracts: compliance makes a
   practice predictable, others specialize around it, and their stake in its

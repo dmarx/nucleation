@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp67453
 title: 'Linear-invariant similarity sees column space'
+short_label: "Similarity sees spans"
 statement: >-
   A representational similarity index invariant to every invertible linear
   map depends on a representation only through its column space, so it takes

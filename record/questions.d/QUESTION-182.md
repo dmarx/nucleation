@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdttll
 title: 'Does the landmark readout of a learned contrastive density ratio keep its 1/m rate under a finite second moment of the ratio alone, without a uniform bound on it?'
+short_label: "Unbounded landmark rate?"
 version: 1
 tags:
 - representation-learning

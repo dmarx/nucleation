@@ -27,6 +27,7 @@ promote_when: >-
   of the outputs against the human revisions was measured, so narrowing
   is not shown. More historical analogies cannot settle it.
 title: 'Large models are cultural technologies, not agents'
+short_label: "AI models aren't agents"
 statement: >-
   Large models are a cultural and social technology rather than agents:
   lossy, uninvertible summaries of human-produced information that, like

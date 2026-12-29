@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp5z2du
 title: 'hyperribbon'
+short_label: "Hyperribbon"
 statement: >-
   hyperribbon: a model manifold whose widths across successive orthogonal
   directions fall roughly geometrically, the prediction-space face of a

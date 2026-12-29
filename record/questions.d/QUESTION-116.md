@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6neu8
 title: 'What is the time-lagged form of the block criterion, for a collective whose members are weakly coupled at every instant but strongly connected through time-respecting paths of transmission, across generations and through stored artifacts?'
+short_label: "Time-lagged block test?"
 version: 3
 history:
 - version: 3

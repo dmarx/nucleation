@@ -9,6 +9,7 @@ promote_when: >-
   separating monostable from bistable response that shifts with the ratio
   of bending to crease stiffness.
 title: 'Square-twist folds by bending, can be bistable'
+short_label: "Square twist bistability"
 statement: >-
   Silverberg and colleagues show that the square-twist origami, whose crease
   pattern admits no rigid folding motion, folds by bending its facets, and

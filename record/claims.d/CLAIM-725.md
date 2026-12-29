@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpc7shc
 status: Active
 title: 'Satisfaction conditions do not carry warrant'
+short_label: "Demands lack own warrant"
 statement: >-
   A demand's satisfaction condition does not carry its warrant: representing
   a requirement by the histories that satisfy it fixes what meets it, not

@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the claim that inquiry and engineering differ by direction
   of fit is set Superseded and its mapping folded into the record-as-apparatus
   account
+short_label: "Retire direction of fit?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpi367t
 title: 'Read cognitive load theory for its account of the three loads, element interactivity and the expertise reversal effect'
+short_label: "Read cognitive load work"
 stage: idea
 delegation: agent
 urgency: medium

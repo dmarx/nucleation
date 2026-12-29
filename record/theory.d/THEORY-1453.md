@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyfhtk
 title: 'Origami nucleation barrier set by stacking'
+short_label: "Stacking sets nucleation"
 statement: >-
   Cumberworth, Frenkel and Reinhardt show, in Monte Carlo free-energy
   calculations of a domain-level lattice model of small planar DNA origami,

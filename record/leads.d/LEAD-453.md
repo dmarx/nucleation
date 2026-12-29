@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2anmy
 title: 'Find a documented escalation with no release condition, built in or explicit, in a domain other than fire command'
+short_label: "Find endless escalation"
 version: 1
 stage: idea
 delegation: agent

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj88da
 title: 'Unconscious access is the same content in a format flexible consumers cannot read'
+short_label: "Access turns on format"
 statement: >-
   Unconscious access, information that is used without being
   access-conscious, is the same content driving a computation from outside

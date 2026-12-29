@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpru6ms
 title: 'Build a public advertiser assessment commons usable before any platform integrates it'
+short_label: "Build ad review commons"
 stage: idea
 method:
 - operationalization

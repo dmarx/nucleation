@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpj9z04
 title: 'transfer entropy'
+short_label: "Transfer entropy"
 statement: >-
   transfer entropy: how much the last l values of a source reduce
   uncertainty about a target's next value beyond the target's own last k

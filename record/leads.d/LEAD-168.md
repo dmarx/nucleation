@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpu9xa3
 title: 'Construct three institutions in two arrangements alike in routine, one with enforcement independent of the executive and one in which the executive can condition it'
+short_label: "Build gated enforcement"
 stage: idea
 delegation: agent
 urgency: medium

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5zpqh
 title: 'Explanatory, normative, architectural and synthetic work differ in standards, audiences and conditions of defeat, so a result of one kind can stand when one of another kind falls'
+short_label: "Four research standards"
 statement: >-
   The program's work is of four kinds, explanatory, normative,
   architectural and synthetic, with different standards of argument,

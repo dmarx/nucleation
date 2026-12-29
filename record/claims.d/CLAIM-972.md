@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpie2v3
 title: 'Irreducible recovery is gated by competence'
+short_label: "Irreps need competence"
 statement: >-
   A non-abelian group learned from one-hot composition with no matrix
   representation imposed yields its irreducibles to a blind recovery that is

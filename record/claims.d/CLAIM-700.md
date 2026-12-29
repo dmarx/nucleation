@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0tg7y
 title: 'Compensation read as adequacy locks in shortfall'
+short_label: "Covered gaps lock in"
 statement: >-
   Where members' conscientious compensation covers an organization's
   shortfall and the organization budgets to what it observes, the

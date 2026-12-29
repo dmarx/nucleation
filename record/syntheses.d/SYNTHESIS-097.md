@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpwrkqs
 title: 'Modes in learned networks: a hypothesis, untested'
+short_label: "Modes in learned nets"
 statement: >-
   Whether the mathematics of modes applies to learned networks is held as
   the owner's hypothesis with A's test, which asks that independently

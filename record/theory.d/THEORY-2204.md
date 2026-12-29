@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps8t83
 title: 'Random networks compute best near chaos line'
+short_label: "Networks best near chaos"
 statement: >-
   Natschläger, Bertschinger and Legenstein show, by an annealed mean-field
   theory and simulation, that random networks of binary threshold gates

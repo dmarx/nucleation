@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0k3ls
 title: 'COMET tracks pragmatic adequacy at r = 0.81'
+short_label: "COMET tracks pragmatics"
 statement: >-
   On 416 translations into English by four LLMs of 104 culturally loaded
   utterances in Hindi, Punjabi, Tamil and Malayalam, each scored for

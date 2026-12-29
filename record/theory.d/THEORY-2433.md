@@ -10,6 +10,7 @@ promote_when: >-
   process with the measure named, minimality of the input-dependent
   complexity, and uniqueness when it agrees for every input process.
 title: 'The causal states of a channel, grouped by future outputs given every future input, are its minimal unique prescient states'
+short_label: "Channel causal states"
 statement: >-
   Barnett and Crutchfield show that for a stationary, ergodic, causal
   channel on discrete alphabets, grouping joint input–output pasts by the

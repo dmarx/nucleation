@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmov06
 title: 'Plurality does not imply curvature'
+short_label: "Plurality needn't curve"
 statement: >-
   For three evaluative contexts whose transports are derived by orthogonal
   fit on the commitments each overlap shares, contexts that represent one

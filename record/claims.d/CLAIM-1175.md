@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptxsin
 title: 'A self''s unity is established causally'
+short_label: "Self unified causally"
 statement: >-
   A self is a historically developing organization of overlapping
   dispositions and perspectival relations whose observable differentiation

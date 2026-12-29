@@ -9,6 +9,7 @@ promote_when: >-
   progress and estimate the halving time of compute requirements. Whether
   the account is right is not asserted.
 title: 'A scaling-law model of image-classification accuracy separates progress from algorithms, compute and data, and finds algorithms roughly halving the compute needed for a given accuracy every several months'
+short_label: "Algorithms halve compute"
 statement: >-
   Erdil and Besiroglu fit a model of ImageNet accuracy as a function of
   compute, data and parameters with terms for algorithmic progress over

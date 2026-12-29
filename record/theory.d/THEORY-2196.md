@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9t69m
 title: 'Every current obeys the uncertainty relation'
+short_label: "Every current is bounded"
 statement: >-
   Gingrich, Horowitz, Perunov and England prove that for an ergodic Markov
   jump network with reversible transitions and local detailed balance, in

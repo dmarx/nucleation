@@ -10,6 +10,7 @@ promote_when: >-
   knowledge of the fact in question, finding that each contributes. A
   survey's list, this one included, does not meet it.
 title: 'Sycophancy has four causes: biased training data, the limits of RLHF, ungrounded knowledge and an undefined alignment target'
+short_label: "Four sycophancy causes"
 statement: >-
   Malmqvist argues that sycophancy in language models stems from a
   combination of biases in the training data, among them more flattery and

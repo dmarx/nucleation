@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpxqgai
 title: 'Slow register, regeneration, archive'
+short_label: "Slow register, archive"
 statement: >-
   Three finite-state systems that dissociate slowness, member regeneration
   and transmission: a slow flip register no member reads (second eigenvalue

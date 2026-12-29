@@ -2,6 +2,7 @@
 number: 31
 status: Active
 title: Find the cases an outline needs
+short_label: "Find cases for outline"
 slug: manuscript-case-search
 summary: 'finding real cases for the places where an outline''s argument has none, before any prose is written (write-manuscript step 2a)'
 revision: 1

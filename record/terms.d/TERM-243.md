@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpsox9y
 title: 'representational jurisdiction'
+short_label: "Representation authority"
 statement: >-
   representational jurisdiction: authority over which distinctions become
   operational in an organization's representations, for what purposes, and

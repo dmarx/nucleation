@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpucnpz
 title: 'Flat triangulated origami traps misfolds'
+short_label: "Flat origami misfolds"
 statement: >-
   Chen and Santangelo find that a flat triangulated rigid origami sits at a
   singular point of its configuration space, where it admits more

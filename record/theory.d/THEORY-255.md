@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpajs5h
 title: 'Meet and join can''t overextend concepts'
+short_label: "Overextension isn't meet"
 statement: >-
   In Aerts's subspace model of Hampton's membership data, and in any lattice
   whose membership weight is order-preserving, whatever its negation, taking

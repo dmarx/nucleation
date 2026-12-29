@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpqou64
 title: 'The record''s own rates'
+short_label: "The record's own rates"
 statement: >-
   The record's own rates: over its first fifty days, measured from git, an
   entry's prose is revised about once in 22 days once drafting is over, its

@@ -2,6 +2,7 @@
 number: 28
 status: Active
 title: Fact-check part of a manuscript
+short_label: "Fact-check a manuscript"
 slug: manuscript-factcheck
 summary: 'checking a manuscript''s quotations, figures, codes and outside sources against the sources (write-manuscript step 8)'
 revision: 5

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvuz7f
 title: 'Agents learn from experience, unevenly'
+short_label: "Agents learn unevenly"
 statement: >-
   Xue and colleagues (2026) find, by running each later task with an agent's
   retained memory, skills and history switched on and off in fresh sessions,

@@ -15,6 +15,7 @@ promote_when: >-
   self-control or harm and disgust adds nothing. More MFQ self-report on the
   five scales cannot settle either.
 title: 'Sanctity descends from pathogen avoidance'
+short_label: "Sanctity from pathogens"
 statement: >-
   Moral judgment draws on several innately prepared intuitive foundations,
   at least Care, Fairness, Loyalty, Authority and Sanctity, each a response

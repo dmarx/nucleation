@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpexvp6
 title: 'From the record''s exchange history, trace ideas restated across sessions before they were coded, to tell which kind of drift they show (saturating at the collaborators'' framings, linear, or undirected), whether ideas further from those framings are lost sooner, and whether drift accrues per restatement or per unit of time'
+short_label: "Trace uncoded idea drift"
 version: 2
 history:
 - version: 2

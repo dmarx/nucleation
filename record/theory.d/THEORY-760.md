@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpswb4h
 title: 'Finite-memory MZ closure is Markovian, inexact'
+short_label: "Finite-memory closure"
 statement: >-
   The finite-memory Mori–Zwanzig closure that Parish and Duraisamy take from
   Stinis, truncated at order m with one trapezoidal sub-interval and

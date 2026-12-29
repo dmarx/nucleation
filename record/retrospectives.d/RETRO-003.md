@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmpb4hv3
 title: 'The batch of 2026-11-19: pull requests 535 to 540, a stacked series folded top-down'
+short_label: "Stacked PRs, 19 Nov"
 version: 2
 history:
 - version: 2

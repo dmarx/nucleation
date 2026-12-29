@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkrk41
 title: 'Cheaper is not work saved'
+short_label: "Cheaper isn't work saved"
 statement: >-
   That an organization makes an activity cheaper for those who perform it
   does not show that work was saved: the work may have been transferred, to

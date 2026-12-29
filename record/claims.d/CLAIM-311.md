@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp28lab
 title: 'A cut-off search can establish absence'
+short_label: "Absence can be certified"
 statement: >-
   A search cut off before an exhaustive pass can establish absence when the
   arrangement certifies that the unsearched remainder cannot hold the item:

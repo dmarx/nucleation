@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprcg71
 title: 'The competence-restriction loop'
+short_label: "Incompetence trap model"
 statement: >-
   A numpy model of the competence-restriction loop: capacity dynamics where
   competence is learned by doing and decays with disuse, with reinstatement

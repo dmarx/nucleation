@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpovbjd
 title: 'When a collective outcome such as synchrony, or the fall of a regulated quantity, can come from a shared external drive, from coupling among the members or from different internal routes, what measurement or intervention tells which architecture produced it, given that directional information measures under a recorded one-sided drive need not follow the coupling?'
+short_label: "Sync: drive or coupling?"
 version: 5
 history:
 - version: 2

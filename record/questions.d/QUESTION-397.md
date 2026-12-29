@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4jbc3
 title: 'Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state?'
+short_label: "Nucleus or head start?"
 version: 1
 tags:
 - complex-systems

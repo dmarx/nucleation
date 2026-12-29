@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpavq90
 title: "Does a block coarse-graining that maximizes the information its coarse variables keep about the far environment, but falls short of full capture with their number and type fixed, keep the renormalized Hamiltonian's longer-range couplings bounded by the information lost, in two or more dimensions?"
+short_label: "Is lossy RG still local?"
 version: 1
 tags:
 - natural-sciences

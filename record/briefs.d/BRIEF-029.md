@@ -2,6 +2,7 @@
 number: 29
 status: Active
 title: Read a manuscript cold
+short_label: "Read a manuscript cold"
 slug: manuscript-cold-read
 summary: 'reading a finished manuscript as a stranger, for whether it argues and convinces (write-manuscript step 7)'
 revision: 2

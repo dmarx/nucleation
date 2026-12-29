@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzk12h
 title: 'Incomparable profiles are trade-offs'
+short_label: "Incomparables trade off"
 statement: >-
   Under the componentwise order on distortion profiles, two profiles are
   incomparable exactly when they trade off, and then positive weightings can

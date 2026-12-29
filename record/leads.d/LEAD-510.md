@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpcga5g
 title: 'Read the scoping review of differentiation of self, for the empirical standing of the Bowen entries'
+short_label: "Read Bowen theory review"
 stage: idea
 delegation: agent
 method:

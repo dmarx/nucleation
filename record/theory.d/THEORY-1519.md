@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6uywt
 title: 'Generative AI polarizes task complexity'
+short_label: "GenAI polarizes tasks"
 statement: >-
   Simkute, Tankelevitch and colleagues argue that generative AI shows
   task-complexity polarization, the pattern Human Factors research calls

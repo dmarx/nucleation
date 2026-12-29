@@ -17,6 +17,7 @@ promote_when: >-
   datasets analysed by the present pipeline cannot settle it, since the
   pipeline's own choices partly produce the features.
 title: 'Branching minimises surface, not length'
+short_label: "Branching saves surface"
 statement: >-
   The local branching geometry of physical tree networks, neurons, blood
   vessels, trees, corals and plants, is set by minimising the surface area
