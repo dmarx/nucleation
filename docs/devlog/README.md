@@ -6,6 +6,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [29 Dec 19:01 — Artifact storage is one quota for every repository, and nucleation had no note of it](2026-12.md#artifact-storage-is-one-quota-for-every-repository-and-nucleation-had-no-note-of-it)
+- [29 Dec 10:02 — Labelling the whole record: what 11,680 short labels taught](2026-12.md#labelling-the-whole-record-what-11680-short-labels-taught)
+- [29 Dec 09:30 — The short-label pilot: what the anthology's brief did not cover](2026-12.md#the-short-label-pilot-what-the-anthologys-brief-did-not-cover)
 - [27 Dec 20:32 — A promotion runs its follow-up with the pins main had before it](2026-12.md#a-promotion-runs-its-follow-up-with-the-pins-main-had-before-it)
 - [27 Dec 08:52 — The record moves onto luria 3.1](2026-12.md#the-record-moves-onto-luria-31)
 - [26 Dec 00:23 — The first promotion on luria 3.0 went red three ways deep](2026-12.md#the-first-promotion-on-luria-30-went-red-three-ways-deep)
@@ -91,9 +94,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-125 entries across 2 books, newest first.
+128 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 82 | 2026-12-02 | 2026-12-27 |
+| [2026-12](2026-12.md) | 85 | 2026-12-02 | 2026-12-29 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

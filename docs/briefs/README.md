@@ -41,3 +41,4 @@ document; how is in `.claude/briefs/README.md`.*
 | [Read a manuscript cold](manuscript-cold-read.md) | reading a finished manuscript as a stranger, for whether it argues and convinces (write-manuscript step 7) |
 | [Check that a manuscript argues what its outline says](manuscript-argument-check.md) | comparing what a finished text argues with what its outline fixed (write-manuscript step 7) |
 | [Find the cases an outline needs](manuscript-case-search.md) | finding real cases for the places where an outline's argument has none, before any prose is written (write-manuscript step 2a) |
+| [Give documents a short label](short-labels.md) | naming each document in 24 characters or fewer, for its dot in the graph |
