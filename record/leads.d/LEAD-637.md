@@ -40,11 +40,11 @@ summary: The note of 2026-11-22 on [THEORY-607](../theory.d/THEORY-607.md) repor
 
 ## Why it is retired
 
-It puts the same choice as LEAD-626, whether CASE-320 meets THEORY-607's
+It puts the same choice as [LEAD-626](LEAD-626.md), whether [CASE-320](../cases.d/CASE-320.md) meets [THEORY-607](../theory.d/THEORY-607.md)'s
 `promote_when`, found in a second note of the same date. Retired as the
-duplicate on 2026-12-29, at the owner's word. LEAD-626 now carries what only
-this lead said: that a yes could be for either form, CLAIM-884, and the tie
-to QUESTION-118.
+duplicate on 2026-12-29, at the owner's word. [LEAD-626](LEAD-626.md) now carries what only
+this lead said: that a yes could be for either form, [CLAIM-884](../claims.d/CLAIM-884.md), and the tie
+to [QUESTION-118](../questions.d/QUESTION-118.md).
 
 ## Why
 

@@ -43,8 +43,8 @@ summary: '[THEORY-607](../theory.d/THEORY-607.md)''s promote_when asks for one o
 
 The owner may say yes for either form or for neither: the paper's form
 picks the collectives, but its grain does not shift; the assistant's form
-shifts, and only in that window. CLAIM-884 is drawn from the same
-computation. (From LEAD-637, which put the same choice and is superseded by
+shifts, and only in that window. [CLAIM-884](../claims.d/CLAIM-884.md) is drawn from the same
+computation. (From [LEAD-637](LEAD-637.md), which put the same choice and is superseded by
 this lead.)
 
 ## What it would do
@@ -56,4 +56,4 @@ The owner rules, and the ruling is written on the entries it concerns as a revis
 A dated note that left the choice to the owner, found by the owner-waits study of 2026-12-22 (the owner: "we should push these up into LEADs"):
 
 - [LEAD-167](LEAD-167.md), its section "Note of 2026-11-22: carried out on a minimal scaffolding model" (W340 in scratch/studies/owner-waits/manifest.tsv).
-- THEORY-607, its section "Note of 2026-11-22: the objective computed on a scaffolding model" (W510 in the same manifest), by way of LEAD-637.
+- [THEORY-607](../theory.d/THEORY-607.md), its section "Note of 2026-11-22: the objective computed on a scaffolding model" (W510 in the same manifest), by way of [LEAD-637](LEAD-637.md).
