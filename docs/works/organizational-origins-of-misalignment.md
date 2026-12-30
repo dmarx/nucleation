@@ -2170,6 +2170,8 @@ through it.
 - [NOTE-2588](../../record/notes.d/NOTE-2588.md) — Godfrey-Smith — Darwinian Populations and Natural Selection, Chapter 4 (2008 sample) *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 - [NOTE-2601](../../record/notes.d/NOTE-2601.md) — Weinberger — Homeostasis and causal control *(Read)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
 - [NOTE-2602](../../record/notes.d/NOTE-2602.md) — Dash — Restructuring Dynamic Causal Systems in Equilibrium *(Read)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
+- [NOTE-2604](../../record/notes.d/NOTE-2604.md) — Mörike — Working misunderstandings and notions of collaboration *(Read)* ← [CLAIM-1329](../../record/claims.d/CLAIM-1329.md)
+- [NOTE-2606](../../record/notes.d/NOTE-2606.md) — Lakatos — Proofs and Refutations *(Read)* ← [CLAIM-1329](../../record/claims.d/CLAIM-1329.md)
 
 ## Possible black sheep
 

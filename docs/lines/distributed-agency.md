@@ -1868,6 +1868,8 @@ through it.
 - [NOTE-2539](../../record/notes.d/NOTE-2539.md) — Keltner and Haidt — Social Functions of Emotions at Four Levels of Analysis *(Read)* ← [CLAIM-431](../../record/claims.d/CLAIM-431.md), [CLAIM-1471](../../record/claims.d/CLAIM-1471.md)
 - [NOTE-2560](../../record/notes.d/NOTE-2560.md) — Inspector General — federal contract prisons recorded more incidents than comparable Bureau prisons, under monitoring that missed contractor failures *(Skimmed)* ← [CLAIM-404](../../record/claims.d/CLAIM-404.md), [CLAIM-1202](../../record/claims.d/CLAIM-1202.md)
 - [NOTE-2580](../../record/notes.d/NOTE-2580.md) — Anderson & Schooler — Reflections of the environment in memory *(Read)* ← [CLAIM-1455](../../record/claims.d/CLAIM-1455.md), [QUESTION-095](../../record/questions.d/QUESTION-095.md)
+- [NOTE-2604](../../record/notes.d/NOTE-2604.md) — Mörike — Working misunderstandings and notions of collaboration *(Read)* ← [CLAIM-1298](../../record/claims.d/CLAIM-1298.md), [CLAIM-1329](../../record/claims.d/CLAIM-1329.md)
+- [NOTE-2606](../../record/notes.d/NOTE-2606.md) — Lakatos — Proofs and Refutations *(Read)* ← [CLAIM-1298](../../record/claims.d/CLAIM-1298.md), [CLAIM-1329](../../record/claims.d/CLAIM-1329.md)
 - [THEORY-004](../../record/theory.d/THEORY-004.md) — Centred kernel fixes representation up to rotation *(Active)* ← [CASE-118](../../record/cases.d/CASE-118.md)
 - [THEORY-028](../../record/theory.d/THEORY-028.md) — Generalisation error ≤ √(2σ²·I) *(Active)* ← [QUESTION-040](../../record/questions.d/QUESTION-040.md)
 - [THEORY-031](../../record/theory.d/THEORY-031.md) — Detection criteria differ only in threshold *(Active)* ← [CLAIM-188](../../record/claims.d/CLAIM-188.md)
@@ -2930,6 +2932,7 @@ through it.
 - [NOTE-2576](../../record/notes.d/NOTE-2576.md) — Yalnizyan-Carson & Richards — Forgetting enhances episodic control with structured memories *(Read)* ← [CLAIM-1455](../../record/claims.d/CLAIM-1455.md)
 - [NOTE-2581](../../record/notes.d/NOTE-2581.md) — Bjork & Bjork — A new theory of disuse and an old theory of stimulus fluctuation *(Read)* ← [CLAIM-1455](../../record/claims.d/CLAIM-1455.md)
 - [NOTE-2602](../../record/notes.d/NOTE-2602.md) — Dash — Restructuring Dynamic Causal Systems in Equilibrium *(Read)* ← [CLAIM-478](../../record/claims.d/CLAIM-478.md)
+- [NOTE-2603](../../record/notes.d/NOTE-2603.md) — Shapiro and Roberts — Open Texture and Analyticity *(Read)* ← [CLAIM-1298](../../record/claims.d/CLAIM-1298.md)
 
 ## Lines the reply rule implies
 

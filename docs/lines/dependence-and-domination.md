@@ -457,6 +457,10 @@ through it.
 - [NOTE-2540](../../record/notes.d/NOTE-2540.md) — Hadfield-Menell, Dragan, Abbeel and Russell — value alignment formalized as a cooperative game between one human and one robot over a static reward parameter *(Read)* ← [CLAIM-1398](../../record/claims.d/CLAIM-1398.md)
 - [NOTE-2583](../../record/notes.d/NOTE-2583.md) — Gonnet — Orden social y conflicto en la teoría de los sistemas de Niklas Luhmann *(Read)* ← [CLAIM-1976](../../record/claims.d/CLAIM-1976.md)
 - [NOTE-2585](../../record/notes.d/NOTE-2585.md) — Pellis, Pas and Duineveld — The Persistence of Tightly Coupled Conflicts *(Read)* ← [CLAIM-1976](../../record/claims.d/CLAIM-1976.md)
+- [NOTE-2603](../../record/notes.d/NOTE-2603.md) — Shapiro and Roberts — Open Texture and Analyticity *(Read)* ← [CLAIM-1276](../../record/claims.d/CLAIM-1276.md)
+- [NOTE-2604](../../record/notes.d/NOTE-2604.md) — Mörike — Working misunderstandings and notions of collaboration *(Read)* ← [CLAIM-1276](../../record/claims.d/CLAIM-1276.md)
+- [NOTE-2605](../../record/notes.d/NOTE-2605.md) — Star and Griesemer — Institutional Ecology, Translations and Boundary Objects *(Read)* ← [CLAIM-1276](../../record/claims.d/CLAIM-1276.md)
+- [NOTE-2606](../../record/notes.d/NOTE-2606.md) — Lakatos — Proofs and Refutations *(Read)* ← [CLAIM-1276](../../record/claims.d/CLAIM-1276.md)
 
 ## Lines the reply rule implies
 

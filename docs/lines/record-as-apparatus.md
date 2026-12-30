@@ -411,6 +411,7 @@ through it.
 - [NOTE-2472](../../record/notes.d/NOTE-2472.md) — Applebaum (2021) — Racial Battle Fatigue, Epistemic Exploitation and Willful Ignorance *(Read)* ← [CLAIM-406](../../record/claims.d/CLAIM-406.md)
 - [NOTE-2507](../../record/notes.d/NOTE-2507.md) — Werner & Hardt — Actions, routines, and the common pool of opportunities *(Read)* ← [TERM-092](../../record/terms.d/TERM-092.md)
 - [NOTE-2528](../../record/notes.d/NOTE-2528.md) — Greenblatt, Shlegeris, Sachan and Roger — safety sought from protocols around an untrusted model, evaluated against a red team that plays it *(Read)* ← [CLAIM-1390](../../record/claims.d/CLAIM-1390.md)
+- [NOTE-2605](../../record/notes.d/NOTE-2605.md) — Star and Griesemer — Institutional Ecology, Translations and Boundary Objects *(Read)* ← [TERM-119](../../record/terms.d/TERM-119.md)
 
 ## Lines the reply rule implies
 
