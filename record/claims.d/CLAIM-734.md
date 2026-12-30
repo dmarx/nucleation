@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpl0sgt
 status: Proposed
 title: 'Irreversible acts turn consent into liability'
+short_label: "Consent turns to damages"
 statement: >-
   Where an entitlement is protected by a requirement of its holder's
   consent, an irreversible act against it leaves the holder in practice only

@@ -4,19 +4,25 @@ status: Active
 formerly:
 - THEORY-tmpkjz86
 title: 'Evolving note-linked memory beats fixed memory'
+short_label: "Evolving LLM memory wins"
 statement: >-
-  - **Sentence**: Xu et al. (2025) propose A-MEM, an agent memory in which
-  an LLM writes each new memory as a Zettelkasten-style note, links it to
-  similar earlier notes and rewrites those notes' descriptions in place, and
-  report that it outperforms fixed-structure memory baselines on
-  long-conversation question answering, most on multi-hop questions, at
-  lower token cost, with link generation and memory evolution each
-  contributing in ablation. -
-version: 2
+  Xu et al. (2025) propose A-MEM, an agent memory in which an LLM writes
+  each new memory as a Zettelkasten-style note, links it to similar earlier
+  notes and rewrites those notes' descriptions in place, and report that it
+  outperforms fixed-structure memory baselines on long-conversation question
+  answering, most on multi-hop questions, at lower token cost, with link
+  generation and memory evolution each contributing in ablation.
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged. Stray markup removed from the
+    statement and the account.
 tags:
 - information-retrieval
 - anthology-candidate
@@ -33,13 +39,12 @@ bears_on:
 corroborates:
 - CLAIM-184
 summary: >-
-  The central account of [LIT-2502](../literature.d/LIT-2502.md), read in [NOTE-1857](../notes.d/NOTE-1857.md). Proposed until
-  its promote_when is met.
+  The central account of [LIT-2502](../literature.d/LIT-2502.md), read in
+  [NOTE-1857](../notes.d/NOTE-1857.md).
 ---
 
 # THEORY-1771: Evolving note-linked memory beats fixed memory
 
 ## The account
 
-- **Sentence**: Xu et al. (2025) propose A-MEM, an agent memory in which an LLM writes each new memory as a Zettelkasten-style note, links it to similar earlier notes and rewrites those notes' descriptions in place, and report that it outperforms fixed-structure memory baselines on long-conversation question answering, most on multi-hop questions, at lower token cost, with link generation and memory evolution each contributing in ablation.
--
+Xu et al. (2025) propose A-MEM, an agent memory in which an LLM writes each new memory as a Zettelkasten-style note, links it to similar earlier notes and rewrites those notes' descriptions in place, and report that it outperforms fixed-structure memory baselines on long-conversation question answering, most on multi-hop questions, at lower token cost, with link generation and memory evolution each contributing in ablation.

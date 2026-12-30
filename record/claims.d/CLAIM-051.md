@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpeponh
 title: 'Fidelity is always to a selected structure'
+short_label: "Fidelity to a structure"
 statement: >-
   Fidelity is always fidelity with respect to some selected structure: a
   specified family of communicative observations, interventions and

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpw7ebr
 title: 'A community is constituted by its relations and can negotiate as a unit; a target population is constituted by external classification and is addressed member by member'
+short_label: "Community vs targets"
 between:
 - CLAIM-1502
 - CLAIM-1871

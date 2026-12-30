@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpaeln0
 title: 'Compare cases with different combinations of commercial, political and technological selection for non-additive erosion of independent capability'
+short_label: "Compare knowledge losses"
 version: 1
 stage: idea
 method:

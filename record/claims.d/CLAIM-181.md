@@ -22,6 +22,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpas8q0
 title: 'Record fixes the grammar, not the shape'
+short_label: "Record fixes the grammar"
 statement: >-
   The record fixes the grammar an argument is expressed in, though not its
   shape: its closed vocabulary of schemes, roles and relations formalizes

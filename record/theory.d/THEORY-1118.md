@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpk6bx2
 title: 'Mesh accounts must accept manipulees or history'
+short_label: "Mesh account dilemma"
 statement: >-
   McKenna and Coates argue, with Dryden and with Buss and Westlund, that a
   condition on free agency stated only in the agent's present psychological

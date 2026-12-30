@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphyfuk
 title: 'Feed dynamics can supply the memetic forcing, and virality does not measure nucleation'
+short_label: "Virality isn't seeding"
 statement: >-
   The exposure that the seeded fold model takes as an external forcing
   m(t) can be made endogenous to a network of consuming and resharing

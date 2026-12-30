@@ -36,6 +36,7 @@ complements:
 grounds:
 - THEORY-1119
 title: 'Access restrictions can condition individuation'
+short_label: "Privacy can individuate"
 statement: >-
   Restrictions on others' access to a process's internal states can be a
   condition of its individuation, preserving the independent inquiry,

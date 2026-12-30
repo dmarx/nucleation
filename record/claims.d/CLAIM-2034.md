@@ -12,6 +12,7 @@ status_note: >-
   the least certain: it holds only if the families are not constituents
   of the feud.
 title: 'A sustained feud is a rigid social whole constituted by its carriers, with active and dormant phases, its identity carried by transmission and its existence dependent on there being families at feud'
+short_label: "Feud as a rigid whole"
 statement: >-
   Analysed with OntoClean's meta-properties, a sustained feud is an
   entity of a rigid kind with its own identity criterion and a unity

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpffqbr
 title: 'Override versus accommodation of inner conflict'
+short_label: "Inner conflict, two ways"
 statement: >-
   Two people with the same demanding commitment, the same output and the
   same effort in the work, who differ in how their intrapersonal conflict is

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpklgk5
 title: 'Three organizations failing at 50%'
+short_label: "Three failures at 50%"
 statement: >-
   Three organizations at 50% on one task, output y = c for a fair context c
   ∈ {−1, +1}, with the same failure from three causes: one shared actuator

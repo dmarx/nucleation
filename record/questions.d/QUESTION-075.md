@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppstva
 title: 'Which tasks and which receivers fix the human criterion against which a measure of communicative fidelity is validated?'
+short_label: "Who judges fidelity?"
 version: 1
 tags:
 - psychometrics

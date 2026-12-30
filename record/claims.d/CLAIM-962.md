@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyj388
 title: 'Operational cover is a genuine sub-cover'
+short_label: "Operational cover holds"
 statement: >-
   Reading the determinable questions as the operational domain, the
   operational cover is a genuine down-closed sub-cover of the scenario with

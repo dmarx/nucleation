@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6kujw
 title: 'A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer''s standing'
+short_label: "Standing drives openness"
 statement: >-
   Whether members make an organization's consequential failures legible
   depends less on how much is visible than on the consequences of doing so

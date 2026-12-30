@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr8n6u
 title: 'Preference reversal is not yet disunity'
+short_label: "Preference flip ≠ split"
 statement: >-
   Preference reversal is not yet disunity: interests that govern a choice at
   disjoint times glue, and a self is divided over a choice only on an

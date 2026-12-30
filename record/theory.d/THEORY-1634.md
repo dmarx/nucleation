@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz2zb6
 title: 'Caterpillar odour aversion survives metamorphosis'
+short_label: "Moth keeps larval memory"
 statement: >-
   Blackiston, Silva Casey and Weiss report that tobacco hornworm
   caterpillars conditioned in the last larval instar to avoid an odour still

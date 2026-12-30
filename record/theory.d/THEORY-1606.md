@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkibvp
 title: 'Slavery became cultural trauma in retrospect'
+short_label: "Slavery as group trauma"
 statement: >-
   Eyerman argues, in his book's first chapter, that cultural trauma is a
   loss of identity and meaning in a group rather than an individual wound,

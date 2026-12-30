@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv22i3
 title: 'An agent can execute and question a constitution without authority to amend it'
+short_label: "May question, not amend"
 statement: >-
   Constitutional execution (applying the governing principles), constitutional
   inquiry (investigating their inadequacies) and constitutional authority

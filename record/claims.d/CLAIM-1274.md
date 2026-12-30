@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgmxs0
 title: 'Framework can diagnose conservative theories'
+short_label: "Diagnosing conservatism"
 statement: >-
   The record's framework positions it to characterize precisely what is
   wrong or deficient in originalist, unitary-executive and, more broadly,

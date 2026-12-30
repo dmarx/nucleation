@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplvfgm
 title: 'Relative separation on realized interaction is necessary for a combined form'
+short_label: "Unity needs separation"
 version: 1
 role: thesis
 warrant: interpretive

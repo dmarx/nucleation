@@ -15,6 +15,7 @@ promote_when: >-
   Further cases of useful classifications that are natural cannot settle
   it.
 title: 'Usefulness doesn''t suffice for natural kinds'
+short_label: "Kinds need more than use"
 statement: >-
   Inductive and explanatory usefulness is necessary but not sufficient for a
   natural kind: it holds of classes that share any natural property, and on

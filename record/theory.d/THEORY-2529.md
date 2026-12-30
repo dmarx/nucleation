@@ -10,6 +10,7 @@ promote_when: >-
   performance, the remaining gap closed by brief continued training.
   Whether the account is right is not asserted.
 title: 'A hypernetwork can give a pretrained language model working embeddings for a tokenizer it was not trained with'
+short_label: "LMs can swap tokenizers"
 statement: >-
   Minixhofer, Ponti and Vulić propose zero-shot tokenizer transfer: a
   hypernetwork, trained over a distribution of tokenizers, predicts the

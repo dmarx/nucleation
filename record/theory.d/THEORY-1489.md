@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmps14d3
 title: 'Hawaiian waterbirds need perpetual management'
+short_label: "Managed waterbirds hold"
 statement: >-
   Underwood, Silbernagle, Nishimoto and Uyehara report that Hawai'i's
   endangered Coot, Stilt and Gallinule were stable or rising statewide from

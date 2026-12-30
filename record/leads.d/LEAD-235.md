@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0j28l
 title: 'Review for promotion the Proposed entries the record functionally treats as held, found from executed studies that reproduce, demonstrated claims whose premises are held, terms in settled use and entries that Active entries and manuscripts rely on, with reliance as a reason to review and never as warrant'
+short_label: "Review relied-on entries"
 version: 3
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpggpu6
 title: 'Read the security-community literature, for whether a common threat nucleates a community and then stops maintaining it'
+short_label: "Read Adler and Barnett"
 stage: idea
 delegation: human
 method:

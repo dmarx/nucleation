@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpwc4la
 title: 'dispositional address'
+short_label: "Dispositional address"
 statement: >-
   dispositional address, of a perspective under a declared probe family: the
   map from each admissible probe or intervention q to the law of the

@@ -16,6 +16,7 @@ promote_when: >-
   empty. More lists of how notebooks differ from brains cannot settle it,
   since the dispute is over whether the differences matter.
 title: 'Cognition is contingently bound to the brain'
+short_label: "Cognition only in brains"
 statement: >-
   Cognition has two necessary marks, involving non-derived content and a
   distinctive kind of causal processing, and as a contingent fact only

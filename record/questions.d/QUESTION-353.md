@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8bdij
 title: 'Across real symbioses, does the partner with the larger and faster-growing population become obligate first more often than chance, and does the other partner''s dependence follow the balance of births and deaths inside the collective, as Athreya, Czuppon and Gokhale''s model predicts?'
+short_label: "First obligate symbiont?"
 version: 1
 tags:
 - endosymbiosis

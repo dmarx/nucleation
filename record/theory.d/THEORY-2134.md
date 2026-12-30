@@ -11,6 +11,7 @@ promote_when: >-
   exponent ½, and that for blocks of two or more layers the 1/√L scaling
   linearizes the interactions within each block.
 title: 'Depth-μP uniquely maximizes feature diversity'
+short_label: "Depth-μP keeps diversity"
 statement: >-
   Yang, Yu, Zhu and Hayou show that in the infinite-width-then-depth limit
   of residual networks with one-layer blocks, training is stable and

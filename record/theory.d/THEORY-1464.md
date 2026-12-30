@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5qpsj
 title: 'One hatchery generation lowers wild fitness'
+short_label: "One hatchery generation"
 statement: >-
   Christie, Marine, French and Blouin show in Hood River steelhead that one
   generation of hatchery rearing selects for traits that raise reproductive

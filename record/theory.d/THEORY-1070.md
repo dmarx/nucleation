@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpga5mk
 title: 'Sheaf heat flow projects onto cohomology'
+short_label: "Sheaf flow to cohomology"
 statement: >-
   For a weighted cellular sheaf of finite-dimensional vector spaces on a
   finite cell complex, the kernel of the degree-k Hodge Laplacian is the

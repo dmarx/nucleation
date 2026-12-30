@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpb4tsj
 title: 'Build the finite evaluative-transport construction: three overlapping contexts, comparisons on overlaps, derived transport, and the null of trivial holonomy'
+short_label: "Model value transport"
 version: 2
 history:
 - version: 2

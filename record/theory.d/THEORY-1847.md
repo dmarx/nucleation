@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm76rc
 title: 'Automated warfare risks moral deskilling'
+short_label: "Automated war deskills"
 statement: >-
   Vallor holds that moral virtues are habituated and presuppose repeated
   practice of skills of moral analysis, deliberation and action, so that

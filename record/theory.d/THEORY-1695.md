@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpp061k
 title: 'Information voids clustered at vaccine rollout'
+short_label: "Vaccine information gaps"
 statement: >-
   Scalco, Gesualdo, Cerqueti and Cinelli (2026) propose detecting
   information voids as statistically anomalous periods in which online

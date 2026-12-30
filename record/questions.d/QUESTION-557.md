@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplss33
 title: "When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities?"
+short_label: "Guard members' thinking?"
 version: 2
 history:
 - version: 2

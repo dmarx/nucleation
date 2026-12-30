@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpl5inv
 title: 'A corrigible model does not make a correctable organization'
+short_label: "Corrigible AI not enough"
 statement: >-
   A model's full cooperation with authorized correction does not make the
   organization it serves correctable: correction also needs the inadequacy

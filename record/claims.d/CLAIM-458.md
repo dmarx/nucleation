@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4pmcv
 title: 'Reception splits may be access, not weighting'
+short_label: "Access splits reception"
 statement: >-
   A reception split between populations with unequal access to the source
   can be partly a difference of access and not of weighting, so a comparison

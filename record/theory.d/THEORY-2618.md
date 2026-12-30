@@ -23,6 +23,7 @@ defeated_if: >-
   the material failing to regenerate its own motors or energy, which the
   authors do not claim it does.
 title: 'Gene circuits make an active material''s motor supply a programmed internal variable'
+short_label: "Gene-made motor supply"
 statement: >-
   Silverman and colleagues show that cell-free gene expression embedded in a
   dense microtubule network synthesizes the material's own motors,

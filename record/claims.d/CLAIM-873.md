@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp528xy
 title: 'Share-dependent advantage is not independent'
+short_label: "Share edge not impartial"
 statement: >-
   The independent scoring that keeps a judgement–observation loop from
   confirming itself is scoring that reads nothing of the loop's state, so

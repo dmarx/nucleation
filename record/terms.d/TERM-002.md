@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmp1afp0
 title: 'communicative object (local sections)'
+short_label: "Object (local sections)"
 statement: >-
   communicative object, as a compatible family of local sections
 version: 1

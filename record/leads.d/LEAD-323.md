@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp206ik
 title: 'Measure consummatory appraisal in layers and by an intervention profile, each layer by its own observation'
+short_label: "Measure liking in layers"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3j6t7
 title: 'α sets the limit diffusion''s invariant density'
+short_label: "α sets diffusion density"
 statement: >-
   As the kernel width ε goes to 0, Coifman and Lafon's α-normalized
   diffusion operator (I − P_{ε,α})/ε, for data sampled with density q =

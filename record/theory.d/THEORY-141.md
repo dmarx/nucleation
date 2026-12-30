@@ -31,6 +31,7 @@ promote_when: >-
   multilevel and inclusive-fitness versions are equivalent by
   construction, cannot settle it.
 title: 'Transitions need between-collective selection'
+short_label: "Group selection must win"
 statement: >-
   In a major evolutionary transition, where formerly free-living units come
   to form a higher-level unit, the collective is stable only if selection

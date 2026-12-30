@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8qqi4
 title: 'Answerability duty is the institution''s own'
+short_label: "Institutions must answer"
 statement: >-
   The organization that breaches the second-order duty of answerability is a
   collective institution that is an agent under a stated criterion, and the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz6ryi
 title: 'Joint three-network FGW alignment beats pairwise'
+short_label: "Joint network alignment"
 statement: >-
   Aligning three networks jointly, through one multi-marginal fused
   Gromov–Wasserstein coupling with an anchor-based random-walk cost and a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpxyfw6
 title: 'constitutional learning'
+short_label: "Constitutional learning"
 statement: >-
   constitutional learning, of an organization: the developmental cycle the
   record describes for productive organization (a recurring inadequacy

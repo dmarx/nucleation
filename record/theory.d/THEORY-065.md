@@ -23,6 +23,7 @@ promote_when: >-
   origin is odd (hypnosis, manipulation) cannot settle it, since the
   chapter makes activity indifferent to origin by design.
 title: 'Collective agents are agents in the same sense'
+short_label: "Group agents are agents"
 statement: >-
   The unity that makes a movement an agent's action is achieved by
   conformity to the constitutive norms of agency, not given by the causal

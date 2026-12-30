@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpwv313
 title: 'Three tests for agency, a fourth for will'
+short_label: "Three tests for agency"
 statement: >-
   A candidate factor is an agent at a level when it is one system there,
   when a goal-directed description beats a device description by more than

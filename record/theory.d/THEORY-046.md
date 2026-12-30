@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4rbva
 title: 'Expected engagement rewards lower later interest'
+short_label: "Rewards erode interest"
 statement: >-
   Expected tangible rewards for merely engaging in an interesting task lower
   later free-choice engagement with it

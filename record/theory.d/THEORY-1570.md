@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3ebnf
 title: 'Empathic helping is group-level egoism'
+short_label: "Empathy as group egoism"
 statement: >-
   Miyazono and Inarimori argue that self–other merging is best read as group
   identification, so that in empathic helping the other's welfare becomes a

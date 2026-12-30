@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmh1ao
 title: 'Equivariant updates keep coincident neurons'
+short_label: "Coincident neurons stay"
 statement: >-
   Under a permutation-equivariant update whose map is K-Lipschitz,
   coincident neurons stay coincident at every step size, and at step size

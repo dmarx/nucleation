@@ -13,6 +13,7 @@ promote_when: >-
   A study attributing the change to bilingualism rather than to culture
   would establish more than this title asserts and is not required.
 title: 'Bilinguals split green-blue without borrowing'
+short_label: "Bilinguals split colours"
 statement: >-
   Adult Tsimane'-Spanish bilinguals use Tsimane' colour terms in narrower,
   less overlapping extensions than Tsimane' monolinguals, and split the

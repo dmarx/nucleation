@@ -2,6 +2,7 @@
 number: 15
 status: Active
 title: Where the owner stands on a set of alternatives
+short_label: "Infer the owner's stance"
 slug: owner-choice-lean
 summary: inferring from the record's neighbourhood which of a set of alternatives
   the owner's views favour

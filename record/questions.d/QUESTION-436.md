@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsd6a0
 title: 'Does an independent threshold-regression test of unique against multiple equilibria, on the Japanese bombing data or another large temporary shock to cities, find a preferred multiple-equilibria model whose intercepts satisfy the ordering that larger negative shocks lead to lower equilibria?'
+short_label: "Many city equilibria?"
 version: 2
 history:
 - version: 2

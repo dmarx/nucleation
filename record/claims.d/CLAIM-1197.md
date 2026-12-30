@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy87xn
 title: 'Four conditions for an optimal learning policy'
+short_label: "Optimal policy criteria"
 statement: >-
   An optimal learning policy is a well-defined scalar optimum when four
   conditions hold: a declared law for the tasks the learner meets given its

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpvt6wb
 title: 'Six uniformly coupled units'
+short_label: "Six evenly coupled units"
 statement: >-
   Six units with uniform coupling, A = αI + β(11ᵀ − I): their sum is exactly
   dynamically independent at every coupling tried, while a single unit and

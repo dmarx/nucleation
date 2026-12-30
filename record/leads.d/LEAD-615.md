@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the claim on governing an organization through its evidence
   moves its warrant toward demonstrated for its third part, now that the two-institution
   model is derived
+short_label: "Evidence control proven?"
 stage: specified
 delegation: human
 method:

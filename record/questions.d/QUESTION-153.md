@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpq3pd7
 title: 'Do the hyperbolic Betti-curve matches in odour space and in CA1 separate a hyperbolic metric from a flat sphere or a flat multiscale code, and do they replicate on other data?'
+short_label: "Hyperbolic code or flat?"
 version: 3
 history:
 - version: 2

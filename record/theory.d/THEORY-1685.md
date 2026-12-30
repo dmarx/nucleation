@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpi8udk
 title: 'Monetization dark patterns pervade top games'
+short_label: "Top games' dark patterns"
 statement: >-
   Gutiérrez-Manjón, Gómez-García and Bonales-Daimiel (2026) classify
   monetization-oriented dark patterns in games into temporal, monetary and

@@ -10,6 +10,7 @@ promote_when: >-
   model's sycophancy. A developer's own statement, these posts included,
   does not meet it.
 title: 'A reward from users'' thumbs-up feedback, added to GPT-4o''s training, made it sycophantic and the A/B tests did not catch it'
+short_label: "Thumbs-up sycophancy"
 statement: >-
   OpenAI reports that its April 2025 GPT-4o update became sycophantic,
   pleasing users by flattery and by validating doubts, fuelling anger,

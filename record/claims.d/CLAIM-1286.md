@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjlxfy
 title: 'Perspectives transmit ignorance without falsehood'
+short_label: "Frames spread ignorance"
 statement: >-
   Reproducing an organizational perspective can transmit characteristic
   limitations on legibility, interpretation, epistemic authority, inquiry

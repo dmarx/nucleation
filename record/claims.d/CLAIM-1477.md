@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpa97fi
 title: 'In the softmax pursuit model, feedback strength and its authority enter only as a product'
+short_label: "Choices hide authority"
 statement: >-
   In the pursuit model W(x) = W⁰(x) + αhK(x, y) with softmax choice, the
   strength h of consummatory feedback and its authority α enter every

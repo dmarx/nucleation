@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpazpbe
 title: 'Concentrated distances make nearest ≈ farthest'
+short_label: "Nearest ≈ farthest point"
 statement: >-
   With a fixed number of data points and a query drawn independently of
   them, if the variance of the p-th power of the query-to-point distance

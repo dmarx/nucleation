@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0gs0t
 title: 'Emergency regimes are cheaper to enter than leave'
+short_label: "Emergency powers linger"
 statement: >-
   Recruiting an emergency regime, maintaining it and dissolving it are
   separable capacities, and an organization that can enter exceptional

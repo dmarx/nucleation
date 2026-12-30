@@ -10,6 +10,7 @@ promote_when: >-
   documentation of problems found and solutions adopted. Whether the
   account is right is not asserted.
 title: 'The software engineering code puts the public interest first among eight principles'
+short_label: "Public first in software"
 statement: >-
   Gotterbarn, Miller and Rogerson report and present the IEEE-CS/ACM
   Software Engineering Code of Ethics and Professional Practice, which

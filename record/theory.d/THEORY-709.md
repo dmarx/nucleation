@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj670e
 title: 'k-NN estimates continuous mutual information'
+short_label: "Nearest-neighbour MI"
 statement: >-
   Mutual information between continuous variables can be estimated from
   k-nearest-neighbour statistics, with the joint k-th-neighbour distance in

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfo89o
 title: 'JL dimension is optimal for worst-case sets'
+short_label: "JL dimension is optimal"
 statement: >-
   For ε between about lg^0.5001 n/√min{n, d} and 1, some n-point set in ℝ^d
   needs Ω(ε⁻² lg(ε²n)) dimensions under any map, linear or not, that keeps

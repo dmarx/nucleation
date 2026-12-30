@@ -2,6 +2,7 @@
 number: 18
 status: Active
 title: Read a work and report the reading
+short_label: "Read and report a work"
 slug: read-work
 summary: finding a lawful copy of a registered work, or of one part of a long work,
   reading it and reporting a reading the filer can file from (read-and-file steps

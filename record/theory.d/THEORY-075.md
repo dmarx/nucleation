@@ -22,6 +22,7 @@ promote_when: >-
   "I couldn't live with myself", cannot settle it: the lectures already
   say the argument is "sketchy, and sketchily argued".
 title: 'Moral obligation follows from valuing humanity'
+short_label: "Humanity grounds duty"
 statement: >-
   Obligation is the reflective rejection of what would violate the agent's
   practical identity, and moral obligation follows only because valuing any

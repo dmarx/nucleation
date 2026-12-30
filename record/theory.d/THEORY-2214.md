@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpc2ttm
 title: 'Beneficence is an enhancer, not a need'
+short_label: "Beneficence not a need"
 statement: >-
   Martela and Ryan (2019) find that frustration of beneficence, measured as
   feeling one has harmed others, correlates with ill-being but adds no

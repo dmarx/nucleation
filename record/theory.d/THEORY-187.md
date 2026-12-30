@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8wj5h
 title: 'Depth slows learning only from small strength'
+short_label: "Depth slows weak starts"
 statement: >-
   In a deep linear network trained by gradient descent on whitened inputs
   from decoupled, balanced initial weights, depth slows learning through the

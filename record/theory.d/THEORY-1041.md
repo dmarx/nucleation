@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphvhg6
 title: 'Truncated stick-breaking IBP approaches αH_N'
+short_label: "Truncated IBP converges"
 statement: >-
   In the Indian buffet process the feature probabilities in decreasing order
   are products of independent Beta(α, 1) draws, so the k-th has mean (α/(α +

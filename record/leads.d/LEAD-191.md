@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpycitu
 title: 'Compare a sheaf route that allows signalling with Contextuality-by-Default 2.0 on one signalling data set, where their verdicts diverge'
+short_label: "Compare sheaf and CbD"
 version: 1
 stage: idea
 delegation: human

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp1ya4r
 title: 'Postmortems and Chemical Safety Board reports'
+short_label: "Postmortem coding pilot"
 statement: >-
   A pilot coding of 30 public postmortems of software incidents and 10
   Chemical Safety Board investigation reports, under a codebook fixed in

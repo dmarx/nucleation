@@ -7,6 +7,7 @@ draws_on:
 - THEORY-1166
 - THEORY-628
 title: 'adaptivity'
+short_label: "Adaptivity"
 statement: >-
   adaptivity, of a system with a boundary of viability: its graded capacity
   to distinguish, among its present tendencies, those approaching that

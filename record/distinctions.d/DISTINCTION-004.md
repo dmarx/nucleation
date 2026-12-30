@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpvz9hk
 title: "Goal-conduciveness valence is not an outcome's pull"
+short_label: "Goal vs outcome valence"
 between:
 - TERM-076
 - TERM-188

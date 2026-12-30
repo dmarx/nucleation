@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzjekz
 title: 'A service relationship can come to shape the criteria by which alternatives to it are judged'
+short_label: "Incumbents set standards"
 statement: >-
   A service that takes part in forming the requirements of those it serves
   can, at a community's scale, come to shape the criteria by which

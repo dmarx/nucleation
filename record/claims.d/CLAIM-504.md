@@ -8,6 +8,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnw3vv
 title: 'Strongest rival: rich contextual baseline'
+short_label: "Rich context baseline"
 statement: >-
   The strongest operationalization of the functional and relevance-theoretic
   rivals to the transport structure is a rich contextual baseline of

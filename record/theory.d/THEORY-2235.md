@@ -15,6 +15,7 @@ promote_when: >-
   not etiological. What cannot settle it: an argument that teleosemantics
   is false, which is a different question from what the field holds.
 title: 'Teleosemantics derives content from function'
+short_label: "Content from function"
 statement: >-
   Teleosemantic theories derive the norms by which a representation is
   correct or in error from functional norms, which they take to be

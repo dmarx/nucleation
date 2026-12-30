@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7zlwf
 title: 'Platforms cheapen exit, lack effective voice'
+short_label: "Platforms cheapen exit"
 statement: >-
   Frey and Schneider argue that Hirschman's voice divides into affective
   voice, which seeks to persuade those in power, and effective voice, which

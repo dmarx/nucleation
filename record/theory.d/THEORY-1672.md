@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpb7699
 title: 'Agentic RL helps only with ample turn budgets'
+short_label: "Agentic RL needs turns"
 statement: >-
   Zhu and colleagues find, evaluating multi-turn agentic RL by Pass@(K, T)
   on four interactive benchmarks, that RL lifts success above the base

@@ -21,6 +21,7 @@ promote_when: >-
   who fail the first trial SIMV gave slower or less successful weaning
   than T-tube trials or pressure support in both trials.
 title: 'Ventilation can stop abruptly for most patients'
+short_label: "Ventilator taper for few"
 statement: >-
   Ventilation can be withdrawn abruptly in about three quarters of patients
   whose cause of respiratory failure has improved, readiness being tested by

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2gewd
 title: 'A drive profile is time-indexed'
+short_label: "Drive profiles shift"
 statement: >-
   A person's drive profile is time-indexed: who drives changes with state,
   such as hungry or sated and stressed or calm, with task and with regime

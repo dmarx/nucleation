@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4l1it
 title: 'Constrained-game equilibria need no convexity'
+short_label: "Nonconvex equilibria"
 statement: >-
   When each agent's feasible actions depend on the others' actions, an
   equilibrium exists if every action set is a contractible polyhedron, every

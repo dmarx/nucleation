@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpy7ilr
 title: "self-oriented regulation of another's distress"
+short_label: "Self-oriented regulation"
 statement: >-
   self-oriented regulation of another's distress: a regime in which
   another perspective's communicated distress disturbs the receiver and

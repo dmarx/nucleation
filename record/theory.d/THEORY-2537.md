@@ -10,6 +10,7 @@ promote_when: >-
   named entity recognition and entity linking than with standard
   tokenizers. Whether the account is right is not asserted.
 title: 'Biomedical language models do about as well with standard tokenization as with segmentation faithful to the morphology of biomedical terms'
+short_label: "Morphemes don't help LMs"
 statement: >-
   Jiménez Gutiérrez, Sun and Su find that pretraining biomedical
   language models with tokenizers that segment biomedical terms more

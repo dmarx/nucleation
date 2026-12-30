@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpoqu2n
 title: 'Philosophy majors score higher, not shown causal'
+short_label: "Philosophy score edge"
 statement: >-
   Among US undergraduates in the HERI surveys, students with higher verbal
   ability and stronger self-reported intellectual dispositions select into

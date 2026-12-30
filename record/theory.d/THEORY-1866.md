@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzibpi
 title: 'Good life is resonance, not resources'
+short_label: "Good life as resonance"
 statement: >-
   Susen reads Rosa as holding that the good life is measured not by
   resources or options but by the quality of a person's relation to the

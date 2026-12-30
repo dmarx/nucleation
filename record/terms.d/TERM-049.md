@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpq5zvd
 title: 'combined form'
+short_label: "Combined form"
 version: 1
 tags:
 - individuation

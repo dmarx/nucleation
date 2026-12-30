@@ -8,6 +8,7 @@ promote_when: >-
   Theorems 29–30 as stated, and that the paper places no constraint on the
   kernel component beyond the invariance or conservation property.
 title: 'Ergodicity coefficients are induced seminorms'
+short_label: "Ergodicity as seminorms"
 statement: >-
   De Pasquale, Smith, Bullo and Valcher show that ergodicity coefficients
   are induced matrix seminorms and that projection and distance seminorms
@@ -15,11 +16,16 @@ statement: >-
   distributions, and that in systems leaving a seminorm's kernel or its
   complement invariant only the part off the kernel contracts, while
   differences along it may persist or grow
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - control-theory
 - mathematics
@@ -28,10 +34,10 @@ date: '2026-11-21'
 source:
 - LIT-2953
 summary: >-
-  The discrete-time, Markov-side sibling of [THEORY-2143](THEORY-2143.md). It joins
-  averaging and distribution flows in one seminorm framework, and confirms
-  that semicontraction is a statement about forgetting off a kernel, not
-  about what is kept on it. Proposed until its promote_when is met.
+  The discrete-time, Markov-side sibling of [THEORY-2143](THEORY-2143.md).
+  It joins averaging and distribution flows in one seminorm framework, and
+  confirms that semicontraction is a statement about forgetting off a
+  kernel, not about what is kept on it.
 ---
 
 # THEORY-2142: Ergodicity coefficients are induced seminorms

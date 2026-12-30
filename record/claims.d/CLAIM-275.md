@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbkp1k
 title: 'Intervention can precede interpretation'
+short_label: "Acts can precede meaning"
 statement: >-
   An intervention can come before the interpretation it makes available, so
   in an organization of processes meaning, policy and influence can

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzaisj
 title: 'Cross-sector superposition is operationally mixed'
+short_label: "Superselection mixtures"
 statement: >-
   Under a superselection rule a coherent superposition across sectors is
   operationally a mixture, because no observable connects the sectors; Wick,

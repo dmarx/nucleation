@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprtp09
 title: 'Corrigible resolve and entrenchment, ablated'
+short_label: "Resolve ablation study"
 statement: >-
   The proposed study of corrigible resolve and entrenchment, its agents
   built as a two-channel choice task and ablated under matched information:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpfh2in
 title: 'The presidential two-term tradition'
+short_label: "Two-term tradition"
 statement: >-
   The presidential two-term tradition: a precedent from Washington's
   retirement after two terms, kept as an expectation and not a rule until

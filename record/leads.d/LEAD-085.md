@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeng6t
 title: 'Run governed schema adaptation with a performance-gated arm, including its secondary estimand on routine tasks'
+short_label: "Test governed schemas"
 version: 3
 history:
 - version: 2

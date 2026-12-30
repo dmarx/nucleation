@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8ypke
 title: 'Judge interfaces by inconsistency, not behaviour'
+short_label: "Inconsistent-choice test"
 statement: >-
   Bogliacino, Pejsachowicz, Liva and Lupiáñez-Villanueva propose judging an
   interface by whether it raises the rate of choices that contradict a

@@ -16,6 +16,7 @@ promote_when: >-
   defendants' claims to have obeyed orders cannot settle it: the review
   calls them open to "secondary gain".
 title: 'Coercion reduces the sense of agency'
+short_label: "Coercion dulls agency"
 statement: >-
   Acting on a coercive instruction reduces the implicit sense of agency over
   the outcome, compared with freely choosing the same action

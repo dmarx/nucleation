@@ -2,6 +2,7 @@
 number: 26
 status: Active
 title: Do the filing a lead names
+short_label: "File what a lead names"
 slug: lead-to-filing
 summary: doing the filing work a lead names, a claim, distinction, question or study
   to file or an entry to revise or integrate, so that the lead is deleted rather

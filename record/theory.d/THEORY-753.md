@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeu1u4
 title: 'IB refinability is a convex-hull test'
+short_label: "Bottleneck hull test"
 statement: >-
   For finite X and Y, the information bottleneck is successively refinable
   from budget λ₁ to λ₂ > λ₁ iff some pair of optimal encoders forms a Markov

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbyiv8
 title: 'Minimal witnesses are query-invariant'
+short_label: "Why-provenance is stable"
 statement: >-
   For SPJU relational queries, which Buneman, Khanna and Tan's tree model
   encodes, the minimal witnesses of an output tuple, the inclusion-minimal

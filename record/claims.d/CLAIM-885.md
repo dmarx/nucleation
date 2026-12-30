@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6kclm
 title: 'Differentiated niche equilibria are stable'
+short_label: "Niche specialists stable"
 statement: >-
   In symmetric resource competition whose operators adapt a bounded niche
   trait up the selection gradient, a differentiated equilibrium is locally

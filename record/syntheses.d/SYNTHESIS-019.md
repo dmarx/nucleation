@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpdckug
 title: 'Experience thesis: sufficiency still unstated'
+short_label: "The experience thesis"
 statement: >-
   The owner's thesis that experience is constituted by interpretive
   organization stands with its sufficiency condition unstated:

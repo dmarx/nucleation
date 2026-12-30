@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5tsat
 title: 'Self-esteem rivals SDT needs in satisfying events'
+short_label: "Self-esteem rivals needs"
 statement: >-
   In Sheldon, Elliot, Kim and Kasser's three studies of most satisfying
   events, self-esteem was as salient as autonomy, competence and relatedness

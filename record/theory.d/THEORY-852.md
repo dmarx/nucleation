@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplydnj
 title: 'Ideology and favors both cut Origo''s coverage'
+short_label: "Why Origo went quiet"
 statement: >-
   Under Szeidl and Szucs's structural model and its identifying assumptions
   (an owner's ideology fixed across episodes; the government's online

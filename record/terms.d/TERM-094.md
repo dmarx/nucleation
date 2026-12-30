@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp3mqer
 title: 'action readiness'
+short_label: "Action readiness"
 statement: >-
   action readiness, with control precedence, in Frijda's sense: a state of
   preparation for action, not a representation of a desirable state, that

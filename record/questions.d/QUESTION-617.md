@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa9i0v
 title: 'Can the commercial incentives of a provider paid per unit of a coercive service be aligned with reducing the need for it?'
+short_label: "Can paid coercion align?"
 version: 1
 tags:
 - society-and-governance

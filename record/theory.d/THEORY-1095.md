@@ -15,6 +15,7 @@ promote_when: >-
   ζ = 3/5, χ = −1/5, since the order does not depend on those values being
   exact.
 title: 'Flocks keep long-range order in 2D'
+short_label: "2D flocks stay ordered"
 statement: >-
   In Toner and Tu's hydrodynamic model of a flock, true long-range
   orientational order survives in two dimensions, where the Mermin–Wagner

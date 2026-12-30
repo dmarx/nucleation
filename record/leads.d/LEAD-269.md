@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpotdfw
 title: 'Tell a governance heuristic from an action heuristic: after clear feedback in one of several tasks that share a cue, test whether the shift toward deliberation generalizes across the tasks that share it, including those where intuition is still right, measured by response time and markers of deliberation apart from the choice'
+short_label: "Test heuristic transfer"
 version: 2
 history:
 - version: 2

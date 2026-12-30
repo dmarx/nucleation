@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptkmt9
 title: 'Diffusing expressions reach consensus by lying'
+short_label: "Consensus by lying"
 statement: >-
   When the expression maps of a discourse sheaf diffuse to reduce
   disagreement, with opinions held fixed they converge to the nearest sheaf,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv22hv
 title: 'Cue grain meets both clauses of the defeater'
+short_label: "Cues defeat barrier test"
 statement: >-
   Read at the grain of the input cue relied on, the toy study meets both
   clauses of the defeater of the claim that a barrier surviving alignment

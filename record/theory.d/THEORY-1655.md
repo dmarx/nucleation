@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp593fy
 title: 'Negative words raise headline click-through'
+short_label: "Negative headlines win"
 statement: >-
   Robertson and colleagues (2023) find, in a pre-registered analysis of
   12,448 randomized Upworthy headline tests, that negative words in a

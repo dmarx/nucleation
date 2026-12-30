@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6lw73
 title: 'Degraded-phase legacies block restoration'
+short_label: "Legacies block recovery"
 statement: >-
   On Kadowaki and colleagues, restoring the pressure-free conditions of a
   degraded ecosystem can fail because the degraded phase leaves a

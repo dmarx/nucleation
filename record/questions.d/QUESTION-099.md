@@ -5,6 +5,7 @@ formerly:
 - QUESTION-tmp3n3we
 title: Can a sequence of restatements keep an argument's history recoverable in
   principle while making it infeasible to reconstruct?
+short_label: "Argument history lost?"
 version: 1
 tags:
 - epistemology

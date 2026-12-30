@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp1913d
 title: 'agent (level of description)'
+short_label: "Agent (at a level)"
 statement: >-
   agent (at a level of description)
 version: 4

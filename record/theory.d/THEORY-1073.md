@@ -15,17 +15,23 @@ promote_when: >-
   more cases of slow institutions that people follow, which do not separate
   slowness from accuracy.
 title: 'Slow aggregates become environments parts tune to'
+short_label: "Slow aggregates guide"
 statement: >-
   An aggregate variable much slower than the behaviour producing it becomes
   an environment the components tune to whether or not it summarizes the
   underlying regularities well, which helps coordination; if it summarizes
   them poorly the system likely fails in the end, later the larger the
   separation
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - complex-systems
 - social-science
@@ -33,12 +39,12 @@ date: '2026-10-27'
 source:
 - LIT-1630
 summary: >-
-  Flack (2017), [LIT-1630](../literature.d/LIT-1630.md), read in [NOTE-1216](../notes.d/NOTE-1216.md), §6. Argued informally,
-  with social institutions and the macaque power distribution as
-  illustrations, and no model or data. Proposed. It does not say slowness
-  makes an aggregate accurate, or that separation alone makes the
-  components use it: in Flack the aggregate constrains only through the
-  components' tuning to it.
+  Flack (2017), [LIT-1630](../literature.d/LIT-1630.md), read in
+  [NOTE-1216](../notes.d/NOTE-1216.md), §6. Argued informally, with social
+  institutions and the macaque power distribution as illustrations, and no
+  model or data. It does not say slowness makes an aggregate accurate, or
+  that separation alone makes the components use it: in Flack the aggregate
+  constrains only through the components' tuning to it.
 ---
 
 # THEORY-1073: Slow aggregates become environments parts tune to

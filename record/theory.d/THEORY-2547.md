@@ -10,6 +10,7 @@ promote_when: >-
   in L_p and is adaptive minimax over anisotropic Nikolskii classes.
   Whether the account is right is not asserted.
 title: 'A data-driven bandwidth choice for kernel density estimation satisfies an oracle inequality and is adaptive minimax over anisotropic smoothness classes'
+short_label: "Near-oracle bandwidths"
 statement: >-
   Goldenshluger and Lepski propose a data-driven rule for choosing the
   bandwidth of a kernel density estimator, by comparing estimators built

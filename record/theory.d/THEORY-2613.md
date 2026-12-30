@@ -11,6 +11,7 @@ promote_when: >-
   without such an accepted offer ground at most duties of care, warning
   and loss prevention.
 title: 'Promissory obligation rests on an accepted offer of assurance'
+short_label: "Promises need acceptance"
 statement: >-
   Faggion argues that a promisor is obliged to perform when, knowing that
   assurance of the act is or will likely be valuable to the promisee, she

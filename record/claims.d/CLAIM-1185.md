@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw11e6
 title: 'A miscalibrated protected beacon bounds correction'
+short_label: "Bad beacons cap accuracy"
 statement: >-
   What a system is prevented from rewriting or rejecting can bound what it
   can correct as well as enable correction: in the record's simulated sensor

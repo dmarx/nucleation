@@ -25,6 +25,7 @@ promote_when: >-
   "which" thesis if instances never make that trade. Training objectives,
   self-reports and qualitative lists of behaviours cannot settle it.
 title: 'LLM attitudes belong to instances, not models'
+short_label: "LLM instances have wants"
 statement: >-
   If a system has beliefs and desires just when attributing them, with
   rationality, predicts its behaviour well enough against rival theories,

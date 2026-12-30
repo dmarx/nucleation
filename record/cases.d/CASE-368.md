@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpqg5fa
 title: 'Operational cover as determinacy sub-cover'
+short_label: "Determinacy sub-cover"
 statement: >-
   The operational cover as the determinacy sub-cover of a measurement
   scenario

@@ -19,6 +19,7 @@ promote_when: >-
   edit's success at a layer shows that the layer can write the needed
   output, not that it held the fact (Makelov et al.'s Lemma D.2).
 title: 'Any middle MLP layer could store a fact'
+short_label: "Any mid MLP stores facts"
 statement: >-
   In autoregressive transformer language models, factual associations are
   recalled through middle-layer MLP modules acting as key–value memories,

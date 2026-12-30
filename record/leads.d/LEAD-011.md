@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxn781
 title: 'Show which assumptions are needed for a scalar optimum of learning to exist when what is learned changes what can later be learned'
+short_label: "Find optimum assumptions"
 version: 3
 history:
 - version: 2

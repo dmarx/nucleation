@@ -18,7 +18,7 @@ what survives when an utterance is translated, retold or rendered in another med
 | QUESTION | 76 | 0 | 0 | 11 | 87 |
 | TERM | 29 | 5 | 9 | 0 | 43 |
 | CASE | 63 | 15 | 1 | 0 | 79 |
-| ARG | 2 | 13 | 23 | 0 | 38 |
+| ARG | 2 | 13 | 26 | 0 | 41 |
 | DISTINCTION | 1 | 3 | 0 | 0 | 4 |
 | LEAD | 53 | 0 | 0 | 3 | 56 |
 
@@ -394,6 +394,8 @@ through it.
 - [NOTE-1488](../../record/notes.d/NOTE-1488.md) — Massumi and McKim — Of Microperception and Micropolitics *(Read)* ← [CLAIM-002](../../record/claims.d/CLAIM-002.md), [CLAIM-074](../../record/claims.d/CLAIM-074.md), [CLAIM-226](../../record/claims.d/CLAIM-226.md), [CASE-068](../../record/cases.d/CASE-068.md)
 - [NOTE-2424](../../record/notes.d/NOTE-2424.md) — Professor sees urgent need for research on AI chatbots and risk of delusions *(Read)* ← [CLAIM-1391](../../record/claims.d/CLAIM-1391.md), [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md), [LEAD-308](../../record/leads.d/LEAD-308.md)
 - [NOTE-2513](../../record/notes.d/NOTE-2513.md) — ELEPHANT: Measuring and understanding social sycophancy in LLMs *(Read)* ← [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)
+- [NOTE-2604](../../record/notes.d/NOTE-2604.md) — Mörike — Working misunderstandings and notions of collaboration *(Read)* ← [CLAIM-1276](../../record/claims.d/CLAIM-1276.md), [CLAIM-1298](../../record/claims.d/CLAIM-1298.md), [CLAIM-1329](../../record/claims.d/CLAIM-1329.md), [LEAD-239](../../record/leads.d/LEAD-239.md)
+- [NOTE-2606](../../record/notes.d/NOTE-2606.md) — Lakatos — Proofs and Refutations *(Read)* ← [CLAIM-1276](../../record/claims.d/CLAIM-1276.md), [CLAIM-1298](../../record/claims.d/CLAIM-1298.md), [CLAIM-1329](../../record/claims.d/CLAIM-1329.md), [LEAD-239](../../record/leads.d/LEAD-239.md)
 - [THEORY-166](../../record/theory.d/THEORY-166.md) — Question-order equality doesn't favour quantum *(Active)* ← [CLAIM-041](../../record/claims.d/CLAIM-041.md), [CLAIM-052](../../record/claims.d/CLAIM-052.md), [QUESTION-210](../../record/questions.d/QUESTION-210.md)
 - [THEORY-234](../../record/theory.d/THEORY-234.md) — Equal LM laws fix embeddings up to linear maps *(Active)* ← [CLAIM-1027](../../record/claims.d/CLAIM-1027.md), [CLAIM-1080](../../record/claims.d/CLAIM-1080.md), [CASE-398](../../record/cases.d/CASE-398.md)
 - [THEORY-239](../../record/theory.d/THEORY-239.md) — Top singular functions minimize probe error *(Active)* ← [CLAIM-976](../../record/claims.d/CLAIM-976.md), [QUESTION-245](../../record/questions.d/QUESTION-245.md), [CASE-379](../../record/cases.d/CASE-379.md)
@@ -448,6 +450,8 @@ through it.
 - [NOTE-2425](../../record/notes.d/NOTE-2425.md) — Extraneous Cognitive Load in Large Language Models *(Read)* ← [CLAIM-029](../../record/claims.d/CLAIM-029.md), [CLAIM-1269](../../record/claims.d/CLAIM-1269.md), [CLAIM-1374](../../record/claims.d/CLAIM-1374.md)
 - [NOTE-2433](../../record/notes.d/NOTE-2433.md) — The Definition of Lying and Deception *(Read)* ← [CLAIM-1393](../../record/claims.d/CLAIM-1393.md), [CLAIM-1441](../../record/claims.d/CLAIM-1441.md), [DISTINCTION-001](../../record/distinctions.d/DISTINCTION-001.md)
 - [NOTE-2504](../../record/notes.d/NOTE-2504.md) — Snow Queen is Evil and Beautiful: Experimental Evidence for Probabilistic Contextuality in Human Choices *(Read)* ← [CLAIM-325](../../record/claims.d/CLAIM-325.md), [CASE-053](../../record/cases.d/CASE-053.md), [CASE-329](../../record/cases.d/CASE-329.md)
+- [NOTE-2603](../../record/notes.d/NOTE-2603.md) — Shapiro and Roberts — Open Texture and Analyticity *(Read)* ← [CLAIM-1276](../../record/claims.d/CLAIM-1276.md), [CLAIM-1298](../../record/claims.d/CLAIM-1298.md), [LEAD-239](../../record/leads.d/LEAD-239.md)
+- [NOTE-2605](../../record/notes.d/NOTE-2605.md) — Star and Griesemer — Institutional Ecology, Translations and Boundary Objects *(Read)* ← [CLAIM-621](../../record/claims.d/CLAIM-621.md), [CLAIM-1276](../../record/claims.d/CLAIM-1276.md), [LEAD-239](../../record/leads.d/LEAD-239.md)
 - [THEORY-004](../../record/theory.d/THEORY-004.md) — Centred kernel fixes representation up to rotation *(Active)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md), [CLAIM-193](../../record/claims.d/CLAIM-193.md)
 - [THEORY-009](../../record/theory.d/THEORY-009.md) — Self-adjointness is from pair symmetry, not Riesz *(Active)* ← [QUESTION-052](../../record/questions.d/QUESTION-052.md), [QUESTION-141](../../record/questions.d/QUESTION-141.md)
 - [THEORY-019](../../record/theory.d/THEORY-019.md) — Spectral degeneracy doesn't identify a symmetry *(Active)* ← [CLAIM-193](../../record/claims.d/CLAIM-193.md), [QUESTION-036](../../record/questions.d/QUESTION-036.md)
@@ -759,6 +763,9 @@ through it.
 - [THEORY-2676](../../record/theory.d/THEORY-2676.md) — What may be dropped from a program is relative to a declared observation, and the least such dropping is uncomputable *(Proposed)* ← [QUESTION-105](../../record/questions.d/QUESTION-105.md)
 - [THEORY-2692](../../record/theory.d/THEORY-2692.md) — Sparse dictionaries recover the most prevalent atoms *(Proposed)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
 - [THEORY-2693](../../record/theory.d/THEORY-2693.md) — A feature's write and read vectors need not align *(Proposed)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
+- [THEORY-2701](../../record/theory.d/THEORY-2701.md) — A working misunderstanding can be kept up on purpose by the party who has found it *(Proposed)* ← [ARG-354](../../record/arguments.d/ARG-354.md)
+- [THEORY-2702](../../record/theory.d/THEORY-2702.md) — The counterexamples to Euler's formula refuted it by stretching its concept *(Proposed)* ← [ARG-353](../../record/arguments.d/ARG-353.md)
+- [THEORY-2703](../../record/theory.d/THEORY-2703.md) — Shared methods and loosely shared objects let groups cooperate without consensus *(Proposed)* ← [ARG-355](../../record/arguments.d/ARG-355.md)
 - [LIT-184](../../record/literature.d/LIT-184.md) — Effective Ontic Structural Realism *(Active)* ← [CLAIM-477](../../record/claims.d/CLAIM-477.md)
 - [LIT-196](../../record/literature.d/LIT-196.md) — Ontological Priority: The Conceptual Basis of Non-eliminative, Ontic Structural Realism *(Active)* ← [CLAIM-134](../../record/claims.d/CLAIM-134.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-142](../../record/claims.d/CLAIM-142.md)
@@ -1565,6 +1572,9 @@ lines.
 - [ARG-248](../../record/arguments.d/ARG-248.md), Rejected, 0 rest on it: Achievement partial order → memetic dimensions [concludes [CLAIM-1230](../../record/claims.d/CLAIM-1230.md), [CLAIM-1275](../../record/claims.d/CLAIM-1275.md)] (also: distributed-agency)
 - [ARG-270](../../record/arguments.d/ARG-270.md), Proposed, 0 rest on it: Lu et al.'s drift result, as evidence, supports the model's priors as the attractor only together with the user's steering [grounds [THEORY-1339](../../record/theory.d/THEORY-1339.md); concludes [CLAIM-1444](../../record/claims.d/CLAIM-1444.md)] (also: gamed-evaluators)
 - [ARG-304](../../record/arguments.d/ARG-304.md), Rejected, 0 rest on it: Vennemeyer et al.'s and Cheng et al.'s separable kinds, as evidence, show that sycophancy's kinds separate but not that each tracks a distinct feeling of the rater [grounds [THEORY-2588](../../record/theory.d/THEORY-2588.md), [THEORY-2597](../../record/theory.d/THEORY-2597.md); concludes [CLAIM-1446](../../record/claims.d/CLAIM-1446.md)] (also: learned-structure, gamed-evaluators)
+- [ARG-353](../../record/arguments.d/ARG-353.md), Rejected, 0 rest on it: Lakatos's polyhedron cases, generalized, show that an ambiguity becomes consequential on the first case that separates its readings [grounds [THEORY-2702](../../record/theory.d/THEORY-2702.md); concludes [CLAIM-1298](../../record/claims.d/CLAIM-1298.md)] (also: learning-and-inquiry)
+- [ARG-354](../../record/arguments.d/ARG-354.md), Rejected, 0 rest on it: The Mumbai fieldwork on "collaboration", as evidence, shows that a misunderstanding is productive because it is left unresolved [grounds [THEORY-2701](../../record/theory.d/THEORY-2701.md); concludes [CLAIM-1276](../../record/claims.d/CLAIM-1276.md)] (also: learning-and-inquiry)
+- [ARG-355](../../record/arguments.d/ARG-355.md), Rejected, 0 rest on it: The Berkeley museum's boundary objects, as evidence, show that a misunderstanding left unresolved can be productive [grounds [THEORY-2703](../../record/theory.d/THEORY-2703.md); concludes [CLAIM-1276](../../record/claims.d/CLAIM-1276.md)] (also: learning-and-inquiry)
 
 ### DISTINCTION
 

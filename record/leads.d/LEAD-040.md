@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp49pn2
 title: 'Train small recurrent networks with a Z2 symmetry on a boundary-dependent task, compute the four candidate partitions of the hidden field, and move walls by intervention'
+short_label: "Test walls in small RNNs"
 version: 3
 history:
 - version: 2

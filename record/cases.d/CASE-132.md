@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp8rpr6
 title: 'One complaint, two taxonomies'
+short_label: "Doubly classed complaint"
 statement: >-
   One complaint, two taxonomies: a report of an unsafe practice is correctly
   classified both by equipment and by workers' obligations, the intake

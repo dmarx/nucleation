@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpfh08i
 title: "Does an independent simulation, or a rerun of the released code on the authors' data, reproduce the Markov preparedness policy's lower mean allocation cost against nine published ambulance dispatch policies in most simulated Rio de Janeiro configurations?"
+short_label: "EMS dispatch replicated?"
 version: 1
 tags:
 - operations-research

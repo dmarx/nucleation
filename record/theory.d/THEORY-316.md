@@ -34,6 +34,7 @@ promote_when: >-
   is the leeway position. More statements of the origination intuition
   cannot settle it.
 title: 'Frankfurt cases spare causal-history conditions'
+short_label: "Frankfurt cases' limits"
 statement: >-
   Frankfurt-style cases defeat alternative-possibilities conditions on moral
   responsibility but leave standing the incompatibilist condition on an

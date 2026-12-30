@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpi664y
 title: 'Organizational valence is a negotiated potential'
+short_label: "Organizational valence"
 statement: >-
   In an organization, goal-conduciveness valence is a persistent potential
   of the negotiation among its perspectives that ranks its own states by

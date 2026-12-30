@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp004tq
 title: 'Read Kleinberg and Mullainathan on language generation in the limit, with its bounded-memory successors (Kleinberg et al., Flammarion et al.) and the incremental-learning work they cite (Lange and Zeugmann, Jain et al.), for what a learner must retain to keep generating'
+short_label: "Read generation in limit"
 stage: specified
 delegation: agent
 method:

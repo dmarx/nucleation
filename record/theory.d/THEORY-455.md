@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6wtwf
 title: 'Quantum formalism fits indivisible stochastics'
+short_label: "QM as stochastic process"
 statement: >-
   Every finite stochastic transition matrix on a configuration space equals
   the entrywise squared modulus of a complex matrix, unitary after dilation,

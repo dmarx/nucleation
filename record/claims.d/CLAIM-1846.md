@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3jbi6
 title: "No tokenizer is right for every workload: the owner's reading, the memory-schema thesis restated"
+short_label: "No universal tokenizer"
 statement: >-
   No universally optimal tokenizer exists, and this is the memory-schema
   thesis restated rather than a further result: a tokenizer is the schema by

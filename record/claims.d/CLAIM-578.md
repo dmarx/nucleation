@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplysd0
 title: 'Complexity belongs to problems, not spaces'
+short_label: "Spaces lack complexity"
 statement: >-
   Computational complexity belongs to a family of problems posed over
   configuration spaces, with an encoding and permitted operations, and not

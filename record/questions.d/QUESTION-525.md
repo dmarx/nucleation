@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn9t5a
 title: 'Can a regulation work in an industrial ecosystem as a stabilizing mechanism does in coexistence theory, so that a capability reduced to rarity recovers when demand for it returns without continuing support, and what separates that from regulation that holds visible diversity in place or that protects incumbent firms?'
+short_label: "Regulating for recovery?"
 version: 2
 history:
 - version: 2

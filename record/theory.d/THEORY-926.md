@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2ela3
 title: 'n bits realize any antisymmetric win pattern'
+short_label: "Any win cycle in n bits"
 statement: >-
   In a game where each player can transmit n bits before a win or a loss
   becomes unattainable, every antisymmetric pattern of wins and losses among

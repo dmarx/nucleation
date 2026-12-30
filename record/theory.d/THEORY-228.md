@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpakup2
 title: 'Probe error bounded by augmentation conductance'
+short_label: "Augmentation graph bound"
 statement: >-
   On a finite augmentation space, at the population optimum of the spectral
   contrastive loss with k ≥ 2r, linear-probe error is bounded, up to

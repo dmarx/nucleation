@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpccb5u
 title: 'IOI circuit faithful on average, not complete'
+short_label: "IOI circuit incomplete"
 statement: >-
   In GPT-2 small on fifteen templates of indirect object identification, a
   circuit of 26 attention heads in seven classes, found by path patching,

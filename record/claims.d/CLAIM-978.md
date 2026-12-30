@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr54f9
 title: 'Fixed policies part only at a withheld order'
+short_label: "Gating shown by refusal"
 statement: >-
   In the minimal construction of an executive, a reviewer and an enforcer
   whose agents follow fixed policies, the arrangement in which the executive

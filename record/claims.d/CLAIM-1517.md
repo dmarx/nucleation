@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptpeh3
 title: "A feed's coverage is its sampling rate over its arrival rate, so a better-connected position can see less of what reaches it"
+short_label: "Central nodes see less"
 statement: >-
   If content arrives in a node's feed at rate λ, each item stays for a
   time T, and the node samples the feed at Poisson rate r taking one item

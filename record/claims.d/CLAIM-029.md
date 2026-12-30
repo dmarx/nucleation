@@ -16,6 +16,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp98mw2
 title: 'A model''s response is a pragmatic frame'
+short_label: "LM output is a frame"
 statement: >-
   A language model's response to a context is functionally a parameterized
   pragmatic frame

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1gvjx
 title: 'OntoGov records the decisions behind services'
+short_label: "OntoGov logs decisions"
 statement: >-
   Apostolou et al. describe OntoGov, an ontology platform for e-government
   services in which service models are linked to legal and organisational

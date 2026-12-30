@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmproep1
 title: 'Is the production–consumption relation a manifestation of the question–answer game, a member of a wider family of reciprocal specification–realization processes, or related to it only by composition?'
+short_label: "Production kin to Q&A?"
 version: 2
 history:
 - version: 2

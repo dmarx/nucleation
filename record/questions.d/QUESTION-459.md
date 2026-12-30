@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxq2sb
 title: 'Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake?'
+short_label: "Do shared records help?"
 version: 1
 tags:
 - epistemology

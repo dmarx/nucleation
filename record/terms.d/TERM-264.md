@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp60e4g
 title: 'differentiation of self'
+short_label: "Differentiation of self"
 statement: >-
   differentiation of self, in Bowen's sense: a person's capacity to keep
   their own judgements and commitments in force while staying closely

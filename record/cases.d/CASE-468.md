@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmppzjmm
 title: 'The supplement investigator whose ad breaks sell supplements'
+short_label: "Supplement scam exposé"
 statement: >-
   A video creator makes a researched exposé of how fraudulent nutritional
   supplements are marketed; the video builds an audience interested in

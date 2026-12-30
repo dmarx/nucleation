@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmplq2rz
 title: 'The session of 2026-12-06 and 07: an exchange filed, citation made membership, retired entries kept as provenance, and a question split'
+short_label: "Session of 6–7 Dec"
 tags:
 - record
 - mechanism

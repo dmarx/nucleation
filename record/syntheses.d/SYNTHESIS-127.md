@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp4kh41
 title: 'Governing possibility: what a system can still become'
+short_label: "What systems can become"
 statement: >-
   To regulate a system is to govern which organizations it can attain,
   sustain and revise, not only its conduct within one; reach has a cost

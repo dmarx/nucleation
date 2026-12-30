@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpn19tk
 title: 'Three-perspective agenda model'
+short_label: "Three-view agenda model"
 statement: >-
   The three-perspective agenda model, run in numpy: with the latent
   Condorcet cycle W beats R, R beats S, S beats W held fixed, a chair

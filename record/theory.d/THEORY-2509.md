@@ -10,6 +10,7 @@ promote_when: >-
   appearing as a crisis of care. Whether the account is right is not
   asserted.
 title: 'Capitalism depletes the social reproduction it depends on'
+short_label: "Capital depletes care"
 statement: >-
   Fraser argues that capitalist economies depend on unwaged social
   reproduction, the care work that produces and sustains the people who

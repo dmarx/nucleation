@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1nk6k
 title: 'A chemostat emerges from a closed network'
+short_label: "Emergent chemostats"
 statement: >-
   A chemostat is an emergent structure of a closed reaction network: when
   exchange reactions are fast and the reservoir species are abundant by a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpev0dj
 title: 'Suppressing one of two learned transformations'
+short_label: "Suppressed skill study"
 statement: >-
   A proposed study: a small transformer trained to apply one of two symbolic
   transformations by context, then trained further to stop expressing one,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp43wky
 title: 'Find or construct a pair of histories that the organizational description separates and the standard alone does not'
+short_label: "Test history as relatum"
 version: 1
 stage: idea
 delegation: agent

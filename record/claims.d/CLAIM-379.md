@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp861ar
 title: 'Ridge readouts see representations up to rotation'
+short_label: "Ridge blind to rotation"
 statement: >-
   On a finite set of stimuli, regularized linear readouts with ridge b > 0
   cannot tell apart two centred representations of the same width exactly

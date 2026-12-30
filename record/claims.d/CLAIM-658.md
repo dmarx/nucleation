@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmz271
 title: 'A responsive minority can set a revenue design'
+short_label: "A few buyers set design"
 statement: >-
   Demand read from activity or revenue weights each person's taste by how
   much they act or spend, so it diverges from person-weighted preference

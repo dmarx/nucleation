@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpd5r8p
 title: 'Read Werz and Di Paolo on enactive becoming, for whether self-maintenance can ground endorsing one''s own supersession'
+short_label: "Read Werz on enactivism"
 stage: idea
 delegation: agent
 method:

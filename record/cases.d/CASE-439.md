@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp6mjgp
 title: 'One retained bit of two fair bits: the best memory reverses with the workload'
+short_label: "One bit kept of two"
 statement: >-
   A memory that must keep one bit of two independent fair bits X₁ and X₂,
   for queries that ask X₁ with probability p and X₂ otherwise, can serve

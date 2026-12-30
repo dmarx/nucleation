@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcrdhj
 title: 'Effective-description conditions differ in kind'
+short_label: "Description tests differ"
 statement: >-
   The conditions an effective description is commonly asked to meet are not
   of one kind: predictive sufficiency and approximation fidelity are

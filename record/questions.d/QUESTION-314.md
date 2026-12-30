@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzbq0p
 title: 'Is the response an implementation intention specifies gated by the goal intention it serves, so that with the goal deactivated or weak the cue alone does not produce it, and does the gate survive the plan''s being acted on many times?'
+short_label: "Do goals gate plan cues?"
 version: 2
 history:
 - version: 2

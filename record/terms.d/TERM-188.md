@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpk4a7y
 title: "outcome valence (Lewin's sense)"
+short_label: "Outcome valence (Lewin)"
 statement: >-
   outcome valence: the directed pull an outcome exerts on a system's
   movement, toward it when positive and away from it when negative; for

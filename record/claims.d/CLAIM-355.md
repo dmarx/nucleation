@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk7n2q
 title: 'The single owner of a response is constructed'
+short_label: "Single owner constructed"
 statement: >-
   In a distributed agent the binding of appraisal, readiness and governance
   into one response can be real while the single owner a self-model or

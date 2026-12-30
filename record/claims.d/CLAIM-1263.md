@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpd1a2h
 title: 'Four separable dimensions of view coverage'
+short_label: "Four kinds of coverage"
 statement: >-
   Coverage of a region of the record by views has four separable dimensions,
   source, argument, expository and transition coverage, each of which can be

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6gb7c
 title: 'Nida, Nord and Gutt need not fix one context'
+short_label: "Nord and Gutt not static"
 statement: >-
   Functional and relevance-theoretic accounts of translation, as Nida, Nord
   and Gutt state them, need not fix one context or a static stance profile

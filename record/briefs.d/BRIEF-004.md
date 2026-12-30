@@ -2,9 +2,10 @@
 number: 4
 status: Active
 title: Idea ledger for one segment of a long exchange
+short_label: "Exchange idea ledger"
 slug: exchange-ledger
 summary: reading one segment of a long exchange into an idea ledger
-revision: 4
+revision: 5
 date: '2026-12-24'
 preface:
 - SEC-008
@@ -57,7 +58,9 @@ The whole exchange, for orientation: {ORIENTATION}
    - turn and section (and line numbers in exchange.txt);
    - the idea in one or two sentences, in neutral words;
    - voice: owner (U), A, or A-reasoning;
-   - **held?**: search `record/` case-insensitively by the idea's key words
+   - **held?**: `search` the record server with both engines (QUERYING.md at
+     the repository's root says how, with or without the tool), then
+     search `record/` case-insensitively by the idea's key words
      AND by mechanism words and synonyms (grep -ril over record/claims.d,
      theory.d, questions.d, cases.d, terms.d, distinctions.d, leads.d,
      syntheses.d, summaries.d). Open the nearest entries and read their

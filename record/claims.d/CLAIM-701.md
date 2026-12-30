@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp5zzud
 title: 'Accommodating created harms does not absolve'
+short_label: "Caused harm is no excuse"
 statement: >-
   An actor that wrongfully creates circumstances in which reversing its act
   would harm innocent third parties can give a reviewing institution genuine

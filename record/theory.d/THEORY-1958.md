@@ -10,6 +10,7 @@ promote_when: >-
   responsibility, benefit, capacity and community, and that it can fall
   on an agent without fault. Whether the theory is right is not asked.
 title: 'Remedial responsibility needn''t follow causation'
+short_label: "Repair without causation"
 statement: >-
   Miller, as Shaw-Young reports his 2007 statement, holds that remedial
   responsibility for a bad situation is assigned through several distinct

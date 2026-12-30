@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp23fhq
 title: 'Legibility regimes ordered only per task'
+short_label: "Legibility is per task"
 statement: >-
   For one bounded observer, a transformation of a representation can make
   one task's distinction legible and another's illegible at once, so

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmyusz
 title: 'Designed friction should counter automation bias'
+short_label: "AI needs friction"
 statement: >-
   Natali, Naiseh, Cabitza and Frischmann propose that AI decision support be
   designed with friction, deliberate inefficiencies at critical points of

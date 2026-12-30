@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpecdgv
 title: 'Forced Stuart–Landau oscillator'
+short_label: "Stuart–Landau oscillator"
 statement: >-
   A forced Stuart–Landau oscillator: a self-sustained and a damped one give
   the same drive-locked output; an inhibitory control above μ holds the

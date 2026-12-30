@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9a3jx
 title: 'Identity belongs in the utility function'
+short_label: "Identity in utility"
 statement: >-
   Akerlof and Kranton propose putting identity, a self-image tied to social
   categories and their prescriptions, into the utility function, so that

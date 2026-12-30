@@ -16,6 +16,7 @@ promote_when: >-
   reviews cannot settle it, and neither can explicit judgements alone,
   which the source shows are biased.
 title: 'Agency draws on prospective signals too'
+short_label: "Agency felt in advance"
 statement: >-
   The sense of agency over an action's outcome draws on prospective signals
   from action selection and outcome prediction, not only on retrospective

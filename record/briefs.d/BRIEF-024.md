@@ -2,6 +2,7 @@
 number: 24
 status: Active
 title: Repoint prose at removed dated notes
+short_label: "Fix links to cut notes"
 slug: dead-note-pointers
 summary: repointing prose that points at a dated note the upkeep sweep removed,
   at what now carries its content ([ADR-200](../decisions.d/ADR-200.md))

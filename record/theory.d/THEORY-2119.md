@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpqv5vx
 title: 'Minimal theory of mind can''t track identity'
+short_label: "Minimal mindreading gap"
 statement: >-
   Butterfill and Apperly construct a minimal theory of mind in which
   encountering and registration stand in for perception and belief, and

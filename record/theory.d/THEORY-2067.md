@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpf6s7m
 title: 'Structured non-language pretraining aids Spanish'
+short_label: "Music aids Spanish LM"
 statement: >-
   Papadimitriou and Jurafsky find that LSTM language models whose recurrent
   weights are trained on Java code, on matched-pair parenthesis languages or

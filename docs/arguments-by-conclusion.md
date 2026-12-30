@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 371 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 374 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 41 matches
 
@@ -135,6 +135,9 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
 - [CLAIM-1275](../record/claims.d/CLAIM-1275.md) — Seed, organization and perspective persist apart *(Active, thesis)*
   - [ARG-248](../record/arguments.d/ARG-248.md) — Achievement partial order → memetic dimensions *(Rejected, analogy)*
     - [CLAIM-1955](../record/claims.d/CLAIM-1955.md) — Memetic nucleation needs no order among the properties of memetic success *(Active, thesis)*
+- [CLAIM-1276](../record/claims.d/CLAIM-1276.md) — Unresolved misunderstanding can be productive *(Active, counter)*
+  - [ARG-354](../record/arguments.d/ARG-354.md) — The Mumbai fieldwork on "collaboration", as evidence, shows that a misunderstanding is productive because it is left unresolved *(Rejected, evidence)*
+  - [ARG-355](../record/arguments.d/ARG-355.md) — The Berkeley museum's boundary objects, as evidence, show that a misunderstanding left unresolved can be productive *(Rejected, evidence)*
 - [CLAIM-129](../record/claims.d/CLAIM-129.md) — Factorizations see only fitted relations *(Proposed, thesis)*
   - [ARG-011](../record/arguments.d/ARG-011.md) — Topic × act design → factorizations fit relations *(Rejected, evidence)*
 - [CLAIM-1294](../record/claims.d/CLAIM-1294.md) — Preservationism mistakes endurance for adequacy *(Proposed, thesis)*
@@ -144,6 +147,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-260](../record/arguments.d/ARG-260.md) — Unity of activity → unitarism overreaches *(Proposed, formal-application)*
 - [CLAIM-1297](../record/claims.d/CLAIM-1297.md) — Inquiry as an atlas of partial representations *(Proposed, thesis)*
   - [ARG-250](../record/arguments.d/ARG-250.md) — Unasserted inference graph → inquiry as atlas *(Proposed, existence)*
+- [CLAIM-1298](../record/claims.d/CLAIM-1298.md) — Misunderstandings date relevance, not existence *(Active, thesis)*
+  - [ARG-353](../record/arguments.d/ARG-353.md) — Lakatos's polyhedron cases, generalized, show that an ambiguity becomes consequential on the first case that separates its readings *(Rejected, generalization)*
 - [CLAIM-1307](../record/claims.d/CLAIM-1307.md) — Reflexive control can shape organization formation *(Active, thesis)*
   - [ARG-242](../record/arguments.d/ARG-242.md) — Pulse and perturbation → shaping formation *(Active, existence)*
 - [CLAIM-1315](../record/claims.d/CLAIM-1315.md) — Originalism errs in assuming exhaustiveness *(Proposed, thesis)*

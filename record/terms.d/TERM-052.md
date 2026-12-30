@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpeuuih
 title: 'crystallized argument'
+short_label: "Crystallized argument"
 version: 1
 tags:
 - design-rationale

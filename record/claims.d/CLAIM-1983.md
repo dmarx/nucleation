@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm8n37
 title: 'Minimizing the harm of an extraction does not settle its legitimacy'
+short_label: "Less harm isn't license"
 statement: >-
   An agent that takes from others without their consent can reduce the harm
   of each taking to the smallest it can, keep every victim's loss within

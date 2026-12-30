@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqr0tn
 title: 'A governed record can partly bear a perspective'
+short_label: "Records bear viewpoints"
 statement: >-
   A team's historically sustained organization of differing perspectives can
   be partly realized in a shared governed record: the record keeps which

@@ -9,6 +9,7 @@ promote_when: >-
   root of the density has bias of fourth rather than second order in the
   bandwidth. Whether the account is right is not asserted.
 title: 'Letting the kernel bandwidth vary as the inverse square root of the density lowers the bias of a kernel density estimate by two orders'
+short_label: "Density-varied bandwidth"
 statement: >-
   Abramson finds that a kernel density estimate in which the bandwidth
   attached to each observation is proportional to the inverse square

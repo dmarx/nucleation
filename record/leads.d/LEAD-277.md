@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpuuj6e
 title: 'Read the historiography and the quantitative work on the persistence of race-based power after American abolition, to check the owner''s case and to find comparisons that separate maintenance by reliance from maintenance by sanction'
+short_label: "Read Jim Crow histories"
 version: 1
 stage: idea
 delegation: human

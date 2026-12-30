@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp9qq3b
 title: 'fidelity (three-term distortion)'
+short_label: "Fidelity (three-term)"
 statement: >-
   fidelity, as a weighted three-term directed distortion
 version: 1

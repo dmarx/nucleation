@@ -9,6 +9,7 @@ promote_when: >-
   emergent reflection and verification. Whether the account is right is
   not asserted.
 title: 'Reinforcement learning from verifiable outcome rewards alone can elicit long reasoning, with reflection and verification emerging during training'
+short_label: "RL elicits reasoning"
 statement: >-
   DeepSeek-AI find that large-scale reinforcement learning with rule-based
   rewards on the correctness of final answers, without supervised

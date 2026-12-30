@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpc64yu
 title: 'character-like signature'
+short_label: "Character-like signature"
 statement: >-
   character-like structural signature, as a realization-independent
   invariant of a communicative kind, called a character only when it is the

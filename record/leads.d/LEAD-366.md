@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpob0fy
 title: 'Look for internal features that predict whether a candidate abstraction will make a later problem easier, and test by intervention whether they steer acquisition choices while leaving present problem solving intact'
+short_label: "Find foresight features"
 version: 2
 history:
 - version: 2

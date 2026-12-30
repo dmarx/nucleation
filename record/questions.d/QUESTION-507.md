@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp2hhlc
 title: 'Do systems near a dynamical transition, or with scale-free dynamics, have a distinctive computational capacity, or does nearness to the transition only redistribute a bounded capacity among kinds of computation, by task?'
+short_label: "Compute at criticality?"
 version: 4
 history:
 - version: 2

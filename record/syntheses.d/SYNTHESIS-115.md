@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmprksq1
 title: 'Transmission forgets; records secure traceability'
+short_label: "Transmission and records"
 statement: >-
   In the record, iterated transmission can forget its origin while staying
   far from it, serial reconstruction is filtered by the transmitters' biases

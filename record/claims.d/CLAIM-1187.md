@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwjpc8
 title: 'Wu-wei: dynamics perspectives over sinology'
+short_label: "Wu-wei: dynamics first"
 statement: >-
   In the record's account of wu-wei, the computational-mechanics and
   nonlinear-dynamics perspectives take precedence over the sinological one

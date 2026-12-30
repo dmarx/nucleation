@@ -9,6 +9,7 @@ promote_when: >-
   certain time scales rather than things. Whether the account is right
   is not asserted.
 title: 'Organisms are processes stabilized at some time scales, not substances'
+short_label: "Organisms are processes"
 statement: >-
   Nicholson and Dupré argue, in their introduction to the collection,
   that the living world is better understood through a process ontology

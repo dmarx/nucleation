@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmptpna1
 title: 'Priority inversion on one processor'
+short_label: "Priority inversion"
 statement: >-
   Priority inversion on one preemptive processor: a high-priority process
   blocked on a lock held by a low-priority one misses its deadline under

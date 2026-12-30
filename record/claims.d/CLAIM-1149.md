@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppa4rs
 title: 'Revising criteria pays only on unattended features'
+short_label: "New cues reward revision"
 statement: >-
   In a simulated forager that learns from its own energy account which
   features warn of a loss, revising which features count is needed for, and

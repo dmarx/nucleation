@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp19alc
 title: 'Poverty stress may bias choice; no trap shown'
+short_label: "Poverty trap not shown"
 statement: >-
   Haushofer and Fehr hold that poverty causes stress and negative affect,
   and that these in turn make people more present-biased and risk-averse

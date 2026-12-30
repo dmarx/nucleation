@@ -15,6 +15,7 @@ promote_when: >-
   spontaneous effort lessens, without abolishing, the loss of diaphragm
   force.
 title: 'Controlled ventilation atrophies human diaphragm'
+short_label: "Diaphragm disuse atrophy"
 statement: >-
   Fully controlled mechanical ventilation weakens, shrinks and injures the
   human diaphragm as it does in animals: biopsies from brain-dead organ

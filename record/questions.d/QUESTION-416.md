@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpb52ny
 title: 'Does an independent long-run evaluation of greenfield serviced plots against later upgrading of squatter areas find the contrast Michaels and colleagues found in Tanzania: better housing and better-kept roads and water mains in the greenfield areas, and no gain in the upgraded ones?'
+short_label: "Do serviced plots last?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg32vy
 title: "Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails"
+short_label: "Fatigue hides failures"
 statement: >-
   Where an arrangement places the work of detecting and correcting its
   failures on those it fails, the work depletes their capacity and

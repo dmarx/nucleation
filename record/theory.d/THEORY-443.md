@@ -17,6 +17,7 @@ promote_when: >-
   judgements, and its qualifiers "some parts" and "some groups" have no
   criterion.
 title: 'Biological individuals needn''t be organisms'
+short_label: "Individual, not organism"
 statement: >-
   Being a biological individual is not being an organism: evolutionary
   (Darwinian) individuality and physiological individuality come apart, and

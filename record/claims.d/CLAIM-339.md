@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpki5gp
 title: 'A loop cut off from action loses evidence'
+short_label: "Inaction costs evidence"
 statement: >-
   A judgement–observation loop cut off from action loses one route for
   evidence it did not select, and the free-energy principle's reason for

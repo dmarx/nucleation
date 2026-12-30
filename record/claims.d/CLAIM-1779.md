@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplz0gq
 title: 'Failing to act on a sound long-term commitment can come from mis-estimating time, valuation, inaccessibility, lack of authority or unrealizability, which call for different interventions'
+short_label: "Five ways resolve fails"
 statement: >-
   An agent's failure to act on a sound long-term commitment can arise from
   mis-estimating time, from the differing valuation of immediate and

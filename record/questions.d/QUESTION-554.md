@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmqrto
 title: 'When a consummatory process finds an encounter pleasant, what does it appraise: its own disposition to sustain or reproduce the encounter, the ease with which the encounter enters its activity, or the encounter''s facilitating that activity, and what tells a hedonic ordering from the aesthetic, epistemic and instrumental orderings formed over the same encounters?'
+short_label: "What does liking judge?"
 version: 1
 tags:
 - emotion-and-affect

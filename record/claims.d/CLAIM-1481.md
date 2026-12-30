@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe612x
 title: 'A positive appraisal of an adequate encounter already orders its adequacy class'
+short_label: "Appraisal already orders"
 statement: >-
   If positive appraisal is read, as A16 reads it, as an encounter's
   standing above a neutral reference x₀, x ≻ x₀, and the neutral reference

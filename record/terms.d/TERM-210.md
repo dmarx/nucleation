@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpsh18v
 title: 'relational normative standing'
+short_label: "Relational standing"
 statement: >-
   relational normative standing, of a participant: the justified claims and
   powers it holds in relation to particular others or to their shared

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprhafq
 title: 'Perfect erasure caps kept information at H(X|A)'
+short_label: "Erasure caps information"
 statement: >-
   Perfect concept erasure caps what a representation can keep at the
   information not about the concept: for X of finite support, if Z is

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9a83b
 title: 'Linear attachment is balanced at a boundary'
+short_label: "Attachment at a boundary"
 statement: >-
   Linear preferential attachment is itself balanced at a boundary, between
   the stretched-exponential tails of weaker attachment and the condensation

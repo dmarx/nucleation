@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpw9b04
 title: 'When does spectral differentiation among learned features correspond to stabilizing coexistence among the processes that implement them, and what besides the feature geometry decides it?'
+short_label: "Do features show niches?"
 version: 4
 history:
 - version: 4

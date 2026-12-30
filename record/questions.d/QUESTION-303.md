@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxd26n
 title: 'After cued traumatic recall, do people with persistent PTSD sample disambiguating peripheral context less than matched trauma-exposed controls, and does restoring that sampling during the same exposure produce lasting change that the exposure alone does not?'
+short_label: "PTSD context sampling?"
 version: 1
 tags:
 - psychopathology-and-treatment

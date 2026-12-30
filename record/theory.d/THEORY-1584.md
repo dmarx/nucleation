@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8l10c
 title: 'Fans recall plays by allegiance'
+short_label: "Fan memory by allegiance"
 statement: >-
   Botzung and colleagues report that rival basketball fans recalled the same
   plays with valence set by their allegiance, recalled plays good for their

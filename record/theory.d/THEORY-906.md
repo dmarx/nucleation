@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpaf612
 title: 'Emergency powers helped erode five democracies'
+short_label: "Emergency powers corrode"
 statement: >-
   In five formerly stable democracies selected because they later
   autocratized (South Korea, India, Hungary, Venezuela and Turkey), formal

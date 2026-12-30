@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5q0ny
 title: 'MultiDiffusion beats outpainting baselines'
+short_label: "MultiDiffusion wins FID"
 statement: >-
   On Stable Diffusion 2, MultiDiffusion's 512 × 4608 panoramas had crops
   closer in FID to the reference model's own samples than two outpainting

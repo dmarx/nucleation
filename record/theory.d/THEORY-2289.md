@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfdyu6
 title: 'Tempe operator pleaded guilty to endangerment'
+short_label: "Tempe operator's plea"
 statement: >-
   The Associated Press reports that the Tempe operator, charged with
   negligent homicide, pleaded guilty to endangerment and was sentenced to

@@ -12,6 +12,7 @@ promote_when: >-
   organizations stay stable under such pressure. Further reconstructions of
   accidents cannot settle it, since they select the cases that drifted.
 title: 'Drift to the boundary causes major accidents'
+short_label: "Drift causes accidents"
 statement: >-
   Under steady cost and effort pressure, an organization's activity migrates
   toward the boundary of acceptable performance, and redundant defences

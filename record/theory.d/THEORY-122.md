@@ -20,6 +20,7 @@ promote_when: >-
   first-hand and shown to survive Watson's attributability/accountability
   split. Another survey restating JoJo cannot settle it.
 title: 'Responsibility needs normative competence'
+short_label: "Normative competence"
 statement: >-
   Moral responsibility requires the normative competence to recognise and
   act on the True and the Good, which identification with one's own motives

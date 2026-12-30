@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpw70h3
 title: 'Run the robust-governance study: four governance architectures over cooperative, honestly dissenting and adversarial specialists, including an evaluator-capture variant'
+short_label: "Test robust governance"
 version: 4
 history:
 - version: 3

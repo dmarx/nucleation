@@ -26,6 +26,7 @@ promote_when: >-
   fact that the survey literature treats the fission argument as
   standard.
 title: 'What matters in survival is not identity'
+short_label: "Survival, not identity"
 statement: >-
   Granted that a person survives a brain transplant and that half a brain
   would do, each product of a division stands in all that matters in

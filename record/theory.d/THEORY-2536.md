@@ -10,6 +10,7 @@ promote_when: >-
   a given number of symbols is NP-complete. Whether the account is right
   is not asserted.
 title: 'Finding a tokenizer that compresses a dataset to a given size is NP-complete, for direct vocabulary choice and for bottom-up merges'
+short_label: "Tokenizer choice is hard"
 statement: >-
   Whittington, Bachmann and Pimentel prove that tokenisation, posed as
   choosing a vocabulary of bounded size, directly or as a sequence of

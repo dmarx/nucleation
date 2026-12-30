@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpxp9gg
 title: 'affective capture'
+short_label: "Affective capture"
 statement: >-
   affective capture, of an organization: an influence's recruiting or
   modifying the organization's affective architecture so that its

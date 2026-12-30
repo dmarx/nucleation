@@ -14,6 +14,7 @@ promote_when: >-
   what the model produces, and a fit of summary statistics does not show
   the geometry is what produced them in a real network.
 title: 'Hyperbolic geometry yields power laws, clustering'
+short_label: "Hyperbolic power laws"
 statement: >-
   In a random graph whose nodes lie in a hyperbolic disk and connect by
   distance, a power-law degree distribution and strong clustering follow

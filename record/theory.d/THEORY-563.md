@@ -23,6 +23,7 @@ promote_when: >-
   textual evidence about what Dennett meant cannot settle it, since the
   claim is about consciousness, not about Dennett.
 title: 'Consciousness is a coarse real pattern'
+short_label: "Consciousness as pattern"
 statement: >-
   Consciousness is a real pattern in the brain's content-bearing states, a
   description that trades predictive accuracy for compression, and so coarse

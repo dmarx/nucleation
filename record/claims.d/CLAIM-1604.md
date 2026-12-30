@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf62fr
 title: 'Alignment is the maintenance of just cooperation through organizational development'
+short_label: "Alignment keeps justice"
 statement: >-
   In the organizational sense, alignment is the realization and maintenance
   of the normative adequacy of cooperation, the standing of its

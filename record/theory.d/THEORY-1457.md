@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzi9gz
 title: 'Excess staples block folds past a turnover'
+short_label: "Staple excess backfires"
 statement: >-
   Majikes, Patrone, Kearsley, Zwolak and Liddle find, in a single-fold DNA
   origami model with a topology-reporting fluorophore and quencher, that the

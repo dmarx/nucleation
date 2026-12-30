@@ -10,6 +10,7 @@ promote_when: >-
   contractual, hardware or software techniques. Whether the account is
   right is not asserted.
 title: 'The EU repair directive pairs an obligation to repair listed goods with a ban on impeding their repair'
+short_label: "EU duty to repair goods"
 statement: >-
   The European Parliament and Council provide that manufacturers of goods
   for which EU law sets repairability requirements, listed in an annex

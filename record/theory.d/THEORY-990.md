@@ -17,6 +17,7 @@ promote_when: >-
   induction heads, cannot settle it: that is the evidence it already rests
   on.
 title: 'Induction heads drive most in-context learning'
+short_label: "Induction drives ICL"
 statement: >-
   In transformer language models of every size, including large ones with
   MLPs, induction heads, extended to fuzzy matching of similar tokens and

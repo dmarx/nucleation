@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpg10ux
 title: 'Paradigms enable puzzles and expose anomalies'
+short_label: "Paradigms expose anomaly"
 statement: >-
   Kuhn holds that a scientific community's paradigm, learned from exemplary
   problem-solutions as a rule-free similarity relation, makes later

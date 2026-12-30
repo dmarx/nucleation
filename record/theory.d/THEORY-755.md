@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj32n2
 title: 'Exact aggregation needs column-equitability'
+short_label: "Equal columns aggregate"
 statement: >-
   For a linear system x(t+1) = Ax and a partition of its variables, the
   vector of block sums evolves autonomously from every initial state iff the

@@ -10,6 +10,7 @@ promote_when: >-
   utopia is the better response than a cyborg one. Whether the account is
   right is not asserted.
 title: 'The automation of work is desirable and the automation of life beyond it a threat'
+short_label: "Automate work, not life"
 statement: >-
   Danaher argues that the automation of paid work is both possible and
   desirable, since work under present conditions is structurally bad for

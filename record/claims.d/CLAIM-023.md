@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7cc3w
 title: 'The contribution: a testable fidelity account'
+short_label: "Fidelity made testable"
 statement: >-
   The contribution is not that translation is pragmatic or that speech acts
   change contexts, but a specified, testable account of which communicative

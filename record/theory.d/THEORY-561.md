@@ -27,6 +27,7 @@ promote_when: >-
   crowdfunding examples, which are all designed aggregators summing like
   contributions, cannot settle it.
 title: 'Moral thresholds make group good non-additive'
+short_label: "Group good not additive"
 statement: >-
   If moral evaluation has thresholds below which effects are negligible, a
   system of agents can do good or evil that none of its members'

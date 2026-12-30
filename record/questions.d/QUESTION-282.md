@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplxq7l
 title: 'Under what conditions do interactions change the physically operative correspondence structure among systems (the compatibility operator itself, not only the states it relates), rather than merely reveal it to a measurement or redescribe it in a model?'
+short_label: "Is correspondence made?"
 version: 1
 tags:
 - complex-systems

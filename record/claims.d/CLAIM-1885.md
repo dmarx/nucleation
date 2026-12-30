@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpaxiju
 title: 'An independently generated answer does not keep commercial selection off the transition to the next activity'
+short_label: "Paid steps after answers"
 statement: >-
   An AI search answer generated without regard to advertising can sit
   beside paid placements that offer the convenient next step; supplying

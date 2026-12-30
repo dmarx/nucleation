@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp5fmg2
 title: 'Once Qualified Competitors have used the index snapshot, the Glue and RankEmbed data and the syndication licence ordered in United States v. Google, do their results close the gap on long-tail queries, and does their search share move, compared with rivals or periods without the data?'
+short_label: "Google data help rivals?"
 version: 2
 history:
 - version: 2

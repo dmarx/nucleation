@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzh1sy
 title: 'A shortcut is harmless within its training family and pathological in the jurisdiction it is granted'
+short_label: "Where shortcuts do harm"
 statement: >-
   A shortcut's harm is set not by the learned rule or its objective but by
   the jurisdiction the rule is granted, the decisions it is deployed to make:

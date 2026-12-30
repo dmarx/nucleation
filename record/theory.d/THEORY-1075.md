@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphf61a
 title: 'Relative facts are only approximately stable'
+short_label: "RQM facts nearly stable"
 statement: >-
   In relational quantum mechanics as Di Biagio and Rovelli define it, a fact
   relative to one system is stable for another, so that the other may sum

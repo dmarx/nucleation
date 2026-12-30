@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp77xju
 title: 'ACDC recovers manual circuits on real tasks'
+short_label: "ACDC recovers circuits"
 statement: >-
   On three language-model tasks whose circuits earlier manual work reported,
   indirect object identification and Greater-Than in GPT-2 Small and Python

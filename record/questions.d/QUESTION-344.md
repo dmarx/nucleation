@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpr9uuw
 title: 'Does raising or holding below threshold one relation''s subject–object co-occurrences in pretraining, with the rest of the corpus unchanged, make its LRE causality cross 0.9 or fail to, and is the threshold, with its spread, recovered across more model sizes and families?'
+short_label: "Linearity by frequency?"
 version: 1
 tags:
 - representation-learning

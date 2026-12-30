@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppxcqi
 title: 'Logistic systems can''t carry commonsense defaults'
+short_label: "Logic fails commonsense"
 statement: >-
   No logistic system, one that separates propositions from general laws of
   inference, can carry commonsense knowledge, whose defaults later evidence

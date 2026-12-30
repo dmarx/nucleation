@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5lcx6
 title: 'Group convolutions are equivariant by design'
+short_label: "Equivariance by design"
 statement: >-
   A network built from group correlations over a discrete split group of
   plane symmetries, pointwise nonlinearities and coset pooling is

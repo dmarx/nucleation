@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpv6f5r
 title: 'Build and trial a creator-facing ledger of the advertisers, placements and revenue a channel''s work facilitated'
+short_label: "Build creator ad ledger"
 version: 1
 stage: idea
 method:

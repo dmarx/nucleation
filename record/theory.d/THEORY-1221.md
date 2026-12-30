@@ -15,6 +15,7 @@ promote_when: >-
   Weibo if fake and true posts matched for author, topic and date show no
   anger gap.
 title: 'Anger makes fake news viral'
+short_label: "Anger spreads fake news"
 statement: >-
   Anger makes fake news viral online: on Weibo fake news carries more anger
   and less joy than true news, and the anger in a post causes it to be

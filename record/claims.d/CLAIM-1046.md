@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7qzux
 title: 'Probe partitions are not the decomposition lattice'
+short_label: "Probes miss partitions"
 statement: >-
   The observational partitions a family of affordable probes induces are not
   the lattice of possible decompositions: the map from probe subsets to

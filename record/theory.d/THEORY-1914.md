@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3poko
 title: 'Unmeetable moral requirements still bind'
+short_label: "Unmeetable duties bind"
 statement: >-
   Tessman argues that non-negotiable moral requirements stay binding when
   they cannot be met, so that moral failure can be unavoidable, and,

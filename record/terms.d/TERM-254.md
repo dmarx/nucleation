@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp3g40m
 title: 'liquid-democratic patronage'
+short_label: "Liquid patronage"
 statement: >-
   liquid-democratic patronage: an arrangement of commercial support for
   creators in which the allocation of advertising runs within constraints

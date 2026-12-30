@@ -4,13 +4,14 @@ formerly:
 - CLAIM-tmpm95mo
 status: Active
 title: 'Controlled incapacity marks contained opposition'
+short_label: "Controlled opposition"
 statement: >-
   An opposition can be independent as an actor, in its leadership, aims and
   speech, while its capacity to change the arrangement it opposes depends on
   another party's control of its resources, standing, corrective authority
   or time; that controlled incapacity, and not incapacity or failure as
   such, is what makes a contained opposition a mark of domination
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -24,6 +25,11 @@ history:
 - version: 5
   date: '2026-12-07'
   note: status
+- version: 6
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -59,16 +65,15 @@ summary: >-
   A's, A37 §10 to §11 of the exchange "Assess Depp Heard Abuse"
   (2026-11-16), at the owner's U18 ("relate our discussion to controlled
   opposition"), with A37 §1's three kinds of controlled opposition, §4's
-  three outcomes and §9's evidence as its parts. A's candidate
-  proposition: "An organization can preserve opposition as a legible and
-  internally autonomous process while exercising second-order control over
-  the conditions of its efficacy." [CLAIM-686](CLAIM-686.md) holds that a dependent whose
-  claims fail of legibility, efficacy or correctability lacks effective
-  influence; this adds that such failure can be held by another party, and
-  separates that, "controlled incapacity", from incapacity. Proposed
-  because A's formalization is, in A's words, "not an established result
-  from the repository". The wording is A's; adopting it is the owner's
-  call.
+  three outcomes and §9's evidence as its parts. A's candidate proposition:
+  "An organization can preserve opposition as a legible and internally
+  autonomous process while exercising second-order control over the
+  conditions of its efficacy." [CLAIM-686](CLAIM-686.md) holds that a
+  dependent whose claims fail of legibility, efficacy or correctability
+  lacks effective influence; this adds that such failure can be held by
+  another party, and separates that, "controlled incapacity", from
+  incapacity. A's formalization is, in A's words, "not an established result
+  from the repository". The wording is A's.
 ---
 <!-- pattern-ok-file: retired-citations TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 

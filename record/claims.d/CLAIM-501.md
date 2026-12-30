@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphcevw
 title: 'Defeat conditions can''t exclude relevance theory'
+short_label: "Gutt's view not excluded"
 statement: >-
   Gutt's interpretive resemblance also predicts that judged pragmatic
   observables beat text similarity, so the central theses' defeat conditions

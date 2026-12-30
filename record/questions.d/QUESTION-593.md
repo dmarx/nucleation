@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpinyx6
 title: 'How is an environment organized to decide which of an agent''s processes, what it endorses pursuing or what it is predisposed to consume, acquires practical efficacy?'
+short_label: "Which wants take effect?"
 version: 1
 tags:
 - motivation

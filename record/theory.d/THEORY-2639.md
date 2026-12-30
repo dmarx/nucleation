@@ -11,6 +11,7 @@ promote_when: >-
   the present error rate or a duration clause, and setting page or ticket
   by burn rate. The recommended numbers (2%, 5%, 10%) need not recur.
 title: 'Alerting on the share of an error budget spent per window, at several burn rates, beats alerting on the present error rate'
+short_label: "Alert on burn rate"
 statement: >-
   Thurgood and colleagues hold that an SLO alert should notify a human for
   a significant event, one that consumes a large fraction of the error

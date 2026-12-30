@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3djxc
 title: 'The reciprocal pair under recursive delegation'
+short_label: "Reciprocal grant pair"
 statement: >-
   The reciprocal pair: two processes that grant influence only to each other
   under recursive delegation, so that each one's authority returns to it

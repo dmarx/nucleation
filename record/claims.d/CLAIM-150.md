@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvxrjv
 title: 'Identification underdetermines constitution'
+short_label: "Ontology underdetermined"
 statement: >-
   An ontology of intrinsically individuated objects with relational
   properties can reproduce the categorical and operational identifications,

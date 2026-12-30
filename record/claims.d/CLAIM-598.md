@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt0fnx
 title: 'More resource can raise or lower assembly odds'
+short_label: "Abundance can hurt yield"
 statement: >-
   Whether more of every resource raises, leaves or lowers the chance that an
   assembly reaches its target depends, at each branch point, on whether the

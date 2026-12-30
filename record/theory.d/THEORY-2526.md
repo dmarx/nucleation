@@ -10,6 +10,7 @@ promote_when: >-
   at less work than a uniform grid. Whether the account is right is not
   asserted.
 title: 'Refining a grid locally where the estimated error is large reaches a required accuracy with far less work than a uniformly fine grid'
+short_label: "Local grids save work"
 statement: >-
   Berger and Oliger propose adaptive mesh refinement for hyperbolic
   partial differential equations: finer subgrids, with proportionally

@@ -21,6 +21,7 @@ promote_when: >-
   faster than those that do not. Agreement among philosophers, or the
   plausibility of the norms, cannot settle it.
 title: 'Objectivity lies in community criticism'
+short_label: "Objectivity is communal"
 statement: >-
   Scientific objectivity belongs to a community's critical practices rather
   than to individual method: because evidence bears on hypotheses only

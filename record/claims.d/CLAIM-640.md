@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsh6jv
 title: 'Survivors settle at the viable-exchange gap'
+short_label: "Survivors' settling rate"
 statement: >-
   Where viable regimes exchange symmetrically and fail into an absorbing
   state at small hazards, the survivors settle at the spectral gap of the

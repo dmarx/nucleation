@@ -11,6 +11,7 @@ promote_when: >-
   not matter much which parts are called rights (pp. 403–404). Whether the
   explanation succeeds is not asserted.
 title: 'Contractualism explains rights'' Hohfeldian form'
+short_label: "Contractualist rights"
 statement: >-
   Scanlon holds that contractualism explains the Hohfeldian structure of
   moral rights, claims, liberties and powers including a promisee's power to

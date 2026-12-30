@@ -17,6 +17,7 @@ promote_when: >-
   covered by this entry and would need the local energy inequality, a
   different theorem.
 title: 'Euler solutions can follow any decreasing energy'
+short_label: "Any Euler energy profile"
 statement: >-
   For every β < 1/3 and every smooth, strictly positive and strictly
   decreasing energy profile e(t) on [0, T], there is a weak solution of the

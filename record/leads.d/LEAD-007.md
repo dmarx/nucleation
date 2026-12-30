@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpio3p6
 title: 'Read Lippl and Lindsey on regimes of feature reuse in multi-task learning and fine-tuning, the direct precursor of Anguita and colleagues'
+short_label: "Read Lippl and Lindsey"
 version: 1
 stage: idea
 delegation: agent

@@ -32,6 +32,7 @@ promote_when: >-
   reference class, which the account rejects as the standard; or a
   verdict on a real organism asserted without the field being computed.
 title: 'Malfunction needs no second-order norms'
+short_label: "Malfunction by one norm"
 statement: >-
   A trait malfunctions when its operation does not correlate positively with
   the normative field, the minimum change its organization's viability

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4sfuf
 title: 'A healthy endorsement cycle can sustain injustice toward those outside it'
+short_label: "Endorsed yet unjust"
 statement: >-
   An endorsement cycle's health and the justice of what it sustains vary
   independently: a cycle can be healthy among its members while unjust

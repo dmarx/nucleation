@@ -8,6 +8,7 @@ status_note: >-
   registered or read (Darwin's Origin among them); to be checked on
   reading.
 title: 'The common cuckoo raised by its host'
+short_label: "Cuckoo raised by host"
 version: 1
 standing: documented
 kind: specimen

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmy9xu
 title: 'Does how far fear falls within or across exposure or extinction sessions predict fear at follow-up once initial fear is controlled, in the studies Craske et al. 2014 cite or a later meta-analysis, and in well-powered clinical samples?'
+short_label: "Fear drop tells outcome?"
 version: 1
 tags:
 - psychopathology-and-treatment

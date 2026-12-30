@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpj4s3r
 title: 'Exact intertwining preserves all trajectories'
+short_label: "Trajectory preservation"
 statement: >-
   If a transport exactly intertwines a generating set of communicative
   operations, it preserves every trajectory composed from them

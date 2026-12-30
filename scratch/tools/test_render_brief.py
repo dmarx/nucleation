@@ -11,9 +11,16 @@ sys.path.insert(0, str(Path(__file__).parent))
 import render_brief as rb  # noqa: E402
 
 
+def test_every_stub_reaches_the_publication(tmp_path):
+    rb._copy_stubs(tmp_path)
+    copied = {p.relative_to(tmp_path) for p in tmp_path.rglob("*.stub")}
+    assert copied == {p.relative_to(rb.ROOT) for p in (rb.ROOT / "record").rglob("*.stub")}
+    assert copied
+
+
 def test_renders_with_its_standing_instructions():
     text = rb.render("promotion-look")
-    assert "# Brief: a promotion review, one shard" in text
+    assert "# A promotion review, one shard" in text
     assert "## Standing instructions" in text
     assert "Workers that read and report" in text      # the reader class
     assert "{{" not in text and "{%" not in text

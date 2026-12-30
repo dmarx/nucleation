@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgzb8v
 title: 'Phase transition as change of dominant singularity'
+short_label: "Phases swap singularity"
 statement: >-
   Alternative reading (b) of the owner's suggestion on singularities: a
   phase transition in learning is a change in which singular region of

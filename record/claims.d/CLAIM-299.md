@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpb7qd9
 title: 'Sufficiency, accountability, correctness split'
+short_label: "Three virtues of records"
 statement: >-
   Decision sufficiency, historical accountability and correctness are three
   properties of a record of inquiry, and each can hold while the other two

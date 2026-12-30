@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkq43g
 title: 'SAE features beat neurons for interpretability'
+short_label: "Readable SAE features"
 statement: >-
   In a one-layer transformer whose MLP has 512 ReLU neurons, a sparse
   autoencoder with 4,096 features trained on that layer's activations yields

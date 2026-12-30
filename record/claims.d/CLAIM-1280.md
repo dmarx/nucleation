@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpisfi1
 title: 'Resolving ambiguity forms a contract'
+short_label: "Ambiguity to contract"
 statement: >-
   Resolving an ambiguity that no arrangement yet settles forms a contract,
   and the same act has two outcomes: resolved jointly, it is a productive

@@ -20,6 +20,7 @@ promote_when: >-
   cannot settle it; the account is about where views sit, not which is
   right.
 title: 'Organicism is orthogonal to embodiment'
+short_label: "Organicism vs embodiment"
 statement: >-
   Whether a view of mind is organicist or informationalist is a dimension
   orthogonal to whether it is cognitivist or embodied, and the enactive

@@ -9,6 +9,7 @@ status_note: >-
   the owner's ruling on the route to that copy. Whether [TERM-071](../terms.d/TERM-071.md)'s senses
   do play different roles is not yet argued.
 title: 'Criteria of individuality that play different roles do not combine into one classification of kinds'
+short_label: "Mixed criteria, no kinds"
 statement: >-
   Criteria of individuality that do different work, some fixing what is
   counted as one thing and descended from which, others how a thing lives,

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8pwtq
 title: 'Read the works on epistemic governance'
+short_label: "Read on epistemic power"
 version: 1
 stage: idea
 delegation: agent

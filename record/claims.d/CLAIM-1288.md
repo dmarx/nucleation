@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjoaj3
 title: 'Reactive work can consume transformative capacity'
+short_label: "Toil crowds out change"
 statement: >-
   Where the reactive work that restores a failing condition and the
   engineering that would remove its cause draw on one budget and the

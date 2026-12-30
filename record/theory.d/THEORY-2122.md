@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpuerfk
 title: 'Young children converge on focal points'
+short_label: "Kids find focal points"
 statement: >-
   Perez-Zapata, McKenzie-Smart, Charest and Apperly find that children aged
   four to five and six to seven, like adults, converge above chance on the

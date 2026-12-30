@@ -11,6 +11,7 @@ promote_when: >-
   gradient descent, r = 0 to feature learning, and that μP is unique with
   all r_l = 0 and the readout maximal.
 title: 'μP is the unique maximal feature-learning limit'
+short_label: "μP as feature limit"
 statement: >-
   Yang and Hu show that in any nontrivial stable abc-parametrization of a
   wide MLP each layer's update changes its output by a power of width, so

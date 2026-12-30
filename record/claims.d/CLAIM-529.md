@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbij2b
 title: 'Individuation without a declared candidate'
+short_label: "Undeclared individuation"
 statement: >-
   An organization can be individuated without presupposing it as a declared
   candidate whose verdict can come out false: criteria stated on the

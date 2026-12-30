@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp9201a
 title: 'Forgetting of synthetic facts in transformers'
+short_label: "Planned forgetting study"
 statement: >-
   A proposed study: small transformers trained on randomized
   subject–relation–object facts, with matched training worlds, measured

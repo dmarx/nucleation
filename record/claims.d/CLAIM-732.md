@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpi68s2
 status: Active
 title: 'Objection needs six achievements together'
+short_label: "Six stages of objection"
 statement: >-
   A protected objection is effective only if six achievements hold together,
   its becoming formulable, legible, taken up by an authorized channel,

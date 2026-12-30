@@ -9,6 +9,7 @@ promote_when: >-
   representational states across media, with cognitive properties no member
   has. Whether the account is right is not asserted.
 title: 'Cognition is computation across a functional system'
+short_label: "Distributed cognition"
 statement: >-
   Hutchins argues, from a study of navigation aboard a US Navy ship, that
   the unit of cognitive analysis is the functional system of people,

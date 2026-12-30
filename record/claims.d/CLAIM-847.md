@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy688z
 title: 'Concentration set by participation ratio'
+short_label: "Effective dim sets shell"
 statement: >-
   For a Gaussian representation the relative spread of the squared norm is
   √(2/D_PR), with D_PR the covariance participation ratio, so concentration

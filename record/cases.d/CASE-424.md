@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3xxqg
 title: 'The Chubby planned outage'
+short_label: "Chubby planned outage"
 statement: >-
   The global Chubby planned outage: services at Google added dependencies on
   the global instance of its lock service on the assumption that it would

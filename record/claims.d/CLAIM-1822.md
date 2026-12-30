@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpws8dv
 title: 'Developmental intelligence need not grow monotonically in training, since improvement on a present objective can narrow a learner''s developmental predictions or cut them off from use'
+short_label: "Foresight can shrink"
 statement: >-
   Overconsolidation can apply to intelligence itself: continued training
   on a present objective can leave a learner with competence without

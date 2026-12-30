@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpddl2d
 title: 'Race reading''s failure does not reach its home'
+short_label: "Folding race may survive"
 statement: >-
   The failure of a race reading of folding islands in a single-target
   constraint-growth system does not tell against it where it was built,

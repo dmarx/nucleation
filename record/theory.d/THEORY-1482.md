@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpia26b
 title: 'Kirtland''s warbler stays conservation-reliant'
+short_label: "Warbler stays reliant"
 statement: >-
   Brown, Donner, Ribic and Bocetti project that the Kirtland's Warbler,
   recovered on plantation habitat that replaces suppressed wildfire, settles

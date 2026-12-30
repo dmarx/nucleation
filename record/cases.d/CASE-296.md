@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpsjjgx
 title: 'Genres and audiences found by engagement'
+short_label: "Genres from engagement"
 statement: >-
   Genres and audiences as classes that engagement data identifies jointly
   (films by who engages with them, people by what they engage with), which

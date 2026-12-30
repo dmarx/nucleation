@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdfz1y
 title: 'Pursuit just after consuming measures net motivational change, not pleasantness'
+short_label: "Pull isn't pleasantness"
 statement: >-
   The change in pursuit that consumption causes, measured against a matched
   trajectory without it, is the net consumption-induced change in

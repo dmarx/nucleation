@@ -21,6 +21,7 @@ promote_when: >-
   to have a functionally coherent, time-clustered contribution like the
   mitochondrion's.
 title: 'Eukaryotes came from one host, one symbiont'
+short_label: "Eukaryotes: two partners"
 statement: >-
   Eukaryogenesis involved one archaeal host lineage, of Asgard descent, and
   one bacterial endosymbiont, the alphaproteobacterial ancestor of

@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp7gigk
 title: 'Signature identifiable when factors are not'
+short_label: "Signature identifiable"
 statement: >-
   Probes and statistical models recover only the distinctions identifiable
   from the relational evidence they are given, and a signature sufficient

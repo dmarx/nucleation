@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxq83q
 title: 'A service provider can owe the reduction of its own indispensability'
+short_label: "Duty to be less needed"
 statement: >-
   An agent responsible for providing a service can have a defeasible
   obligation to transform the recurring work it performs into durably

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp7b477
 title: 'Who keeps placing on r/place: survival study'
+short_label: "r/place survival study"
 statement: >-
   Who keeps placing on r/place: the proposed survival analysis of the
   released placement logs, testing whether participants return while their

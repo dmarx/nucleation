@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppb3lo
 title: 'Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks?'
+short_label: "Autocatalysis = closure?"
 version: 1
 tags:
 - philosophy-of-biology

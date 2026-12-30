@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdltg3
 title: 'All-or-none containments turn on tolerance'
+short_label: "Tolerance sets linearity"
 statement: >-
   Measured at the tolerance stated in advance, the containments of the
   all-or-none theorem fail for three factual relations in GPT-2 small and,

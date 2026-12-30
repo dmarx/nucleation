@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4l9z2
 title: 'A stimulus can capture regulatory precedence without falsifying the signals it outweighs'
+short_label: "Capture, signals intact"
 statement: >-
   An environmental stimulus can redirect an organization's behaviour by
   recruiting its existing regulatory mechanisms out of proportion to the

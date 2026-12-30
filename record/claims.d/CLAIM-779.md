@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw6wkt
 title: 'Only exact copying keeps a feature''s start'
+short_label: "Noisy copying forgets"
 statement: >-
   In a linear Gaussian restatement step with per-step noise, the information
   a feature keeps about its start falls geometrically, as a to the power 2n,

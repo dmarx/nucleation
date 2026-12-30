@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt75xe
 title: 'Fixed relata make judgments definite, not relative'
+short_label: "Judgments need relata"
 statement: >-
   A normative judgment is well-defined only once its relata are fixed (the
   organization or standpoint it concerns, the standard, the scale and the

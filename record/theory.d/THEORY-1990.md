@@ -10,6 +10,7 @@ promote_when: >-
   avoidance, protection and aid. Whether subsistence is a basic right is
   not asserted.
 title: 'Subsistence is a basic right like security'
+short_label: "Basic right to subsist"
 statement: >-
   Shue argues that rights to subsistence, security and liberty are basic
   rights, so that subsistence rights share the highest priority with

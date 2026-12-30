@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcfuar
 title: 'Slow-manifold error is O(ε) under contraction'
+short_label: "Slow-manifold error O(ε)"
 statement: >-
   In a singularly perturbed system ẋ = f(x, z, t), εż = g(x, z, ε), if g is
   contracting in z at rate λ_z for every x and ε, the reduced system ẋ =

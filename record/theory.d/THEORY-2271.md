@@ -11,6 +11,7 @@ promote_when: >-
   PPNB, as the stage assignment predicts. Agreement of the stages with a
   narrative synthesis, which is what the paper offers, does not meet it.
 title: 'Neolithic was a transition in individuality'
+short_label: "Neolithic collectives"
 statement: >-
   Shavit and Sharon read the southern Levantine shift to the Neolithic as an
   evolutionary transition in individuality on Griesemer's three stages,

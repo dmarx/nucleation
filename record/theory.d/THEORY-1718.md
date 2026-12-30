@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpz3x25
 title: 'Maternal cells in fetal brain aid development'
+short_label: "Maternal cells aid brain"
 statement: >-
   Schepanski and colleagues (2022) show, in mice, that maternal
   microchimeric cells seeding the fetal brain maintain microglial

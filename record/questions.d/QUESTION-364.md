@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprueh0
 title: 'When an agent''s own processes revise its will-organization, what makes the result the continuation of that agent''s will rather than a replacement authored by something else, and how can a history of authorization count when the standards for reading authorization are themselves revised?'
+short_label: "Is a revised will mine?"
 version: 1
 tags:
 - self-governance

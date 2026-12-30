@@ -8,6 +8,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp49ilj
 title: 'Re-derivation shows undiscovered codes'
+short_label: "Codes went unfound"
 statement: >-
   That held content was re-derived without its code in 20 of 48
   reconstructed exchanges is a failure to find the code, which the anchoring

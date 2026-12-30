@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2jhc1
 title: 'Unused fallbacks change the terms offered'
+short_label: "Unused fallbacks matter"
 statement: >-
   A fallback capacity can matter without being used: it keeps a party able
   to refuse, and so changes the terms others offer, so redundancy that keeps

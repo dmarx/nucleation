@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpu6zq7
 title: 'With one population of perspectives, do the three ways of giving them influence that the owner proposed (neighbourhoods in a space whose radii others can change, a shared channel into which they emit at rates, and a budget of passes or locations at which each may act on a common representation) produce different collective decision regimes, and how far does each mechanism''s nominal resource predict the counterfactual influence a perspective actually has?'
+short_label: "Influence routes differ?"
 version: 3
 history:
 - version: 1

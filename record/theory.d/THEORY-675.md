@@ -14,6 +14,7 @@ promote_when: >-
   the architecture instead. Correlations read off plots, and bounds whose
   proofs are missing or whose assumptions conflict, cannot settle it.
 title: 'Linear barriers depend on data structure'
+short_label: "Data shape loss barriers"
 statement: >-
   Without a shared stable start, the linear barrier between solutions of one
   objective depends on the structure of the training data: between GCNs it

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp5w2ty
 title: 'Directed decision signature reduction'
+short_label: "Directed signature study"
 statement: >-
   Directed decision signature reduces to a symmetric two-step operator for
   decisions about the input

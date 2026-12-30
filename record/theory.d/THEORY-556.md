@@ -13,6 +13,7 @@ promote_when: >-
   kinds cannot settle either half, and neither can stability of a
   clustering under resampling, which spurious structure can also show.
 title: 'Algorithms evidence kinds but don''t define them'
+short_label: "Algorithms hint at kinds"
 statement: >-
   Clustering, abstraction and generative modelling can be how we come to
   identify natural kinds, essential properties and unrealized possibilities,

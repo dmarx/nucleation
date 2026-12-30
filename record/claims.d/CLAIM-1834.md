@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2xd3b
 title: 'A vocabulary value should become an entry when it acquires an identity governed on its own'
+short_label: "Promote governed values"
 statement: >-
   A value of a vocabulary should be promoted to a referable entry of a
   scheme when it acquires an identity governed on its own: when the

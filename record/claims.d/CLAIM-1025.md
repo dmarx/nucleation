@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4u0mj
 title: 'Joint frontier lies between two bounds'
+short_label: "Joint inquiry bounds"
 statement: >-
   The questions an organization can both pose and answer by a deadline lie
   between an inner bound, those whose posing and answering fit the horizon

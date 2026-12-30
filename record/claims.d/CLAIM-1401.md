@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpf5onw
 title: 'Need frustration is the window in which a conversation nucleates a delusion'
+short_label: "Unmet needs, AI delusion"
 statement: >-
   The receptivity window of CLAIM-1391, within which a conversation can
   nucleate a self-maintaining delusion, is at least in part frustration of

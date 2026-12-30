@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5lj70
 title: 'Morality is indirect reciprocity'
+short_label: "Morality as reciprocity"
 statement: >-
   Alexander holds that moral systems are in essence systems of indirect
   reciprocity arising from conflicts of reproductive interest, in which help

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwgiwq
 title: 'Accountability rises with indispensability'
+short_label: "Vital systems owe more"
 statement: >-
   The accountability that those who control an arrangement owe to those who
   depend on it should rise with how indispensable the arrangement has become

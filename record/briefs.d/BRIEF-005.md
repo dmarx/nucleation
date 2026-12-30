@@ -2,6 +2,7 @@
 number: 5
 status: Active
 title: Promote a workshop summary to an EXEC entry
+short_label: "Promote summary to EXEC"
 slug: exec-promote
 summary: promoting a workshop summary to an EXEC entry, refreshed against the current
   view

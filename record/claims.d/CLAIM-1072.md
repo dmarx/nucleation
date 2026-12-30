@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcfo3s
 title: 'First Contact''s score is bounded by empowerment'
+short_label: "Empowerment bounds score"
 statement: >-
   First Contact's score is information under the user's realized commands,
   empowerment the capacity of the same kind of channel maximized over

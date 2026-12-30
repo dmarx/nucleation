@@ -16,6 +16,7 @@ promote_when: >-
   verdicts on the same cases, so that the goal does no work of its own.
   More intuitions about bands cannot settle it.
 title: 'Goal matters more than structure to group identity'
+short_label: "Groups persist by goals"
 statement: >-
   Pham argues that structuralism about organized social groups must let a
   group survive changes of structure as well as of membership, which a

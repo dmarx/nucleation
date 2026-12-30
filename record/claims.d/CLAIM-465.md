@@ -24,6 +24,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpgs4b8
 title: 'Flexibility needs release conditions'
+short_label: "Regimes need release"
 statement: >-
   An organization's flexibility among regimes depends on the conditions
   under which a regime gives up authority as well as those under which it

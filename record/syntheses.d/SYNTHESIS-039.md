@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpiwxet
 title: 'Stability of a regime does not entail viability'
+short_label: "Keeping self-governance"
 statement: >-
   Maintaining an effective regime and maintaining the capacity to govern
   among regimes are different achievements, since stability does not entail

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpyoyej
 title: 'Simulate the cubic–quintic complex Ginzburg–Landau equation, or read the numerical work it rests on, for the four tests its reading names'
+short_label: "Simulate Ginzburg–Landau"
 version: 1
 stage: idea
 delegation: agent

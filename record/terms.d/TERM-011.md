@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpa0fi1
 title: 'frame (inferred from evidence)'
+short_label: "Frame (inferred)"
 statement: >-
   frame, as inferred from evidence
 version: 1

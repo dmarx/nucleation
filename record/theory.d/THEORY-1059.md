@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5gi3u
 title: 'Synchrony restricts to quotient network dynamics'
+short_label: "Synchrony as a quotient"
 statement: >-
   The dynamics a coupled cell network admits, restricted to a robustly
   synchronous pattern, are dynamics admitted by a smaller quotient network

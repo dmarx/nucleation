@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp8z85
 title: 'Track the cutoff of an event-size distribution, and how it scales with system size, rather than its exponent, as a sign that a system is approaching a continuous transition, and compare it with the variance and autocorrelation warnings of critical slowing down'
+short_label: "Track the tail's cutoff"
 version: 2
 history:
 - version: 2

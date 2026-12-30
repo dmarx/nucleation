@@ -14,6 +14,7 @@ promote_when: >-
   component estimated, not shown by example. A demonstration on one model
   by pictures does not settle it.
 title: 'CycleGAN hides photo detail in faint map signals'
+short_label: "CycleGAN hides details"
 statement: >-
   A CycleGAN trained to translate aerial photographs to maps and back
   satisfies its cycle-consistency loss by encoding details of the photograph

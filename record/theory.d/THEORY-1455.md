@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz96qc
 title: 'Best-scored scaffold folded worst'
+short_label: "Off-target DNA misfolds"
 statement: >-
   Shirt-Ediss, Torelli and colleagues report that, for four DNA origami
   designs each folded from three scaffold sequences with fully complementary

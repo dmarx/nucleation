@@ -17,6 +17,11 @@ A space for ideas to crystalize amidst an ongoing philosophical inquiry.
 
 </div>
 
+## Querying the record
+
+[QUERYING.md](QUERYING.md) covers searching the record and walking its links
+from an agent or a script, including without access to the site.
+
 ## Citing this work
 
 If an idea here is useful to your own work, please cite it. GitHub's "Cite

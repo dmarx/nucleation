@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpq92r4
 title: 'Competence fixes readable, not answerable, queries'
+short_label: "Competence sets readouts"
 statement: >-
   Among agents matched in competence on a goal family, competence fixes
   which predictive and interventional queries can be read out of each agent

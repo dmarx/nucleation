@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp9u2cl
 title: 'Two identical unnumbered ballots in one tally'
+short_label: "Two identical ballots"
 statement: >-
   Two identical unnumbered ballots in one tally: two votes that no relation
   in the structure of the vote tells apart

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq1usu
 title: 'Same answers, different effects of answering'
+short_label: "Answering leaves marks"
 statement: >-
   Two organizations that give the same answers can differ in what answering
   does to them, so a response kernel that includes the organization's state

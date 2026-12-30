@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow005
 title: Decide whether the common-mode claim about checks should cover a shared
   observation map as well as shared dispositions to check
+short_label: "Widen common-mode claim?"
 stage: specified
 delegation: human
 method:

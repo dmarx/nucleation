@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpg9cvp
 title: 'In trained networks, how far do CKA and normalized Bures similarity disagree in ranking pairs of representations, and does the rank-dependent envelope between them matter in practice?'
+short_label: "CKA–Bures gap in nets?"
 version: 1
 tags:
 - representation-learning

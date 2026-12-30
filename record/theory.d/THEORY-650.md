@@ -17,6 +17,7 @@ promote_when: >-
   hospital that became a school, cannot settle it, since those are cases
   where the relativity to purpose is already agreed.
 title: 'Diachronic self-identity is level-relative'
+short_label: "Self-identity by level"
 statement: >-
   Whether a self at one time is the same as a self at another has an answer
   only relative to a level of abstraction fixed by the purpose of asking,

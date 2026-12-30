@@ -7,6 +7,7 @@ title: What object secures readiness again after each retuning, a family of dema
   specifications closed under the move from D to each alternative with readiness
   for the family required again from there, or a viability kernel defined recursively
   over sequences of changes, and do the two coincide?
+short_label: "Ready after each retune?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgvsgg
 title: 'Seed, organization and perspective persist apart'
+short_label: "Seed and group part ways"
 statement: >-
   Transmissible cultural structures can take part in the genesis of
   organizations by enabling relations and processes that would otherwise be

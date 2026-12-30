@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjuth9
 title: 'The smoothie'
+short_label: "The smoothie"
 statement: >-
   The smoothie: milk makes it better for a while and then worse, unless
   there is more of everything else

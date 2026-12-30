@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxiomw
 title: 'On tasks other than Jacobs and colleagues'' four-class vowel discrimination, do mixtures of experts trained on the error of a single expert chosen stochastically by the gate, or on the mixture''s negative log-likelihood, leave most experts with near-zero mixing proportions while matching the accuracy of a dense network of equal size?'
+short_label: "Do MoE gates go sparse?"
 version: 2
 history:
 - version: 2

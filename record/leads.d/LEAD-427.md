@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprx36p
 title: 'Compare arrangements matched in output, profit and satisfaction that differ in constitutional organization'
+short_label: "Vary firms' constitution"
 version: 1
 stage: idea
 method:

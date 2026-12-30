@@ -10,6 +10,7 @@ status_note: >-
   perdurants, so this placement rests on its one-line contrast between
   endurants and perdurants.
 title: 'A sustained feud is a long process, not an enduring individual, so it accumulates temporal parts and does not persist through change'
+short_label: "Feud as a process"
 statement: >-
   A sustained feud is a perdurant in Guizzardi's sense, like a war or a
   conversation: it is composed of temporal parts, its acts of violence and

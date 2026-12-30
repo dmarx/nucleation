@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxzls4
 title: 'Increasing returns lock in a random winner'
+short_label: "Lock-in of random winner"
 statement: >-
   In Arthur's model of two agent types arriving in random order, each
   adopting whichever of two technologies pays it more, with returns linear

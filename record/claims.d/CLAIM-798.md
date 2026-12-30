@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp526xr
 title: 'Active matter: weak analogy vs strong model'
+short_label: "Active matter: 2 senses"
 statement: >-
   Reading a network's representations as active matter splits into a weak
   analogy, that embeddings move collectively under optimization and noise

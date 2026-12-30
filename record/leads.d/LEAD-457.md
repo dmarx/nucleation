@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpmxfr1
 title: 'Find what Google''s reviews of repeated incidents and its cross-functional postmortem review produce: whether any finding or action reaches decisions above the teams'
+short_label: "Check Google's reviews"
 version: 1
 stage: idea
 delegation: agent

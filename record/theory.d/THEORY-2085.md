@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1xpyh
 title: 'Identity learning may proceed in phases'
+short_label: "Identity learning phases"
 statement: >-
   The owner hypothesizes that a text-to-image model learns a named identity
   in phases, from domination by biases carried by parts of the name, through

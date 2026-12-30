@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv65bg
 title: 'Chesson''s overlap is a cosine of niche vectors'
+short_label: "Niche overlap as cosine"
 statement: >-
   In the symmetric resource-competition class that MacArthur's
   consumer-resource model reduces to, Chesson's niche overlap is the cosine

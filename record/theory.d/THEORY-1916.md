@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp52xrv
 title: 'AI trial users became moral crumple zones'
+short_label: "AI testers bear blame"
 statement: >-
   Choroszewicz finds, from 2.5 years of ethnography of generative-AI tool
   trials in two Finnish public organizations, that test users were

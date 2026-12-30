@@ -10,6 +10,7 @@ promote_when: >-
   adverse selection or moral hazard, is not solved by the economic, control
   or online-learning approaches taken singly.
 title: 'Incentive design for returning agents is open'
+short_label: "Incentive design is open"
 statement: >-
   Ratliff, Dong, Sekar and Fiez hold that economics, control theory and
   online learning each solve only part of incentive design, so that

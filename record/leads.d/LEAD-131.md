@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpnflop
 title: 'Fix who bears the duty not to reproduce projections and which sense of organization the claim uses'
+short_label: "Who owes answerability?"
 version: 2
 history:
 - version: 2

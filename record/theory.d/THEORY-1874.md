@@ -14,6 +14,7 @@ promote_when: >-
   accuracy loss does not track singular-vector overlap once rank and norm
   are held fixed.
 title: 'Orthogonalising low-rank updates aids merging'
+short_label: "Orthogonalised updates"
 statement: >-
   Gargiulo et al.: for CLIP ViTs fully fine-tuned on 8 to 20 image tasks
   from one start, each layer's weight update is close to low-rank, merging

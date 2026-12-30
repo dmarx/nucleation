@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmppaeon
 title: 'Test the will-organization claim across realizers: interventions that block or restore the epistemic agent model with competing thoughts held fixed, reading Axelrod and colleagues first'
+short_label: "Test will-organization"
 version: 3
 history:
 - version: 2

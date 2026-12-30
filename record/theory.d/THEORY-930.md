@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5k950
 title: 'Nash clusters widest at intermediate strength'
+short_label: "Mid-strength Nash bulge"
 statement: >-
   In empirical games built from about a thousand sampled search agents in
   eight OpenSpiel board games, most on 3×3 or 4×4 boards, and in the

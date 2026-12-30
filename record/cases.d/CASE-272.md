@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp71zhd
 title: 'Modular-addition transformers over checkpoints'
+short_label: "Modular addition plan"
 statement: >-
   A proposed study: small transformers trained on modular addition, saved at
   many checkpoints, with the training kernel's eigenspaces and each layer's

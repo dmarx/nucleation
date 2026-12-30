@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpl6xq1
 title: Food and feed capture precedence alike
+short_label: "Food and feed as capture"
 statement: >-
   A food reformulated against sales and a feed ranked against engagement
   capture an organization's regulatory precedence by one mechanism, once

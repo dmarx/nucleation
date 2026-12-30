@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpv0eej
 title: 'Frankfurt''s unwilling addict'
+short_label: "The unwilling addict"
 statement: >-
   Frankfurt's unwilling addict: a man who has the desire to take the drug
   and the desire to refrain, wants the desire to refrain to be his will, and

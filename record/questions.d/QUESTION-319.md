@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6byb6
 title: 'Where an organization''s parts are related by transports established independently of the analysis, and those transports have nontrivial holonomy, is the holonomy an error the organization tends to remove, or a persistent feature it maintains, and does its pattern predict the organization''s response to intervention beyond what its pairwise relations and its dynamics predict?'
+short_label: "Do groups keep holonomy?"
 version: 1
 tags:
 - complex-systems

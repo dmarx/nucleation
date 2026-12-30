@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt51iu
 title: 'Recirculation lowers retrieval cost without adding independent evidence'
+short_label: "Reshares aren't evidence"
 statement: >-
   Repeated resharing makes an object easier to encounter, lowering the
   expected search before one of its copies is met (m/(c+1) for c copies

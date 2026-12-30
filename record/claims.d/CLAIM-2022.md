@@ -8,6 +8,7 @@ status_note: >-
   [CLAIM-1231](CLAIM-1231.md) holds only with its asymmetry moved inside each party
   ([ARG-340](../arguments.d/ARG-340.md)).
 title: 'A conflict can supply, inside each party, the norms by which its own continuation is judged'
+short_label: "Feuds judge peacemakers"
 statement: >-
   A sustained conflict can transform each party's norms of loyalty,
   justice and care into norms of the conflict, so that within each party

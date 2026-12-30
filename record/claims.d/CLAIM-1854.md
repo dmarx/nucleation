@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmgmr0
 title: 'With the data and the estimator fixed, changing the estimand changes the order of the optimal kernel bandwidth'
+short_label: "Estimand sets bandwidth"
 statement: >-
   For a kernel estimate with a second-order kernel under integrated
   squared error, the optimal bandwidth for the density is of order

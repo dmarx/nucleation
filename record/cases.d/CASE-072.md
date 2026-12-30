@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpxnd3y
 title: 'Hafez''s "Shirazi Turk" in English'
+short_label: "Hafez's Shirazi Turk"
 statement: >-
   Hafez's "Shirazi Turk" in English: one ungendered beloved rendered as a
   maid, as God and as a boy

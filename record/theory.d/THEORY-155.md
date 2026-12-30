@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0w0cu
 title: 'Bayesian iterated learning converges to the prior'
+short_label: "Bayes chains reach prior"
 statement: >-
   Iterated learning by Bayesian agents who sample from the posterior
   converges, in an ergodic chain, to the shared prior

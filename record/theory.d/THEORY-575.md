@@ -15,6 +15,7 @@ promote_when: >-
   or race can be read as a node cannot settle it; the paper already shows
   three, and accommodation is not support.
 title: 'Social groups are two kinds of thing'
+short_label: "Social groups: two kinds"
 statement: >-
   'Social group' names two kinds of thing: organized social groups, such as
   teams, courts and families, are structured wholes whose people occupy the

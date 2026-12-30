@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptvvja
 title: 'Run the study of project proposals through centralized review, translation support, protected exploration and distributed evaluation, in simulation with a hidden true value, with a fifth arm of standing budgets under centralized review and tasks in which novel inquiry is genuinely unhelpful'
+short_label: "Simulate proposal review"
 version: 2
 history:
 - version: 2

@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpb4dok
 title: 'Compensation can be the more faithful report'
+short_label: "Compensation as faithful"
 statement: >-
   Compensation is not only a re-performance notion: for a reader whose code
   gives the literal word a meaning the source lacked, the compensating

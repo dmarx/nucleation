@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvqsx2
 title: 'In-weights circuit scales the induction gradient'
+short_label: "Shortcut slows induction"
 statement: >-
   In Musat, Pimentel, Zucchet and Hofmann's two-layer attention-only
   transformer on in-context bigrams, once an in-weights circuit that maps

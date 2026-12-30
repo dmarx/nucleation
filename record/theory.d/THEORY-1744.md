@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp8127k
 title: 'Blackboard broadcast beats assigning subtasks'
+short_label: "Blackboard beats manager"
 statement: >-
   Salemi et al. report that, for LLM agents answering data-science questions
   over large file collections, a main agent that broadcasts requests to a

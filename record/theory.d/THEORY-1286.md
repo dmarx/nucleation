@@ -12,6 +12,7 @@ promote_when: >-
   it. What cannot settle it: redescription of a single episode in either
   vocabulary.
 title: 'Affect is reactivated, not transmitted'
+short_label: "Affect isn't transmitted"
 statement: >-
   Affect is not transmitted from one body or event to another; it is
   reactivated anew in each event, and bodies cued by the same event are

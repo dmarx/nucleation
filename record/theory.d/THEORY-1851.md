@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo6ipc
 title: 'New tech deepens racial hierarchies'
+short_label: "New tech deepens racism"
 statement: >-
   Benjamin argues that new technologies often reproduce and deepen existing
   racial hierarchies while promoted as more objective or progressive than

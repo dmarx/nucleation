@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpwpaqt
 title: 'Does an independent pooled analysis or large cohort of adult corticosteroid users, tested at least 24 hours after the last dose, reproduce the route ordering, the rise of adrenal suppression with dose and duration and a persisting fraction of about 15–25% weeks to months after stopping, and does a comparative trial show any withdrawal scheme effective or safe?'
+short_label: "Safe steroid withdrawal?"
 version: 3
 history:
 - version: 3

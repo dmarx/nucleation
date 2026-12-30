@@ -10,6 +10,7 @@ promote_when: >-
   authorized translation does (p.183). Whether the account of affordances
   is true is not what the title asserts and cannot settle it.
 title: 'Rietveld and Kiverstein hold that affordances are relations between aspects of the material environment and abilities available in a form of life'
+short_label: "Form-of-life affordances"
 statement: >-
   Rietveld and Kiverstein hold that affordances are relations between
   aspects of the material environment and the abilities available in a

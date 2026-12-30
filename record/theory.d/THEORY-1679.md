@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpdxfxs
 title: 'DSA bans dark patterns, needs a non-profiled feed'
+short_label: "DSA bans dark patterns"
 statement: >-
   The Digital Services Act forbids online platforms to design or operate
   interfaces that deceive, manipulate or otherwise materially distort users'

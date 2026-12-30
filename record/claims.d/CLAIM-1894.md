@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpf5keq
 title: "Display advertising ignores the creator's standing over which advertisers they platform"
+short_label: "Ads ignore creators' say"
 statement: >-
   Publisher-side display advertising and YouTube advertising share one
   structure: they use content creators as a medium for platforming

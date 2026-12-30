@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcg4uu
 title: 'Sloppiness and strata meet twice, part once'
+short_label: "Sloppy meets singular"
 statement: >-
   Sloppiness and singular strata meet in two places and part in one: a
   sloppy eigenvalue near a stratum measures the squared distance to it, and

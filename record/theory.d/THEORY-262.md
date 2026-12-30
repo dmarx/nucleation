@@ -17,6 +17,7 @@ promote_when: >-
   High C_N in recorded brains with no matched connectivity contrast
   cannot settle the connectivity clause.
 title: 'Complexity peaks with segregated integration'
+short_label: "Complexity peaks midway"
 statement: >-
   Neural complexity is low when a system's parts are independent or
   uniformly dependent and high when small subsets are nearly independent

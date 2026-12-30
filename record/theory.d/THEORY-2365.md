@@ -11,6 +11,7 @@ promote_when: >-
   restitution is the repair of shared worlds. Whether the account is right
   is not asserted.
 title: 'Imperial institutions sever people from their worlds, and unlearning imperialism means refusing that severance, not curating its results'
+short_label: "Empire severs worlds"
 statement: >-
   Azoulay argues that imperialism operates through a rupture, figured by the
   camera shutter, that separates people from the objects, documents and

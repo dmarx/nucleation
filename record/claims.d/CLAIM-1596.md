@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3vjy0
 title: 'Operationalizing a distinction frees its use from recalling why'
+short_label: "Encoding spares recall"
 statement: >-
   A distinction an inquiry discovers can persist as a note to be retrieved,
   as a procedure to be followed, or as relation types, dependency semantics

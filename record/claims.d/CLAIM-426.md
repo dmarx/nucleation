@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpqodkz
 title: 'Self-fulfilling judgements: visibility is evidence'
+short_label: "Self-fulfilling evidence"
 statement: >-
   Where a judgement's circulation helps bring about what it says, its
   visibility, repetition and attributed plurality are evidence about what it

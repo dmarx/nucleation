@@ -16,6 +16,7 @@ promote_when: >-
   model that fits functional connectivity without predicting a
   perturbation's effect out of sample.
 title: 'Brain states are metastable landscape dynamics'
+short_label: "Brain states metastable"
 statement: >-
   A brain state is better characterised by how its activity moves among a
   repertoire of weakly coupled metastable substates on a landscape

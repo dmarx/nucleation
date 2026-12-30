@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpw35n1
 title: 'Renderings need not be garblings of the source'
+short_label: "Incomparable renderings"
 statement: >-
   Where source and rendering are experiments about one common situation, a
   rendering that depends on the situation other than through the source is

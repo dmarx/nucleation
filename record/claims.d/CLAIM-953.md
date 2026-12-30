@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpocjfb
 title: 'Withdrawal point is a joint-state threshold'
+short_label: "When nuclei go it alone"
 statement: >-
   Where a nucleus forms fast only on a constraint that it produces once
   formed, and formation is cooperative enough that a founding is needed, the

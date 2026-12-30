@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpo70k5
 title: 'Four organizations crossing leverage and culture'
+short_label: "Leverage meets culture"
 statement: >-
   Four organizations alike in their members' flexibility, one member trained
   in each, crossing that member's leverage over the consequences colleagues

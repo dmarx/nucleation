@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpcdg8u
 title: 'Kernels constrain only rendering procedures'
+short_label: "Transport by kernels"
 statement: >-
   Directed transport between context-indexed judgement models keeps overlap
   consistency and global extendability under two sufficient conditions, but

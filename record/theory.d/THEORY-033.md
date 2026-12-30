@@ -16,6 +16,7 @@ promote_when: >-
   would a per-step progress law that keeps growing with B past the knee,
   such as log(1 + SNR).
 title: 'Noise scale tracks critical batch only roughly'
+short_label: "Critical batch estimate"
 statement: >-
   The measured noise scale B_simple tracks the critical batch size within
   about 10× on six of eight tasks and about 20× on two generative models, so

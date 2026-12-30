@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1xigl
 title: 'Anchoring secures what its reference is tied to'
+short_label: "An anchor's tie decides"
 statement: >-
   In any inquiry, anchoring is one mechanism, a fixed reference that each
   reconstruction is pulled toward, and what it secures is set by what the

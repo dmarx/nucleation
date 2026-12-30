@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6axop
 title: 'Creating a person neither benefits nor harms'
+short_label: "Existing is no benefit"
 statement: >-
   Narveson argues that creating a person neither benefits nor harms them,
   that the existence of people with good lives is normally good and a reason

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmr1t8
 title: 'Local accommodation amortizes arbitration'
+short_label: "Local accords cost less"
 statement: >-
   Learned local accommodation can reduce the amortized cost of recurrent
   arbitration: where a recurring conflict among an agent's processes admits

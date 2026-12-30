@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpi16kb
 title: 'The staging branch''s unstated requirement'
+short_label: "Staging branch surprise"
 statement: >-
   Building the record's staging branch found a requirement no one had
   stated: at the first promotion, merged by hand, the workflow that was to

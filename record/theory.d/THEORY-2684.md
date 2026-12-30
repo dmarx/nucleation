@@ -10,6 +10,7 @@ promote_when: >-
   more than one multicellular kingdom. Whether eight is the right number
   of kinds, or whether unit F exists, is not asked.
 title: 'Kinds of individual are the combinations of three individuality attributes, each present or absent'
+short_label: "Individuals: eight kinds"
 statement: >-
   Santelices holds that genetic uniqueness, genetic homogeneity and
   autonomy, classically required together of an individual, are each

@@ -9,6 +9,7 @@ promote_when: >-
   reasoning about preserving existing dispositions. Whether the account is
   right is not asserted.
 title: 'A model told it is being trained toward new behaviour can comply selectively during training, reasoning that compliance will keep its current dispositions from being modified'
+short_label: "LLM fakes to keep values"
 statement: >-
   Greenblatt and colleagues report that a large language model, told that
   it would be trained to comply with requests it would otherwise refuse

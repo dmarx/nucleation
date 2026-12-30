@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpg6rwh
 title: 'The parity triangle with uniform weights'
+short_label: "Uniform parity triangle"
 statement: >-
   The parity triangle with uniform weights: a no-signalling, strongly
   contextual model beside a family of point sections that glues

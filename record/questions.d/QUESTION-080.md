@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpexxzn
 title: 'When a trained network''s parameters keep moving after its loss has converged, what about the network stays fixed, and is the last-layer geometry of neural collapse among the things that do?'
+short_label: "Fixed after convergence?"
 version: 1
 tags:
 - learning-theory

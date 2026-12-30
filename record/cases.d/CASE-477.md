@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp1kjs3
 title: 'The ethical vampire'
+short_label: "The ethical vampire"
 version: 1
 standing: fictional
 kind: thought-experiment

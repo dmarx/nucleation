@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4sz5q
 title: 'Recorded with single units or dense bilateral prefrontal sampling in a no-report or task-irrelevant design, is a clearly seen image''s category present in prefrontal cortex while its identity and orientation, decodable posteriorly in the same subjects, are absent there with Bayesian support for the absence, and does prefrontal cortex stay silent at stimulus offset under an equally sensitive test?'
+short_label: "Does PFC code identity?"
 version: 1
 tags:
 - consciousness

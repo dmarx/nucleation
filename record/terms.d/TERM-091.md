@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpk6w4q
 title: 'relational vocabulary'
+short_label: "Relational vocabulary"
 statement: >-
   relational vocabulary, of a class of descriptions: the arities and kinds
   of relation it can state (pairwise or higher-order, among states or among

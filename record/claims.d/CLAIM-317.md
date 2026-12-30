@@ -27,6 +27,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp2zbbq
 title: 'Networked media collapse kept-apart audiences'
+short_label: "Media collapse audiences"
 statement: >-
   Self-presentations that differ by audience do no harm while the audiences
   are kept apart; people keep them apart and script the occasions where they

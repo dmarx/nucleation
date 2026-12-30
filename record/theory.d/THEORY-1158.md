@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy1s8c
 title: 'Holonomy path synchronization trails spectral'
+short_label: "Spectral beats holonomy"
 statement: >-
   On synchronization of S4 relations with outliers, an untrained mechanism
   that composes relations through third vertices gains 26–45 points over the

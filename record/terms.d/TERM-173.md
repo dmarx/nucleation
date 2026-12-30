@@ -19,6 +19,7 @@ line:
 - organizational-normativity
 - gamed-evaluators
 title: 'measurement naivety'
+short_label: "Measurement naivety"
 statement: >-
   measurement naivety: governing by a measure without an adequate account of
   how the measure relates to what it represents and of what using it to

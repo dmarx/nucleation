@@ -16,6 +16,7 @@ promote_when: >-
   pretuning before single-joint movements, which the account already
   rests on.
 title: 'Action is controlled via coordinative structures'
+short_label: "Movement by tuned units"
 statement: >-
   Coordinated action is controlled by tuning relatively autonomous
   coordinative structures, not by commanding muscles: a higher level

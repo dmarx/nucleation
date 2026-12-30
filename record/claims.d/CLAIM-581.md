@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq06t8
 title: 'Transition threshold is a pseudo-ultrametric'
+short_label: "Peak-cost ultrametric"
 statement: >-
   Under peak-capacity costs on reversible moves, the transition threshold
   between configurations is an extended pseudo-ultrametric, so identifying

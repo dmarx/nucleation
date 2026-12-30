@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp09i1b
 title: 'Polling can contradict the collective''s reasons'
+short_label: "Polls miss group reasons"
 statement: >-
   A collective's reasons need not be any of its members' reasons, so
   aggregating members' conclusions, as polling does, can yield verdicts the

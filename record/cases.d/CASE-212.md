@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpsbhp8
 title: 'Three demands and four configurations'
+short_label: "Pairs met, triple never"
 statement: >-
   Three demands and four configurations: each pair of demands is jointly met
   at some cost, the pairs enter the budgeted complex at budgets 1, 2 and 3,

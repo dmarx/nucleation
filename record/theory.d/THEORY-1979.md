@@ -11,6 +11,7 @@ promote_when: >-
   bargaining power and so the parties' incentives to invest in the
   relationship.
 title: 'Asset owners hold residual control rights'
+short_label: "Residual control rights"
 statement: >-
   When contracts are incomplete, the right to decide what the contract
   leaves out, the residual control right, belongs to the owner of the

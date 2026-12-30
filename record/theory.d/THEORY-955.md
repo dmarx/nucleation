@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg6v1v
 title: 'Sampling-time LoRA composition beats merging'
+short_label: "LoRAs better unmerged"
 statement: >-
   On 480 sets of two to five public LoRAs on two Stable Diffusion 1.5
   checkpoints, GPT-4V's paired judgements, averaged over both presentation

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpu48aw
 title: 'rivalry'
+short_label: "Rivalry"
 statement: >-
   rivalry, between two collectives, in the narrow sense set against
   retaliatory conflict and self-perpetuating feud: opposition maintained by

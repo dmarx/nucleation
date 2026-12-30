@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppx64t
 title: 'Exploitation can reveal tacit expectations'
+short_label: "Exploiting reveals terms"
 statement: >-
   Exploitation can expose, in the sense of reveal, the relied-upon
   expectations an implicit contract kept tacit: an asymmetric use of

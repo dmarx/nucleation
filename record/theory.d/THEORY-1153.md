@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptu082
 title: 'Audience additions are mostly system transfers'
+short_label: "Translators adapt units"
 statement: >-
   In the PETra corpus of English-source TED and Europarl translations, the
   additions for the target audience that a named-entity and null-alignment

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgx4tw
 title: 'Numerical range bounds rational functions'
+short_label: "Numerical range bounds"
 statement: >-
   The spectrum of a matrix bounds the norm of its rational functions up to a
   constant only if the matrix is diagonalisable, with the eigenvector

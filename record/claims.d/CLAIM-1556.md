@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2bm64
 title: "An interpretation's evidential, motivational, governance and reproductive fitness can diverge"
+short_label: "Fit beliefs can be false"
 version: 1
 role: thesis
 warrant: interpretive

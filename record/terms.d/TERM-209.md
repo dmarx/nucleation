@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpumegn
 title: 'level (of organization)'
+short_label: "Level (of organization)"
 statement: >-
   level (of organization), of a composite system: a grain at which the
   system is described as one perspective, with the concerns, action

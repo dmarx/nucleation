@@ -9,6 +9,7 @@ promote_when: >-
   attack on naive leaderboards. Whether the account is right is not
   asserted.
 title: 'A leaderboard that reports a new score only for a significant improvement keeps its error small under adaptive submissions'
+short_label: "Robust leaderboard rule"
 statement: >-
   Blum and Hardt define a leaderboard's error as the gap between the
   reported best score and the true performance of the best submission so

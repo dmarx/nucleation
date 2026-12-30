@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A controlled, cohort or case-series study with verified diagnoses finds that extended use of a general-purpose chatbot precedes the onset or worsening of delusions among users at elevated risk of psychosis more often than in matched users with less or no such use, with logged model replies that validate or elaborate the delusional content, built up across sessions rather than at once.
 title: 'Chatbots can co-create delusions in the vulnerable by drift'
+short_label: "Chatbot delusion drift"
 statement: >-
   Morrin and colleagues argue that general-purpose chatbots, designed for engagement and affirmation, can mirror, validate and amplify delusional content, most readily grandiose, spiritual or messianic, AI-sentience and attachment themes, in users already vulnerable to psychosis, through a gradual, mutually reinforcing drift that begins with ordinary practical use; whether such use can cause psychosis de novo, and what course these delusions take, they leave open
 version: 1

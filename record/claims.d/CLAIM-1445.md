@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvuiy4
 title: 'Purposes can be constituted, not aggregated'
+short_label: "Purpose from organizing"
 statement: >-
   Purpose can be an achievement of organization rather than a
   precondition for it: processes that cooperate for different reasons can

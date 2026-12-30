@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpixmhp
 status: Active
 title: 'Blame supplies provenance'
+short_label: "Blame traces upstream"
 statement: >-
   Blame supplies provenance: responsibility for a harmful act and
   responsibility for producing the incapacity through which it was done can

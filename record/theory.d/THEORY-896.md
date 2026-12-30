@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj4ciq
 title: 'Finite improvement iff ordinal potential exists'
+short_label: "When improving moves end"
 statement: >-
   A finite game in strategic form has the finite improvement property, every
   path of strict unilateral improvements being finite, exactly when it has a

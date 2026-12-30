@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp4sjw7
 title: 'Two people and an empty wallet'
+short_label: "Empty wallet prompts"
 statement: >-
   Two people, an empty wallet: shared complicity, normative authority, and
   an underspecified relation

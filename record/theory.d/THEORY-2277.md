@@ -12,6 +12,7 @@ promote_when: >-
   required for the gaze sentence, and evidence about sampling after
   recall or of disambiguating context is not what this title asserts.
 title: 'PTSD delays first gaze to background context'
+short_label: "PTSD delays context gaze"
 statement: >-
   Zidda and colleagues found that, freely viewing pictures in which a cue
   specific to their own trauma was set in a neutral background, 19

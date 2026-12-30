@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpl4czv
 title: 'LLM pipeline runs ML research end to end'
+short_label: "LLM runs ML research"
 statement: >-
   Lu et al. (2026) report an LLM pipeline that generates ML research ideas,
   runs the experiments and writes the paper

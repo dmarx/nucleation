@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpask80
 title: 'Criticality reshapes, not raises, computation'
+short_label: "Edge of chaos trade-offs"
 statement: >-
   Nearness to a dynamical transition changes what a system computes well
   rather than raising every computational ability: memory and separation,

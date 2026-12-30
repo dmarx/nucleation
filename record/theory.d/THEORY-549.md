@@ -16,6 +16,7 @@ promote_when: >-
   cannot settle it, since the criterion is defended by such examples and
   a doubter of Coincidence redescribes each one.
 title: 'Groups with same members can still be two'
+short_label: "Same members, two groups"
 statement: >-
   A structured group is not identical to its members: two groups of one kind
   can have the same members at every time and still be two, which theories

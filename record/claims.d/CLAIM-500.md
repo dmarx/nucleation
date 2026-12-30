@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp4u6xx
 title: 'Governance-induced frustration is not idle'
+short_label: "Governance can frustrate"
 statement: >-
   The governance-induced kind of frustration is not idle: some failures of
   an organization's actual updates to meet demands that an admissible update

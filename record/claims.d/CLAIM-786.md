@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm9ep1
 title: 'Building is a method of inquiry'
+short_label: "We inquire by building"
 statement: >-
   Building something is a method of inquiring into it: an artifact made to a
   specification drawn from a theory tests that theory, and its failures to

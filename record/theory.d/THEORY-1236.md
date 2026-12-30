@@ -15,6 +15,7 @@ promote_when: >-
   interventional test says they are not. Further toy trajectories, or the
   formalism's coherence, cannot settle it.
 title: 'Agency is relative to an observer''s prior'
+short_label: "Observer-relative agency"
 statement: >-
   Agency is relative to an observer: an identified system is an agent, for
   that observer, to the degree that a description of the function it

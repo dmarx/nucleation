@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpf0417
 title: 'Seeds are decided by what is forced at binding'
+short_label: "Binding decides seeds"
 statement: >-
   Whether a seed set helps or hurts is decided by what is forced when each
   component first becomes bound, not by what the constraints force in the

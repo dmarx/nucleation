@@ -35,6 +35,7 @@ promote_when: >-
   or the bare assertion that some system does or does not produce its
   own causes.
 title: 'Organizational closure differs from feedback'
+short_label: "Closure is not feedback"
 statement: >-
   Organizational closure is a circular organization of efficient causes by
   which a system produces the conditions of its own existence, distinct from

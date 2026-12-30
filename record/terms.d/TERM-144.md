@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpg1vx2
 title: 'Gibrat''s law'
+short_label: "Gibrat's law"
 statement: >-
   Gibrat's law, or the Gibrat principle: growth in proportion to current
   size, the rule, kept apart from the lognormal it gives without entry or a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3pe1j
 title: 'Standards bodies with and without revision'
+short_label: "Standards bodies"
 statement: >-
   A matched document comparison of public standards bodies with and without
   a standing mechanism to revise their governing standard — WHATWG against

@@ -11,6 +11,7 @@ promote_when: >-
   phase variability that does not grow with distance, and shows that trial
   averaging attenuates the distal response.
 title: 'Single-trial V1 responses are travelling waves'
+short_label: "V1 responses are waves"
 statement: >-
   Muller, Reynaud, Chavane and Destexhe show that in awake macaque V1 the
   evoked response to a small, brief stimulus is, on most single trials, a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyig9c
 title: 'Asgard ancestor was likely syntrophic'
+short_label: "Asgard needs partners"
 statement: >-
   On Imachi and colleagues' cultivation of Candidatus Prometheoarchaeum
   syntrophicum MK-D1, the first Asgard archaeon grown in the laboratory is a

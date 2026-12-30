@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphretn
 title: 'Read Hart, Shleifer and Vishny with Dorfman and Harel, Crewe, Cordelli and Burkhardt for whether privatization''s harm lies beyond what its measured performance shows'
+short_label: "Read privatization harms"
 version: 1
 stage: specified
 delegation: agent

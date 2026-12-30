@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxe8j8
 title: 'The legitimacy of authority can depend on recognizing standing, but standing does not depend on recognition by authority'
+short_label: "Standing isn't conferred"
 statement: >-
   Standing, a justified claim concerning another's conduct, cannot be
   reduced to successful conferral: an authority's legitimacy can depend on

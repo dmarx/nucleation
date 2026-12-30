@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyy261
 title: 'Chaos, criticality and cascades are distinct'
+short_label: "Chaos isn't criticality"
 statement: >-
   Chaos, criticality and a cascade through scales are distinct properties,
   and each can occur without either of the others; they meet only through

@@ -12,6 +12,7 @@ promote_when: >-
   Ahn's proposals and attributes them to him; whether they work is not
   what the title asserts.
 title: 'Automation leaves operators the hardest cases'
+short_label: "Ironies of automation"
 statement: >-
   Bainbridge's ironies of automation hold that automation takes the routine
   work and leaves the operator the atypical cases, recalls the operator at

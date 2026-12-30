@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpynb4z
 title: 'Anchored folds are stabler; distance costs'
+short_label: "Anchored DNA folds hold"
 statement: >-
   Majikes and colleagues find, in a single-fold DNA origami model measured
   by FRET melting with affine baseline correction, that closing a fold with

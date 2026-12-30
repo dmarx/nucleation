@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpiwm65
 title: 'Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation'
+short_label: "Work the membership case"
 version: 2
 history:
 - version: 2

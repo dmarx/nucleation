@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5b8ou
 title: 'Fiduciaries are exposed to moral blackmail'
+short_label: "Fiduciary blackmail"
 statement: >-
   Keller argues that a person can wrongfully place another under a genuine
   moral obligation, by changing her circumstances so that every alternative

@@ -7,6 +7,7 @@ status_note: >-
   A's report of GAO investigations of the F-35 program that A neither
   names nor links and the record has not registered; unverified.
 title: "F-35 sustainment and the government's dependence on its contractor"
+short_label: "F-35 sustainment"
 statement: >-
   The F-35 program, as A reports repeated Government Accountability Office
   investigations: the government's access to technical data, its

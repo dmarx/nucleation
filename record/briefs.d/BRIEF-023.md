@@ -2,6 +2,7 @@
 number: 23
 status: Active
 title: Review the notes the upkeep sweep removed
+short_label: "Review removed notes"
 slug: upkeep-notes-review
 summary: reviewing each dated note the upkeep sweep took off an entry, so that its
   content is accounted for, folded into the entry's prose, or rightly dropped ([ADR-200](../decisions.d/ADR-200.md))

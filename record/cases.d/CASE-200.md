@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0g3pa
 title: 'A transition reached by carry-over'
+short_label: "Transition by carry-over"
 statement: >-
   A transition that a budget reaches only by carry-over: a per-period budget
   of 1.0 holds either configuration at 0.7, the transition needs 1.3, and

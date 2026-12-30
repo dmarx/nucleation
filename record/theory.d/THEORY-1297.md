@@ -21,6 +21,7 @@ promote_when: >-
   smaller 30–50% figure for task-unrelated thought cannot settle it, because
   it does not tell deliberate daydreaming from loss of control.
 title: 'Mind-wandering takes half, not two-thirds, of time'
+short_label: "Mind adrift half of time"
 statement: >-
   Mind-wandering is a recurring loss of M-autonomy, the veto-centred ability
   to suspend or end one's own ongoing mental processes; on the figures

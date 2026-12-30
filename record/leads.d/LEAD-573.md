@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow047
 title: 'Choose among the placements of a feud filed against the feud-as-organization
   claim: relator, collective, perdurant or OntoClean''s rigid social whole'
+short_label: "What is a feud?"
 stage: specified
 delegation: human
 method:

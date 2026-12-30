@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp6hkf9
 title: 'Planner, value learner and demons in mazes'
+short_label: "Three agents in mazes"
 statement: >-
   Three tabular agents on twenty 8x8 gridworld mazes, a planner on a learned
   transition table, a goal-conditioned value learner and a bank of

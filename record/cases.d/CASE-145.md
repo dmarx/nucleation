@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp5xarm
 title: 'Perspective without collective agency'
+short_label: "Perspective, no agency"
 statement: >-
   Perspective without collective agency: populations given the same
   structured norms, categories or interpretive training, some interacting

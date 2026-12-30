@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdxhxm
 title: 'Symmetry fixes a subspace gradient descent keeps'
+short_label: "Symmetry-fixed subspace"
 statement: >-
   When a data distribution is unchanged by a group of orthogonal
   transformations under which a network is equivariant, the weights fixed by

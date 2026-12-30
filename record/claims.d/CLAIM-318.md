@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6eegl
 title: 'Exact symmetries are invertible transports'
+short_label: "Only relabellings invert"
 statement: >-
   Within a shared observational scenario, exact structure-preserving
   symmetries are the invertible members of a nested family of stochastic

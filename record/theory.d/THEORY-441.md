@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp58gih
 title: 'Problem of time doesn''t make change illusory'
+short_label: "Change survives GR"
 statement: >-
   In spatially compact vacuum general relativity the Hamiltonian vanishes,
   so time is represented by no flow on a symplectic space and change by no

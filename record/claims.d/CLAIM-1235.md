@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5ld2o
 title: 'Neither-permission-nor-evidence state absorbs'
+short_label: "Permit-evidence deadlock"
 statement: >-
   In a two-state model of one proposal, in which permission is granted only
   on the proposal's own evidence and evidence is produced only under

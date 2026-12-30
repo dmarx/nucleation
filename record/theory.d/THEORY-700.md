@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0xaeq
 title: 'Gaussian Granger causality is twice TE'
+short_label: "Gaussian Granger = 2 TE"
 statement: >-
   For jointly Gaussian stationary processes, Granger causality in Geweke's
   generalized-variance form is exactly twice the transfer entropy,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpzmzgz
 title: 'Deployable by a deadline is not what is held'
+short_label: "Held vs deployable"
 statement: >-
   What a system can deploy before a deadline is not what it has or knows it
   has: a search that fails by the deadline shows that the item is

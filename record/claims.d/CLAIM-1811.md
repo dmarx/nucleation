@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu774r
 title: 'Across organization, inquiry, representation, cooperation, authority, memory and governance, a system''s activity transforms the conditions of its later activity'
+short_label: "Acts shape later acts"
 statement: >-
   In organization, inquiry, representation, cooperation, authority,
   justice, memory, culture and governance, an organized system's activity

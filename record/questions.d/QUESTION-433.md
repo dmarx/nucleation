@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpec8ky
 title: 'Does an independent meta-analysis or large longitudinal study of procedural skill retention over months find a roughly linear decline of about 0.05 to 0.1 standard deviations a month, about half of training gains lost within six to fifteen months, and slower decline when intermittent practice other than an earlier retention test falls in the interval?'
+short_label: "Is skill decay linear?"
 version: 1
 tags:
 - learning-and-conditioning

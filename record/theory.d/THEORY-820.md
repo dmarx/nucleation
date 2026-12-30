@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpri29w
 title: 'Informational closure equals causal closure'
+short_label: "Info closure is causal"
 statement: >-
   For a stationary discrete-valued process X and any coarse-graining Z of
   its past, informational closure at every horizon is the same condition as

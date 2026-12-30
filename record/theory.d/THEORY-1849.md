@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpnydju
 title: 'Industrial society breeds democratic unfreedom'
+short_label: "Democratic unfreedom"
 statement: >-
   Farr reads Marcuse as holding that advanced industrial society sustains a
   democratic unfreedom in which domination takes the form of administration

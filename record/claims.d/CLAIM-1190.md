@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx0wv9
 title: 'Joint realizability is a third failure site'
+short_label: "Joint realizability"
 statement: >-
   Inquiry can fail at three sites, forming queries, producing answers and
   their joint realizability, and the third is not reducible to the first

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7y4mv
 title: 'The components of a reform can warrant different rates of change'
+short_label: "Reform at several speeds"
 statement: >-
   Whether reform should be incremental or rapid need not be decided for
   the whole: practices about to create hard-to-reverse dependencies or to

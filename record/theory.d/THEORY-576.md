@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplo7ui
 title: 'Bundled networks split Fiedler and spectral dims'
+short_label: "Fiedler vs spectral dims"
 statement: >-
   In a bundled network, one fiber graph attached at a single node to every
   node of a base graph, the low Laplacian spectrum is the base spectrum

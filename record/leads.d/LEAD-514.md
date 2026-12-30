@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpfcnjr
 title: 'Read the elaborated social identity model of crowds, for the owner''s claim that an undifferentiated police response produces the crowd it responds to'
+short_label: "Read on policing crowds"
 stage: specified
 delegation: agent
 method:

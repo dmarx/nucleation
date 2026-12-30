@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpfbbtg
 title: 'Does the conditional probability update for the spatial hypercube queueing model with server-specific service rates converge geometrically to the exact stationary distribution, and is a bound on how far the rates differ needed for it?'
+short_label: "Does hypercube converge?"
 version: 1
 tags:
 - operations-research

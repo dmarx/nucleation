@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7ch1y
 title: 'Urban renewal raised city income, value, size'
+short_label: "Urban renewal's gains"
 statement: >-
   Collins and Shester find that US cities whose states enabled federal urban
   renewal earlier received more renewal grants and, per $100 of grants per

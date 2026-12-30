@@ -37,6 +37,7 @@ promote_when: >-
 # The claim. Repeat it as the body's `# THEORY-824:` heading; the lint checks
 # that the two agree.
 title: 'Design-based identification rose fourfold'
+short_label: "Design-based economics"
 statement: >-
   Economics working papers increasingly back their claims with design-based
   identification: in NBER and CEPR working papers the share of claims

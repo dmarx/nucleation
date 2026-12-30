@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp4f2jr
 title: 'Refitting Tatel and Ackerman''s data by task'
+short_label: "Tatel skill decay refit"
 statement: >-
   Refitting Tatel and Ackerman's posted data by task type reproduces their
   headline slopes and finds accuracy declining by 0.16 SD a month on

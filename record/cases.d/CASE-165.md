@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmplcm41
 title: 'Dynamic beta–Bernoulli member feature model'
+short_label: "Member feature model"
 statement: >-
   A dynamic beta–Bernoulli latent-feature model of an organization's
   members: a finite Indian buffet prior over who holds which interpretive

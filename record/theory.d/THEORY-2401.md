@@ -11,6 +11,7 @@ promote_when: >-
   corrective statements and an end to the light and low-tar descriptors.
   Whether the account is right is not asserted.
 title: 'A federal court found the cigarette makers ran a decades-long fraud'
+short_label: "Cigarette makers' fraud"
 statement: >-
   Judge Kessler finds, for the District Court for the District of Columbia,
   that the major cigarette manufacturers and two industry organizations

@@ -4,13 +4,14 @@ status: Active
 formerly:
 - CLAIM-tmpm76n5
 title: 'Misunderstandings date relevance, not existence'
+short_label: "When ambiguity matters"
 statement: >-
   An ambiguity becomes consequential only when a case first gives its
   readings different consequences, so a misunderstanding dates the
   distinction's relevance rather than its existence, and clarifying it can
   coarsen as well as refine: readings found to agree on every case that
   matters are merged
-version: 3
+version: 4
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -25,6 +26,13 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-30'
+  note: >-
+    Section added on what two readings for LEAD-239 show against the claim:
+    Lakatos (NOTE-2606) and Shapiro and Roberts on open texture
+    (NOTE-2603). The statement is unchanged; whether to narrow it is the
+    owner's call.
 tags:
 - epistemology
 - individuation
@@ -100,3 +108,25 @@ parties' joint partition with the distinctions that cases have made
 consequential, in either direction. "Productive" then has a test borrowed
 from [CLAIM-762](CLAIM-762.md): the clarified partition is reused, and is closed under the
 parties' later dealings.
+
+## What the readings show against it
+
+[LEAD-239](../leads.d/LEAD-239.md) asked for this claim to be tested on worked cases. Three limits came of it,
+and none defeats it.
+
+- **A separating case can be met and passed over.** In Lakatos's history of Euler's
+  formula, authors who knew of solids that break it went on stating it for all
+  polyhedra. The case made the word's two readings matter only when someone took it
+  as a case the word had to cover ([LIT-4360](../literature.d/LIT-4360.md), pp. 238 n, 315 n, 324; [ARG-353](../arguments.d/ARG-353.md),
+  Rejected). So the first clause dates relevance by the first case *taken up*, not the
+  first met.
+- **There may be no earlier readings to separate.** Where a word has open texture, its
+  use simply gives out at an unforeseen case ([LIT-4364](../literature.d/LIT-4364.md), p. 190). That is the
+  second origin above, without the two readings the first section starts from.
+- **Clarifying can replace.** The concepts Lakatos's proofs leave behind neither
+  refine the old one nor merge its readings; they cut across it (pp. 319–320). The
+  second section's two directions are not the only ones.
+
+The wording is the assistant's (Claude, in this session).
+
+<!-- pattern-ok-file: retired-citations ARG-353 — Rejected; the inference to this claim that fails, cited as such -->

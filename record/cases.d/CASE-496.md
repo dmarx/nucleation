@@ -10,6 +10,7 @@ status_note: >-
   release is the assistant's reading of the mechanism A names, to be
   checked when the paper is read.
 title: "Mississippi's per-diem private prisons and the conduct violations that lengthen stays"
+short_label: "Mississippi prison stays"
 statement: >-
   In Mississippi, as A reports Mukherjee (2021), people held in privately
   operated prisons paid per occupied bed served about 90 more days (4.8%

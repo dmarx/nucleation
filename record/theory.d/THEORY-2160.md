@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpr9w2r
 title: 'LLC plateaus divide training into stages'
+short_label: "LLC plateaus mark stages"
 statement: >-
   Hoogland and colleagues find that in a two-layer attention-only language
   transformer of about 3.4 million parameters and a two-layer in-context

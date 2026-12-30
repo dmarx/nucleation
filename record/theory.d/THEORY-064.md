@@ -23,6 +23,7 @@ promote_when: >-
   body-ownership illusions, which show that the self-model can be
   manipulated but not that it is all there is.
 title: 'Self is an unrecognised self-model''s content'
+short_label: "Self is a self-model"
 statement: >-
   What is experienced as a self is the content of a self-model the system
   cannot recognise as a model, and nothing beyond such models is a self

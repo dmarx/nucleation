@@ -11,6 +11,7 @@ promote_when: >-
   model distilled from a stronger teacher from the same base ahead at
   every k.
 title: 'RLVR sharpens sampling, doesn''t expand reasoning'
+short_label: "RLVR sharpens sampling"
 statement: >-
   Yue and colleagues find that RLVR-trained language models beat their base
   models in pass@k at small k but are overtaken by them as k grows into the

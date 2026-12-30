@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphnbs9
 title: 'Hint-seeking falls as the agent learns'
+short_label: "Learning cuts hint use"
 statement: >-
   Smith, Friston and Whyte show, in a tutorial simulation of an
   explore–exploit task with a costly hint, that an active-inference agent

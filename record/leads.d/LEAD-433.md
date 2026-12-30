@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpvv4uv
 title: 'Test whether commercially supported questions gain investigative attention out of proportion to their independently assessed importance'
+short_label: "Test paid-for questions"
 version: 1
 stage: idea
 method:

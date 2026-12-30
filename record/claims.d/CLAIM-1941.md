@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3zk35
 title: 'A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it'
+short_label: "Coercion punishes candor"
 statement: >-
   Where endorsement is earned, as in an open-source white-hat community, a
   member gains standing by exposing a failure of the organization, so the

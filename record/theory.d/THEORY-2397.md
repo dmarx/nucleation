@@ -11,6 +11,7 @@ promote_when: >-
   most important and least studied, and that prepotent AI is the central
   hazard. Whether the account is right is not asserted.
 title: 'Existential safety research is organized by delegation between humans and AI systems, and multi-multi delegation is most neglected'
+short_label: "AI safety by delegation"
 statement: >-
   Critch and Krueger propose organizing research on AI existential safety by
   the delegation relation between humans and AI systems, in four cases (one

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4rtpa
 title: 'Budget filtrations: neither fixes the other'
+short_label: "Fit and reach by budget"
 statement: >-
   The resource-indexed compatibility filtration and the resource-indexed
   reachability filtration of one architecture both grow with the budget and

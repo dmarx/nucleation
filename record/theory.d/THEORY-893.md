@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0bbxk
 title: 'Wanting can rise without liking'
+short_label: "Wanting without liking"
 statement: >-
   Reward has separable components: 'liking', its hedonic impact, measurable
   without report by orofacial taste reactivity in humans, apes, monkeys and

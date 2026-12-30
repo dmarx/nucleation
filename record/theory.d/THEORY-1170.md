@@ -8,6 +8,7 @@ promote_when: >-
   refuted by a map some non-contextual adaptive hom model induces and no
   adaptive procedure does.
 title: 'Classical adaptive maps are non-contextual models'
+short_label: "Adaptive classical maps"
 statement: >-
   A convex map between two scenarios' model sets is induced by a classical
   adaptive procedure exactly when some non-contextual model of the

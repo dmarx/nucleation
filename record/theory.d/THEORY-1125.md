@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2fevr
 title: 'Causal IB optimum is the causal macrovariables'
+short_label: "Causal IB optimum"
 statement: >-
   For discrete X and Y, with an intervention on a variable abstraction T of
   X defined as the mixture of interventions on X weighted by Bayes inversion

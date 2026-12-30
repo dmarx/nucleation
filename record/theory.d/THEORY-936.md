@@ -13,6 +13,7 @@ promote_when: >-
   Claims that chaos is typical of multi-agent learning in general are
   wider than this and are neither promoted nor refuted by it.
 title: 'Softmax RPS learners show Hamiltonian chaos'
+short_label: "Chaotic softmax learners"
 statement: >-
   In two-agent rock–scissors–paper played by softmax reinforcement learners,
   nonzero tie rewards give quasiperiodic tori and Hamiltonian chaos without

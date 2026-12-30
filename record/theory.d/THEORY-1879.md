@@ -13,6 +13,7 @@ promote_when: >-
   other merging methods would not settle it, since the title asserts
   them for task arithmetic only.
 title: 'Low-variance LoRA projections reduce merge loss'
+short_label: "Low-variance LoRAs merge"
 statement: >-
   Merged LoRA models lose accuracy because each task's low-rank update
   shifts the layer outputs on the other tasks' inputs, and constraining each

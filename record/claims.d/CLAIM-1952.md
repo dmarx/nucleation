@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp748ib
 title: 'What a corrective capacity is made of does not settle whether it ought to be kept'
+short_label: "Mechanism proves no duty"
 statement: >-
   Constructions that show what an organization's corrective capacity
   consists in, and what it costs to keep, are equally to be expected

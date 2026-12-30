@@ -22,6 +22,7 @@ promote_when: >-
   term. More embeddings that look right, or classification examples, cannot
   settle it.
 title: 'Diffusion maps can recover Laplace–Beltrami'
+short_label: "Laplacian from diffusion"
 statement: >-
   From a symmetric, positivity-preserving, positive semi-definite affinity,
   the normalized Markov operator is conjugate to a symmetric one, so its

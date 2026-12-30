@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpx6akp
 title: 'Fidelity preserves interpretation dynamics'
+short_label: "Fidelity keeps dynamics"
 statement: >-
   Pragmatic fidelity requires preserving the dynamics of interpretation, not
   only final judgements: a good transport approximately intertwines source

@@ -18,6 +18,7 @@ promote_when: >-
   and nor can further reports that ripples co-occur in the LFP, since that
   much was known before LIT-633.
 title: 'Distant co-ripples carry forebrain coordination'
+short_label: "Co-ripples link regions"
 statement: >-
   Long-range coordination in the human forebrain is carried by brief ripples
   that co-occur at distant sites: during them neurons co-fire more whatever

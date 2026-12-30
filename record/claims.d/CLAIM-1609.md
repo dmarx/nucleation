@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpun9gw
 title: 'A grammar amendment can move the inquiry frontier'
+short_label: "Schema shapes questions"
 statement: >-
   Amending a governed record's grammar, by adding a relation, field or
   scheme that carries a distinction, can move the record keeper's inquiry

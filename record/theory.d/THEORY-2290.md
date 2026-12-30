@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpfysqg
 title: 'Weight rescaling aids ResNet fine-tuning'
+short_label: "Rescaling helps ResNets"
 statement: >-
   Lippl and Lindsey find that rescaling a pretrained ResNet's weights by a
   factor below one before fine-tuning improves fine-tuning on small image

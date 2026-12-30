@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptjiep
 title: 'Transcoders match SAEs on sparsity and clarity'
+short_label: "Transcoders match SAEs"
 statement: >-
   On one MLP layer each of GPT2-small, Pythia-410M and Pythia-1.4B,
   transcoders trained to imitate the MLP lay on or above the sparsity–loss

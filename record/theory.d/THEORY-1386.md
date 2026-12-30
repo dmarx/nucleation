@@ -11,6 +11,7 @@ promote_when: >-
   barrier within stated error; and that a stack designed with ascending
   barriers folds in that order in a physical prototype.
 title: 'Neural net inverse-designs Kresling energy curves'
+short_label: "Neural Kresling design"
 statement: >-
   A neural network trained only on the equilibrium and energy conditions of
   a truss model of conical Kresling origami recovers its energy curve and

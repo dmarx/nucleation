@@ -4,11 +4,12 @@ status: Active
 formerly:
 - CLAIM-tmpdj0qe
 title: 'Addressability, not storage, anchors'
+short_label: "Addresses make anchors"
 statement: >-
   Storage is not anchoring, addressability is: a structure that is kept but
   cannot be pointed at part by part does not stop re-derivation, and the
   same content becomes an anchor once its parts get addresses
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-29'
@@ -21,6 +22,11 @@ history:
 - version: 5
   date: '2026-12-07'
   note: status
+- version: 6
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -43,12 +49,12 @@ answers:
 rests_on:
 - CLAIM-177
 summary: >-
-  An answer to [QUESTION-038](../questions.d/QUESTION-038.md), proposed by the assistant on 2026-10-11
-  and filed at the owner's request. The evidence is in the record
-  already: the two shared transcripts persisted throughout, and ideas
-  were re-derived inside them anyway. Their moves became citable only
-  when the workbench reconstructions gave each turn a label. Two
-  exchanges, and the comparison is not controlled, so Proposed.
+  An answer to [QUESTION-038](../questions.d/QUESTION-038.md), proposed by
+  the assistant on 2026-10-11 and filed at the owner's request. The evidence
+  is in the record already: the two shared transcripts persisted throughout,
+  and ideas were re-derived inside them anyway. Their moves became citable
+  only when the workbench reconstructions gave each turn a label. Two
+  exchanges, and the comparison is not controlled.
 complements:
 - CLAIM-303
 - CLAIM-185

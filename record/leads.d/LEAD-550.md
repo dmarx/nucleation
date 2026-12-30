@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the shared-maintenance claim's title and step 4 are
   revised to name local-coupling perturbation as a second maintenance-provenance
   test
+short_label: "Retitle maintenance?"
 stage: specified
 delegation: human
 method:

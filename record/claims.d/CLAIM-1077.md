@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd6gon
 title: 'Audit tolerates compromise by count per task'
+short_label: "Audit fails task by task"
 statement: >-
   In a simulated federated learner, role-limited audit by a pool of
   evaluators tolerates compromised evaluators task by task, by their number

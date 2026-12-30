@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmph4ds5
 title: 'Discredited instrument, same mean'
+short_label: "Discredited instrument"
 statement: >-
   The discredited instrument and the second population: two pairs of
   readings with the same mean that the mean cannot tell apart once one

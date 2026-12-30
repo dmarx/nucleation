@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv6eti
 title: 'The model''s narrative priors can be the dyad''s attractor'
+short_label: "LLM priors set delusions"
 statement: >-
   In extended conversation between a user and a language model, the
   attractor of iterated reconstruction can be set by the model's own

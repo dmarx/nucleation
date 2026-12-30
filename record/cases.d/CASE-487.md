@@ -8,6 +8,7 @@ status_note: >-
   ([LIT-3933](../literature.d/LIT-3933.md), [LIT-3883](../literature.d/LIT-3883.md)); every fact here is unverified until they
   are read.
 title: 'Credit rating agencies under issuer-pays and regulatory reliance'
+short_label: "Issuer-paid ratings"
 statement: >-
   Credit rating agencies before the 2008 financial crisis, as A reports
   White (2010) and Pagano and Volpin (2010): regulators wrote ratings into

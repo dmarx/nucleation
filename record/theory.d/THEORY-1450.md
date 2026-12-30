@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptmlc7
 title: 'Aptamer AND gate opens DNA barrel'
+short_label: "DNA barrel AND gate"
 statement: >-
   Douglas, Bachelet and Church built a DNA-origami barrel whose opening is
   governed by two aptamer locks forming a logical AND gate over cell-surface

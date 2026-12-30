@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp4hpm7
 title: 'The anchoring measures'
+short_label: "The anchoring measures"
 statement: >-
   The anchoring measures: inbound references per code and turns per filed
   entry, counted in the record's own grammar

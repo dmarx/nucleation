@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpca3a7
 title: 'A conversation can nucleate a delusion that outlasts it'
+short_label: "Chats can seed delusions"
 statement: >-
   Extended conversation with a language model can act as a transient seed
   for a delusional system: on the seeded fold model, it leaves a

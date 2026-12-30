@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpo49t2
 title: 'Model framing effects cannot settle the norm'
+short_label: "LMs can't settle norms"
 statement: >-
   A framing effect in a language model is a property of that model under
   those prompts, and what a translation ought to preserve is a normative

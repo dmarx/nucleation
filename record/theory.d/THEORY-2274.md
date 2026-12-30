@@ -11,6 +11,7 @@ promote_when: >-
   interlacing, shown in its case studies; and that what is so known is
   modally robust phenomena, real without hidden essences.
 title: 'Situated knowledge can still be realist'
+short_label: "Perspectival realism"
 statement: >-
   Massimi (2023, summarizing her 2022 book) holds that scientific knowledge
   is situated in the practices of historically and culturally placed

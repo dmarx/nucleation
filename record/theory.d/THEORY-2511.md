@@ -10,6 +10,7 @@ promote_when: >-
   is what closes the loop without regress. Whether the account is right
   is not asserted.
 title: 'A cell''s self-manufacture closes through three reciprocally dependent kinds of cause, one of them uncatalysed self-assembly'
+short_label: "Closure by self-assembly"
 statement: >-
   Hofmeyr proposes a fabrication-assembly model of the
   self-manufacturing cell in which three classes of efficient cause

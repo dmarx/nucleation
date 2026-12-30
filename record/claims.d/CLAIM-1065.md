@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbt43r
 title: 'Asking permission is resource bounded'
+short_label: "Asking permission costs"
 statement: >-
   Asking permission is resource bounded, and its boundedness connects the
   record's account of inquiry under deadlines directly to its legibility

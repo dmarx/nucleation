@@ -28,6 +28,7 @@ promote_when: "Three results, none of which the source supplies. First, end-to-e
 # The claim. Repeat it as the body's `# THEORY-828:` heading; the lint checks
 # that the two agree.
 title: 'Weight averaging moves fine-tunes inward'
+short_label: "Averaging weights inward"
 statement: >-
   Fine-tuning from one pretrained model typically lands near the edge of a
   task-specific low-loss region in weight space that contains the convex

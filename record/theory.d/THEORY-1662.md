@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp82z5p
 title: 'Brain sickness responses are pathogen-specific'
+short_label: "Sickness by pathogen"
 statement: >-
   Sullivan, Dulac and colleagues (2025, preprint) report that in mice
   sterile immune challenges modelling bacterial, viral, parasitic, allergic

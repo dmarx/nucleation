@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa54f5
 title: 'Google must share search data, not models'
+short_label: "Google must share data"
 statement: >-
   Where a general-search monopoly was kept by exclusive distribution deals,
   the court in United States v. Google treated the user-interaction data

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd58qg
 title: 'Operational standing can be acquired by repetition alone, and settles nothing about normative standing'
+short_label: "Standing by repetition"
 statement: >-
   A participant can acquire operational standing with no agreement and no
   designed priority rule, through repeated activity alone: a regularity

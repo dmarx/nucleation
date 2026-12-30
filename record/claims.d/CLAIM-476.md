@@ -20,6 +20,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpl228b
 title: 'Luria constitutes its record''s objects'
+short_label: "Luria makes its objects"
 statement: >-
   Beyond what it does operationally, luria is an apparatus in Barad's
   constitutive sense for the objects of a record, and only for them: the

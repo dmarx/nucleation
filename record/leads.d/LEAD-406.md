@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp85ihs
 title: 'Price representational amendments by the experimental and developmental opportunities they open'
+short_label: "Price schema amendments"
 stage: idea
 delegation: agent
 urgency: medium

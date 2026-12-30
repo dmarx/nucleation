@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbbjw4
 title: 'Communicative objects need no global reading'
+short_label: "No single reading needed"
 statement: >-
   A communicative object is a context-indexed system of empirical
   constraints over a cover of contexts, and these need not extend to one

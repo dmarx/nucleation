@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbwst7
 title: 'Order effects do not prove nonclassicality'
+short_label: "Classical order effects"
 statement: >-
   Context-sensitive interpretation, order effects and noncommuting framing
   operations do not by themselves establish nonclassical probability or

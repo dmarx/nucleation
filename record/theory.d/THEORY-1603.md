@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjhhqr
 title: 'People seek positive identity via comparison'
+short_label: "Positive social identity"
 statement: >-
   Scheepers and Ellemers present social identity theory: social identity is
   the part of the self-concept that derives from group membership together

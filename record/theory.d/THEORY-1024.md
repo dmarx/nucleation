@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpg87ki
 title: 'Causal tracing barely predicts editing success'
+short_label: "Tracing vs edit success"
 statement: >-
   In GPT-J, for 652 CounterFact facts the model knows, the per-fact
   causal-tracing effect at an MLP layer adds at most 3.2 points of explained

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp567bi
 title: 'MEDVOC: a vocabulary adapted to the task for medical summarization'
+short_label: "MEDVOC summarization"
 statement: >-
   Balde, Roy, Mondal and Ganguly (IJCAI 2024), as A reports them, adapt the
   vocabulary of a pretrained summarizer (BART, PEGASUS, BertSumAbs) when it

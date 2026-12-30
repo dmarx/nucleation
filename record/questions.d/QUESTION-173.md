@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpyem0w
 title: 'Does the free-riding structure of truth-and-obstinacy debate survive with more than two debaters or with strategies richer than fixed, memoryless premise and conclusion rules?'
+short_label: "Free-riding in debates?"
 version: 1
 tags:
 - epistemology

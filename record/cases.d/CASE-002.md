@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp2knax
 title: 'Northstar classification'
+short_label: "Northstar classification"
 statement: >-
   Northstar classification: who decides an incident is severe
 version: 1

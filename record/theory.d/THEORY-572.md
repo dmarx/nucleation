@@ -14,6 +14,7 @@ promote_when: >-
   questions of conceptual scope, or if the controversies mostly turned on
   repeatability. General arguments about similarity cannot settle it.
 title: 'Replication can''t delineate an unclear effect'
+short_label: "Errors delineate effects"
 statement: >-
   Where an effect is not yet well conceptualised, replication cannot say
   which effect exists: direct replication bears on random error, conceptual

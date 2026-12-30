@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0aeng
 title: 'An alternative that cannot be reached within budget is no exit'
+short_label: "Unreachable exit is none"
 statement: >-
   Justified withdrawal from an arrangement needs an alternative the
   dependent can reach from where it is, not only one it could sustain once

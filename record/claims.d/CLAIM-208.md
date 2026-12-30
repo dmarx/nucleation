@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6zbr9
 title: 'Compositional criterion cannot fail'
+short_label: "Drift bounds can't fail"
 statement: >-
   The compositional predictions are upper bounds whose constants cannot be
   estimated from serial-reproduction data in a metric fixed beforehand, so

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxeq6j
 title: 'Traceability does not settle fair attribution'
+short_label: "Traceable isn't culpable"
 statement: >-
   Traceability does not settle fair attribution: a record can identify
   exactly which agent approved an outcome while leaving open whether that

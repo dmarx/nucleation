@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplfcq4
 title: 'Influence on a person comes in three orders, on what they do, on which influences become effective, and on how their susceptibility develops, and education differs from indoctrination by whether it develops the capacity to contest what it installs'
+short_label: "Influence has 3 orders"
 statement: >-
   Influence on a person can be first-order, changing what they do, second-
   order, changing which influences become effective on them, or

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp1dc6w
 title: 'Does an independent pre-registered replication, by a team other than the authors, of Shah, Mullainathan and Shafir''s Angry Blueberries or a Family Feud borrowing experiment find that poor-budget players borrow a larger share of their budget than rich-budget players and score lower with interest-bearing borrowing than without, while rich-budget players do not, and that poor-budget players spend longer aiming each shot?'
+short_label: "Does scarcity spur debt?"
 version: 2
 history:
 - version: 2

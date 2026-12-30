@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprekhn
 title: 'Read the works on bidirectional violence'
+short_label: "Read on mutual violence"
 version: 1
 stage: idea
 delegation: agent

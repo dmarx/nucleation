@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbhjiw
 title: 'If-then plans outperform mere scheduling'
+short_label: "Plan format effect sizes"
 statement: >-
   Between tests, uncorrected for publication bias, implementation intentions
   in the contingent if-then format had larger effects than plans that

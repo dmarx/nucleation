@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6h1sd
 title: 'Past centrality raises closure to influence'
+short_label: "Influence closes minds"
 statement: >-
   In Friedkin, Jia and Bullo's study of 30 four-person student groups
   discussing 15 choice dilemmas, a member's self-reported closure to

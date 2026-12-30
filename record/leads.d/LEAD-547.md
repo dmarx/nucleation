@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow021
 title: Decide whether the no-universal-memory-schema argument rests on the
   two information-bottleneck non-nesting claims as premises of its first step
+short_label: "Add bottleneck premises?"
 stage: specified
 delegation: human
 method:

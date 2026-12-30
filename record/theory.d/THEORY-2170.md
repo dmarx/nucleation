@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcij35
 title: 'One update step leaves a spiked weight bulk'
+short_label: "One step spikes weights"
 statement: >-
   Dandi, Pesce, Cui, Krzakala, Lu and Loureiro prove that after one
   maximal-update gradient step on Gaussian single-index data a two-layer

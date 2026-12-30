@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5ac00
 title: 'Recursive training loses tails and collapses'
+short_label: "Model collapse"
 statement: >-
   Shumailov et al. show that when each generation of a generative model is
   trained only on samples from the previous generation, finite-sample,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1p6ly
 title: 'Counterfactual baseline credits each agent'
+short_label: "Counterfactual baseline"
 statement: >-
   In a cooperative stochastic game with decentralised actors and a
   centralised critic, a baseline for each agent that averages the critic's

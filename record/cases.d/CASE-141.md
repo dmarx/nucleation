@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpa0raf
 title: 'The label that confirms itself'
+short_label: "Self-confirming label"
 statement: >-
   The label that confirms itself: a pupil wrongly labelled disruptive is
   watched more closely, ordinary conduct is read as misconduct, the pupil's

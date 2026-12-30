@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpez9d2
 title: 'Promote the topics to a TOPIC scheme with broader, differentiated-from and related relations, the vocabulary derived from it'
+short_label: "Add a TOPIC scheme"
 version: 1
 stage: idea
 method:

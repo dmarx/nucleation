@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpfvaag
 title: 'Domain data at the end lifts knowledge and math'
+short_label: "Late domain data helps"
 statement: >-
   Blakeney and colleagues find that a 7B language model trained for one
   trillion tokens scores higher on knowledge, math and code benchmarks when

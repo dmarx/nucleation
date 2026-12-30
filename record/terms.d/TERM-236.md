@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpoqhbf
 title: 'developmental interaction matrix'
+short_label: "Developmental matrix"
 statement: >-
   For a learner in organization z, the directed, state- and budget-
   dependent array G_z(a, p) = C_z(p; τ) − C_{z_a}(p; τ), where C_z(p; τ)

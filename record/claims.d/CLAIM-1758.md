@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpguak2
 title: 'Where developmental returns are diminishing given what has been observed, one-step valuation loses at most a factor 1−1/e against full foresight, and where they increase the loss is unbounded'
+short_label: "Greedy learning's limits"
 statement: >-
   If the value of a learner's acquisitions is adaptive monotone and
   adaptive submodular with respect to its prior, a learner that predicts

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0yhlm
 title: 'Luria is an apparatus for a record''s objects'
+short_label: "Luria as apparatus"
 statement: >-
   Luria is an apparatus for a record's objects in the operational sense:
   through its schemes, vocabularies, validators and generated views it

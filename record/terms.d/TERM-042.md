@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpgok7x
 title: 'communicative object (constraint system)'
+short_label: "Act as constraint system"
 statement: >-
   communicative object, as a context-indexed system of empirical constraints
   over a cover

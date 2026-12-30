@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr7v4j
 title: 'Barrier set by width, group and path family'
+short_label: "Width, path set barriers"
 statement: >-
   In small ReLU networks the barrier that survives alignment is set by
   width, by the group quotiented and by the path family, and does not sort

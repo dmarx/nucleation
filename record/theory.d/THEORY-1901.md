@@ -14,6 +14,7 @@ promote_when: >-
   whether overlap causes merge loss would bear on the paper's reading,
   not on the title.
 title: 'Domain fine-tunes share more singular subspace'
+short_label: "Domains share subspaces"
 statement: >-
   CLIP image encoders fine-tuned on different domains of one classification
   task have more overlapping task-matrix singular subspaces than encoders

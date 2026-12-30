@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcd7cz
 title: 'Music and sight sync different dance movements'
+short_label: "Dancers sync two ways"
 statement: >-
   In dyads of untrained dancers facing each other, shared music and visual
   contact each raised interpersonal movement synchrony, with no interaction

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmrtjn
 title: "Affective costs can put contestation out of a member's reach without changing its merits"
+short_label: "Strain silences dissent"
 version: 2
 history:
 - version: 2

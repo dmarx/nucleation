@@ -15,6 +15,7 @@ promote_when: >-
   one judge, single-turn benchmarks, or the authors' own configuration on
   further traits do not settle it.
 title: 'KV cache reuse erodes multi-turn steering'
+short_label: "KV cache erodes steering"
 statement: >-
   On Kang and colleagues, residual-stream persona steering loses coherence
   over multi-turn dialogue partly because steered token states written to

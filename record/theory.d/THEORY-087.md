@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzelk0
 title: 'Singular models pay λ log n, below d/2'
+short_label: "Singular model penalty"
 statement: >-
   The Bayesian complexity penalty grows as (d/2) log n in a regular model,
   where the curvature at the optimum sets the Occam factor, and as λ log n

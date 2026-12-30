@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpav9bi
 title: 'A transfer of care to a more competent carer can lose a good the relationship''s history constitutes'
+short_label: "Carers aren't fungible"
 statement: >-
   Two carers need not be interchangeable even where one is the more
   competent: where an existing relationship of care has a history that is

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8haei
 title: 'A portfolio served from one preparation is what makes interrogation strategic'
+short_label: "Query game via portfolio"
 statement: >-
   The condition under which interrogating a producer is a genuine game,
   that one preparation fixed before a request arrives must serve several

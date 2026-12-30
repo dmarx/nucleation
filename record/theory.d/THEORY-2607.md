@@ -11,6 +11,7 @@ promote_when: >-
   the lesion half, the same reduction in a further amygdala-lesion
   patient or group.
 title: 'Lorazepam and amygdala lesions reduce loss-adaptive caution in a human approach-avoidance conflict task'
+short_label: "Lorazepam lowers caution"
 version: 1
 warrant: empirical
 defeated_if: >-

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp416y5
 title: 'Where does the criterion that a faithful translation preserves the source''s distribution over communicative situations sit in the fidelity profile: is it one component of the profile, a weighting of several, or a rival to the profile; and does the divergence and tolerance it needs fix a ranking of failing renderings that the theory of fidelity is said not to fix?'
+short_label: "Is fidelity situational?"
 version: 1
 tags:
 - translation

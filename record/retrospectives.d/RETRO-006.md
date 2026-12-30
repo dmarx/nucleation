@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmp4n9h8
 title: 'The manuscript "From Obstruction to Reorganization", the filing of its principles and census, and the exchange on anchoring, 2026-11-20 to 21: what went right was independent readers checking the drafter and the owner widening a frame, and what went wrong was a drafter''s restatements overreaching in one direction, integrations stated as principles before the admission test, and no devlog notes taken'
+short_label: "Obstruction manuscript"
 version: 2
 history:
 - version: 2

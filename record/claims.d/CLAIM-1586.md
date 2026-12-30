@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpamz7u
 title: 'Fit with the conversation is not support for an idea'
+short_label: "Coherence isn't support"
 statement: >-
   Since a shared interpretation's coherence, its fidelity to evidence
   and the plurality of live alternatives are separate quantities, and a

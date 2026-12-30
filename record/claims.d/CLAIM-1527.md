@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdbs2c
 title: 'Curation may be constitutive of a collective''s identity, not a service to it'
+short_label: "Curation makes the group"
 version: 2
 role: thesis
 warrant: interpretive

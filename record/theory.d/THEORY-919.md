@@ -24,6 +24,7 @@ promote_when: >-
   persistence. Whether protection maintained itself politically is a
   separate question this THEORY does not carry.
 title: 'Blockade-shielded French regions industrialized'
+short_label: "Blockade grew industry"
 statement: >-
   Departments of the French Empire more shielded from British trade by the
   Napoleonic blockade added more mechanized cotton-spinning capacity during

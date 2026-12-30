@@ -17,6 +17,7 @@ promote_when: >-
   rates used would limit it, not refute it. More solvable toy models cannot
   settle it.
 title: 'SGD noise balances rescaling-symmetric groups'
+short_label: "Deep nets balance noise"
 statement: >-
   In deep networks trained by SGD on real data, minibatch noise drives
   parameter groups related by a rescaling symmetry toward the point where

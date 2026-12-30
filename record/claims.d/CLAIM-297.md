@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9muwf
 title: 'Authority feedback amplifies early advantage'
+short_label: "Authority feeds its lead"
 statement: >-
   When an operator's authority is updated by how well it performs on the
   interpretation it helped make dominant, the coupled meaning and influence

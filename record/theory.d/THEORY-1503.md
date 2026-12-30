@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7uo3b
 title: 'Bombing data favour a single equilibrium'
+short_label: "Single city equilibrium"
 statement: >-
   Davis and Weinstein find, testing unique against multiple equilibria by
   threshold regression on the Allied bombing of Japanese cities, that city

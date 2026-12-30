@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp158r8
 title: 'Memes can act on how memes are assessed'
+short_label: "Memes shape assessment"
 statement: >-
   A meme can act above the content of beliefs, on how interpretations are
   evaluated or on how the evaluating organization is revised, so that what

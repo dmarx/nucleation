@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsj0eu
 title: 'Contagion and affective formation differ by route, not kind'
+short_label: "Contagion forms affect"
 statement: >-
   Since every affective change in a receiving organization is realized in
   that organization's own dispositional structure, what is called

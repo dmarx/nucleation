@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpce4jz
 title: 'Agency accounts are complementary components'
+short_label: "Agency accounts combine"
 statement: >-
   Architectural, dynamical and goal-directed accounts of distributed agency
   are complementary components of one account, each answering a different

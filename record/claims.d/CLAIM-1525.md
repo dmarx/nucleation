@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9knk2
 title: 'A curator rewarded for attention can come to extract the resource it was instituted to conserve'
+short_label: "Curators drain attention"
 version: 1
 role: thesis
 warrant: interpretive

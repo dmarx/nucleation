@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwsee8
 title: 'Robust group judgments can''t be propositionwise'
+short_label: "Holistic group judgments"
 statement: >-
   On the court agenda, and on any agenda in which every proposition reaches
   every other by conditional entailment and some minimally inconsistent

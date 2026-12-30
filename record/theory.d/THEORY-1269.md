@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpp515i
 title: 'Iterated self-training tends to predicting zero'
+short_label: "Self-training forgets"
 statement: >-
   In overparameterized linear regression, iterated self-training with fresh
   covariates, noiseless pseudo-labels and minimum-norm students applies a

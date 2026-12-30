@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpcag0t
 title: 'Governance includes temporal response structure'
+short_label: "Governing response times"
 statement: >-
   The governance of an adaptive organization is partly the governance of its
   temporal response structure, the rates at which it detects, absorbs,

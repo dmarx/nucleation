@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpucfiy
 title: 'STPA work omits process models and validation'
+short_label: "STPA literature gaps"
 statement: >-
   Patriarca et al.'s scoping review of 321 academic publications
   (2003–mid-2020) on STAMP, STPA and CAST finds that STPA dominates the

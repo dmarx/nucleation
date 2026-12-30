@@ -7,6 +7,7 @@ promote_when: >-
   A reading of the work confirms that Schwartz defines choice from the minimal undominated sets for relations that may be cyclic or incomplete, and argues that rationality does not require a maximum. Whether the account is
   right is not asserted.
 title: 'Choice is possible without a maximum'
+short_label: "Choice without a maximum"
 statement: >-
   Schwartz proposes that rational choice does not require a best element: where preference cycles or is incomplete, choice can be made from the union of the minimal sets that no outside alternative beats, the Schwartz set, which coincides with the top cycle for a complete relation and is defined for incomplete ones
 version: 1

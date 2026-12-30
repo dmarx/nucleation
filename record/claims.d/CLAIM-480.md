@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpose3y
 title: 'Composition turns an interior into a constraint'
+short_label: "Interiors as constraints"
 statement: >-
   Composing interactions can turn an interior into a constraint, and
   sometimes into a constraint of a new kind: in the chain E = ½k₁(x₁ − x₂)²

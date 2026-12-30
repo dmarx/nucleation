@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfqsca
 title: 'Stochastic IB optima need not nest'
+short_label: "Soft IB need not nest"
 statement: >-
   Stochastic information-bottleneck optima at two budgets need not be
   nested: for X uniform on four states and binary Y with P(Y=1|x) = (0, 0,

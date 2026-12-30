@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpo2iur
 title: 'One cost model for stored work'
+short_label: "Speed bugs to LEGO bin"
 statement: >-
   One cost model for stored work, run on the cockpit's speed bugs, a filed
   argument and a LEGO bin: every case is priced with the same terms; at

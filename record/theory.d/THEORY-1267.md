@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmq3g1
 title: 'Disturbance-robust barriers enlarge the safe set'
+short_label: "Robust barrier control"
 statement: >-
   A safe set that a nominal barrier-function controller keeps invariant can
   be left under an arbitrarily small input disturbance, but if the barrier

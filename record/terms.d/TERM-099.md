@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp8cp5q
 title: 'self-formation'
+short_label: "Self-formation"
 statement: >-
   self-formation, of an agent: the production, by the agent's own activity
   on a discrepancy it cannot yet resolve, of a maintained capacity, a new

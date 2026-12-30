@@ -19,6 +19,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpvv7fw
 title: 'Standing matters only through harm'
+short_label: "Standing as instrument"
 statement: >-
   Standing to contest a harm matters only as a means of preventing or
   remedying harm, so defeating it wrongs those affected only through the

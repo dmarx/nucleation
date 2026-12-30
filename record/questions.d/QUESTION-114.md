@@ -7,6 +7,7 @@ title: Is sorting a collection amortized search, and does physical database desi
   where a table is stored in one order and every further index is paid for in space
   and upkeep, give the joint cost
   model that the question on amortized retrieval lacks?
+short_label: "Sorting: search prepaid?"
 version: 2
 history:
 - version: 2

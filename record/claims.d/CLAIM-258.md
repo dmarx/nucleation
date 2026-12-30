@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyeik3
 title: 'Blackwell misses the normal translation case'
+short_label: "Blackwell seldom applies"
 statement: >-
   Blackwell's order compares experiments about one parameter, so it does not
   reach the normal translation case: source and target readers decide about

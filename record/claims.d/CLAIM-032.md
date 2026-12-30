@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9xb12
 title: 'Northstar is not analogous to Fraenkel''s regime'
+short_label: "Northstar ≠ Dual State"
 statement: >-
   Northstar's internal procedures are not morally or historically analogous
   to the regime Fraenkel described

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpnn40s
 title: "Compare optimization regimes that eroded their evaluators with matched regimes that stayed constrained, coding each mechanism's evidence separately"
+short_label: "Match failed optimizers"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpynupw
 title: 'Windfalls cut earnings 52 cents per dollar'
+short_label: "Windfalls cut earnings"
 statement: >-
   Golosov, Graber, Mogstad and Novgorodsky find, from US tax records of
   90,731 state-lottery winners aged 21–64 with wins of at least $30,000

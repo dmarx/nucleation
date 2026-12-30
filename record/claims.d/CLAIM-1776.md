@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplaotx
 title: 'Relative to a stably separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions'
+short_label: "Causal tomography bound"
 statement: >-
   For a class of causal models of learner–environment development and a
   family of formative interventions, let the separation modulus ω(r) be

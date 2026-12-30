@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpunxdh
 title: 'Marot''s "A une Damoyselle malade"'
+short_label: "Marot's get-well poem"
 statement: >-
   Marot's "A une Damoyselle malade" and Hofstadter's translations of it
 version: 2

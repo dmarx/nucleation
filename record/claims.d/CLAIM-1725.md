@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp61gld
 title: 'Training a model to generate thinking tokens is in part training it to construct the context through which its own later computation is governed, which does not show it models why that context helps'
+short_label: "LLM thoughts set context"
 statement: >-
   In autoregressive reasoning each generated span, s_t ∼ π_θ(· | c_t),
   c_(t+1) = c_t ⊕ s_t, is both a product of computation and an

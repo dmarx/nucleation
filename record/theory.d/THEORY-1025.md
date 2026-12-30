@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgikxe
 title: 'Causal scrubbing resamples at maximum entropy'
+short_label: "Causal scrubbing entropy"
 statement: >-
   The inputs causal scrubbing samples for a treeified hypothesis are the
   unique maximum-entropy distribution, on finite inputs, among those that

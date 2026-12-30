@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5mn7l
 title: 'Below ε_c, contracting slow–fast stays O(ε) close'
+short_label: "Slow–fast error is O(ε)"
 statement: >-
   In a singularly perturbed system, fast states x̃ with dx̃/dt = f̃(x̃, y) +
   ε·δf and slow states y with dy/dt = ε·ḡ(y) + ε·δg, if f̃ is contracting in

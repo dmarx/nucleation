@@ -17,6 +17,7 @@ promote_when: >-
   settle it: more simulations of particular systems, which add instances,
   not generality.
 title: 'Noise destabilizes operators, more if non-normal'
+short_label: "Noisy operators unstable"
 statement: >-
   Random variation of a linear operator destabilizes it generically, needing
   less variation the more non-normal and less damped the mean operator

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpj2kjo
 title: 'Kirby and Griffiths results are narrower'
+short_label: "Kirby, Griffiths limits"
 statement: >-
   Kirby, Cornish and Smith show structure emerging under transmission with
   an experimenter's filter, not filtering by measured inductive biases, and

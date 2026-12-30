@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3l9gp
 title: 'Work the matched constructions of A102 to test whether reasonable rejection explains them without importing principles of standing'
+short_label: "Test Scanlon on couriers"
 version: 3
 history:
 - version: 2

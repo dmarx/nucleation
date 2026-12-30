@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp022k5
 title: 'Numerosity gives a fair lottery on ℕ'
+short_label: "Fair lottery on ℕ"
 statement: >-
   A fair lottery on the natural numbers has a uniform, regular probability
   defined on every set of tickets, by normalised numerosity with values in

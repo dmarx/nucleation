@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpisu7w
 title: 'A relationship can become more valuable as it becomes less compulsory'
+short_label: "Freer ties gain value"
 statement: >-
   The value of a relationship and the cost of being deprived of it are
   different things: a party can become indispensable by withholding

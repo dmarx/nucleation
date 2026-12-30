@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp33wpu
 title: 'When an organization is said to be angry or afraid, is the emotion fixed by a mode of action readiness the organization has, or by the attributor''s emotion concept grouping variable states?'
+short_label: "What fixes firm emotion?"
 version: 2
 history:
 - version: 2

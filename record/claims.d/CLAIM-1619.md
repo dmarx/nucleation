@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3m05m
 title: 'A service can become more legible while becoming less correctable'
+short_label: "Clearer yet less fixable"
 statement: >-
   In the model of CLAIM-557, reading a discrepancy's legibility as the
   observer's ability to tell the present configuration from every one that

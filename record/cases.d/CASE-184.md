@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpu88go
 title: 'The central defeat test as stated'
+short_label: "Fidelity defeat test"
 statement: >-
   The central defeat test as stated: human judgements of fidelity or shared
   kind, predicted by the theory's judged measures against a text-similarity

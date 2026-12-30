@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpywbv5
 title: 'Risk reduction outweighs settling acceleration'
+short_label: "Safety before space"
 statement: >-
   Bostrom argues that delay in settling the local supercluster loses
   potential lives at a vast rate, but that on a total, undiscounted view

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpoatb2
 title: 'Distributed curation can be external infrastructure for autonomy'
+short_label: "Curation aids autonomy"
 statement: >-
   Distributed curation can constitute external infrastructure for
   autonomy, by organizing encounter environments in support of pursuits

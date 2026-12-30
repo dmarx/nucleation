@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphbnqm
 title: 'Categorical vs LDA: where the mixture lives'
+short_label: "LDA mixes by episode"
 statement: >-
   A categorical model of perspectives and an LDA-style model differ in where
   the mixture lives: the first draws every act's perspective from one fixed

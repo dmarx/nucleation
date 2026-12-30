@@ -9,6 +9,7 @@ promote_when: >-
   social role, agreed among its stakeholders. Whether the account is right
   is not asserted.
 title: 'Alignment should target standards fitting a system''s social role, not preferences'
+short_label: "Align AI to its role"
 statement: >-
   Zhi-Xuan, Carroll, Franklin and Ashton argue against the preferentist
   approach to AI alignment, that preferences adequately represent human

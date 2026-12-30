@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpol232
 title: 'separation'
+short_label: "Separation"
 statement: >-
   separation, in three senses that come apart: of scales or levels, when a
   gap in rates, sizes or coupling lets a coarser description close over a

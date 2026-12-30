@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmprir2y
 title: 'Toy transformer forgetting study'
+short_label: "Toy forgetting study"
 statement: >-
   A toy-scale forgetting study run on CPU: in a two-layer transformer that
   memorized random subject–relation–object facts, facts fine-tuned away by

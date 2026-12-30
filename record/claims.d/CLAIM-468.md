@@ -21,6 +21,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpra2cf
 title: 'Valence intensity need not be potential strength'
+short_label: "Valence isn't strength"
 statement: >-
   Valence intensity need not be the strength of the prevailing ordering's
   potential: in Hesp et al.'s model negative valence is a weakening of the

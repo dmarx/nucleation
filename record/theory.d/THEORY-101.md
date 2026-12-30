@@ -37,6 +37,7 @@ promote_when: >-
   is an adaptation, or that its subcortical structures are old, cannot
   settle it: the rival account agrees with both.
 title: 'Consciousness began as hedonic valence'
+short_label: "Consciousness as valence"
 statement: >-
   Consciousness began as hedonic valence, which evolved as a common currency
   for trading off competing options in action selection among animals with

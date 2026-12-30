@@ -14,6 +14,7 @@ promote_when: >-
   second can bear on whether sharing in this form helps. A further count
   of incidents ingested cannot settle either.
 title: 'STIX-mapped disinformation incidents interoperate'
+short_label: "STIX incident sharing"
 statement: >-
   Disinformation incidents carried in STIX 2.1 as the DISINFOX mapping
   carries them are an interoperable representation that survives exchange

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmptjypf
 title: 'The dynamical-fidelity research programme'
+short_label: "Dynamical fidelity study"
 statement: >-
   The dynamical-fidelity research programme of the outlines (A35, A38, A40)
 version: 1

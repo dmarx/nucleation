@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphmakt
 title: 'Test whether instructors assess understanding better from a submission with its governed collaboration record and follow-up questions than from the submission alone'
+short_label: "Test LLM logs in grading"
 version: 3
 stage: idea
 delegation: human

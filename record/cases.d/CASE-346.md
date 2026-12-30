@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpxmuri
 title: 'The self-protecting sentry, run'
+short_label: "Protective sentry, run"
 statement: >-
   The self-protecting sentry run: in a hidden world trained in danger and
   then safe, a sentry whose authority is rewarded by the apparent success of

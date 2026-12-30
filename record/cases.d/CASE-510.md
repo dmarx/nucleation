@@ -10,6 +10,7 @@ status_note: >-
   main study waits on that stage. The thresholds and sample sizes are the
   assistant's proposals, for the owner's review.
 title: "Proposed study: blocking or restoring the agent's model of its own control, with competing thoughts measured and episode onset and end recorded apart from the probe"
+short_label: "Agent-model blocking"
 version: 1
 standing: stipulated
 kind: proposed-study

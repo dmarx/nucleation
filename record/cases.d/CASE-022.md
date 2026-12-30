@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnaqgj
 title: 'Renderings that keep or settle an ambiguity'
+short_label: "Keep or settle ambiguity"
 statement: >-
   A rendering that keeps the solidarity–criticism ambiguity open, and one
   that settles it

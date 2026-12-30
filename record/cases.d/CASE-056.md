@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp25bmx
 title: 'Phillips''s "hearty handshake" for "holy kiss"'
+short_label: "Holy kiss as handshake"
 statement: >-
   J. B. Phillips's "hearty handshake all round" for Paul's "holy kiss", and
   Nida's judgement that it keeps the greeting

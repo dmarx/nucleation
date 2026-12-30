@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp74oc5
 title: 'Shortfall fell while overshoot grew, unequally'
+short_label: "Overshoot grew unequally"
 statement: >-
   Fanning and Raworth (2025) find that, measured as 35 indicators each
   against its own social or planetary threshold, global social shortfall

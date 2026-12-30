@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphtuan
 title: 'Read the literatures on delusions with mathematical content: the phenomenology of delusion formation, delusions of invention, mathematical ability and psychosis, first-person accounts, mathematical cranks, and chatbot cases with transcripts'
+short_label: "Read on math delusions"
 stage: idea
 delegation: human
 urgency: medium

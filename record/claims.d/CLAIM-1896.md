@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmph55ee
 title: 'An environment of immediately available options short-circuits an endorsed pursuit'
+short_label: "Ready options foil aims"
 statement: >-
   An agent can endorse a pursuit (to be healthy, to be an informed citizen)
   while being predisposed to consume options that compete with it (junk

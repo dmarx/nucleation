@@ -21,6 +21,7 @@ promote_when: >-
   from the immunity principle, which is conditional on thought insertion
   being a real exception, a question the review leaves open.
 title: 'Sense of ownership and agency come apart'
+short_label: "Ownership isn't agency"
 statement: >-
   Within the minimal self, the sense that a movement or a thought is mine
   and the sense that I am its source are distinct and come apart, as in

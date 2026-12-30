@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnzxug
 title: 'Faster-growing mutant dominates DNA replicator'
+short_label: "Fitter DNA mutant wins"
 statement: >-
   Zhou, Sha, Ni, Seeman and Chaikin show that, in a non-enzymatic DNA
   origami dimer replicator fed fresh monomers each thermal and UV cycle, a

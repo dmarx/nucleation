@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpggrkf
 title: 'Small integrals of motion decay slowest in noise'
+short_label: "Conserved operators last"
 statement: >-
   Under weak local noise a many-body operator decays at a rate proportional
   to its size, so a Hamiltonian's small-sized integrals of motion, which

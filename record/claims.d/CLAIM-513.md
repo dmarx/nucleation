@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4htg4
 title: 'Competence across goals requires a world model'
+short_label: "World models unavoidable"
 statement: >-
   Across a family of goals, a world model is not an optional explanation of
   competent behaviour: in a fully observed, finite, communicating,

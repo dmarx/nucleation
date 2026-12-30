@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp52ucw
 title: 'A forced one-of-two choice on a four-cycle cannot be contextual'
+short_label: "Forced-choice CbD fails"
 statement: >-
   In a rank-4 cyclic system whose two answers in every context are forced
   to be complementary (one of the two is chosen), every within-context

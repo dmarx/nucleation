@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4g68i
 title: 'Granger graphs can identify intervention effects'
+short_label: "Effects by Granger graph"
 statement: >-
   In a stationary multivariate time series whose components include every
   relevant process, with interventions that are isolated exogenous changes

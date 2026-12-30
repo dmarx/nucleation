@@ -14,6 +14,7 @@ promote_when: >-
   Active. More examples of large variance in particular systems cannot
   settle it.
 title: 'Non-normal systems hold variance spectra miss'
+short_label: "Spectra miss variance"
 statement: >-
   Under spatially uncorrelated white noise, a stable non-normal linear
   system holds more variance than the sum of its pole contributions, and

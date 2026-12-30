@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvfy1e
 title: 'Whether developmental inquiry differs from adaptive search is a question of resource-bounded advantage under a declared language and class of transformations'
+short_label: "Inquiry vs search"
 statement: >-
   Since under a sufficiently permissive model any transformation of
   inquiry can be described as search over a larger space, whether

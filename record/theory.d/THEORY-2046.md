@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsw2ct
 title: 'MAML trains initializations for fast adaptation'
+short_label: "MAML's fast adaptation"
 statement: >-
   Finn, Abbeel and Levine show that training a network's initial parameters
   on the loss after one or a few gradient steps on each of many tasks from a

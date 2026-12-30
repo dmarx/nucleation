@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9irmk
 title: 'Novel labels'' residual is what known rows miss'
+short_label: "Novel class residual"
 statement: >-
   In a spectral contrastive graph that joins labelled known classes to
   unlabelled data, the least-squares residual of a novel labelling on the

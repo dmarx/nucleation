@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpi1ldk
 title: "Where a representation's boundaries belong depends on the operations that must cross them"
+short_label: "Chunking follows use"
 statement: >-
   Whether a composite should be one primitive is not settled by its
   granularity or its frequency: the same unit, a whole-word token or a

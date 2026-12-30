@@ -10,6 +10,7 @@ promote_when: >-
   and only as interpretive fit at levels, such as groups and cultures,
   where no such mechanism culls the poorly adapted.
 title: 'Functional explanation of emotion weakens from selected function to interpretive fit as the level of analysis rises'
+short_label: "Emotion functions differ"
 statement: >-
   Keltner and Haidt hold that functional claims about emotions should vary
   by level of analysis: at the individual and dyadic levels emotions and

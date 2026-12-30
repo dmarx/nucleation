@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6ihw6
 title: 'Absorptive capacity rests on own R&D'
+short_label: "Cohen-Levinthal on R&D"
 statement: >-
   Cohen and Levinthal argue that a firm's ability to recognize, assimilate
   and apply outside knowledge rests on its prior related knowledge, built

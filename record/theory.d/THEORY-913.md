@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfp8dy
 title: 'If-then plans hand response control to the cue'
+short_label: "Automatic if-then action"
 statement: >-
   In small fixed-effect meta-analytic pools without correction for
   publication bias, responses specified in if-then plans ran more

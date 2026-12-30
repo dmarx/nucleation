@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp138pf
 title: 'Associational autonomy'
+short_label: "Associational autonomy"
 statement: >-
   associational autonomy: an agent's effective participation in governing
   which other agents receive influence through the relationships, audience

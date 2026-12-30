@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmecwn
 title: 'Does Fricker''s book state testimonial injustice as her 2003 paper and 2017 retrospective do, as a prejudiced misjudgement that is not deliberate with a pre-emptive form when a speaker''s word is never sought, and is there a wrong to a speaker as a knower, of the testimonial kind, that is deliberate or non-prejudiced and no different in its wrong from the ingenuous one?'
+short_label: "Deliberate discrediting?"
 version: 2
 history:
 - version: 2

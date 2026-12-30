@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmplyfo2
 title: 'Two craft near light speed: who crosses first'
+short_label: "Near-light-speed craft"
 statement: >-
   Who crosses the meeting point first? Two craft near light speed, and the
   relativity of simultaneity

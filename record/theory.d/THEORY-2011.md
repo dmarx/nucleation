@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp6miip
 title: 'Least-dissipation memory is an info bottleneck'
+short_label: "Memory as bottleneck"
 statement: >-
   Still shows that, for a partially observable information engine whose
   memory is formed at one temperature and used to extract work at another,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpscmr2
 title: 'Judging relief needs memory of the demands and their amendments'
+short_label: "Relief needs memory"
 statement: >-
   An organization can judge its own relief only if a memory keeps what
   relief is judged against: one that loses its earlier reference profile

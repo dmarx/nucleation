@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzz0eu
 title: 'Hosting supplies only access'
+short_label: "Hosting is only access"
 statement: >-
   Of the functions a publisher performs, as scholarly communication is
   commonly divided into registration, certification, awareness and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp9n7ut
 title: 'Text-image-caption chains, four conditions'
+short_label: "Text-image-caption chain"
 statement: >-
   Text → image → caption → image chains under four conditions
 version: 1

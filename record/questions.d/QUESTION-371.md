@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp22a7y
 title: 'Can a moral norm work among cooperating groups as a stabilizing mechanism does in coexistence theory, limiting a dominant group more than it limits its rivals so that a group reduced to rarity can increase again; and is that what separates norms that keep several groups in being from norms that serve only one group''s internal cooperation?'
+short_label: "Do norms protect rivals?"
 version: 2
 history:
 - version: 2

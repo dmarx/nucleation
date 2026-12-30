@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjel7l
 title: 'Hosts raise titre for fragmented Hodgkinia'
+short_label: "Hodgkinia per cicada egg"
 statement: >-
   Campbell and colleagues report, from four cicada species with five or six
   eggs each, that Hodgkinia cells per egg range from about 4,900 in a

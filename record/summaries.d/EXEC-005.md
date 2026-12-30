@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmp42nwl
 title: 'How training finds structure'
+short_label: "Structure from training"
 version: 3
 date: '2026-12-02'
 history:

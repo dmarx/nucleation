@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpz28l1
 title: 'reorganization viability kernel'
+short_label: "Reorganization kernel"
 statement: >-
   viability kernel of reorganization readiness, of an organization for a
   declared family of contingencies, budget and deadline: the states from

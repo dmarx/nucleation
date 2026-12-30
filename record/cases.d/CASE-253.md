@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmppm4do
 title: 'Governed schema adaptation'
+short_label: "Governed schema study"
 statement: >-
   A proposed study of governed schema adaptation: agents given a record
   whose grammar may or may not be adequate, under fixed or modifiable

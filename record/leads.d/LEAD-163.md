@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptkbpy
 title: 'Close the open slot in the admission case that would otherwise defeat its claim'
+short_label: "Settle identity carrier"
 version: 1
 stage: idea
 delegation: human

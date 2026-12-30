@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnti0m
 title: 'Identical operators under four influence rules'
+short_label: "Four influence rules"
 statement: >-
   A population of identical linear operators under four influence rules: all
   differentiate into one specialist per context, a rare one included; with

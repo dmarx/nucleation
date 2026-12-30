@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbbfcj
 title: 'Penalized discovery makes inquiry never pay'
+short_label: "Punished finds don't pay"
 statement: >-
   In an institution each of whose recognized violations is penalized, newly
   recognized ones included, whose discovery of requirements earns nothing,

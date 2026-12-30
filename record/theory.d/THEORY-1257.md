@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8ggnh
 title: 'Averaged SGD can match posterior covariance'
+short_label: "Averaged SGD posterior"
 statement: >-
   Averaging constant-rate SGD iterates at stationarity gives a covariance
   that shrinks with the number of examples processed, and equals the

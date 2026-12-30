@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpelcox
 title: "When a party's authority to withdraw information from a memory conflicts with the memory's keeping the history that makes past action accountable, what should govern removal, and what must removal leave behind?"
+short_label: "Erase or keep history?"
 version: 1
 tags:
 - privacy

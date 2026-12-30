@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjc2cq
 title: 'A curator can shape its receivers'' evaluation while hearing them only through compressed proxies'
+short_label: "Curators capture affect"
 statement: >-
   Curatorial affective capture: a higher-scale curator, such as a
   recommendation platform, can hold a rich channel downward, shaping what

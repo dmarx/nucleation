@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmplo3bm
 title: 'Write up robust compatibility indexed by what an agent reads and by what it spends as one bounded note'
+short_label: "Write compatibility note"
 version: 1
 stage: idea
 delegation: agent

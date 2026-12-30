@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpy367s
 title: 'Affect is the claim side'
+short_label: "Affect is only a claim"
 statement: >-
   In an organization, affect is concern-relative significance claiming
   control precedence, action readiness in Frijda's sense, wherever in the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpoek7v
 title: 'The oxygen at the ER handover'
+short_label: "Oxygen at ER handover"
 statement: >-
   An EMT delivers a patient to an emergency department on oxygen by nasal
   cannula, a common, low-risk intervention, and the receiving nurse asks

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdu9v6
 title: 'Obligation constrains exit, it is not a cost'
+short_label: "Duty constrains exit"
 statement: >-
   A genuine obligation enters a cost model of exit as a condition on which
   transitions are permissible, not as a cost: withdrawal can be feasible and

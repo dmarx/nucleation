@@ -9,6 +9,7 @@ promote_when: >-
   and is the unique stable abc-parametrization that does, and that the NTK
   parametrization makes updates vanish in spectral norm with width.
 title: 'Spectral scaling keeps features order one'
+short_label: "Spectral feature scaling"
 statement: >-
   Yang, Simon and Bernstein show that hidden features and their per-step
   changes stay of order one per entry at every width when each weight matrix

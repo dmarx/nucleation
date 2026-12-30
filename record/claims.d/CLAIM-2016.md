@@ -9,6 +9,7 @@ status_note: >-
   them, says that hostility makes for cohesion only under conditions. The
   record holds no observation of both levels together.
 title: 'Intergroup antagonism can integrate each group within and the relation between them at once, each level sustaining the other'
+short_label: "Antagonism binds groups"
 statement: >-
   Antagonism between two groups can integrate organization at two levels at
   once, each group's internal cohesion and the antagonistic relation between

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpm8l7x
 title: 'Automated checks made OBO principles operational'
+short_label: "OBO principles automated"
 statement: >-
   Jackson et al. (2021) report that the OBO Foundry turned its originally
   imprecise, subjectively interpreted principles into operational rules with

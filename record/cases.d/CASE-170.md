@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpii28b
 title: 'The East Wing of the White House, 2025–2026'
+short_label: "White House East Wing"
 statement: >-
   The East Wing of the White House, 2025–2026: the wing demolished for a
   ballroom before the legal challenge to the project was decided, so that

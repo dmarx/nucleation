@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzohh5
 title: 'Nesting costs at most the concavity gap'
+short_label: "IB nesting cost bounded"
 statement: >-
   Forcing an information-bottleneck encoder at the smaller budget to be a
   garbling of a bottleneck at the larger budget costs at most the concavity

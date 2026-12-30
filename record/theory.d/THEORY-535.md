@@ -14,6 +14,7 @@ promote_when: >-
   Kochen–Specker and EPR "solutions" cannot settle it, since they hold by
   the definition of a system as a bundle of determinables.
 title: 'Quasi-sets count indistinguishable particles'
+short_label: "Quasi-set particle count"
 statement: >-
   Quantum systems read as bundles of property-instances with no principle of
   individuality can have their kinds and their number stated in quasi-set

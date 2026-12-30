@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuq37u
 title: 'Child survivors'' daughters showed no difference'
+short_label: "Trauma spared daughters"
 statement: >-
   Fridman reports that, in a registry sample, women who survived the
   Holocaust as young children and lost both parents showed more

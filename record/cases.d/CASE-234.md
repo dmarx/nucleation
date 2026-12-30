@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp3isyl
 title: 'Character LoRA break-even across model generations'
+short_label: "LoRA break-even study"
 statement: >-
   A proposed study: for each generation of image model, the number of
   generations of one character at which training a character LoRA becomes

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpm565o
 title: 'CbD 2.0 contextuality depends on representation'
+short_label: "CbD 2.0: lumping matters"
 statement: >-
   In Contextuality-by-Default 2.0, whether a system of non-binary variables
   is contextual depends on which variables represent the measurements:

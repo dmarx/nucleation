@@ -9,6 +9,7 @@ promote_when: >-
   experts in collaborative research depend on one another in the same way.
   Whether the account is right is not asserted.
 title: 'Rational belief often rests on reasons the believer does not hold'
+short_label: "Reasons held by experts"
 statement: >-
   Hardwig argues that a layperson who believes what an expert tells them,
   without being able to assess the expert's evidence, can be believing

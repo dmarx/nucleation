@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpvzskp
 title: 'Bound the dynamical dependence of a block''s aggregate in terms of off-block coupling, gap and noise, linear Gaussian VAR(1) first'
+short_label: "Bound block dependence"
 version: 2
 history:
 - version: 2

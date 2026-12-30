@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp1gf2k
 title: 'Linearization with score-conferred authority'
+short_label: "Authority from scores"
 statement: >-
   The two-hypothesis linearization with authority conferred by scores on
   committed predictions: when the shared meaning bends the specialists'

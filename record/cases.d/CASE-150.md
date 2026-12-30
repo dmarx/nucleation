@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmptjtlr
 title: 'Economic and political alignment'
+short_label: "Trade ties and alignment"
 statement: >-
   Economic alignment and political alignment: Kleinman, Liu and Redding
   find, using China's integration into the world economy and falling

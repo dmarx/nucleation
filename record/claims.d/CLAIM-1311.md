@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqbaic
 title: 'Character detects blindness, not merged states'
+short_label: "Characters miss merging"
 statement: >-
   The character of a perspective's representation detects the
   transformations it is blind to, not the states it merges: its kernel is

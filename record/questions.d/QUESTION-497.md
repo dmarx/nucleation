@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpihjeu
 title: 'When what a learner retains is identifiable but not localized, or localized but not identifiable, which of the two, if either, fixes the boundary of the learner and its individuation by its learning history?'
+short_label: "What bounds a learner?"
 version: 1
 tags:
 - individuation

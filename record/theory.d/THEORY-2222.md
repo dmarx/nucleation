@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxzn3p
 title: 'Risk of artificial suffering warrants a ban'
+short_label: "Ban artificial suffering"
 statement: >-
   Metzinger (2021) argues that, since there is no theory of consciousness or
   of suffering, the risk of creating artificial suffering is incalculable

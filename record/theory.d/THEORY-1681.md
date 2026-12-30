@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpee6xr
 title: 'Whales value loot boxes for opening them'
+short_label: "Whales pay to open boxes"
 statement: >-
   Amano and Simonov estimate, from the full transaction log of one
   free-to-play mobile game, that regular players value loot boxes mainly for

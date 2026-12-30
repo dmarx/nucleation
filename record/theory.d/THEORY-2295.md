@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmvcnr
 title: 'Ott–Antonsen manifold reduces Kuramoto to ODEs'
+short_label: "Kuramoto reduces to ODEs"
 statement: >-
   Ott and Antonsen show that for infinitely many globally coupled phase
   oscillators with first-harmonic coupling, the distributions whose phase
@@ -13,7 +14,7 @@ statement: >-
   rational, one complex equation per pole in the lower half-plane, while the
   distribution on the manifold stays infinite-dimensional, with a continuous
   spectrum of neutral modes
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -33,6 +34,11 @@ history:
     distribution the order parameter then follows eq. 10 of the paper.
     Whether the manifold attracts is not required; it is held separately
     (THEORY-2276)."
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - complex-systems
 - mathematics
@@ -47,13 +53,15 @@ bears_on:
 - QUESTION-281
 - QUESTION-252
 summary: >-
-  Ott and Antonsen (2008), [LIT-2248](../literature.d/LIT-2248.md), read in full in [NOTE-2385](../notes.d/NOTE-2385.md). The
-  reduction is exact on a restricted class of states and needs no small
-  parameter. It is a nonlinear case of [CLAIM-388](../claims.d/CLAIM-388.md)'s closure of a collective
-  variable without a block, and the candidate defeater of [CLAIM-478](../claims.d/CLAIM-478.md) that
-  [LEAD-094](../leads.d/LEAD-094.md) names; the verdict is filed as alternatives ([CLAIM-1058](../claims.d/CLAIM-1058.md),
-  [CLAIM-1088](../claims.d/CLAIM-1088.md)). Proposed until the invariance and eq. 10 are confirmed
-  independently.
+  Ott and Antonsen (2008), [LIT-2248](../literature.d/LIT-2248.md), read in
+  full in [NOTE-2385](../notes.d/NOTE-2385.md). The reduction is exact on a
+  restricted class of states and needs no small parameter. It is a nonlinear
+  case of [CLAIM-388](../claims.d/CLAIM-388.md)'s closure of a collective
+  variable without a block, and the candidate defeater of
+  [CLAIM-478](../claims.d/CLAIM-478.md) that
+  [LEAD-094](../leads.d/LEAD-094.md) names; the verdict is filed as
+  alternatives ([CLAIM-1058](../claims.d/CLAIM-1058.md),
+  [CLAIM-1088](../claims.d/CLAIM-1088.md)).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2276, CLAIM-1058, CLAIM-1088 — Proposed or new; the sequel's reading and the verdict filed from this one -->
 

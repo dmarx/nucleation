@@ -2,6 +2,7 @@
 number: 14
 status: Active
 title: Label a sample of dated notes by what they do
+short_label: "Label dated notes"
 slug: note-kinds-check
 summary: labelling a sample of the record's dated notes by what each does for its
   entry, blind to the lead's classifier ([LEAD-502](../leads.d/LEAD-502.md))

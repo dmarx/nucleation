@@ -2,6 +2,7 @@
 number: 19
 status: Active
 title: Register the works a source names, Deferred
+short_label: "Register named works"
 slug: register-works
 summary: registering the works a source names as Deferred LITs, unread, after checking
   the record and verifying identifiers

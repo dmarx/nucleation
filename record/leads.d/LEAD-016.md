@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0fbe3
 title: 'Run emergent specialization in a population of identical adaptive operators, holding the final diversity fixed while changing the mechanism that produced it'
+short_label: "Run specialization study"
 version: 3
 history:
 - version: 3

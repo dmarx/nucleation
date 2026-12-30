@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0z8c6
 title: "A schema adequate for a user's requirements fails when they change, and keeping service while migrating needs a class of slack"
+short_label: "Schema outgrown by user"
 statement: >-
   One user whose acceptable actions on four histories move from the first
   profile of the two-user case to the second: the schema AB|CD, the only

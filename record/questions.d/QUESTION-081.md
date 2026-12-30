@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4j05x
 title: 'When the relative scale of a network''s layers sets its learning regime under gradient flow, does that regime survive SGD, whose minibatch noise drives the relative scale toward balance, and on what timescale compared with learning?'
+short_label: "Does lazy survive SGD?"
 version: 1
 tags:
 - learning-theory

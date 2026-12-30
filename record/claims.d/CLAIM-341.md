@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq9do8
 title: 'The lucid loop runs judgement to observation'
+short_label: "Lucid loop skips action"
 statement: >-
   The loop that keeps a lucid agent's model in touch with what it models
   runs between judgement and observation: each judgement reshapes the

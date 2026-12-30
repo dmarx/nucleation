@@ -17,6 +17,7 @@ promote_when: >-
   "aha!" response; and nothing about whether there is experience at all
   is asked for.
 title: 'Which modality or quality an experience has follows the sensorimotor pattern its neural activity takes part in, not the cortical area active'
+short_label: "Modality not set by area"
 statement: >-
   Hurley and Noë hold that, assuming there is something it is like for the
   subject, whether activity in a cortical area is experienced as visual or

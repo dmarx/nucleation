@@ -9,6 +9,7 @@ promote_when: >-
   accuracy of the regressor is reported in the main text or the
   supplementary material.
 title: 'A predictor of one label''s immediate effect on test error, learned on other data, makes a greedy acquisition rule that transfers across binary tasks'
+short_label: "Predicting label gains"
 statement: >-
   Konyushkova, Sznitman and Fua show that a regressor trained by Monte-
   Carlo simulation on other data to predict the immediate drop in test

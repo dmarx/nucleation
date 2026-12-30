@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp6jhli
 title: 'Read Vrousalis, van Donselaar, Wertheimer and Sample on exploitation, for the standard the record''s term must declare and whether exploitation persists within mutual benefit'
+short_label: "Read on exploitation"
 stage: specified
 method:
 - reading

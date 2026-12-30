@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprwxlg
 title: 'Producing a candidate contribution confers no entitlement to the receiver''s capacity to evaluate it'
+short_label: "No right to a review"
 statement: >-
   A submitted contribution (a pull request, a bug report, a paper) is also
   a demand on the receiving organization's scarce capacity to evaluate and

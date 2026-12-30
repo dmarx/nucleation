@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0523n
 title: 'Run the curation-completeness study: an agent given a source and the record as it stood produces the filing''s accounting, scored against the filing and its later corrections'
+short_label: "Run curation study"
 version: 2
 history:
 - version: 2

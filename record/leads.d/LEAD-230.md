@@ -7,6 +7,7 @@ title: Extend the readiness simulator to two capacity resources, a cumulative co
   of transition and several contingencies with different deadlines, and test whether
   readiness stays a step function of the reserve, whether a drill still holds the
   budget as a reserve does, and how the ranking of reserve against redesign changes
+short_label: "Simulate two resources"
 version: 2
 history:
 - version: 2

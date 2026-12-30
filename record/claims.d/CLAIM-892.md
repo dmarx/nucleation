@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpn0u3a
 title: 'Erosion costs most when reuse is unforecastable'
+short_label: "Skill erosion's cost"
 statement: >-
   Erosion of the skill a store replaces costs, per demand, the skill's price
   times the chance that the demand falls back on it plus the share of the

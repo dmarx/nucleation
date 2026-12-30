@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpn2rg2
 title: 'Image classifiers gain SGD stability after 1.5–20%'
+short_label: "Early stability to SGD"
 statement: >-
   In image classification, linear mode connectivity appeared during training
   and not at initialization: copies of ResNet-20 and VGG-16 on CIFAR-10 and

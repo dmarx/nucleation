@@ -10,6 +10,7 @@ promote_when: >-
   self-modification, classifies its forms and analyses its limits. Whether
   the account is right is not asserted.
 title: 'Recursively self-improving software can be defined and classified, and its improvement faces limits'
+short_label: "Self-improving software"
 statement: >-
   Yampolskiy defines recursively self-improving software as software that
   improves its own source code, or produces a successor that does, such that

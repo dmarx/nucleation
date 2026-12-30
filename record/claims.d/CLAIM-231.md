@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfzcik
 title: 'Observed order effect bounded by 2ε'
+short_label: "Order effect within 2ε"
 statement: >-
   On observed responses, a rendering that keeps the response distribution of
   each order of two framings within ε of the source's, under an outcome

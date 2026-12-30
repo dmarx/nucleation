@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc4o6j
 title: 'Alignment can be distributed across a governed organization'
+short_label: "Distributed alignment"
 statement: >-
   Instead of placing every normative demand inside a model and training it
   to reconcile them, the functions of alignment, knowledge, bounded

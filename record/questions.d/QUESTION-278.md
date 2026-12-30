@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6xeir
 title: 'When several institutions can together produce an outcome, what relations among them must hold for a challenge to it to produce authorized, timely and effective correction, without their forming one collective agent?'
+short_label: "Cross-agency correction?"
 version: 3
 history:
 - version: 2

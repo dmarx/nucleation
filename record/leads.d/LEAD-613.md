@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow087
 title: Decide whether the lone generalist is the coexistence question's entrenched
   asymmetry, a fourth outcome, or neither
+short_label: "Entrenched generalist?"
 stage: specified
 delegation: human
 method:

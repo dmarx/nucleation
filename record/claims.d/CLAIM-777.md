@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpve51e
 title: 'Drift grows hyperbolically with arrival/anchoring'
+short_label: "Drift grows with backlog"
 statement: >-
   If ideas arrive at rate λ, are coded by one first-come coder at rate κ >
   λ, and are restated once per unit of time while they wait, an idea's

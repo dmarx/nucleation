@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp1mk7r
 title: 'Pretraining''s data multiplier falls with data'
+short_label: "Pretraining as more data"
 statement: >-
   Hernandez and colleagues find that, in the low-data regime, pretraining a
   transformer on text is worth an amount of from-scratch Python data that

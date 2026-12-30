@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpnn80z
 title: 'Read the works on exploited commitment, with Hart and Moore on control rights'
+short_label: "Read on exploited duty"
 version: 1
 stage: idea
 delegation: agent

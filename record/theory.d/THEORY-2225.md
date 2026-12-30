@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4qq57
 title: 'Future-self link to posterity is correlational'
+short_label: "Future-self correlation"
 statement: >-
   Across ten US studies, Syropoulos, Law, Coleman and Young find that
   continuity with one's own future self and consideration of one's own

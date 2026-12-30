@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpymy0a
 title: 'A bound on a block''s dynamical dependence'
+short_label: "Block dependence bound"
 statement: >-
   For a block of coordinates in a stable linear Gaussian VAR(1), dynamical
   dependence is at most ½ log det(I + Σ_YY⁻¹ A_YR C A_YRᵀ), with A_YR the

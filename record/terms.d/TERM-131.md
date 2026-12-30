@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - TERM-tmp1ix99
 title: 'learning'
+short_label: "Learning"
 statement: >-
   learning, of a declared system over a declared horizon: an
   experience-dependent change in the system's retained organization that

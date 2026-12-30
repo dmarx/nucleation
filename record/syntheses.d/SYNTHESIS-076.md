@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpc35sn
 title: 'Reaching under a budget is not holding'
+short_label: "Budgeted reachability"
 statement: >-
   Reaching under a budget is not holding, and telling apart is not turning
   into one another: feasible, reachable and reliably reached come apart, a

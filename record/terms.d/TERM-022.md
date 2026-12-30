@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmpn0h5z
 title: 'communicative object (constraint regions)'
+short_label: "Object (regions)"
 statement: >-
   communicative object, as an intersection of constraint regions
 version: 1

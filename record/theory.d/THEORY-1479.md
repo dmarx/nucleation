@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfkxj7
 title: 'Lottery wealth modestly cuts labour earnings'
+short_label: "Lottery wins trim work"
 statement: >-
   Cesarini, Lindqvist, Notowidigdo and Östling find, in their 2015 working
   paper, using lottery prizes randomly assigned among Swedish players, that

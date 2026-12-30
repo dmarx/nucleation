@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2dbci
 title: 'Compute the record''s topic co-occurrence graph and reconstruct the history of its splits, and compare them'
+short_label: "Map topic co-occurrence"
 version: 1
 stage: idea
 method:

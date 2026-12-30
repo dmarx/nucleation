@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3epdy
 title: 'Selection alone can make organizations converge on power'
+short_label: "Selection favours power"
 version: 1
 role: thesis
 warrant: interpretive

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp85p0g
 title: 'Orderings need not be a common currency'
+short_label: "Order isn't currency"
 statement: >-
   An instantaneous ordering is a common currency on a finite set of options,
   where every complete preorder has a real-valued representation, but not in

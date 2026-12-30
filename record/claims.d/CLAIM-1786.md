@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnbk00
 title: 'One can intentionally take part in one''s own formation without specifying its result, by intending the organization of a transformative process rather than its product'
+short_label: "Authoring one's becoming"
 statement: >-
   An agent can intentionally take part in its own formation without a
   prior specification of what it will become, by directing its activity at

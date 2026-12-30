@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwqg2f
 title: 'Degenerate actions don''t create neighbour pairs'
+short_label: "Degenerate actions"
 statement: >-
   In a finite partial-monitoring game, an action optimal wherever two
   neighbouring actions tie has a loss vector on the segment between theirs,

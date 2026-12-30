@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3rkac
 title: 'Can a resource-indexed topological summary of a solution space, such as its persistence or the diameter of its components, detect whether navigating it is computationally easy or hard?'
+short_label: "Hardness from topology?"
 version: 1
 tags:
 - mathematics

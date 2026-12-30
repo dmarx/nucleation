@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyoeip
 title: 'Perspectives belong to commutative subalgebras'
+short_label: "Commuting perspectives"
 statement: >-
   In Di Biagio and Rovelli's reformulation of relational quantum mechanics a
   relative fact is a conditional probability concentrated on one value: A is

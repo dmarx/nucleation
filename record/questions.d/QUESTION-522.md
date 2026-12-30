@@ -6,6 +6,7 @@ formerly:
 title: By what mechanism is an organization's classification of signal against
   noise revised, and what observation would measure its responsiveness to reasons
   for revising that classification, apart from its responsiveness within it?
+short_label: "How is noise redefined?"
 version: 2
 history:
 - version: 2

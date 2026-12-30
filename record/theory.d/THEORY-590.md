@@ -16,6 +16,7 @@ promote_when: >-
   examples of identity crises, which concern self-conception, and
   intuitions about wholeheartedness cannot settle it.
 title: 'Autonomy''s self is not identity''s self'
+short_label: "Autonomy isn't identity"
 statement: >-
   The self whose governance makes action autonomous is not the self whose
   persistence is personal identity: governance by an essence of volitional

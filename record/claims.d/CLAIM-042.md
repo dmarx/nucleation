@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpc6h7z
 title: 'Levels organize observables, not objects'
+short_label: "Levels sort observables"
 statement: >-
   The levels at which communicative observables exist organize observables,
   not objects: a communicative object is identified jointly by constraints

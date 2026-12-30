@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmphbmpy
 title: 'School case is an example, not a test'
+short_label: "School case isn't a test"
 statement: >-
   The school-system case does not separate where an equal budget acts from
   what kind of instrument it buys: the arms acting on teachers' effort are

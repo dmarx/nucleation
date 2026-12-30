@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmperwxh
 title: 'The pinned kink under Allen–Cahn relaxation'
+short_label: "Pinned kink"
 statement: >-
   An executed run of the pinned kink: under Allen–Cahn relaxation on a
   bounded line, the demand that a kink's centre lie in [−0.5, 0.5] is met by

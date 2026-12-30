@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3nqe0
 title: 'Test in a repeated-judgement task whether an anchor''s or a frame''s influence persists after it is withdrawn and challenged, depends on the path by which later evidence arrives and transfers to judgements it never touched, to tell anchoring by nucleation from insufficient adjustment and selective accessibility'
+short_label: "Test if anchors persist"
 version: 2
 history:
 - version: 2

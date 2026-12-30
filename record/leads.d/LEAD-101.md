@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpho9an
 title: 'Test whether corporations changed only by sanction keep weighing others'' harms once the sanction is lifted, with reputation and benefit held fixed'
+short_label: "Test firms post-sanction"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpvnozj
 title: 'Readiness simulator: spend-matching, carry-over'
+short_label: "Readiness simulator"
 statement: >-
   A readiness simulator run under spend-matching and under carry-over: a
   heavy rescue squad whose budget is set to the last month's peak is lost

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpevykb
 title: 'Effective reach, not the objective, sets what an optimizer can harm'
+short_label: "Harm follows reach"
 version: 3
 role: thesis
 warrant: interpretive

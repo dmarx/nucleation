@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp0imlo
 title: 'Read Millikan''s teleosemantics, owed by two claims'
+short_label: "Read Millikan on signs"
 version: 2
 history:
 - version: 2

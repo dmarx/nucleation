@@ -14,6 +14,7 @@ promote_when: >-
   ascriptions as described, accepting inc and rejecting double, with
   ascriptions erased and no coercion inserted.
 title: 'Intersection types need a value restriction'
+short_label: "Value restriction"
 statement: >-
   Davies and Pfenning: intersection types are unsound with effects unless
   intersection introduction is restricted to values and distributivity is

@@ -13,6 +13,7 @@ promote_when: >-
   carry their work get nothing from them. What cannot settle it: more
   cases chosen to illustrate it, which is the evidence it has now.
 title: 'Groupware fails without a benefit to its users'
+short_label: "Groupware needs benefit"
 statement: >-
   Groupware that requires extra work from members who do not perceive a
   direct benefit from it, where that work is not made part of their job, is

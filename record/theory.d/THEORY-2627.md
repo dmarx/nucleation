@@ -13,6 +13,7 @@ promote_when: >-
   held case in the record where those two conditions, and not reasonableness
   or vulnerability alone, sort which withdrawals are treated as breaches.
 title: 'Legitimate expectations rest on the expected party''s responsibility for creating them'
+short_label: "Legitimate expectations"
 statement: >-
   Brown argues that an expectation that a governmental administrative
   agency will act a certain way is legitimate if and only if the agency,

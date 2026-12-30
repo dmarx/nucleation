@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprjdj1
 title: 'Incarceration can weaken the capacity to contest incarceration'
+short_label: "Prison weakens protest"
 statement: >-
   The exercise of coercive authority can diminish the political, economic
   and organizational capacities of those subject to it and of their

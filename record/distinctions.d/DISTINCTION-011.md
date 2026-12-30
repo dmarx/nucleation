@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpvs0xa
 title: 'A self-maintaining interest and an addictive regime differ in whether competing concerns can still revise its precedence'
+short_label: "Interest vs addiction"
 between:
 - CLAIM-1352
 - CLAIM-1566

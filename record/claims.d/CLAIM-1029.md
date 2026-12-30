@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5wozo
 title: 'Role-indexed grants avoid factions and capture'
+short_label: "Role grants bar factions"
 statement: >-
   In a population built on the coupled meaning–influence model, grants
   indexed by role with the critic role scored by observed relevance leave

@@ -13,6 +13,7 @@ promote_when: >-
   when it is absent. Not met by a model fit of large origamis alone, which
   is how the paper reaches them.
 title: 'Staple folding is cooperative in DNA origami'
+short_label: "DNA staples cooperate"
 statement: >-
   Arbona, Aimé and Elezgaray find, by UV-absorption melting of three-strand
   DNA constructions, that a staple's melting peak rises by 1.5 to 8.5 °C

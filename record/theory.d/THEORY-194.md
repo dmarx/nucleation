@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsylqv
 title: 'Mutual-information coarse-graining recovers RG'
+short_label: "Information recovers RG"
 statement: >-
   On Monte Carlo samples of the 2D Ising model and of the 2D dimer model
   with added noise spins, a block coarse-graining trained to maximize mutual

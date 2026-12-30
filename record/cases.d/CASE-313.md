@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpvn7wm
 title: 'Removing the core of Ito and Kaneko''s network'
+short_label: "Ito–Kaneko core removed"
 statement: >-
   Removing the core of Ito and Kaneko's coupled-map network: in 12 of 12
   seeds the periphery refills it to its former size and one-way structure

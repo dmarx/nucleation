@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm985y
 title: 'Identity and adaptability are two achievements'
+short_label: "Identity with adaptation"
 statement: >-
   Identity stabilization and adaptability are different achievements of one
   temporally organized system, not two competing quantities: an organization

@@ -10,6 +10,7 @@ promote_when: >-
   beforehand from corpus statistics. Whether the account is right is not
   asserted.
 title: 'Training a tokenizer by the loss of its downstream model improves on a tokenizer fixed in advance from corpus statistics'
+short_label: "Loss-trained tokenizers"
 statement: >-
   Hiraoka, Takase, Uchiumi, Keyaki and Okazaki propose training a
   probabilistic subword tokenizer jointly with the downstream model that

@@ -37,6 +37,7 @@ promote_when: >-
   item positively. The same tests would separate it from, or
   join it to, the inflexibility account (THEORY-050).
 title: 'Need frustration is transdiagnostic'
+short_label: "Need frustration harms"
 statement: >-
   Frustration of the needs for autonomy, competence and relatedness is a
   transdiagnostic process in psychopathology

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpyxupb
 title: 'Removing a constraint reshapes governance profile'
+short_label: "Deregulation moves power"
 statement: >-
   Removing a constraint on an organization's members does not move it along
   one scale of more or less governance: it changes a profile of who holds

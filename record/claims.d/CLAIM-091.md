@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpqgtmh
 title: 'Lexical infidelity can be required for fidelity'
+short_label: "Fidelity needs new words"
 statement: >-
   A translation can reach pragmatic equivalence by compensating for changed
   social coordinates with changed linguistic ones, so lexical infidelity can

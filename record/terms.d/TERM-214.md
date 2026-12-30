@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpranqq
 title: 'effective reach'
+short_label: "Effective reach"
 statement: >-
   Effective reach: the decisions and circumstances a process can actually
   influence through pursuing its criterion, directly or through the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpog8lp
 title: "Does the expected structure function of a computable i.i.d. source match its distortion-rate function, with the right-hand step of Grünwald and Vitányi's Theorem 6.27 filled in?"
+short_label: "Rate-distortion bridge?"
 version: 1
 tags:
 - information-theory

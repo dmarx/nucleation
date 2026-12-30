@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpddker
 title: 'Constitutive, affective and normative integration of a part into a whole come apart'
+short_label: "Three forms of belonging"
 statement: >-
   A part can be integrated into a whole in three ways that do not entail one
   another: constitutively, its activity taking part in making the whole what

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpohvol
 title: 'Resolving a consumer''s demand can conflict with reproducing a monetizable demand'
+short_label: "Answered readers leave"
 version: 2
 history:
 - version: 2

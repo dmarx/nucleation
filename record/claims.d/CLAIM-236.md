@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpjuqrl
 title: 'Matching posteriors needs matched alternatives'
+short_label: "Matched alternative sets"
 statement: >-
   Under the rational-speech-act model the distribution-over-situations
   thesis grounds on, a form's interpretation depends on what else the

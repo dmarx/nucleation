@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp9e5vf
 title: 'Registered evaluation in synthetic organizations'
+short_label: "Registered evaluation"
 statement: >-
   Three synthetic organizations matched in pursuit of an outcome that grows
   unpleasant, one denying uptake to a registered evaluation, one

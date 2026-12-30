@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpk8xdd
 title: 'Curiosity-driven activity can regulate a cognitive state as well as acquire information, so an interesting pursuit may be an attempted solution to a regulatory problem'
+short_label: "Curiosity as regulation"
 statement: >-
   Curiosity-driven activity can serve to regulate a cognitive state,
   engagement, arousal, affect or the experienced cost of continuing, as

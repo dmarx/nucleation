@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnhrot
 title: 'Narrow reading: outside constraints are conditions'
+short_label: "Outside supply excluded"
 statement: >-
   On the narrow reading of the dependence rule, a constraint the capacity
   depends on but the agent does not produce is a condition, not a member of

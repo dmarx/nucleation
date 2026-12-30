@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpwolvl
 title: 'Write up the claim that a political timescale decides authority, not only nesting, as a bounded paper once Pierson 2000 is read'
+short_label: "Write up political time"
 version: 1
 stage: idea
 delegation: agent

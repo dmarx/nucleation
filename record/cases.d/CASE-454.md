@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmps9gbq
 title: 'A cooperative ribozyme network'
+short_label: "Cooperative ribozymes"
 statement: >-
   Fragments of a ribozyme that catalyses its own assembly from pieces,
   given altered recognition sequences, form a network in which each

@@ -11,6 +11,7 @@ status_note: >-
   relative to a will while still calling the world's suffering its
   essential character.
 title: 'Harm no one chose and no one could have chosen otherwise is a harm, not an evil'
+short_label: "Unchosen harm isn't evil"
 statement: >-
   To call the suffering parasitoidism imposes an evil, rather than a
   harm, presupposes either a chooser who could have done otherwise or an

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvq4ru
 title: 'Davies–Pfenning checking leaves update outside'
+short_label: "Type checks fix no term"
 statement: >-
   In Davies and Pfenning's bidirectional refinement checking no rule moves a
   term: checking against a type given accepts or rejects, ascriptions are

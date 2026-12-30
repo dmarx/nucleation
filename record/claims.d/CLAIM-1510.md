@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpo4y10
 title: 'A curator between evaluative domains transports distinctions partially'
+short_label: "Curators bridge in part"
 statement: >-
   A curator connecting communities whose evaluative domains differ, one
   telling performances apart by rhythm and another by harmony, cannot in

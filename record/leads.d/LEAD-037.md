@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3ub60
 title: 'Measure the dancing couple: is the pair a gap-isolated block during the dance and not after it, with direction, compensation and the time-lagged form of the block criterion'
+short_label: "Measure a dancing couple"
 version: 2
 history:
 - version: 2

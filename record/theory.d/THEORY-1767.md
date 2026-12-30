@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphrkr5
 title: 'PageRank on LLM entity graph aids multi-hop'
+short_label: "PageRank helps multi-hop"
 statement: >-
   Jiménez Gutiérrez et al. report that indexing a corpus as a schemaless
   entity graph extracted by an LLM and retrieving passages by Personalized

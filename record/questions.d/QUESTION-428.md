@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmnl4c
 title: 'Have the DNA-origami self-replication and tile proofreading results that the record holds from single groups been reproduced independently: the melting shift and replication rates of templated cross-tile replication, mutant takeover in a fed dimer replicator, and the speed-error gain of proofreading tile sets?'
+short_label: "DNA copying confirmed?"
 version: 1
 tags:
 - natural-sciences

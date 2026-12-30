@@ -4,6 +4,7 @@ status: Active
 formerly:
 - DISTINCTION-tmpnbw70
 title: 'The Goodhart effect corrupts the measure; the Campbell effect corrupts the measured'
+short_label: "Goodhart vs Campbell"
 between:
 - TERM-183
 - TERM-190

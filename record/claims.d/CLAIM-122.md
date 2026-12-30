@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzeoja
 title: 'Will-organization is no higher-order preference'
+short_label: "Will isn't a preference"
 statement: >-
   Will-organization is not one more higher-order preference: changing the
   conditions of efficacy changes behaviour while the competing preferences

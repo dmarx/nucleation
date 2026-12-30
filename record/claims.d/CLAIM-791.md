@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj5aiv
 title: 'No vocabulary term changed meaning in place'
+short_label: "No silent term changes"
 statement: >-
   In this record a change to a vocabulary term was always announced by a
   decision, and was carried through the entries using the term whenever

@@ -8,6 +8,7 @@ status_note: >-
   comparison of three mafias as A17 summarizes it, which the record has not
   read, and A states it as a possibility.
 title: 'A feud among an organization''s factions can compete with the organization it arose in'
+short_label: "Feuds rival their hosts"
 statement: >-
   A feud that arises among the factions of an organization can become an
   organization in its own right whose persistence is not aligned with its

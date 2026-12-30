@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy68ek
 title: 'Replication heat grows with durability, not info'
+short_label: "Durable copies cost heat"
 statement: >-
   For dynamics obeying detailed balance in a heat bath, the heat released in
   a transition between observer-defined macrostates is bounded below by the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpm1lkd
 title: 'Can a history constitute a present perspective rather than only produce it, and what observation would tell the two apart?'
+short_label: "History: part or cause?"
 version: 1
 tags:
 - metaphysics

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp68snm
 title: 'Computing value-laden decisions is irrational'
+short_label: "Utility maths has limits"
 statement: >-
   Recht argues that the mathematical rationality built with the first
   computers, which casts every decision under uncertainty as maximising

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpu482h
 title: 'Pooling noncontextual systems can be contextual'
+short_label: "Contextual by pooling"
 statement: >-
   Under Contextuality-by-Default, pooling two noncontextual systems whose
   direct influences point opposite ways can give a contextual system,

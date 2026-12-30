@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe87cm
 title: 'Truncated PMI embedding keeps shallow attributes'
+short_label: "Low-rank PMI is shallow"
 statement: >-
   Under multiplicative co-occurrence with any implication structure among
   binary attributes and positive strengths, every attribute is an exact

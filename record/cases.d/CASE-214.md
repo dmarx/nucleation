@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpzms3l
 title: 'One-degree-of-freedom precision stage'
+short_label: "Precision motion stage"
 statement: >-
   A one-degree-of-freedom precision stage: five independent constraints
   leave one usable motion, and two designs with the same freedom space, one

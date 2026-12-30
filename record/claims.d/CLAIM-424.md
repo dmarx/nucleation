@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqktfo
 title: 'Reflexive governance is a capacity some have'
+short_label: "Some govern reflexively"
 statement: >-
   Reflexive governance of an organization's perspectival arrangements,
   making the conditions that govern its own interpretation, evaluation and

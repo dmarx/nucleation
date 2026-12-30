@@ -7,6 +7,7 @@ status_note: >-
   It rests on [CLAIM-1471](CLAIM-1471.md), which is Proposed, and the record has no
   documented case yet, only the thought experiment [CASE-504](../cases.d/CASE-504.md).
 title: "An organization's stability can depend on keeping some of its constituents in distress"
+short_label: "Stability from distress"
 statement: >-
   Because affect is level-conditional, one reorganization of regulation can
   lower distress at one level and raise it at another, so an organization

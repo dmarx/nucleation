@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbaexb
 title: 'October thesis swaps receivers for probes'
+short_label: "Probes oust receivers"
 statement: >-
   The October thesis replaces what a receiver can reconstruct with what the
   analyst's probe system can identify as the test of what survives, and no

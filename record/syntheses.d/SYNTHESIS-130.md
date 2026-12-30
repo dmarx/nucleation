@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp8lqlr
 title: 'Curation is affective communication in feeds'
+short_label: "Curation and affect"
 statement: >-
   On the owner's account, curation is a consumption that drives further
   consumption of a selection of what is available, apart from the quality

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptxwb9
 title: 'Test dependency against division of labour by the capability trajectory under withdrawal, in a microbial co-culture whose supplied metabolite can be removed'
+short_label: "Test microbe dependency"
 version: 2
 history:
 - version: 2

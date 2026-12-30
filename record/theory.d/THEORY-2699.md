@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpoiovm
 title: 'A graph of variables alone leaves interventions ambiguous'
+short_label: "Causal graphs ambiguous"
 statement: >-
   Blom, van Diepen and Mooij (2021) show that for a system described by a
   set of settled equations, what fixing a variable does depends on which

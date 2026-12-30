@@ -10,6 +10,7 @@ promote_when: >-
   constitutional level (n. 2), and Table 1 with its four positions (p. 252).
   The empirical claims about Maine lobster grounds are not asserted.
 title: 'Property rights unbundle into five rights'
+short_label: "Property is five rights"
 statement: >-
   Schlager and Ostrom propose that property rights in a common-pool resource
   unbundle into rights of access and withdrawal at the operational level and

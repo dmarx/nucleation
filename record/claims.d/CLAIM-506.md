@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1vxtu
 title: 'LECA''s metabolic split doesn''t imply syntrophy'
+short_label: "LECA split is ambiguous"
 statement: >-
   The split of the last eukaryotic common ancestor's central carbon
   metabolism, archaeal enzymes in the cytosol and alphaproteobacterial ones

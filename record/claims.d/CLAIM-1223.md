@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2timl
 title: 'Record-based counts reproduce the proxy problem'
+short_label: "Record counts get gamed"
 statement: >-
   Replacing publication count with a count taken from a maintained record,
   of claims, corrections, endorsements or dependencies, reproduces the proxy

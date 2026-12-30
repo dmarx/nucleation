@@ -6,6 +6,7 @@ formerly:
 title: Decide whether to widen the claim that collective indispensability
   with individual substitutability confers no authority beyond substitutable
   parts
+short_label: "Irreplaceable lack say?"
 stage: specified
 delegation: human
 method:

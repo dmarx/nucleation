@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp29zzn
 title: 'Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them'
+short_label: "Addiction erodes options"
 version: 1
 role: thesis
 warrant: interpretive

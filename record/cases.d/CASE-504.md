@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpgt7k5
 title: 'A child whose distress stabilizes a marriage'
+short_label: "Child steadying marriage"
 statement: >-
   Parents whose marriage is strained become preoccupied with their child's
   difficulties, and their shared concern steadies the marriage; the child

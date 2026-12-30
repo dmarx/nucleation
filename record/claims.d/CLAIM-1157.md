@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpq4crr
 title: 'Bounded asking and answering need not compete'
+short_label: "Q&A needn't compete"
 statement: >-
   That asking and answering are each resource-bounded does not make them
   compete: a common budget, a common bottleneck or a sequential dependence

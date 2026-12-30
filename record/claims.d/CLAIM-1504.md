@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgcb2f
 title: 'A majority illusion can become affective formation'
+short_label: "Illusory mood turns real"
 statement: >-
   A majority illusion, a rare attribute's appearing prevalent in local
   neighbourhoods because it sits on well-connected nodes, can turn from a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpcq3qe
 title: 'The reluctant writer'
+short_label: "The reluctant writer"
 version: 1
 standing: fictional
 kind: thought-experiment

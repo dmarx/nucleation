@@ -12,6 +12,7 @@ promote_when: >-
   of B(a). A proof of consistency alone, by a model that does not interpret
   elements as programs, does not meet this.
 title: 'Assertion is of judgements; propositions are sets'
+short_label: "Propositions as sets"
 statement: >-
   Martin-Löf holds that what is asserted is a judgement, not a proposition,
   in four forms (A is a set, two sets are equal, a is an element of A, two

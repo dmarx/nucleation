@@ -11,6 +11,7 @@ promote_when: >-
   nothing on quasi-long-range order and does not exclude orientational
   order in a 2D crystal.
 title: 'Mermin–Wagner forbids only true long-range order'
+short_label: "2D quasi-order allowed"
 statement: >-
   Halperin holds that the Hohenberg–Mermin–Wagner theorem excludes, at T > 0
   in one and two dimensions and in equilibrium, true long-range order

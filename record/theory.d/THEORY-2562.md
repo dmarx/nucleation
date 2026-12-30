@@ -11,6 +11,7 @@ promote_when: >-
   mind invasion than mind extension. Whether any workplace meets those
   conditions is not asserted.
 title: "Affect-intensive social domains invade rather than extend their members' minds"
+short_label: "Workplaces invade minds"
 statement: >-
   Slaby argues that the situated-affectivity literature's user/resource
   model, an individual deliberately coupling to a device to enhance their

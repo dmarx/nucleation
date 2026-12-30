@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpygbwd
 title: 'Joint realizability of demands that include rights over choices is a question about policies, not histories'
+short_label: "Test demands by policy"
 statement: >-
   Where an organization's demands include rights that protect choices,
   which of them it can meet together is a question about its admissible

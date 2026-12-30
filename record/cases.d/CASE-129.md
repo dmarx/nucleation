@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3bisu
 title: 'The alarm that learned and the one disabled'
+short_label: "Two quiet alarms"
 statement: >-
   The alarm that learned and the alarm that was disabled: two systems that
   once warned too often are both quiet in ordinary operation, and only one

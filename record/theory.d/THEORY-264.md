@@ -15,6 +15,7 @@ promote_when: >-
   cannot settle it: more function-vector results of the same kind, or
   accuracy matched across the two forms, which the claim already allows.
 title: 'Demos and instructions use different heads'
+short_label: "Prompt types split heads"
 statement: >-
   A task given by demonstrations and the same task given by an instruction
   are carried in a language model by mostly different attention heads, so

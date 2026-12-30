@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpks8pd
 title: 'Sloppy spectra span decades in 17 bio models'
+short_label: "Biology's sloppy spectra"
 statement: >-
   Gutenkunst and colleagues find that in seventeen systems-biology models,
   with 9 to 234 parameters, the Hessian of a least-squares deviation of all

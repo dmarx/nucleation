@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnf6q4
 title: 'A condensation is correction-safe only if no correction separates what it merges'
+short_label: "When condensing is safe"
 statement: >-
   For a declared family of queries and of corrections, each a map on
   records, a condensation can be kept in place of the records it condenses,

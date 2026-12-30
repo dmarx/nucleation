@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmph4vkf
 title: 'Coupled transactions cover metamodel evolution'
+short_label: "Coupled model migration"
 statement: >-
   Herrmannsdoerfer, Benz and Juergens propose that a modeling language be
   evolved as a recorded sequence of coupled transactions, each pairing a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp06c44
 title: 'Recursive misalignment against interpretive capture'
+short_label: "Misalignment vs capture"
 between:
 - TERM-261
 - TERM-066

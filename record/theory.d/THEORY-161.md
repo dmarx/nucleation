@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3ijnj
 title: 'Semantic rate–distortion is indirect source coding'
+short_label: "Meaning as latent source"
 statement: >-
   In Zhao et al.'s (2025) and Chai et al.'s (2023) semantic rate–distortion
   frameworks, meaning is a latent variable with a known joint law with the

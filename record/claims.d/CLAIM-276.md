@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpejpqc
 title: 'Stable interpretation is no evidence of truth'
+short_label: "Stability isn't truth"
 statement: >-
   A shared interpretation's coherence, its fidelity to evidence and the
   plurality of live alternatives are separate quantities, and a population

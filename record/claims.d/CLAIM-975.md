@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcmt21
 title: 'Failed refinement check doesn''t convict program'
+short_label: "Untypable may be correct"
 statement: >-
   In liquid types, as in Freeman and Pfenning's refinement types, checking
   moves no program, and a refinement that fails to check does not show that

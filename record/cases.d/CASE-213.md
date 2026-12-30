@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpt6fm7
 title: 'Provisional dispatch and cancellation'
+short_label: "Recalled rescue squad"
 statement: >-
   Provisional dispatch and cancellation of a specialized rescue resource: a
   capability is mobilized under uncertainty, then released without

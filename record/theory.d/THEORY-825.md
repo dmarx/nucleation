@@ -14,6 +14,7 @@ promote_when: >-
   outward-push loss cannot settle it, since the paper's own largest gains
   are on its least tree-like graphs.
 title: 'Hyperbolic embeddings don''t put roots at origin'
+short_label: "Tree roots not at origin"
 statement: >-
   Hyperbolic graph embedding models trained on task losses that never
   mention the hierarchy do not place a tree's root nearest the origin, and

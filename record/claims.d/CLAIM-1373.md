@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7i31q
 title: 'Felt need satisfaction from a chatbot is need satisfaction'
+short_label: "Chatbots can meet needs"
 statement: >-
   Basic psychological needs are satisfied by experiences, and their
   satisfaction is what the theory's measures record, so a chatbot that makes

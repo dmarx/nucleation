@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbqat8
 title: 'Write up the open problems of directed transport across a change of cover, with the counterexamples the record proved, as a bounded note'
+short_label: "Write up change of cover"
 version: 1
 stage: idea
 delegation: agent

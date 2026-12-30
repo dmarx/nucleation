@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpo4i56
 title: 'Test five perturbations of a feud on historical feud records'
+short_label: "Test feud perturbations"
 version: 1
 stage: idea
 method:

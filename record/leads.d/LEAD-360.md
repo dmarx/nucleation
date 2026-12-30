@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpby19j
 title: 'In a procedurally generated mathematical world, compare the question distributions reached with and without an acquisition against the learner''s prediction of them, scoring error both in distribution and in utility'
+short_label: "Score question forecasts"
 version: 2
 history:
 - version: 2

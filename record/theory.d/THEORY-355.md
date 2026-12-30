@@ -23,6 +23,7 @@ promote_when: >-
   those show that an arrangement could cut search, which is already held, not by
   how much or when it pays.
 title: 'Arranging surroundings replaces internal search'
+short_label: "Layout replaces search"
 statement: >-
   Agents arrange their surroundings so that perception and choice take the
   place of internal search, changing how much thinking a task needs without

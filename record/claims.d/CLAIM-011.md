@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2rve9
 title: 'Correspondence must be independently anchored'
+short_label: "Anchor correspondences"
 statement: >-
   Intertwining with an uninformative correspondence is vacuous or lossy, so
   the source–target correspondence must be anchored to independently

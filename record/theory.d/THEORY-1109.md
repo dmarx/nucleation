@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyr6q4
 title: 'LECA central carbon metabolism was chimeric'
+short_label: "LECA's mixed metabolism"
 statement: >-
   Santana-Molina, Williams, Snel and Spang find that the last eukaryotic
   common ancestor's central carbon metabolism was chimeric: a few

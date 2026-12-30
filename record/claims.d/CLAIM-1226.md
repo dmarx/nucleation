@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp48g02
 title: 'Nucleation implements a record, not hyperarticles'
+short_label: "Nucleation is a record"
 statement: >-
   Nucleation is a reference implementation of a governed research record and
   of views generated over it, not of hyperarticle publishing: it has no

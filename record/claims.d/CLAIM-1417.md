@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpiwxjx
 title: 'The expertise reversal effect is a legibility ordering that holds only per observer'
+short_label: "Legibility by expertise"
 statement: >-
   CLAIM-455 says that for one bounded observer a transformation of a
   representation can make one task's distinction legible and another's

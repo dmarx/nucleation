@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpub743
 title: 'Efficacy failures dominate only with failed exit'
+short_label: "No domination with exit"
 statement: >-
   Where a dependent party's claims on an arrangement's controllers fail of
   legibility, volitional efficacy or correctability in the controlling

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpotj4b
 title: 'Separate contributions need separate claims'
+short_label: "Separate papers by claim"
 statement: >-
   Two views of the record should be separate scholarly contributions only
   when they have different central claims needing different evidence; that

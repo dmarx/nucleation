@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqd4yx
 title: 'Governing how one learns differs from being able to learn: an organization''s realization, its susceptibility and the development of its susceptibility are three orders of achievement, each with its own control problem'
+short_label: "Learning isn't governing"
 statement: >-
   The capacity to acquire new organization is distinct from the capacity
   to govern the mechanisms through which it is acquired: with present

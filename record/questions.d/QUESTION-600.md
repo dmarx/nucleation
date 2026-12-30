@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp2yvyr
 title: "Can the analysis of the record's question–answer game be applied to the production–consumption relationship, as a coupling of resource-bounded processes that specify and realize each other?"
+short_label: "Model production as Q&A?"
 version: 1
 history:
 - version: 1

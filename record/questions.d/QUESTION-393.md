@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmptcuch
 title: 'Under which computational, observational and architectural conditions does a relational structure suffice to individuate an object, and which transformations, of budget, of probes, of time and of the category itself, preserve that individuation?'
+short_label: "Relations individuate?"
 version: 1
 tags:
 - individuation

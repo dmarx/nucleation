@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpk5znk
 title: 'Implementation intention effect shrinks with bias'
+short_label: "Planning effect shrinks"
 statement: >-
   Across 642 experimental tests to September 2019, forming implementation
   intentions improved outcomes, with uncorrected effects on behaviour (d =

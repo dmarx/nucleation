@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptg7io
 title: 'Silenced and negotiating processes look alike'
+short_label: "Silencing mimics accord"
 statement: >-
   Processes conditioned never to object coordinate without override at the
   same behaviour and supervisory cost as processes that negotiate, so the

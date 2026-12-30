@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptbxbq
 title: 'Interventional variance tracks endogenisation'
+short_label: "Variance tracks scaffold"
 statement: >-
   On a minimal ecological-scaffolding model, Bourrat's interventional
   variance criterion tracks the endogenisation of the scaffold and his

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6xxbf
 title: 'Transports constrain only with one kernel family'
+short_label: "One kernel family needed"
 statement: >-
   The transports of Propositions 1–2 and of D_obs act on judgement outcomes,
   not texts, and for any one source–target pair a constant kernel transports

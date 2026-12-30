@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnloxg
 title: 'In-group influence is private acceptance'
+short_label: "In-group views persuade"
 statement: >-
   Spears argues, reviewing the self-categorization account of social
   influence, that when a group is internalized as a level of self, influence

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpiueso
 title: 'E1: synthetic three-state computations'
+short_label: "Toy three-state chains"
 statement: >-
   E1: synthetic three-state stochastic computations (C2–C3)
 version: 1

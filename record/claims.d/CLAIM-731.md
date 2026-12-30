@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmph28l6
 status: Active
 title: 'Friction moves from power to contestation'
+short_label: "Easy to impose, not undo"
 statement: >-
   The cost of imposing a decision and the cost of questioning, suspending or
   reversing it are separate, so an institution can lower the first while the

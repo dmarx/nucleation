@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpl1tu6
 title: 'Three populations, same turnover'
+short_label: "Same-turnover groups"
 statement: >-
   Three simulated populations with the same turnover and the same aggregate
   statistics: one whose members respond alike to a common input, one that

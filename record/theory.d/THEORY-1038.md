@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp90225
 title: 'Hand-written curve circuit partly replaces units'
+short_label: "Hand-written curve units"
 statement: >-
   In InceptionV1, the ten curve units of mixed3b, which respond to curves of
   one orientation and not to the opposite one, regain the 180° echo of

@@ -14,6 +14,7 @@ promote_when: >-
   consciousness validated without report, command following or a
   contested theory, and accepted as such by proponents of rival theories.
 title: 'Tests for consciousness are validated by bootstrapping from report'
+short_label: "Consciousness test basis"
 statement: >-
   No test for phenomenal consciousness has an independent validation:
   redeploying an accepted test takes its legitimacy for granted, theory-based

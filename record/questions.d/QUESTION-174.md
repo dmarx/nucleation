@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpk63cw
 title: "Outside finite alphabets, is a variable-rate covering argument, rather than a change of measure alone, what yields data-dependent PAC-Bayes bounds?"
+short_label: "PAC-Bayes from covering?"
 version: 1
 tags:
 - learning-theory

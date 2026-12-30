@@ -17,6 +17,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpon3g9
 title: 'Values do not cross between languages'
+short_label: "Sign values don't travel"
 statement: >-
   The use-level counterpart of Saussure's value is an utterance's contrast
   with the alternatives its speaker could have used in context; values do

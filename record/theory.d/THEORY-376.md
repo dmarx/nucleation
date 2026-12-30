@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgvxim
 title: 'Semantic caching answers queries partly locally'
+short_label: "Partial cache answers"
 statement: >-
   In a simulated single-client, read-only database answering selection
   queries on one relation, describing cached data by the predicates of past

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow086
 title: Decide whether the claim on problems and propositions corrects what
   it attributes to Kolmogorov
+short_label: "Fix Kolmogorov claim?"
 stage: specified
 delegation: human
 method:

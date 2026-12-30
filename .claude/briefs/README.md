@@ -33,8 +33,9 @@ done. A brief is the message a worker gets for one part of that work.
   so that a search by code finds the brief when the rule changes.
 - **File the report's "For the retro" items** as devlog notes tagged
   `retro`, in the run's pull request (ADR-115, ADR-189).
-- **Record each use** in the brief's `used:` list: the date, the pull
-  request, and one line on how it went.
+- **Name the brief and its revision in the commit message** of the work it
+  produced. A brief keeps no log of its runs (ADR-163). What a run taught
+  goes under "Changes".
 
 ## Brief documents and standing instructions
 
@@ -87,10 +88,6 @@ revision: <n>           # bumped with each change, said under "Changes"
 preface:
 - <the role's standing-instructions passage>
 purpose: <a paragraph>
-used:
-- date: 'YYYY-MM-DD'
-  pr: <link or description>
-  outcome: <one line>
 ```
 
 ## The briefs

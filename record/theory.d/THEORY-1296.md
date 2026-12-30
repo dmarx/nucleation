@@ -20,6 +20,7 @@ promote_when: >-
   mind-wandering cannot settle it by itself, since it shows co-activation,
   not selection.
 title: 'Deliberation selects from mind-wandering''s stream'
+short_label: "Wandering feeds thought"
 statement: >-
   Deliberate thought selects and sustains candidates from a stream of
   unintended thoughts that mind-wandering generates, and whether the

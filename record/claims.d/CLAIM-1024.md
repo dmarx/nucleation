@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4h9rc
 title: 'Self-correction depends on coupling'
+short_label: "Self-correction coupling"
 statement: >-
   A system's ability to correct itself depends not simply on having critics
   or feedback but on how evidence, evaluation and authority are coupled, and

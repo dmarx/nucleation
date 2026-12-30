@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa81lt
 title: 'Only name memorization made implicit in-group bias'
+short_label: "Names make implicit bias"
 statement: >-
   Pinter and Greenwald report that four minimal-group inductions produced
   comparable explicit in-group liking and identification, and the three

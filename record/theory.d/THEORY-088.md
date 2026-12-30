@@ -25,6 +25,7 @@ promote_when: >-
   adds nothing. More decoding from the same HCP data, at the same scale,
   cannot settle it.
 title: 'Cortical slow waves are organized by spirals'
+short_label: "Cortical spiral waves"
 statement: >-
   Slow large-scale activity in human cortex is organised as in a
   pattern-forming medium: its flow is set by interacting spiral defects

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp0y8ic
 title: 'Recursive misalignment can befall any authority warranted by a contribution, not only protective regimes'
+short_label: "Authority can misalign"
 statement: >-
   Recursive misalignment occurs in authority delegated to an institution
   for its contribution to purposes justified independently of it, not

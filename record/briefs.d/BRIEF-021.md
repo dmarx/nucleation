@@ -2,6 +2,7 @@
 number: 21
 status: Active
 title: Write an executive summary from its line's view
+short_label: "Write executive summary"
 slug: summary-from-view
 summary: writing a line's executive summary from its line view
 revision: 4

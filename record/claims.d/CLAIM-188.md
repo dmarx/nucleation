@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpczjuu
 title: 'Reification rule overcharges singular models'
+short_label: "Reify rule overcharges"
 statement: >-
   Where the model with a candidate structure is singular at the parameters
   that switch the candidate off, with real log canonical threshold λ below

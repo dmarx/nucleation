@@ -16,6 +16,7 @@ promote_when: >-
   and the gamergate, cannot settle it, since the account assumes the
   verdict on the contrasting collective.
 title: 'Constraint closure doesn''t single out organisms'
+short_label: "Closure beyond organisms"
 statement: >-
   Self-maintenance through closure of constraints does not single out
   organisms, since colonies, holobionts, symbioses and ecosystems meet it

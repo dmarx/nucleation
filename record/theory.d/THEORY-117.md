@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxlzlq
 title: 'Pair coverage, not data volume, drives composition'
+short_label: "Pair coverage not volume"
 statement: >-
   In Uselis, Dittadi and Oh's two-concept grids, ResNet-50s trained from
   scratch, with checkpoints chosen on the unseen pairs, reach unseen

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpov8rf
 title: 'Slack counts only where it can be applied'
+short_label: "Where slack sits matters"
 statement: >-
   A reserve is described by where in a configuration space it can be
   applied, not only by how much there is: an organization can hold ample

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmplhx65
 title: 'Tolerance is the hub of problematic porn use'
+short_label: "Porn tolerance as hub"
 statement: >-
   Ince et al. report, from two cross-sectional samples of male pornography
   users (1,356 US, 944 UK), that self-reported quantitative tolerance

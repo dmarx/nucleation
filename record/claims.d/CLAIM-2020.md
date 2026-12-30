@@ -9,6 +9,7 @@ status_note: >-
   telling displacement from a persisting aim has not been looked for in
   any conflict.
 title: 'A conflict''s instrumental goals can gain regulatory precedence over the aim that recruited them'
+short_label: "Means displace war aims"
 statement: >-
   In a conflict, the goals a party takes up as means to its original aim
   (to overcome resistance, to strengthen its position) can come to

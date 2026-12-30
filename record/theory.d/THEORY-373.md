@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeqxfa
 title: 'Semiring provenance factors through polynomials'
+short_label: "Provenance polynomials"
 statement: >-
   For positive relational algebra on relations whose tuples are annotated
   from a commutative semiring, every query's annotated answer equals its

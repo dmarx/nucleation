@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp78qwh
 title: 'A variance hinge prevents embedding collapse'
+short_label: "Variance stops collapse"
 statement: >-
   Bardes, Ponce and LeCun show that in a joint-embedding objective the
   invariance term alone collapses all inputs to one vector, a covariance

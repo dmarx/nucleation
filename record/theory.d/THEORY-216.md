@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7w5tq
 title: 'r/place coalition survival is barely predictable'
+short_label: "r/place coalition fates"
 statement: >-
   On the 2017 r/place log, with coalitions recovered from co-placement,
   which coalitions survive is barely predictable early from their size,

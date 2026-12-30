@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjw1l1
 title: 'Fed rate decisions as two perspectives'
+short_label: "Fed rate decisions"
 statement: >-
   The Federal Open Market Committee's policy-rate decisions, 1966–2026, read
   with the dual mandate's inflation and employment channels as perspectives

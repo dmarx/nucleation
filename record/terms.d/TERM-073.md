@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpgqmop
 title: 'interpretation'
+short_label: "Interpretation"
 statement: >-
   interpretation, as a context-dependent determination of significance: a
   transformation that differentiates information and establishes or revises

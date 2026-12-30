@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpdlwl8
 title: 'crosscutting and nested factorizations'
+short_label: "Crosscutting vs nested"
 version: 1
 tags:
 - individuation

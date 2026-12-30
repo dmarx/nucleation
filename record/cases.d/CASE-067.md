@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnuxjp
 title: 'The reception of Smith''s The Vegetarian'
+short_label: "Smith's The Vegetarian"
 statement: >-
   The reception of Deborah Smith's The Vegetarian: the Booker judges' task,
   the Korean critics' task, and one critic's two verdicts

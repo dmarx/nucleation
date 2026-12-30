@@ -10,6 +10,7 @@ promote_when: >-
   model's activations that leaves the other nearly unchanged. Whether the
   kinds have different causes in training is not asserted.
 title: 'Sycophantic agreement, genuine agreement and sycophantic praise are separately encoded and separately steerable'
+short_label: "Separable sycophancies"
 statement: >-
   Vennemeyer and colleagues report that in instruction-tuned language models
   agreement with a user's false claim that the model knows to be false,

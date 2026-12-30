@@ -2,6 +2,7 @@
 number: 7
 status: Active
 title: File the readings the record expects from unread works
+short_label: "File expected readings"
 slug: expected-readings
 summary: filing, from prior knowledge and unread, the accounts the record expects
   from registered works, marked as expected

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpro4wi
 title: 'Factorizations identified only up to gauge'
+short_label: "Factors only up to gauge"
 statement: >-
   A matrix factorization is identified only up to an invertible change of
   latent coordinates, which weight decay narrows to rotations and

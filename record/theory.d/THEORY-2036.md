@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpn978s
 title: 'Kuramoto layers need symmetry-breaking bias'
+short_label: "Kuramoto nets need bias"
 statement: >-
   Miyato and colleagues build network layers from unit vectors on a sphere
   updated by a generalised Kuramoto rule with a data-dependent

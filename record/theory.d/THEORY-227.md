@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7q33x
 title: 'Mutual information doesn''t fix representation'
+short_label: "Mutual info not quality"
 statement: >-
   Mutual information between an input and its representation does not fix
   the representation's quality: invertible encoders all preserve it exactly,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp7himr
 title: 'Data order barely affects LM memorization'
+short_label: "Order-free memorization"
 statement: >-
   Biderman and colleagues release Pythia, eight decoder-only language models
   from 70M to 12B parameters each trained once on the Pile and once on a

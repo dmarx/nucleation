@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpydsk9
 title: 'Prove a projection perturbation bound for the coarse-graining claim, reading the biorthogonal diffusion wavelets first'
+short_label: "Prove a projection bound"
 version: 3
 history:
 - version: 3

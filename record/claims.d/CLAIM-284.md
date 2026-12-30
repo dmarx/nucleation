@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpspyay
 title: 'A self governs the conditions of its persistence'
+short_label: "Self governs persistence"
 statement: >-
   A self, in the self-governing sense, is a historically continuous
   organization of processes that takes part in governing the conditions of

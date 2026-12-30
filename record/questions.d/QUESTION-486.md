@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmptinzk
 status: Open
 title: 'Can rights that no institution creates or can extinguish, the Founders'' "unalienable rights", serve as the institution-independent criteria the record''s normative judgments of organizations need, and what would such rights have to be to do so?'
+short_label: "Use unalienable rights?"
 version: 2
 history:
 - version: 2

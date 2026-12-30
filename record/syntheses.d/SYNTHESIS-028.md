@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpexmgz
 title: 'Mode connectivity is relative to paths and regime'
+short_label: "Mode connectivity"
 statement: >-
   Whether the solutions training reaches are connected is asked of the
   solutions, the path family, the shared history and the regime: one

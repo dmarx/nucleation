@@ -2,6 +2,7 @@
 number: 8
 status: Active
 title: File the reading you just made, in the shared tree
+short_label: "File a reading just made"
 slug: file-reading
 summary: filing a reading just made, as a drafter in a shared tree - its NOTE, THEORY,
   LIT update, dated notes, quoted works and support judgements (read-and-file steps

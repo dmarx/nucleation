@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp3wwvo
 title: 'For a part''s behaviour constituting a whole''s behaviour at a time, can interventions tell that constitution from the part''s causing the whole''s behaviour over time?'
+short_label: "Constitution or cause?"
 version: 1
 history:
 - version: 1

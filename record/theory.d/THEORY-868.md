@@ -18,6 +18,7 @@ promote_when: >-
   that answers them while accepting holism is a refutation of this
   THEORY's verdict only if it also meets the result above.
 title: 'Structuralist evidence supports only weak thesis'
+short_label: "Weak structuralism only"
 statement: >-
   The structuralist methods and evidence in consciousness science support
   only that experiences have structure or stand in relations to other

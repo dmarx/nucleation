@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6f8mz
 title: 'Justified, recognized and effective claims on an organization are three sets that need not nest, and development can widen the first while the others stand still'
+short_label: "Just claims go unheeded"
 statement: >-
   The claims on an organization that are normatively justified, those its
   arrangements recognize as eligible and those with practical efficacy

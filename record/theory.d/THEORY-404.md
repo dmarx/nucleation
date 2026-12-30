@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0bflx
 title: 'Senders can persuade fully Bayesian receivers'
+short_label: "Bayesians can be swayed"
 statement: >-
   With a common prior, a sender who commits to a signal the receiver
   observes can induce any distribution of posteriors whose mean is the

@@ -11,6 +11,7 @@ promote_when: >-
   conditions intended, and that testing out of distribution is what detects
   them. Whether the account is right is not asserted.
 title: 'Many failures of deep networks are shortcut learning, rules that pass standard tests and fail to transfer'
+short_label: "Shortcuts fail transfer"
 statement: >-
   Geirhos, Jacobsen, Michaelis, Zemel, Brendel, Bethge and Wichmann argue
   that many reported failures of deep neural networks are one phenomenon,

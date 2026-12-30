@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0w4g2
 title: 'An organization can learn while its model stays fixed'
+short_label: "Learn with a fixed model"
 statement: >-
   A model and the governed record it works through can together learn, in
   the sense of an experience-dependent change in retained organization that

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpxapb2
 title: 'Beyond the scalar linear Gaussian case and the deterministic case of a fast, contracting eliminated variable, when a coarse variable''s reduced dynamics carry memory of the eliminated variables, does it admit a finite-dimensional Markovian augmentation whose prediction error is bounded in terms of the eliminated dynamics, and is a level whose history, not its present state, does the predicting still a level?'
+short_label: "Finite Markov memory?"
 version: 6
 history:
 - version: 2

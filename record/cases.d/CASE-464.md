@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp5htrv
 title: 'The dialectic chain that would not cross schemes'
+short_label: "Refused dialectic chain"
 statement: >-
   Asked to let a claim of the record's own deny a reading, the assistant
   first widened `objects_to` from CLAIM to THEORY; luria refused, because

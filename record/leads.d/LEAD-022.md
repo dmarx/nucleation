@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1jmer
 title: 'Run the study of a fall in complaints: with working conditions fixed, measure separately whether members find them acceptable, see the discrepancy, are motivated and are able to voice it'
+short_label: "Study fallen complaints"
 version: 2
 history:
 - version: 2

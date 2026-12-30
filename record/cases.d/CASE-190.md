@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpz9u5t
 title: 'Kinetic self-maintaining reconstruction'
+short_label: "Kinetic self-maintenance"
 statement: >-
   A kinetic construction of self-maintaining reconstruction: a brief
   encounter captures a fuel, connector and two-catalyst core into a box that

@@ -17,6 +17,7 @@ promote_when: >-
   and Proposition 4.2. The theorems are refuted only by an error in the
   proofs. Simulations of the model cannot settle it.
 title: 'Influence power accumulates by centrality'
+short_label: "Centrality gathers power"
 statement: >-
   In the DeGroot–Friedkin model, where a group reaches DeGroot consensus on
   each issue and each member's self-weight on the next issue equals their

@@ -2,6 +2,7 @@
 number: 3
 status: Active
 title: File the entries of one segment you read
+short_label: "File a segment's entries"
 slug: exchange-filing
 summary: filing one segment's entries, by the worker who read it
 revision: 5

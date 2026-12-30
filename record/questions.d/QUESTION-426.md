@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpl3rft
 title: 'Does a replication or long-run follow-up of Moving to Opportunity, or of another randomized housing-mobility programme, again find adult earnings gains for children who moved young, declining with age at move, and no earnings gain for the adults moved?'
+short_label: "Early moves help kids?"
 version: 3
 history:
 - version: 3

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpps429
 title: 'The loci where learning is performed, retained, developed, made effective and governed can come apart, so one organization can learn from another''s activity without the capabilities or authority passing to it'
+short_label: "Loci of learning diverge"
 statement: >-
   The process performing a computation, the organization retaining its
   achievements, the organization whose structure develops through it, the

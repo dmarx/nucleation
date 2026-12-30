@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp002mq
 title: 'Under kernels, conservation must be derived'
+short_label: "Kernel conservation laws"
 statement: >-
   Under Markov kernels a symmetry principle can be borrowed but a
   conservation law has to be derived: an exactly harmonic observable

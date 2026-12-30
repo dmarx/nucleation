@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpiet4z
 title: 'Co-Scientist hypothesis Elo rises with compute'
+short_label: "Co-Scientist Elo rises"
 statement: >-
   Gottweis et al. (2026) report that in Co-Scientist, Gemini agents that
   generate, critique, rank by simulated-debate Elo tournaments and evolve

@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp89oxs
 title: 'Prove a restricted theorem for a population of adaptive operators: sufficient conditions, for symmetric competitive interactions and bounded niche adaptation, for a locally stable differentiated equilibrium in which every specialist can reinvade'
+short_label: "Prove specialists return"
 version: 4
 history:
 - version: 3

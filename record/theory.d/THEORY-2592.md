@@ -13,6 +13,7 @@ promote_when: >-
   reading that only finds Bratman's account incomplete, which the title
   does not need.
 title: "Institutional agency rests on role holders' we-mode intentions, not on planning agency"
+short_label: "We-mode institutions"
 statement: >-
   García-Godínez argues that an institutional group's capacity to act
   depends on its members' we-mode we-intentions to act according to their

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkyg0l
 title: 'Only reconstruction stitching orders information'
+short_label: "Reconstruction stitching"
 statement: >-
   Model stitching certifies an order of information only in its
   reconstruction form: a map fitted to reproduce the target layers shows the

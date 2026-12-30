@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5l4pi
 title: 'Transitive hyperbolic cones fail near origin'
+short_label: "Hyperbolic cone limits"
 statement: >-
   Nested angular cones in the Poincaré ball, symmetric about the outward ray
   with an aperture depending only on the apex's radius, are transitive only

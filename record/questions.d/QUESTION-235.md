@@ -11,6 +11,7 @@ formerly:
 
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: 'When looking and holding are priced independently and timed per person, do people still prefer re-fetching information that stays in view where it costs more total time?'
+short_label: "Look again over memory?"
 
 version: 1
 tags:

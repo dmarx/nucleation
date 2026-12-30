@@ -14,6 +14,7 @@ promote_when: >-
   behavioural anecdotes from large models, which are the kind of evidence
   the paper already has.
 title: 'Same function, different internal decomposition'
+short_label: "Same output, other parts"
 statement: >-
   Fitting the same function in the same architecture does not fix the
   internal decomposition: SGD reproduces three Picbreeder images from random

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpfw7re
 title: 'developmental response surface'
+short_label: "Learner response surface"
 statement: >-
   For a learner M_t at checkpoint t, the change in readiness each
   candidate formative intervention a brings on each question q under

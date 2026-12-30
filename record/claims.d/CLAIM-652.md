@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpavez3
 title: 'Scoring by present users'' reports expands harm'
+short_label: "User scores expand harm"
 statement: >-
   An organization that weighs a harmful practice by the failures its present
   users report can expand the practice with no act against complaint: as the

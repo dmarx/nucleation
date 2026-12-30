@@ -22,6 +22,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpze74h
 title: 'Reusing a filed argument has a recognition cost'
+short_label: "Recognizing reuse costs"
 statement: >-
   Reusing a filed argument has a recognition cost that a fixed per-use price
   leaves out: certifying that stored answers cover a new question is

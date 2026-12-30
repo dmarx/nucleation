@@ -10,6 +10,7 @@ promote_when: >-
   someone better for that child is willing and available. Whether the
   account is right is not asserted.
 title: 'A child is owed the best available parent, so no adult has a right to parent a child someone else would rear better'
+short_label: "Child owed best parent"
 statement: >-
   Gheaus argues that the allocation of children to parents should be settled
   by children's interests alone, so that a child has a right to be reared by

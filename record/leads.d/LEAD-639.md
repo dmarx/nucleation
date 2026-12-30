@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow123
 title: Decide whether the central-path account of collapse under MSE is rejected
   on the small-model test of its refutation clause
+short_label: "Reject central path?"
 stage: specified
 delegation: human
 method:

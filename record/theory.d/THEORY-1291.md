@@ -13,6 +13,7 @@ promote_when: >-
   settle it, and neither does an argument that only assumes every
   higher-level cause is mechanistically explained.
 title: 'Interlevel causes are mediated by constitution'
+short_label: "No causes across levels"
 statement: >-
   Within levels of mechanisms, apparent top-down and bottom-up causes can be
   read as mechanistically mediated effects, intralevel causation among

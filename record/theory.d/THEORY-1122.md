@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1244l
 title: 'Weiss''s variance mark is trivial for averages'
+short_label: "Averages pass Weiss test"
 statement: >-
   Weiss's mark of a system, that the whole varies far less than the summed
   variances of its parts, is met by any aggregate of independent parts when

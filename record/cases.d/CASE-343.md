@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpuqpww
 title: 'Maintenance-funding loop with decoupling'
+short_label: "Maintenance-funding loop"
 statement: >-
   A's maintenance-funding loop run with and without decoupling: where the
   base budget alone keeps competence below the level at which a capability

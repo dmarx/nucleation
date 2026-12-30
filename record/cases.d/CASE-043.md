@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp3lyh3
 title: 'Data written for a future reader, never read'
+short_label: "Data written, never read"
 statement: >-
   Data written for a future reader and never read
 version: 1

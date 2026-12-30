@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpu6o08
 title: 'Does a perspective''s motivational threshold induce its tolerances, do those tolerances induce the organization''s motivational compatibility, and does that compatibility, kept across changing contexts, give psychological flexibility or organizational effectiveness; and are those last two one property named at two scales, or two properties?'
+short_label: "Do tolerances cohere?"
 version: 2
 history:
 - version: 2

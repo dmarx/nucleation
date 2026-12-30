@@ -10,6 +10,7 @@ status_note: >-
   in the assistant's voice and checked against the readings; Wille, who
   the lead hoped would argue it, could not be read.
 title: 'No level of reckoning is privileged, and no general rule settles conflicts between levels'
+short_label: "Value has no top level"
 statement: >-
   Harm and value are reckoned at the individual, the species and the
   ecosystem, each in its own right, and no level takes precedence in

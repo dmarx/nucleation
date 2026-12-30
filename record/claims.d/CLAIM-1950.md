@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxttfc
 title: 'An organization is deeply misaligned when its members can develop only by protecting the arrangements that frustrate justified claims'
+short_label: "Ambition shields wrongs"
 statement: >-
   The deepest pathology of an organization is that an agent's
   opportunities for development become conditional on protecting

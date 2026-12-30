@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxbva2
 title: 'Ontology checks of agent SPARQL barely beat random'
+short_label: "Ontology checks are weak"
 statement: >-
   Orzechowski, Tawfiq and Kosciolek (2026) find, in pre-registered
   comparisons on UniProt, that checks derived from a curated ontology flag

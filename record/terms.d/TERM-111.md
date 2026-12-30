@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - TERM-tmpckwjg
 title: 'universality'
+short_label: "Universality"
 statement: >-
   universality, of resource-bounded constraint systems, and which sense:
   expressive, that a restricted family implements every member of a class;

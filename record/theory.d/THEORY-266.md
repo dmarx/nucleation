@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphaadr
 title: 'Trajectory rate-distortion bounds generalization'
+short_label: "Trajectory bounds error"
 statement: >-
   For a loss in [0, 1] that is L-Lipschitz in a distortion, with probability
   at least 1 − δ the average generalisation error along an optimisation

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjom83
 title: 'One dominant ranking makes the web a monoculture whose failures are correlated'
+short_label: "Ranking monoculture"
 statement: >-
   Where one ranking dominates, every publisher optimizes for the same
   correlates, so the web converges on pages written for one reader, the

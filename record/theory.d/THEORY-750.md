@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe0x90
 title: 'Information scaling is structure-function scaling'
+short_label: "Turbulence info scaling"
 statement: >-
   For a stationary Gaussian signal the lag-τ entropy rate with one-point
   embedding is h_τ = H(X) + ½ log(1 − c(τ)²), so where the normalized

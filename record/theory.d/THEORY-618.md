@@ -16,6 +16,7 @@ promote_when: >-
   or more Betti-curve matches against uniform Euclidean cubes alone,
   cannot settle it.
 title: 'Hyperbolic neural geometry evidence is thin'
+short_label: "Thin hyperbolic evidence"
 statement: >-
   Neural circuits that must represent hierarchically organised states in few
   dimensions use a hyperbolic geometry, three-dimensional where it has been

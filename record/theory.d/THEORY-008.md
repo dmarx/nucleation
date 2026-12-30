@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqq4es
 title: 'Linear decodability is a function of the kernel'
+short_label: "Decoding set by kernel"
 statement: >-
   On a finite set of stimuli, what a regularized linear readout can decode
   from a representation is a function of its normalized kernel, and CKA, CCA

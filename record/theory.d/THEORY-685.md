@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyi9lt
 title: 'Mizohata–Takeuchi conjecture is false'
+short_label: "Mizohata–Takeuchi false"
 statement: >-
   The Mizohata–Takeuchi conjecture fails for every compact C² hypersurface
   with a point of non-zero curvature: for each large R a function and a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpso62d
 title: 'Granting influence to allies pays'
+short_label: "Empowering allies pays"
 statement: >-
   Under one-hop allocation within an epoch, an operator that grants
   influence to an ally whose policy is nearer its own than the collective

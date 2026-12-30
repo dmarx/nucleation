@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp8ru2q
 title: 'Maintained efficacy relations decide the regime'
+short_label: "Efficacy among regimes"
 statement: >-
   Which of an agent's available regimes becomes effective is decided by
   maintained relations of efficacy that are not further preferences and are

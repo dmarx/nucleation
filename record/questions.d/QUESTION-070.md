@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9psjx
 title: 'When an organized whole manipulates, as a learning system exploiting documented biases or a network of state channels does, is it the same wrong when no member intends to manipulate, and whose agency does the wrong run through?'
+short_label: "Unintended manipulation?"
 version: 8
 history:
 - version: 2

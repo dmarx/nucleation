@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjucsj
 title: 'The eater in Conway''s Game of Life'
+short_label: "Game of Life eater"
 statement: >-
   The eater in Conway's Game of Life: alone it is a fixed point; struck by a
   glider in one lane it loses a cell and regrows it by its own neighbour

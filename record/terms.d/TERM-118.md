@@ -29,6 +29,7 @@ status_note: >-
 formerly:
 - TERM-tmp6ersv
 title: 'disposition'
+short_label: "Disposition"
 statement: >-
   disposition, of a declared bearer within a declared boundary, and which
   sense: an ability held across a declared family of conditions whether or

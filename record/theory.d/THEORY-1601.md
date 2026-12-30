@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgrb17
 title: 'Planarian memory may survive decapitation'
+short_label: "Planarian memory regrown"
 statement: >-
   Levin and Shomrat report, in an announcement without data, that planarians
   trained to recognise a laser-etched chamber recognised it after head

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxk5lg
 title: 'Read Raz, Gonen, Lovett and Moshkovitz, Sharan, Sidford and Valiant, Marsden et al., Peng and Rubinstein, and Li et al. on memory lower bounds and trade-offs, for whether learning''s resources trade along a frontier or each bind alone'
+short_label: "Read memory lower bounds"
 stage: specified
 delegation: agent
 method:

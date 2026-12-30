@@ -11,6 +11,7 @@ promote_when: >-
   interneuron activity) abolishes the suppression, as the model's
   attribution to population gain requires.
 title: 'Colliding cortical waves sum sub-linearly'
+short_label: "Waves sum sub-linearly"
 statement: >-
   Di Volo and Férézou show that in anaesthetised mouse barrel cortex two
   colliding whisker-evoked waves sum sub-linearly, about 30% below the

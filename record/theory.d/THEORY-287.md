@@ -15,6 +15,7 @@ promote_when: >-
   results, where the paper's last-token probe and its causal-variable
   probe coincide.
 title: 'Located mediators predict OOD correctness'
+short_label: "Mediators predict errors"
 statement: >-
   Internal variables located by interchange intervention as mediating a
   language model's in-distribution behaviour predict whether its outputs

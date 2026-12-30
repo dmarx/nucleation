@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpet5z8
 title: 'meme'
+short_label: "Meme"
 statement: >-
   meme, and which sense: a replicator copied between carriers, a seed around
   which organization forms, or a transmissible expression of a perspective's

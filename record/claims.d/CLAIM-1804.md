@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpskluj
 title: 'Attention can be captured, redirected, hijacked, or have its governance captured, and only the last two compromise a person''s governance of attention'
+short_label: "Ways attention is taken"
 statement: >-
   Attention can be captured, when a stimulus recruits processing,
   redirected, when it changes the course of activity, hijacked, when it

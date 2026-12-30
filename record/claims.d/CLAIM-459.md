@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp73jpm
 title: 'Sub-threshold input does not switch regime'
+short_label: "Regimes resist weak push"
 statement: >-
   An input to a bistable balance of authority can be sincere and causally
   efficacious without changing which regime operates: below a threshold the

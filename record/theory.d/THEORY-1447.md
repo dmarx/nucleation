@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfdm4r
 title: 'Staple cooperativity makes asymmetric hysteresis'
+short_label: "DNA folding hysteresis"
 statement: >-
   Dannenberg and colleagues show, in a thermodynamically self-consistent
   domain-level kinetic model of planar DNA origami, that cooperativity

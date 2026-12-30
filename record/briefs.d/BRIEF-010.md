@@ -2,6 +2,7 @@
 number: 10
 status: Active
 title: Judge whether a lead proposes untried work, or work nobody has checked for
+short_label: "Judge if a lead is new"
 slug: judge-novelty
 summary: judging, for each of a list of LEADs, whether its study is untried or its
   precedent unchecked, with the record's evidence

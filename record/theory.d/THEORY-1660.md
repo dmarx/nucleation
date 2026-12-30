@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp76i78
 title: 'Point estimates can''t certify classifier fairness'
+short_label: "Fairness needs intervals"
 statement: >-
   Sikder (2026) argues that a point estimate of an error-rate gap does not
   certify a classifier as fair, and offers FairCert, which certifies that

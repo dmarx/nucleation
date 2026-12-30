@@ -42,6 +42,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpzi3da
 title: 'Habit to insight as regimes of one organization'
+short_label: "Habit to insight regimes"
 statement: >-
   Habit, akrasia, rumination, rigidity and insight can be modelled as
   regimes of one organization, in which processes transform shared meaning

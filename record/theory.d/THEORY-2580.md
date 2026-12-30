@@ -21,6 +21,7 @@ defeated_if: >-
   frequency. Not defeated by evidence that biological oscillators forget
   what they learn, which the model does not claim to describe.
 title: 'An adaptive oscillator learns its input''s frequency and keeps it when the input stops'
+short_label: "Oscillators learn a beat"
 statement: >-
   Righetti, Buchli and Ijspeert hold that a self-sustained oscillator whose
   frequency parameter is made a slow variable, driven by the correlation

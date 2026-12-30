@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsh3og
 title: 'Standing without authority'
+short_label: "Standing needs no power"
 statement: >-
   Lacking direct authority over an institution is not lacking standing with
   it: an institution can respect the standing and claims of those it affects

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4dxr6
 title: 'Reconfiguration, endogenous reconfiguration, reflexive evaluation, self-governance and legitimate self-governance are distinct achievements'
+short_label: "Five steps to self-rule"
 statement: >-
   Reconfiguration, endogenous reconfiguration, reflexive evaluation of
   one's organizing conditions, self-governance (determining the standards

@@ -12,6 +12,7 @@ promote_when: >-
   care domestically and globally. Whether the account is right is not
   asserted.
 title: 'Because everyone depends on care, consistency grounds a duty to care for others, and just institutions are those that secure care'
+short_label: "Care duty by consistency"
 statement: >-
   Engster argues that care ethics can be a political theory: caring is
   helping others meet their basic biological needs, develop and sustain

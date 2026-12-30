@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp1hda7
 title: 'Two manufacturers, one keeps repair open'
+short_label: "Open vs closed repair"
 statement: >-
   Two manufacturers sell functionally identical devices at the same price,
   reliability and maintenance cost; A keeps independent repair pathways

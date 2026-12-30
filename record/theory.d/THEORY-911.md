@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfian9
 title: 'Unlawful emergencies ran ~3× longer'
+short_label: "Illegal emergencies last"
 statement: >-
   Of 853 national states of emergency declared from 1949 to 2017, 115 were
   reported as unlawful in declaration, conduct or duration; 97 of those

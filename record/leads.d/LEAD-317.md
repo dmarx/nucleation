@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpx6pah
 title: 'Test whether losing control of audience separation shifts repair onto the roles'
+short_label: "Test context collapse"
 version: 2
 history:
 - version: 2

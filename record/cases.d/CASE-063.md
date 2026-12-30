@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpbwzkh
 title: 'The English localization of Ace Attorney'
+short_label: "Ace Attorney in English"
 statement: >-
   The English localization of Ace Attorney: a Japanese courtroom game moved
   to an alternate Los Angeles, with "textually accurate" set against

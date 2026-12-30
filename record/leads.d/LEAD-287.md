@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3x6rg
 title: 'Find a documented case of a contextual self: three audiences meeting pairwise'
+short_label: "Find a contextual self"
 stage: idea
 delegation: agent
 urgency: medium

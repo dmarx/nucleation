@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpak5jb
 title: 'An assistant that supplies the strongest alternative restores the outside frame'
+short_label: "AI dissent grounds users"
 statement: >-
   Since a sycophantic partner withholds the outside frame that a person
   losing theirs most needs, an assistant that answers a user's new

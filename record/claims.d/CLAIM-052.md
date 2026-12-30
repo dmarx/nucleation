@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpevciu
 title: 'Framing operations generally do not commute'
+short_label: "Framings don't commute"
 statement: >-
   Interpretive framing operations generally do not commute, and this can be
   investigated without committing to quantum probability

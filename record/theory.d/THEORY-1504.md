@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmphrwgv
 title: 'Dissipative solitons are single attractors'
+short_label: "Solitons as attractors"
 statement: >-
   Grelu and Akhmediev hold that a dissipative soliton differs from a
   conservative one in being a single attractor rather than a member of a

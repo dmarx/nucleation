@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpi5vfh
 title: 'Cascade sizes of a Poisson branching process'
+short_label: "Poisson cascade sizes"
 statement: >-
   Cascade sizes of a Poisson branching process below and at criticality
 version: 2

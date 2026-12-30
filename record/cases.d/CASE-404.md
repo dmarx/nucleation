@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmphp4pt
 title: 'Crossed intervention on a small network'
+short_label: "Crossed optimizer study"
 statement: >-
   The crossed intervention run on a small conventionally trained network
 version: 1

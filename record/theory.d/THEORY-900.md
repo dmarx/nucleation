@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4ahqw
 title: 'Avoidance evidence favours expectancy accounts'
+short_label: "Avoidance by expectancy"
 statement: >-
   A systematic review of 116 studies of avoidance learning in healthy humans
   finds the evidence contradicting two-factor and other associative theories

@@ -11,6 +11,7 @@ promote_when: >-
   groups. Whether the intermediate positions lie on one dimension is not
   asserted.
 title: 'BDSM self-definition spans scene roles to identification'
+short_label: "BDSM self as a continuum"
 statement: >-
   Niebudek and Iniewicz find, in grounded-theory interviews with 12 Polish
   BDSM practitioners, that practitioners define their practice either by

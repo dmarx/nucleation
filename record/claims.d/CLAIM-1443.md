@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv3frk
 title: 'Optimization turns pathological by eroding its evaluators'
+short_label: "Optimizing erodes judges"
 statement: >-
   An optimization process becomes organizationally pathological when its
   success under its own criterion progressively undermines the independent

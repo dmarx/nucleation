@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqdrmd
 title: 'Read dual control and the value-of-information literature for shared observe-and-act budgets'
+short_label: "Read dual-control work"
 version: 1
 stage: idea
 delegation: agent

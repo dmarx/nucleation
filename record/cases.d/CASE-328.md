@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjp6vg
 title: 'Contextuality-by-default power, four contexts'
+short_label: "Contextuality test power"
 statement: >-
   A power simulation of a Contextuality-by-Default test on a four-context
   cyclic system with free binary answers: the plug-in signalling estimate

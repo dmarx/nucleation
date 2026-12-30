@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2ece2
 title: 'Low-capability states need centuries to catch up'
+short_label: "Weak states stay weak"
 statement: >-
   Pritchett, Woolcock and Andrews argue that many low-capability states, at
   their measured pace of improvement, would take centuries to millennia to

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpzuniv
 title: 'Kaczynski''s case fails counted even-handedly'
+short_label: "Kaczynski's case fails"
 statement: >-
   Moen argues that Kaczynski's case against industrial technology reaches
   its conclusion from defensible empirical worries, that technological

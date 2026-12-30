@@ -19,6 +19,11 @@ status: Active
 # The paper's title, verbatim. Repeat it as the body's `# LIT-NNN:` heading.
 title: 'The paper title, exactly as published'
 
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-032 says how to write one.
+short_label: ''
+
 version: 1
 
 # One or more of the topics in luria.yaml (vocabularies.topics), primary first.

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpg3928
 title: 'Read the single unread works under central entries'
+short_label: "Read lone unread works"
 version: 1
 stage: idea
 delegation: agent

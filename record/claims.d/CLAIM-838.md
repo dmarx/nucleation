@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqqngq
 title: 'Directional bias acts at three scales'
+short_label: "Direction bias: 3 scales"
 statement: >-
   On the high-dimensional unit sphere a directional bias of strength κ acts
   at three scales: of order one it is negligible, of order √D it shifts each

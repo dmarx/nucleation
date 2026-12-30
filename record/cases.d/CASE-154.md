@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpswmo9
 title: 'One representation, two tasks, one observer'
+short_label: "One encoding, two tasks"
 statement: >-
   One representation, two tasks, one bounded observer: with X₁, X₂
   independent fair bits and an observer that reads one coordinate and cannot

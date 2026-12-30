@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpo3pjh
 title: 'Learning and inquiry'
+short_label: "Learning and inquiry"
 version: 3
 date: '2026-11-30'
 history:

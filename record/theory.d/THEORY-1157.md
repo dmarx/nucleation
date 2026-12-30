@@ -12,6 +12,7 @@ promote_when: >-
   higher across the languages. Agreement figures from model-screened
   annotators, or from different judges per language, do not settle it.
 title: 'Native judges agree modestly on politeness'
+short_label: "Politeness ratings vary"
 statement: >-
   Native-speaker crowd judges agree only modestly on the graded politeness
   of written requests in their own language, mean pairwise Spearman about

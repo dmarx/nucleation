@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpt5ucu
 title: 'For finite X and Y, does every finite-budget information-bottleneck optimum nest under the β → ∞ optimum, what test on a pair of optimal encoders decides whether two finite budgets nest, and do the optima nest at every pair of budgets when Y is a function of X or when X and Y are both binary?'
+short_label: "Which IB budgets nest?"
 version: 1
 tags:
 - information-theory

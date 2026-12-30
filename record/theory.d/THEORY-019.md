@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1jea9
 title: 'Spectral degeneracy doesn''t identify a symmetry'
+short_label: "Spectra don't fix groups"
 statement: >-
   Symmetry forces spectral degeneracy but degeneracy does not identify a
   symmetry: an operator commuting with a group has eigenspaces built from

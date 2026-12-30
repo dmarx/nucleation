@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvn82m
 title: 'COOT plans fixed only up to joint symmetries'
+short_label: "Co-OT up to symmetry"
 statement: >-
   Co-optimal transport between two data matrices of equal shape with uniform
   weights vanishes exactly when one is the other with its rows and its

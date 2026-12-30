@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpij40b
 title: 'Write up matched performance with divergent readiness as a bounded paper, with the search for its precursors'
+short_label: "Write up readiness paper"
 version: 1
 stage: idea
 delegation: agent

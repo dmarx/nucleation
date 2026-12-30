@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpyo35b
 status: Active
 title: 'Litigation as siege'
+short_label: "Litigation as siege"
 statement: >-
   Litigation as siege: an actor can make a legally recognized corrective
   objective unreachable for another party, with the merits, the law and that

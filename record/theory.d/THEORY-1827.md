@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7xj6i
 title: 'Linear guardedness iff class means are equal'
+short_label: "Linear erasure condition"
 statement: >-
   On Belrose and colleagues, no linear predictor under any convex loss can
   beat a constant at predicting a categorical concept from a representation

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpt20oo
 title: 'Translation as context-conditioned transport'
+short_label: "Contextual transport"
 statement: >-
   Translation is a context-conditioned transport process that preserves
   selected structures of communicative meaning to varying degrees while

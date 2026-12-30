@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpmcgjj
 title: 'Courier platform matched constructions'
+short_label: "Courier platform"
 statement: >-
   Matched constructions on one courier platform that vary only the capacity
   to formulate objections, control of review, the erosion of alternatives or

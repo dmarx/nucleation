@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpohd6m
 title: 'The rehabilitated hypothesis'
+short_label: "Rehabilitated hypothesis"
 statement: >-
   The rehabilitated hypothesis: an objection that displaced a hypothesis
   turns out to rest on a faulty measurement, and the hypothesis can be

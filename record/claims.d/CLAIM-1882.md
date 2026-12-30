@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9p9hy
 title: 'Commercial influence over generated software persists as dependencies its recipients go on maintaining'
+short_label: "Sponsored code lingers"
 statement: >-
   Where commercial influence reaches the choices a code-generating
   assistant makes, its effect does not end with the transaction: a

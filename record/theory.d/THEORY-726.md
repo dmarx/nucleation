@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkmw55
 title: 'Weight decay on factors is nuclear-norm penalty'
+short_label: "Weight decay on factors"
 statement: >-
   Weight decay on factors is a nuclear-norm penalty on their product: with
   tied weights λ‖W‖²_F = λ‖WWᵀ‖_*, and for untied factors the least (‖U‖²_F

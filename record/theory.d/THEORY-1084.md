@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpq9x5h
 title: 'Ill-structured problems need no new mechanism'
+short_label: "Simon on ill structure"
 statement: >-
   Simon proposes that ill structured problems can be handled by an
   alternation between a solver working on a problem that is well structured

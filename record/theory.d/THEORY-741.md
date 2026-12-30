@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpettm0
 title: 'Wide nets'' global minima share a linked minimum'
+short_label: "Linked wide-net minima"
 statement: >-
   A two-layer ReLU student of width at least kM, fitting an orthonormal
   teacher of M neurons on the sphere, has for any k global minima a global

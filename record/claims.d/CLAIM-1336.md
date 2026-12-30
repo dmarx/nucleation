@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxl4mg
 title: 'Tolerances are not normative constraints'
+short_label: "Rights aren't tolerances"
 statement: >-
   A performance tolerance and a normative constraint do different work: an
   error budget permits a specified rate of service variation and allocates

@@ -6,6 +6,7 @@ formerly:
 title: Choose whether the regenerated core in the core-periphery system is
   the differentiation question's first outcome at the level of roles or a
   fourth outcome
+short_label: "Regrown core a new kind?"
 stage: specified
 delegation: human
 method:

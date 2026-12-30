@@ -8,6 +8,13 @@ before using a field, relation or vocabulary for the first time in a
 session. It says what each scheme's fields and relations may hold. Do not
 fill one in from memory.
 
+**Query the published record before saying what it holds or lacks**
+([ADR-214](record/decisions.d/ADR-214.md)). Use the `nucleation` record server's `search`, both engines,
+and `links`; grep misses meaning, and the links other entries make to an
+entry. Grep is for prose, exact text, `staging` and open pull requests.
+[QUERYING.md](QUERYING.md) has the details, and what to do when the server or
+the site can't be reached.
+
 Nucleation is the catchall companion to the
 [Anthology of the SOTA](https://github.com/dmarx/anthology-of-the-sota). It
 holds whatever reading the owner files here. Its memory is a Luria record,

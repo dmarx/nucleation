@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphhvzd
 title: 'Search for a replication of the coverage-over-volume result for compositional generalization with checkpoints chosen without the unseen pairs'
+short_label: "Replicate combo coverage"
 version: 1
 stage: idea
 delegation: agent

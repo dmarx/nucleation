@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfmrh8
 title: 'The problems a cooperative solution creates are themselves cooperation problems'
+short_label: "New cooperation problems"
 statement: >-
   When a cooperative solution changes its participants and their
   circumstances so that new problems arise, such as hold-up after

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpybmwx
 title: 'Does neural collapse hold outside its first protocol, under augmentation, label noise, class imbalance and several seeds per setting, and does gradient descent on cross-entropy provably reach it?'
+short_label: "Neural collapse robust?"
 version: 2
 history:
 - version: 2

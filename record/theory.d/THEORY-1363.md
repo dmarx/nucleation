@@ -14,6 +14,7 @@ promote_when: >-
   same published data cannot, since the authors concede that a flat model
   with the right prior would mimic them.
 title: 'Shape bias is a learned hyperparameter'
+short_label: "Shape bias is learned"
 statement: >-
   In Kemp, Perfors and Tenenbaum's account, abstract inductive constraints
   such as the shape bias are higher-level parameters of a hierarchical

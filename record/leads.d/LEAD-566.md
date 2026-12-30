@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow040
 title: Decide whether the procedure-improvement-across-generations case takes
   A69 §12.15.3–5's three design extensions
+short_label: "Extend improver study?"
 stage: specified
 delegation: human
 method:

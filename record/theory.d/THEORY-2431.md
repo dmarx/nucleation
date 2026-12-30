@@ -9,6 +9,7 @@ promote_when: >-
   that it runs quickly and without conscious intent. Whether the account
   is right is not asserted.
 title: 'Implementation intentions, if-then plans linking a situation to a response, delegate the initiation of goal-directed action to the anticipated cue'
+short_label: "Plans delegate to cues"
 statement: >-
   Gollwitzer and Schaal argue that forming implementation intentions,
   plans of the form "when situation X arises, I will perform response Y",

@@ -43,6 +43,7 @@ complements:
 - CLAIM-624
 - CLAIM-714
 title: 'Shareholder value as willful ignorance'
+short_label: "Shareholder blindness"
 statement: >-
   Shareholder value maximization is a kind of willful ignorance with respect
   to the legitimate standing of a corporation's non-shareholder

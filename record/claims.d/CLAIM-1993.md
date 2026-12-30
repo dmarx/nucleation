@@ -11,6 +11,7 @@ status_note: >-
   that most accounts locate the value elsewhere, but neither shows that no
   ground for a species' own value survives.
 title: 'Extinction differs from killing every member of a species only in its consequences'
+short_label: "Extinction isn't special"
 statement: >-
   A species has no value of its own beyond its members' goods, the
   variety and functions it contributes, and the value people place on it,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe8jb6
 title: 'Upstream assurance is shared capital: displacing it raises every producer''s verification cost and draws down the reviewers'' capacity'
+short_label: "Assurance is a commons"
 version: 2
 history:
 - version: 2

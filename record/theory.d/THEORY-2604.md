@@ -20,6 +20,7 @@ defeated_if: >-
   small or too fragile outside the laboratory for speech to bypass
   judgement in the cases at issue.
 title: 'Speech that bypasses rational control falls outside the autonomy defence of free speech'
+short_label: "Speech bypassing reason"
 statement: >-
   Moles Velázquez holds that the free-speech principle's special
   protection, beyond the harm principle, rests on the audience's ability

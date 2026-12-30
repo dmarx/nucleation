@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy4vu1
 title: 'Groups miss hidden profiles, discuss shared info'
+short_label: "Shared-information bias"
 statement: >-
   Stasser and Titus (1985) found, in 4-person groups choosing among three
   candidates, that when the information favouring the best-supported
@@ -14,11 +15,16 @@ statement: >-
   favoured shared and preference-consistent information, which they explain
   by a biased sampling model in which discussion favours information that
   more members hold and that supports existing preferences
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - social-science
 date: '2026-11-12'
@@ -34,8 +40,8 @@ bears_on:
 - QUESTION-089
 - QUESTION-459
 summary: >-
-  The central account of [LIT-2496](../literature.d/LIT-2496.md), read in [NOTE-1809](../notes.d/NOTE-1809.md). Proposed until
-  its promote_when is met.
+  The central account of [LIT-2496](../literature.d/LIT-2496.md), read in
+  [NOTE-1809](../notes.d/NOTE-1809.md).
 ---
 
 # THEORY-1808: Groups miss hidden profiles, discuss shared info

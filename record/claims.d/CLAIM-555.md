@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpzj6at
 title: 'Compatibility and SLT geometry share one object'
+short_label: "Compatibility meets SLT"
 statement: >-
   In statistical learning, the compatibility complex of the demands a
   training distribution presents and the singular geometry singular learning
@@ -14,7 +15,7 @@ statement: >-
   losses; the nerve is coarse, the learning coefficient finer, and over a
   fixed architecture the complex changes in training only through which
   configurations are accessible
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-11'
@@ -31,6 +32,11 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -69,18 +75,18 @@ bears_on:
 - QUESTION-122
 summary: >-
   The owner's U5 of the exchange "Organizational Nucleation and SLT"
-  (2026-11-04), against A4's "One concerns the topology of jointly
-  feasible demands; the other concerns the singular geometry and
-  statistical favorability of learned parameter configurations": "I'm not
-  convinced these are different things. the parameter configurations are
-  responding to different demands manifested within the training data,
-  which the parameters are being trained to learn to satisfy jointly." A5
-  conceded and built the nerve; the reader ran its proposed test
-  ([CASE-197](../cases.d/CASE-197.md)). The thesis is the owner's. The construction is A5's,
-  with qualifications the reader added from the record. Proposed: the
-  identification is argued, its formal core is definitional, and one model
-  has been checked. The wording of the construction is A's, sharpened by
-  the reader; adopting it is the owner's call.
+  (2026-11-04), against A4's "One concerns the topology of jointly feasible
+  demands; the other concerns the singular geometry and statistical
+  favorability of learned parameter configurations": "I'm not convinced
+  these are different things. the parameter configurations are responding to
+  different demands manifested within the training data, which the
+  parameters are being trained to learn to satisfy jointly." A5 conceded and
+  built the nerve; the reader ran its proposed test
+  ([CASE-197](../cases.d/CASE-197.md)). The thesis is the owner's. The
+  construction is A5's, with qualifications the reader added from the
+  record. The identification is argued, its formal core is definitional, and
+  one model has been checked. The wording of the construction is A's,
+  sharpened by the reader.
 ---
 <!-- pattern-ok-file: retired-citations CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 

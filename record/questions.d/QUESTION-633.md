@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphuvmd
 title: 'When does an inherited narrative of injury regenerate adversity, and when does it build capacity?'
+short_label: "Do injury stories harm?"
 version: 1
 tags:
 - social-identity

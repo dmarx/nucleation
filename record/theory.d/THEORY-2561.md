@@ -14,6 +14,7 @@ promote_when: >-
   is where he locates the risk. Whether the account is right is not
   asserted.
 title: 'AI is selected for task performance and human utility, not for its own persistence, so organism-like drives do not arise by default'
+short_label: "No default drives in AI"
 statement: >-
   Drexler argues that the expectation that capable AI will pursue its own
   goals and preserve itself (the creature frame) is an inheritance from

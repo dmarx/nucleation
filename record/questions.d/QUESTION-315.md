@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0b84k
 title: 'Does industrial selection, industry funding of researchers whose methods already favour its product, produce industry-favourable consensus in real research fields through those researchers'' productivity and their training of newcomers, rather than through funded researchers changing their methods or results, and does an independent funder that discounts industry-funded work counteract it?'
+short_label: "Real-world funding bias?"
 version: 2
 history:
 - version: 2

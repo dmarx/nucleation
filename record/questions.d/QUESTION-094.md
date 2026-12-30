@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzdn8b
 title: 'When an organization allocates authority over related propositions to different processes by grant, what keeps its collective judgments consistent, and must that be a separate integration step as in judgment aggregation?'
+short_label: "Do split powers cohere?"
 version: 2
 history:
 - version: 2

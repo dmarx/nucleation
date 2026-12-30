@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7xiz6
 title: 'Rate-distortion bounds generalization error'
+short_label: "Lossy rate bounds error"
 statement: >-
   The expected generalisation error of a learning algorithm is at most
   √(2σ²R/n) + ε, where R is the least information about the sample carried

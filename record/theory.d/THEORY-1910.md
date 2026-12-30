@@ -8,6 +8,7 @@ promote_when: >-
   GloVe gender setup gives linear classifier accuracy near chance after
   INLP and a one-hidden-layer MLP's accuracy well above chance.
 title: 'INLP guards only against linear readers'
+short_label: "Linear-only INLP guard"
 statement: >-
   On Ravfogel and colleagues, iterating "train a linear classifier for an
   attribute, then project the representations onto its nullspace" makes the

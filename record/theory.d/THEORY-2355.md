@@ -10,6 +10,7 @@ promote_when: >-
   tends to be made invisible. Whether the account is right is not
   asserted.
 title: 'The line between human and machine agency is enacted, not given'
+short_label: "Enacted machine agency"
 statement: >-
   Suchman argues that the capacities of humans and machines, and the
   boundary between them, are not given in advance by independently

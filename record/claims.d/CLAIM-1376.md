@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp85bhw
 title: 'Claimed and granted readiness are one kind at two levels'
+short_label: "Claim and grant are one"
 statement: >-
   QUESTION-544's alternatives A, affect as the claim side, and B,
   affect as any concern-relative ordering with precedence whether claimed or

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpujty6
 title: "Do Blackwell-equivalent representations of trained networks carry different stitching penalties under the paper's own protocol, by more than the spread across stitching seeds and top networks, or does an independent treatment relate stitching to the comparison of experiments?"
+short_label: "Equal nets stitch alike?"
 version: 1
 tags:
 - representation-learning

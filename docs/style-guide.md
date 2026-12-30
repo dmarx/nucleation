@@ -320,6 +320,80 @@ restates its status is corrected when it is next revised. A sweep of the
    dated notes are true history and stay. Whether to sweep them is the
    owner's.
 
+## A manuscript is written as the finished text: it may build on its motivating draft and on sources the record does not hold, it cites entries by code alone, and standing and voice stay in its notes ([ADR-212](../record/decisions.d/ADR-212.md))
+
+- **The text is the thing itself.** It is about its subject, never about
+  the record, the exchange, the draft or its making.
+- **The code is the attribution.** A step the record holds cites its entry
+  by code, in parentheses. Nothing else is needed: no standing, no owner or
+  assistant, no turn. What is uncertain is said as a fact about the
+  subject. Published works are cited as in any paper, with their code too
+  where the record holds them.
+- **The motivating draft is material.** A writer may keep, revise or
+  replace its prose. Its origin is stated in the README. Its claims are
+  still checked ([ADR-143](../record/decisions.d/ADR-143.md)'s fifth invariant, as to the audit).
+- **The argument is the outline's.** Its section "What is fixed" gives the
+  thesis, the definitions, each section's claim, what each main case is for
+  and what is left open. Writers and reviewers propose changes to these in
+  their notes and never make them in the text. The owner decides. An
+  independent reader compares the text with the outline after every version
+  ([BRIEF-030](../record/briefs.d/BRIEF-030.md)).
+- **The cases the argument needs are looked for before the writing.** The
+  outline lists each place where its argument has nothing real to show.
+  Someone looks, someone else checks what is found, and the owner chooses
+  what goes into the outline. A place left empty is said to be empty
+  ([BRIEF-031](../record/briefs.d/BRIEF-031.md)).
+- **The given version comes first.** A writer writes the whole text from
+  the outline's argument and from each idea as its entry now characterizes
+  it, and adds nothing substantive.
+- **The case for it may outgrow the record, by approval.** After the given
+  version, the writer proposes arguments, examples, facts and outside
+  sources, each with what it would add to that version or change in it. The
+  proposals are checked against their sources, and the owner decides which go
+  in. A source relied on is one that was opened. A fact that could not be
+  sourced is marked `[cite]` until it is.
+- **The bookkeeping is in the notes.** Each section has a notes file, or
+  its part of the README: what supports each step and its standing, whose
+  each idea is, the joins, the gaps, and what is new to the record. What is
+  new is filed after the draft, by the skill's step 6. It does not hold the
+  draft up.
+
+These replace the parts of [ADR-143](../record/decisions.d/ADR-143.md)'s invariants 2 to 5 that said
+otherwise. Its invariants 1 and 6 to 8 stand, and so does [ADR-151](../record/decisions.d/ADR-151.md).
+
+The bullet on the argument was added the same day, before this decision was
+merged. Its first form said only that "the argument may outgrow the record".
+Contracts-we-become was then written throughout from it, and the owner found
+that "the main thesis may have been changed to something the record doesn't
+even hold", and "more liberties were taken here than should have been
+permitted". A writer had replaced the definition with a stricter one, which
+excluded several of the essay's own cases. The revision qualified the thesis
+and answered a question the record holds open. No check compared the text
+with the outline. The owner then asked for instructions "more true to the
+shape of the argument as already outlined".
+
+The two bullets on the given version and on approval replaced one that let
+writers add as they went. Three essays were written under it. In the third
+the text answered three questions the owner had been asked, while its notes
+said it had not, and nearly all its errors were in cases the writer had
+added. The owner, on 2026-12-25: "I'm probably being too lenient on letting
+the writer's take creative liberties. change the briefs to have them try to
+write up the argument according to the combined intent of the argument
+outline and current state of the record's characterization of the ideas, and
+to propose potential substantive changes/additions before integrating them,
+and only after writing up the version without them first to help clarify what
+they add or change." This narrows the ruling of 2026-12-24 quoted above.
+
+The bullet on looking for cases came from the second use of that rule. Two
+versions of character-that-changed-parties were compared, one written freely
+and one written to the outline. The second kept the argument and had fewer
+errors. Two readers, given both without names, preferred the first, for its
+cases. The second set a standard and had nothing that met it. That gap had
+been listed since the first draft, and the writer was not allowed to fill it.
+The owner, on 2026-12-25, of the lead's proposal to "list the cases an outline
+still needs, and look for them before the writing starts": "integrate these
+changes to the process".
+
 ## Proposed rules
 
 *Not yet in force: offered, awaiting the owner.*

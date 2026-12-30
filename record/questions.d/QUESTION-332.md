@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpdq47o
 title: 'Is the communicative object a presheaf over contexts?'
+short_label: "Meaning as a presheaf?"
 version: 1
 tags:
 - logic

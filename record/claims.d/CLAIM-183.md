@@ -16,6 +16,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpors2p
 title: 'Generated views become argument instruments'
+short_label: "Views probe the argument"
 statement: >-
   Generated views of the record, fed back into the exchange, become
   instruments of the argument: they show where its terms evolved faster than

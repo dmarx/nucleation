@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpb0q93
 title: 'Self is construed independent or interdependent'
+short_label: "Interdependent self"
 statement: >-
   Markus and Kitayama propose that cultures construe the self as independent
   or interdependent, that for the interdependent self others are included

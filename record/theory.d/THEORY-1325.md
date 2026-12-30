@@ -14,6 +14,7 @@ promote_when: >-
   Further cross-sectional samples of 100 to 200 students per country
   cannot settle it.
 title: 'Autonomy aids well-being across cultures'
+short_label: "Autonomy good everywhere"
 statement: >-
   In Chirkov et al.'s student samples from South Korea, Russia, Turkey and
   the USA, the more autonomous people's reasons for engaging in practices of

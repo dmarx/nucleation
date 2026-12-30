@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxpdqi
 title: 'Free will as governance of one''s governability'
+short_label: "Free will as self-rule"
 statement: >-
   Freedom of will, in the operational sense, is an agent's governance of its
   own governability: the extent to which its own organization makes the

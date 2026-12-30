@@ -17,6 +17,7 @@ promote_when: >-
   equated. What cannot settle it: re-codings of the same meta-analytic
   database, since both sides have shown that the coding decides the result.
 title: 'Reward''s effect hinges on its stated contingency'
+short_label: "Reward contingency"
 statement: >-
   Whether an expected tangible reward lowers or raises later intrinsic
   motivation depends on how tightly its stated contingency ties it to

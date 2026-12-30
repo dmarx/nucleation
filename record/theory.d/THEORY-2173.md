@@ -14,6 +14,7 @@ promote_when: >-
   sizes); and the sentence of §6 deferring inconclusive cases to "a
   mechanistic or other nonstatistical argument".
 title: 'Log-log lines don''t establish power laws'
+short_label: "Power laws need testing"
 statement: >-
   Clauset, Shalizi and Newman hold that a straight line on a log-log plot is
   necessary but not sufficient for a power law, replace least-squares fits

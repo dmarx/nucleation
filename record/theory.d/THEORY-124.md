@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8wxwa
 title: 'Selectivity clusters in only 3 of ~20 areas'
+short_label: "Neuron types in 3 areas"
 statement: >-
   In Posani et al.'s analysis of the IBL Brainwide Map, recorded while
   trained mice performed one visual decision task, the eight-variable

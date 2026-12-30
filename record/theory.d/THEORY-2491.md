@@ -9,6 +9,7 @@ promote_when: >-
   open-ended evolution, two distinct requirements. Whether the account
   is right is not asserted.
 title: 'Life is autonomy together with open-ended evolution'
+short_label: "Life must keep evolving"
 statement: >-
   Ruiz-Mirazo, Peretó and Moreno propose that a living being is an
   autonomous system with open-ended evolutionary capacities: autonomy, a

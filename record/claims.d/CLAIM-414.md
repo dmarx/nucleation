@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpn2xr4
 title: 'Matched trajectories can hide efficacy'
+short_label: "Matched runs hide causes"
 statement: >-
   Matched ordinary trajectories can conceal differences in an
   interpretation's efficacy, in the allocation of that efficacy, and in the

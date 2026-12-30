@@ -9,6 +9,7 @@ status_note: >-
   persisting norms as legitimate because they persist is an empirical
   premise no reading supplies.
 title: 'Norms met inside a persisting organization are over-represented for their compatibility with its reproduction, so their persistence is no evidence of their legitimacy'
+short_label: "Norm survivorship bias"
 statement: >-
   The norms, values and practices encountered inside an existing
   organization are those that survived its history, and are

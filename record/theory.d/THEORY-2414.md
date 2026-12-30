@@ -11,6 +11,7 @@ promote_when: >-
   one trained on the developer's constitution, with less bias on a standard
   social-bias measure. Whether the account is right is not asserted.
 title: 'A model''s constitution can be drafted by public deliberation, and a model trained on it performs comparably'
+short_label: "Crowd can write AI rules"
 statement: >-
   Huang, Siddarth, Lovitt, Liao, Durmus and colleagues report a process in
   which a sample of about a thousand US adults proposed and voted on

@@ -10,6 +10,7 @@ promote_when: >-
   good, and that preserving a species which threatens human survival is
   not required but wrong; the reading need not find the argument sound.
 title: 'Smith grounds a species'' intrinsic value in its flourishing as a real historical individual, and holds that a species whose preservation threatens human survival should be let go extinct'
+short_label: "Species can flourish"
 statement: >-
   On Donhauser's report of Smith 2016, a species on the Hennigian concept
   is a real, spatiotemporally bounded individual for which things can go

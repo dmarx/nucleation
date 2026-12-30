@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmph775l
 title: 'CLOS is extensible via its metaobject protocol'
+short_label: "CLOS is extensible"
 statement: >-
   Kiczales, des Rivières and Bobrow specify a metaobject protocol that
   describes CLOS as an extensible CLOS program, so that users can change the

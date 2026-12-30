@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp3vfqj
 title: 'NCA regeneration rides a fluctuating attractor'
+short_label: "NCAs heal by fluctuating"
 statement: >-
   Masumori and colleagues show that a growing neural cellular automaton
   trained to regenerate keeps its formed pattern not at a fixed point but on

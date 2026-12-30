@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpb2jhm
 title: 'Member and non-member, cared for and not'
+short_label: "Membership versus care"
 statement: >-
   Four people under one institution's power, with vulnerability, interests,
   rights and exposure to that power held equal: two are its constituents and

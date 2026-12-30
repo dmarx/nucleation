@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpjemvb
 title: What is it for a state to be felt
+short_label: "What is a felt state?"
 statement: >-
   What is phenomenal experience, and what is it for a state to be felt,
   as opposed to being functionally present, attended or available to a

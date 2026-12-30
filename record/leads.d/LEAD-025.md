@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2ff0q
 title: 'Read the transient-support line''s primaries and find episodes in which support was withdrawn'
+short_label: "Read support withdrawals"
 version: 1
 stage: idea
 delegation: human

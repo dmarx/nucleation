@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpw406m
 title: 'So-called alignment is an organizational problem that precedes AI'
+short_label: "Alignment precedes AI"
 statement: >-
   What is called "alignment" is an organizational problem that precedes
   AI: whether an organization's optimization serves those it affects, and

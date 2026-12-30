@@ -9,6 +9,7 @@ promote_when: >-
   recognized gap seems closable. Whether the account is right is not
   asserted.
 title: 'Curiosity arises when attention is drawn to a gap between what one knows and what one wants to know, and grows as the gap seems closable'
+short_label: "Curiosity needs a gap"
 statement: >-
   Loewenstein reviews earlier accounts and proposes that curiosity is a
   form of cognitively induced deprivation arising when attention focuses

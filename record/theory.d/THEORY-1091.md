@@ -10,6 +10,7 @@ promote_when: >-
   holism. Not settled by restating that the apparatus cannot measure its
   own entanglement, which the authors grant.
 title: 'Agential realism can''t answer measurement problem'
+short_label: "Barad's measurement gap"
 statement: >-
   Agential realism has no answer to the measurement problem as it stands:
   holding that measurement never disentangles apparatus and object, it

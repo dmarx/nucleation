@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx1i07
 title: 'Regulation does not establish a will'
+short_label: "Regulation isn't will"
 statement: >-
   Regulation, even higher-order regulation, does not establish a will
 version: 1

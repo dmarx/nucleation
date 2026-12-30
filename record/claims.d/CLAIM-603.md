@@ -18,6 +18,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpqa0qu
 title: 'The supply, not the loss, decides dependency'
+short_label: "Supply sets dependency"
 statement: >-
   A capability lost because another reliably supplies it is the Black
   Queen's loss, favoured to the one who loses it, and whether it is

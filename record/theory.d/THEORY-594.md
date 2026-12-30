@@ -14,6 +14,7 @@ promote_when: >-
   readings of symmetry breaking or of superselection cannot settle it, nor
   can the technical results it borrows, which were never in dispute.
 title: 'Inequivalent representations needn''t sink OSR'
+short_label: "Inequivalence spares OSR"
 statement: >-
   Unitarily inequivalent representations in quantum field theory need not
   refute ontic structural realism: what does physical work in spontaneous

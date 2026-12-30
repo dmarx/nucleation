@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpue255
 title: 'Equal sharing: joint motive, conspicuous content'
+short_label: "Two roots of even splits"
 statement: >-
   In children's equal division of jointly earned spoils, the joint "we"
   supplies the motive to settle the division and the equal split supplies

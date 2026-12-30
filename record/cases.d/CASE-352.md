@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjn6f4
 title: 'Class-separation growth without re-whitening'
+short_label: "Class separation growth"
 statement: >-
   In small models trained by gradient descent on MSE without re-whitening,
   the whitened class-separation singular values do not grow as (4t/N)^(1/4):

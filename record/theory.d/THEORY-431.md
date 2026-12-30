@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3uu1d
 title: 'Crooks symmetry holds for entropy production'
+short_label: "Crooks symmetry"
 statement: >-
   For classical systems with Markovian, microscopically reversible dynamics,
   the entropy production of a trajectory obeys an exact finite-time symmetry

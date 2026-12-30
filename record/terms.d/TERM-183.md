@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp56tms
 title: 'Goodhart effect'
+short_label: "Goodhart effect"
 statement: >-
   Goodhart effect: the loss of an indicator's information about its target
   once the indicator is used to govern, because those it governs act on the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpw9ewa
 title: 'fidelity (decision-relevant information)'
+short_label: "Fidelity (for decisions)"
 statement: >-
   fidelity, as selective preservation of decision-relevant observational
   information under a communication constraint, relative to an interpreter

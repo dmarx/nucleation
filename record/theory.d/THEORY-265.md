@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmph3haa
 title: 'Module-matched synchrony makes modules units'
+short_label: "Synchrony unites modules"
 statement: >-
   In Tissot et al.'s minimal model of bistable deciders in a modular
   coordination game (thirty modules of ten, couplings 1 within modules and

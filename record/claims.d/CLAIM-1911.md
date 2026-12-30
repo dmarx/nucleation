@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnaxhb
 title: 'Valence-blind targeting turns content that exposes a practice into inventory for it'
+short_label: "Exposés become ad space"
 statement: >-
   An ad system that allocates attention by topical interest without
   registering whether the interest is attraction or opposition can recruit

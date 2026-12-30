@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuaxgt
 title: 'Piecewise-linear Fourier decay is k^(−d−1)'
+short_label: "Piecewise Fourier decay"
 statement: >-
   A continuous piecewise-linear function on R^d with compact support has a
   Fourier transform that, along any fixed direction û, is bounded by

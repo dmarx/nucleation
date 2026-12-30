@@ -15,6 +15,7 @@ promote_when: >-
   that fit the view cannot settle it: the paper already shows fit, and fit
   is not entailment.
 title: 'Physical objects can be mere relation-bearers'
+short_label: "Objects as bare relata"
 statement: >-
   Basic physical objects can be nothing beyond the bearers of their
   relations: relations give them identity conditions wherever they discern

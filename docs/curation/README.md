@@ -6,6 +6,8 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [30 Dec 08:28 — Readings of 2026-12-30 for LEAD-239: Lakatos, Mörike, and Shapiro and Roberts for Waismann](2026-12.md#readings-of-2026-12-30-for-lead-239-lakatos-mörike-and-shapiro-and-roberts-for-waismann)
+- [30 Dec 08:11 — Reading of 2026-12-30: Star and Griesemer (1989) on boundary objects](2026-12.md#reading-of-2026-12-30-star-and-griesemer-1989-on-boundary-objects)
 - [23 Dec 00:59 — Reading of 2026-12-23: Blom, van Diepen and Mooij 2021, on what an equilibrium model says about interventions](2026-12.md#reading-of-2026-12-23-blom-van-diepen-and-mooij-2021-on-what-an-equilibrium-model-says-about-interventions)
 - [22 Dec 20:18 — Reading of 2026-12-22: Dash 2003 could not be fetched; his 2005 extract from it, read in its place](2026-12.md#reading-of-2026-12-22-dash-2003-could-not-be-fetched-his-2005-extract-from-it-read-in-its-place)
 - [22 Dec 18:27 — Reading of 2026-12-22: Weinberger, Intervening and Letting Go; the second worked system for the account of control filed the same day](2026-12.md#reading-of-2026-12-22-weinberger-intervening-and-letting-go-the-second-worked-system-for-the-account-of-control-filed-the-same-day)
@@ -69,11 +71,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-426 entries across 4 books, newest first.
+428 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 60 | 2026-12-02 | 2026-12-23 |
+| [2026-12](2026-12.md) | 62 | 2026-12-02 | 2026-12-30 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

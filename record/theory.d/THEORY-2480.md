@@ -9,6 +9,7 @@ promote_when: >-
   and its maximal instance found in polynomial time. Whether the account
   is right is not asserted.
 title: 'Collective autocatalysis is defined by RAF sets and detected in polynomial time'
+short_label: "Autocatalytic RAF sets"
 statement: >-
   Hordijk and Steel define a reflexively autocatalytic and
   food-generated (RAF) set, a set of reactions each catalysed by some

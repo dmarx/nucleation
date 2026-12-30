@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4oawr
 title: 'Mortality salience effect fails to replicate'
+short_label: "Mortality salience fails"
 statement: >-
   Klein and colleagues report that in seventeen labs and 1,550 participants
   writing about one's own death did not raise preference for a pro-US over

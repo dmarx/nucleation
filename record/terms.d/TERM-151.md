@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp8b1yl
 title: 'direction of fit'
+short_label: "Direction of fit"
 statement: >-
   direction of fit, of a test or predicate: whether it is written to fit
   what it is applied to, describing it, or what it is applied to must be

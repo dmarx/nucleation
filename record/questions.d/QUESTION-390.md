@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpszc1x
 title: "When origami modules are joined along shared boundaries, which constraint structures does the coupling generate, and does eliminating the interior creases leave a relation among boundary fold angles that the modules' own crease constraints can express, or one that needs higher arity, inequalities or history, and at what cost of representation and elimination?"
+short_label: "Joining origami modules?"
 version: 2
 history:
 - version: 2

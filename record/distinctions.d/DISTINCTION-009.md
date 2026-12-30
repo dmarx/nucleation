@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmprzhyk
 title: 'Quality assurance decides what is available; curation favours some of what is available'
+short_label: "Assurance vs curation"
 between:
 - TERM-202
 - TERM-200

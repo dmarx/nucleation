@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6iu8e
 title: 'Does help that maximizes the user''s long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user''s unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it?'
+short_label: "Does help erode skill?"
 version: 2
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppip5e
 title: 'Causal IB recovers causal partition under confound'
+short_label: "Causal IB vs confounding"
 statement: >-
   Under confounding the partition of a variable X by what it predicts about
   a target Y can differ from its partition by what setting it does to Y, so

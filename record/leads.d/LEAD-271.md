@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqucxc
 title: 'Extend perspective transplantation to memes: transfer chosen memes between matched populations and test whether characteristic response profiles, their blind spots included, are reproduced when evidence is held fixed and its source, medium and implications are varied'
+short_label: "Test meme transplants"
 version: 2
 history:
 - version: 2

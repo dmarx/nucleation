@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptc11p
 title: 'Automated verdicts go with legalistic enforcement'
+short_label: "Automation and legalism"
 statement: >-
   de Boer and Raaphorst find, in a survey of 549 Dutch food-safety
   inspectors, that working with a partially automated verdict system is

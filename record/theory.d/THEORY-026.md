@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4trgp
 title: 'Only nonpredictive memory wastes driven work'
+short_label: "Nostalgia wastes work"
 statement: >-
   For a system driven without feedback through fixed kernels, the average
   work dissipated at each switch of the drive equals the memory that fails

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4b001
 title: 'Is an organization''s recursive production usefully understood as self-distillation, each realization generating a specification of its own effective organization that constrains how its successor is built, and if so, what makes the distillation the organization''s own rather than run by an outside optimizer, and what makes a successor a good teacher as well as a faithful student?'
+short_label: "Self-distilling groups?"
 version: 2
 history:
 - version: 2

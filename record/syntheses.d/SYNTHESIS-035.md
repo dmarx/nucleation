@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp4u1pa
 title: 'Will-organization: seven parts, one thesis'
+short_label: "Will-organization parts"
 statement: >-
   The will-organization line is five accounts that meet at its central
   thesis, that maintained relations of efficacy decide which of an agent's

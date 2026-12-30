@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcfriw
 title: 'Origami defects track loop-entropy skew'
+short_label: "Loop entropy and defects"
 statement: >-
   Majikes and colleagues find, across 34 designs of one 2D DNA origami
   rectangle annealed under deliberately poor conditions and scored by AFM

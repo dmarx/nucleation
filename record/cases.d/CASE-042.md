@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmptm6yt
 title: 'Latent structure in collaborative filtering'
+short_label: "Collaborative filtering"
 statement: >-
   Collaborative filtering and topic models: latent relational structure
   recovered from interaction matrices, up to gauge, or uniquely under anchor

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr28wz
 title: 'Defending against known mechanisms of capture is not the capacity to detect unrecognized ones'
+short_label: "Guards miss new capture"
 version: 1
 role: thesis
 warrant: interpretive

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7qz7l
 title: 'Odour statistics look hyperbolic, not Euclidean'
+short_label: "Odours look hyperbolic"
 statement: >-
   In four natural odour sources (strawberry, tomato, blueberry and
   mouse-urine volatiles), the rank order of correlations between compound

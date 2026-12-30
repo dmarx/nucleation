@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8mvx8
 title: 'PCA detectability as a cascade of thresholds'
+short_label: "PCA threshold cascade"
 statement: >-
   If learned signal strengths fall as a power law in rank, the number of
   directions PCA can separate from the noise bulk grows as a power of the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3lrj9
 title: 'Unilateral inability is not joint inability'
+short_label: "Joint power to remedy"
 statement: >-
   That no single institution can bring about a remedy does not imply that no
   combination of them can: the institutions able together to realize a

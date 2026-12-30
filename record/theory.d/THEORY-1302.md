@@ -14,6 +14,7 @@ promote_when: >-
   of "internal brain dynamics"; neither does the absence of a microscopic
   derivation of the parameters.
 title: 'Mind sets the landscape, not the state'
+short_label: "Mind sets the landscape"
 statement: >-
   Sánchez-Cañizares reinterprets Irruption Theory for binary decisions
   (IAT*): irruption is the onset of a landscape with one attractor per

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpb0ri4
 title: 'The zombie ant''s death site is a fungal adaptation'
+short_label: "Zombie ant death site"
 statement: >-
   Andersen and colleagues (2009) hold that the site where Ophiocordyceps
   unilateralis makes Camponotus leonardi die, biting a leaf vein on the

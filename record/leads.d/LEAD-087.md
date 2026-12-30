@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpewble
 title: 'Run the study of perspective without collective agency, after saying in advance what distinguishes a shared perspective from correlated responses'
+short_label: "Test shared perspective"
 version: 4
 history:
 - version: 4

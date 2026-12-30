@@ -8,6 +8,7 @@ promote_when: >-
   confirms the quotation. The title asserts what the amendment provides,
   nothing about how courts apply it.
 title: 'Listed rights don''t exhaust rights held'
+short_label: "Unlisted rights remain"
 statement: >-
   The Ninth Amendment provides that the enumeration of certain rights in the
   United States Constitution shall not be construed to deny or disparage

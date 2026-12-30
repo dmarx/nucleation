@@ -24,6 +24,7 @@ promote_when: >-
   cannot settle it, and neither can a cooperative story for a taboo written
   after it was found.
 title: 'Morality is solutions to cooperation problems'
+short_label: "Morals solve cooperation"
 statement: >-
   Morality is the set of solutions to recurrent problems of cooperation, so
   each of the seven cooperation problems game theory identifies yields a

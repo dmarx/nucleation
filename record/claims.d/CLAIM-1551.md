@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpug2kj
 title: 'Legibility of another perspective, concern for it and mobilization on its behalf come apart'
+short_label: "Seeing, caring, helping"
 statement: >-
   Three relations of a receiving perspective to another's condition are
   separable: legibility, the condition becoming interpretable in terms of

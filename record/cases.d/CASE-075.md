@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpez60y
 title: 'Twitch Plays Pokémon: anarchy mode'
+short_label: "Twitch Pokémon: anarchy"
 statement: >-
   Twitch Plays Pokémon in anarchy mode: one avatar steered through the map
   by the running aggregate of a crowd's inputs

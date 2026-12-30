@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8ljvp
 title: 'Overconsolidation, a generalization of overfitting'
+short_label: "Overconsolidation"
 statement: >-
   Overconsolidation, a generalization of overfitting: relative to a declared
   family of later acquisitions lying outside the training task distribution,

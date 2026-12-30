@@ -981,6 +981,7 @@ through it.
 - [NOTE-2581](../../record/notes.d/NOTE-2581.md) — Bjork & Bjork — A new theory of disuse and an old theory of stimulus fluctuation *(Read)* ← [CLAIM-758](../../record/claims.d/CLAIM-758.md)
 - [NOTE-2583](../../record/notes.d/NOTE-2583.md) — Gonnet — Orden social y conflicto en la teoría de los sistemas de Niklas Luhmann *(Read)* ← [CLAIM-621](../../record/claims.d/CLAIM-621.md)
 - [NOTE-2596](../../record/notes.d/NOTE-2596.md) — Peng, Kleinberg and Garg, A Testable Theory of Atomic Features, read for what SAEs of different widths and data share, and what the recovery principle explains of feature splitting *(Read)* ← [QUESTION-274](../../record/questions.d/QUESTION-274.md)
+- [NOTE-2605](../../record/notes.d/NOTE-2605.md) — Star and Griesemer — Institutional Ecology, Translations and Boundary Objects *(Read)* ← [CLAIM-621](../../record/claims.d/CLAIM-621.md)
 
 ## Lines the reply rule implies
 

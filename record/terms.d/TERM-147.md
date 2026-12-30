@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp4iqiv
 title: 'independent scoring'
+short_label: "Independent scoring"
 statement: >-
   independent scoring, of a loop's evidence, in two senses that come apart:
   scoring that does not read the content of the interpretation under test,

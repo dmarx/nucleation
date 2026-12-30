@@ -16,6 +16,7 @@ promote_when: >-
   constraining individuals cannot settle it; they are the examples the
   definition was built from.
 title: 'Social facts constrain from outside'
+short_label: "Social facts constrain"
 statement: >-
   A social fact is a way of acting, thinking or feeling that exists outside
   individual consciousness and can constrain the individual from outside,

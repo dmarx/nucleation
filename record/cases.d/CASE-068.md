@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpo33kl
 title: 'Risk messages passed down diffusion chains'
+short_label: "Risk message chains"
 statement: >-
   Risk messages passed down diffusion chains: the evaluative signal kept and
   amplified while the content decays (Moussaïd, Brighton and Gaissmaier;

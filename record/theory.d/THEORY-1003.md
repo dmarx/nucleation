@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpt1q8m
 title: 'Author–topic beats LDA only on short documents'
+short_label: "Authors help short texts"
 statement: >-
   On NIPS papers (1,557 training and 183 test documents, 100 topics, fixed
   hyperparameters), the author–topic model gave test documents lower

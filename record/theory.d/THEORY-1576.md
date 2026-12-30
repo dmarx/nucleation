@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6sfo0
 title: 'Transgenerational inheritance is rare in mammals'
+short_label: "Mammals reset epigenome"
 statement: >-
   Heard and Martienssen argue that an effect is transgenerational only in a
   generation never exposed to the trigger, and that two rounds of epigenetic

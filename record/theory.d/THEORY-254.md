@@ -15,6 +15,7 @@ promote_when: >-
   inspected by eye, or tangle theory, which says what tangles are and not
   how they compare with communities.
 title: 'Tangles match communities only when sharp'
+short_label: "Tangles vs communities"
 statement: >-
   Tangle-defined cohesion matches network communities only where community
   structure is strongly delineated, and tangles of one to three vertices

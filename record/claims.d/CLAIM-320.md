@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbogw2
 title: 'Local agreement does not fix global compatibility'
+short_label: "Locals don't fix global"
 statement: >-
   Within one fixed measurement scenario, two no-signalling empirical models
   can agree on all but one of their contexts and on every single-observable

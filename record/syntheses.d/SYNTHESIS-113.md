@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmph7fc9
 title: 'Kept capacities decay unseen without tests'
+short_label: "Kept capacities decay"
 statement: >-
   A capacity kept for rare use decays with disuse and is shown only by a
   retention test or the contingency it serves, a correction recorded is not

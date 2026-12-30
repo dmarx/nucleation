@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqzpcd
 title: 'How far is a periodic greedy that switches a capped number of page fragments between caching and materializing, to keep the share of fresh fragments served above a threshold, from the best plan that meets the same threshold?'
+short_label: "Greedy caching optimal?"
 version: 1
 tags:
 - databases

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0wvwc
 title: 'Resolve is maintained organization, not slowness'
+short_label: "Resolve isn't slowness"
 statement: >-
   Resolve is a maintained organization of precedence, commitment and
   revision that keeps a temporally extended policy effective across changes

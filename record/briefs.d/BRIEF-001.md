@@ -2,6 +2,7 @@
 number: 1
 status: Active
 title: Re-check a summary's black-sheep section
+short_label: "Re-check black sheep"
 slug: black-sheep-recheck
 summary: re-checking a summary's black-sheep section under the corrected test
 revision: 5

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp84iod
 title: 'What structure does training for one classification task leave in a network''s last layers, and what does that structure cost for decisions and distributions the network was not trained on?'
+short_label: "Last-layer structure?"
 version: 2
 history:
 - version: 2

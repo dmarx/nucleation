@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp5p7lm
 title: 'Addressability, not storage, nucleates argument'
+short_label: "What anchors an argument"
 statement: >-
   An argument's nucleation threshold is whatever makes a structure persist,
   relative to identity criteria the record stipulates by decision;

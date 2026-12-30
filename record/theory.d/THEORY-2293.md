@@ -12,6 +12,7 @@ promote_when: >-
   easily be resolved. Or a later systematic review of the same literature
   reaches the same count of paternal-only designs and the same verdict.
 title: 'Epigenetic trauma transmission evidence is thin'
+short_label: "Trauma epigenetics thin"
 statement: >-
   Zhou and Ryan find, in a scoping review of human studies to mid-2023, that
   the evidence for intergenerational epigenetic transmission of stress and

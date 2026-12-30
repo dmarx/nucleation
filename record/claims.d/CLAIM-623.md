@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprmy7a
 title: 'Forgetting a mechanism can break gluing'
+short_label: "Forgetting breaks gluing"
 statement: >-
   Forgetting a hidden mechanism can turn a sheaf of histories into a
   presheaf of realizable observations that is not a sheaf: when the union of

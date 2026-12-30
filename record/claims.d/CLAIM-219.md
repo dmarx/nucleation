@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbvk4j
 title: 'Overlap consistency moves by at most 2ε'
+short_label: "Overlap shift at most 2ε"
 statement: >-
   A change in the global compatibility of a fixed scenario is either a
   change in contextuality proper, which the behavioural data read show none

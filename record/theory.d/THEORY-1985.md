@@ -10,6 +10,7 @@ promote_when: >-
   parties' incentives to invest in the relationship, strengthening the
   holder's and weakening the other's.
 title: 'Integrate when one side''s investment dominates'
+short_label: "When to integrate firms"
 statement: >-
   Where contracts cannot specify in advance how assets will be used,
   ownership is the holding of residual rights of control over an asset, and

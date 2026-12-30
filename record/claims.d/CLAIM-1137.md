@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm9sp7
 title: 'Adaptation speed times passed noise is constant'
+short_label: "Fast adapting adds noise"
 statement: >-
   For a reference adapting as ż = k(d + n − z), the time to come within δ of
   a unit step in demand, ln(1/δ)/k, times the stationary variance it takes

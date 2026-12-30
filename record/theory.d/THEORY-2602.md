@@ -12,6 +12,7 @@ promote_when: >-
   only with report. A replication in another sample or with another
   bistable stimulus would promote it.
 title: 'Feedback information tracks bistable percepts without report'
+short_label: "Feedback tracks percepts"
 statement: >-
   In bistable plaid perception, front-to-back directed information between
   frontal and posterior EEG signals rises before switches to the integrated

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgfunb
 title: 'Decodable is stored, not known'
+short_label: "Decodable isn't known"
 statement: >-
   Whether information a learning system stores is knowledge depends on
   whether the procedures the declared system may use, within a declared

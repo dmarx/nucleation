@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpig9py
 title: 'Bayes D- and A-optimality are data-free'
+short_label: "Data-free Bayes design"
 statement: >-
   In the normal linear model with known error variance and a conjugate
   normal prior of precision R/σ², the design that maximizes the expected

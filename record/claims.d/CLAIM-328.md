@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6gp8d
 title: 'Unbundled continuities allow many successors'
+short_label: "Many genuine successors"
 statement: >-
   When the continuities that ordinarily come bundled in a collective (legal
   franchise, civic role, interpersonal transmission, narrative and place)

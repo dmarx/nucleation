@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp4g772
 title: Intelligence is inferring where an inquiry is going
+short_label: "Inferring inquiry's path"
 statement: >-
   Intelligence is the capability to infer the momentum of an inquiry: to
   predict the neighbourhood of questions it will end up in, and so the
