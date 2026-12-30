@@ -11,7 +11,7 @@ statement: >-
   it describes, can keep it in circulation, so symbolic stability can
   persist while conceptual stability fails, and a durable dispute over a
   term shows a durable relation among its uses, not one concept
-version: 6
+version: 7
 history:
 - version: 3
   date: '2026-11-10'
@@ -33,6 +33,12 @@ history:
     The dated note of 2026-11-12 on Moats et al. comes off. It copied
     NOTE-1760's bullet on this claim, and the bearing is now the edge
     THEORY-1663 `corroborates` this claim (ADR-203). No other change.
+- version: 7
+  date: '2026-12-30'
+  note: >-
+    The body called Star and Griesemer "not registered". They are LIT-2243,
+    now read, and the contrast drawn with a boundary object holds (NOTE-tmpqw4b6).
+    No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -93,7 +99,7 @@ A41 §10 named the type "An antagonistic focal symbol", "as a proposed
 category for this inquiry", one that "persists partly because opposing
 perspectives continually respond to each other's use of it". It set it
 apart from a boundary object, which supports coordination across
-perspectives (Star and Griesemer, not registered), and from a cultural
+perspectives (Star and Griesemer, [LIT-2243](../literature.d/LIT-2243.md)), and from a cultural
 attractor ([TERM-027](../terms.d/TERM-027.md)), a convergence of reconstructions. A43 §5 added that
 the opposed efforts reproduce the expression without forming one will: the
 symbolic system "may be dynamically coherent without being a unified
