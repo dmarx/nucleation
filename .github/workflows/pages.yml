@@ -96,6 +96,8 @@ jobs:
     needs: gate
     if: needs.gate.outputs.build == 'true'
     runs-on: ubuntu-latest
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -108,9 +110,14 @@ jobs:
         uses: dmarx/mantle@main
         with:
           luria: luria==3.2.0
-      - uses: actions/upload-pages-artifact@v3
+      # Kept for agents that can't reach the site (QUERYING.md). `prune`
+      # deletes it once a newer build is live, so one is stored at a time;
+      # the expiry only matters if nothing is deployed for a month.
+      - id: upload
+        uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ steps.mantle.outputs.path }}
+          retention-days: 30
 
   # Separate from the build because it is the only job that needs to write.
   deploy:
@@ -125,3 +132,28 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # Deletes every older build's artifact, once this one is live. GitHub can't
+  # shorten the life of an artifact already uploaded. Artifact storage is one
+  # quota for the whole account, so a failure here is left to show as a failed
+  # run; the next deploy's prune deletes whatever was missed.
+  prune:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          KEEP: ${{ needs.build.outputs.artifact }}
+        run: |
+          set -euo pipefail
+          [[ "$KEEP" =~ ^[0-9]+$ ]] || { echo "::error::No artifact id from the build; deleting nothing."; exit 1; }
+          ids=$(gh api --paginate "repos/${GITHUB_REPOSITORY}/actions/artifacts?name=github-pages&per_page=100" \
+            --jq '.artifacts[] | select(.expired | not) | .id')
+          for id in $ids; do
+            if [ "$id" -lt "$KEEP" ]; then
+              echo "Deleting artifact $id"
+              gh api -X DELETE "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id"
+            fi
+          done
