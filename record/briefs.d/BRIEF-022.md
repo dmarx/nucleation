@@ -17,12 +17,6 @@ purpose: 'Take the two kinds of dated note that are upkeep off the entries they
   entry, whose judgement goes to the reading (ADR-200). Not for a bulk pass: the
   sweep it ran was rolled back on 2026-12-22, and the notes now come off document
   by document.'
-used:
-- date: '2026-12-21'
-  pr: https://github.com/dmarx/nucleation/pull/1137
-  outcome: 'v1, six shards: 515 of 776 candidate notes taken off, 70 status notes,
-    380 bullets. Its review found 8 folds, 2 restores and 28 bullet fixes needed,
-    and pointers left dangling, which v2 answers.'
 ---
 
 # BRIEF-022: Take upkeep notes off their entries

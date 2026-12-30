@@ -64,8 +64,8 @@ file is wrong.
   once and regardless of the handsfree regime; the next RETRO answers each
   earmarked note ([ADR-126](record/decisions.d/ADR-126.md)).
 - `.claude/briefs/`: the briefs delegated workers are given (readers,
-  filers, summary writers, checkers), versioned with the runs they were
-  used in. Each is a BRIEF document (`record/briefs.d/`) that mantle
+  filers, summary writers, checkers), versioned; the commit of a run's work
+  names the brief it used. Each is a BRIEF document (`record/briefs.d/`) that mantle
   publishes with the standing instructions of its kind of worker
   ([ADR-189](record/decisions.d/ADR-189.md)): render it with
   `scratch/tools/render_brief.py`, then point the worker at the rendered

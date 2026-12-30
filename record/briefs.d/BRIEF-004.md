@@ -12,21 +12,6 @@ preface:
 purpose: Read one segment of a long exchange in full and return an idea ledger with
   a gaps column, a fidelity audit of the codes it leans on, and the owner's ideas
   quoted.
-used:
-- date: '2026-12-05'
-  pr: the pull request filing the exchange "Universal Memory Schema Argument"
-  outcome: Four segments of about 31,000 words; the WORKS section was asked for
-    in the invoking message and is now step 6 (v2).
-- date: '2026-12-02'
-  pr: https://github.com/dmarx/nucleation/pull/912
-  outcome: Eight segments of about 156,000 words; ledgers were accurate and caught
-    misattributions, with one false "not held".
-- date: '2026-12-14'
-  pr: https://github.com/dmarx/nucleation/pull/1113
-  outcome: Six segments of the exchange "Wars of the Roses" (24 owner turns, 30
-    assistant turns); 231 idea rows. The ledgers caught about fifteen misuses of
-    the record by A, a naming clash with a held sense of "co-individuation", and
-    an owner gloss that was A's.
 ---
 
 # BRIEF-004: Idea ledger for one segment of a long exchange

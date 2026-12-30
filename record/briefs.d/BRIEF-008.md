@@ -14,34 +14,6 @@ preface:
 purpose: 'File a reading the worker has just made, as a drafter in a shared tree:
   its NOTE, THEORY, LIT update, dated notes, the works it quotes, and the support
   judgements it makes (read-and-file steps 8 and 9).'
-used:
-- date: '2026-12-08'
-  pr: https://github.com/dmarx/nucleation/pull/1040
-  outcome: 'Fifteen filers, unpersisted, as a scratchpad brief written by the lead
-    (v0). Its hard rules allowed only `luria new note` and `luria new theory`, contradicting
-    its own point on quoted works and the step 9 it quoted: two filers registered
-    the works they quoted, the rest left them, and none filed an ARG, so the lead
-    filed two ARGs and a registration sweep afterwards. Persisted as v1 with the
-    rule fixed.'
-- date: '2026-12-08'
-  pr: https://github.com/dmarx/nucleation/pull/1043
-  outcome: 'Twenty filers under v1, after the second batch''s readers. They registered
-    the works they quoted and filed their ARGs. Two points needed a ruling again
-    and again: the lead''s "status Read" for a LIT, which has no such status, and
-    an ARG for a judgement whose target is a QUESTION or THEORY, or whose rejected
-    conclusion no entry holds. v2 states both.'
-- date: '2026-12-14'
-  pr: https://github.com/dmarx/nucleation/pull/1118
-  outcome: 'Four filers in one tree; the lead committed each filer''s own files
-    as it reported and held the shared entries until all four had. Nine ARGs, one
-    counter claim, one narrower claim at the lead''s request. Unclear: whether the
-    inactive-ok exemption covers all temporary codes on staging, and a wrap helper
-    split codes at their hyphen.'
-- date: '2026-12-14'
-  pr: https://github.com/dmarx/nucleation/pull/1120
-  outcome: 'Two filers in two phases: Guizzardi''s filer filed the alternatives,
-    then OntoClean''s filer noted or extended them, so no alternative was filed
-    twice. Six alternative claims for the owner to choose among.'
 ---
 
 # BRIEF-008: File the reading you just made, in the shared tree
