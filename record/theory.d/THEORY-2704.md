@@ -1,5 +1,8 @@
 ---
+number: 2704
 status: Proposed
+formerly:
+- THEORY-tmpmeooh
 title: 'The concepts a proof yields replace the concept the conjecture began from'
 short_label: "Proof-made concepts"
 statement: >-
@@ -18,21 +21,21 @@ promote_when: >-
   concept defined by what a proof needs displaces the one the conjecture used,
   cutting across it instead of refining or enlarging it.
 source:
-- LIT-tmpj6r7l
+- LIT-4360
 tags:
 - philosophy-of-mathematics
 - epistemology
 date: '2026-12-30'
 summary: >-
-  Read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md). A third thing that can happen to a disputed concept, beside
+  Read in [NOTE-2606](../notes.d/NOTE-2606.md). A third thing that can happen to a disputed concept, beside
   sharpening it and merging its readings: it is dropped for one made by the work.
 ---
 
-# THEORY-tmpmeooh: The concepts a proof yields replace the concept the conjecture began from
+# THEORY-2704: The concepts a proof yields replace the concept the conjecture began from
 
 ## Source
 
-Lakatos (1963–64), [LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), §§6(c) and 8(b), read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md).
+Lakatos (1963–64), [LIT-4360](../literature.d/LIT-4360.md), §§6(c) and 8(b), read in [NOTE-2606](../notes.d/NOTE-2606.md).
 
 ## What was actually shown
 

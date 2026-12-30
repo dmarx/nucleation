@@ -30,8 +30,8 @@ history:
   date: '2026-12-30'
   note: >-
     Section added on what two readings for LEAD-239 show against the claim:
-    Lakatos (NOTE-tmpw9mt0) and Shapiro and Roberts on open texture
-    (NOTE-tmp0yrtq). The statement is unchanged; whether to narrow it is the
+    Lakatos (NOTE-2606) and Shapiro and Roberts on open texture
+    (NOTE-2603). The statement is unchanged; whether to narrow it is the
     owner's call.
 tags:
 - epistemology
@@ -117,11 +117,11 @@ and none defeats it.
 - **A separating case can be met and passed over.** In Lakatos's history of Euler's
   formula, authors who knew of solids that break it went on stating it for all
   polyhedra. The case made the word's two readings matter only when someone took it
-  as a case the word had to cover ([LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), pp. 238 n, 315 n, 324; [ARG-tmp3cowt](../arguments.d/ARG-tmp3cowt.md),
+  as a case the word had to cover ([LIT-4360](../literature.d/LIT-4360.md), pp. 238 n, 315 n, 324; [ARG-353](../arguments.d/ARG-353.md),
   Rejected). So the first clause dates relevance by the first case *taken up*, not the
   first met.
 - **There may be no earlier readings to separate.** Where a word has open texture, its
-  use simply gives out at an unforeseen case ([LIT-tmpwbo35](../literature.d/LIT-tmpwbo35.md), p. 190). That is the
+  use simply gives out at an unforeseen case ([LIT-4364](../literature.d/LIT-4364.md), p. 190). That is the
   second origin above, without the two readings the first section starts from.
 - **Clarifying can replace.** The concepts Lakatos's proofs leave behind neither
   refine the old one nor merge its readings; they cut across it (pp. 319–320). The
@@ -129,4 +129,4 @@ and none defeats it.
 
 The wording is the assistant's (Claude, in this session).
 
-<!-- pattern-ok-file: retired-citations ARG-tmp3cowt — Rejected; the inference to this claim that fails, cited as such -->
+<!-- pattern-ok-file: retired-citations ARG-353 — Rejected; the inference to this claim that fails, cited as such -->

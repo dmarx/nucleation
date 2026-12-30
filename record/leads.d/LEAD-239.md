@@ -10,7 +10,7 @@ history:
 - version: 2
   date: '2026-12-30'
   note: >-
-    Star and Griesemer read (NOTE-tmpqw4b6); its bullet and the question it was to
+    Star and Griesemer read (NOTE-2605); its bullet and the question it was to
     settle now carry the result. The other three readings remain, so the lead
     stays Open.
 - version: 3
@@ -21,7 +21,7 @@ history:
     each question and what is left. Open, waiting on a copy.
 stage: idea
 blocked_on:
-- 'a copy of Watkins and Swidler 2013 (LIT-tmpf6883), which is free to read in a browser at eScholarship and answers this client with a bot check'
+- 'a copy of Watkins and Swidler 2013 (LIT-4359), which is free to read in a browser at eScholarship and answers this client with a bot check'
 delegation: agent
 urgency: low
 method:
@@ -61,18 +61,18 @@ Read, under the read-and-file skill:
   ("polyhedron") to be split or redefined. This is the closest worked
   history of a misunderstanding detecting a distinction, and of the
   choice between refining the concept and excluding the case. **Read** on
-  2026-12-30 ([LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md)), [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md).
+  2026-12-30 ([LIT-4360](../literature.d/LIT-4360.md)), [NOTE-2606](../notes.d/NOTE-2606.md).
 - **Waismann, "Verifiability" (1945), on open texture.** That empirical
   concepts leave cases undecided that no one has yet met: the latency
   [CLAIM-1298](../claims.d/CLAIM-1298.md) describes, stated as a feature of concepts. **Not
-  reached** ([LIT-tmppxy77](../literature.d/LIT-tmppxy77.md), Unavailable); Shapiro and Roberts, who quote it at length,
-  read for it ([LIT-tmpwbo35](../literature.d/LIT-tmpwbo35.md)), [NOTE-tmp0yrtq](../notes.d/NOTE-tmp0yrtq.md).
+  reached** ([LIT-4362](../literature.d/LIT-4362.md), Unavailable); Shapiro and Roberts, who quote it at length,
+  read for it ([LIT-4364](../literature.d/LIT-4364.md)), [NOTE-2603](../notes.d/NOTE-2603.md).
 - **Star and Griesemer 1989** ([LIT-2243](../literature.d/LIT-2243.md)): the boundary-object case for
-  [CLAIM-1276](../claims.d/CLAIM-1276.md). **Read** on 2026-12-30, [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md).
+  [CLAIM-1276](../claims.d/CLAIM-1276.md). **Read** on 2026-12-30, [NOTE-2605](../notes.d/NOTE-2605.md).
 - **"Working misunderstanding"** in anthropology and history: find the
   originating use and one study of it. **Done:** the use is traced to Bohannan 1964
-  ([LIT-tmpl5o2j](../literature.d/LIT-tmpl5o2j.md), unread), and the study read is Mörike 2016 ([LIT-tmpztn4c](../literature.d/LIT-tmpztn4c.md)),
-  [NOTE-tmp1peic](../notes.d/NOTE-tmp1peic.md).
+  ([LIT-4361](../literature.d/LIT-4361.md), unread), and the study read is Mörike 2016 ([LIT-4365](../literature.d/LIT-4365.md)),
+  [NOTE-2604](../notes.d/NOTE-2604.md).
 
 ## What it would settle
 
@@ -81,25 +81,25 @@ Read, under the read-and-file skill:
   **In part.** His main cases are created distinctions, and none is a transfer. Two
   outcomes are missing from the sorting: a case can be refused, and a concept can be
   replaced. Meeting a separating case was not enough to make the difference matter
-  ([ARG-tmp3cowt](../arguments.d/ARG-tmp3cowt.md), Rejected). Lakatos himself says his order of events is in part a
+  ([ARG-353](../arguments.d/ARG-353.md), Rejected). Lakatos himself says his order of events is in part a
   reconstruction (p. 315 n).
 - Whether the boundary-object literature describes the timing [CLAIM-1276](../claims.d/CLAIM-1276.md)
   proposes: separating cases avoided or made cheap, not merely absent.
   **For the founding paper:** avoided, yes, by standardizing how and leaving
   why open; the timing, no. And its parties are not shown to misunderstand
-  each other ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md), Rejected), so the case [CLAIM-1276](../claims.d/CLAIM-1276.md) needs has to
+  each other ([ARG-355](../arguments.d/ARG-355.md), Rejected), so the case [CLAIM-1276](../claims.d/CLAIM-1276.md) needs has to
   come from the "working misunderstanding" readings.
   **For the study read:** a case is handled cheaply, by a vague answer, after one party
   has found the difference; that clearing it up would have done harm is only supposed
-  ([ARG-tmpee9om](../arguments.d/ARG-tmpee9om.md), Rejected).
+  ([ARG-354](../arguments.d/ARG-354.md), Rejected).
 
 ## What is left
 
-- **Watkins and Swidler 2013** ([LIT-tmpf6883](../literature.d/LIT-tmpf6883.md)), on donors and villagers who work together
+- **Watkins and Swidler 2013** ([LIT-4359](../literature.d/LIT-4359.md)), on donors and villagers who work together
   under AIDS-programme phrases each takes differently. The likeliest case for
   [CLAIM-1276](../claims.d/CLAIM-1276.md). Read it for whether anyone ever cleared a phrase up, and what followed.
-- **Dorward 1974** ([LIT-tmps7o6y](../literature.d/LIT-tmps7o6y.md)), on British rule among the Tiv, if a copy turns up:
+- **Dorward 1974** ([LIT-4363](../literature.d/LIT-4363.md)), on British rule among the Tiv, if a copy turns up:
   a historian may show how such a misunderstanding ended.
 - **Waismann's own paper**, only if the record comes to lean on open texture.
 
-<!-- pattern-ok-file: retired-citations ARG-tmppdzty, ARG-tmp3cowt, ARG-tmpee9om — Rejected; cited as the results of the readings -->
+<!-- pattern-ok-file: retired-citations ARG-355, ARG-353, ARG-354 — Rejected; cited as the results of the readings -->

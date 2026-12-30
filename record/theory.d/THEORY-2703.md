@@ -1,5 +1,8 @@
 ---
+number: 2703
 status: Proposed
+formerly:
+- THEORY-tmpdnkma
 title: 'Shared methods and loosely shared objects let groups cooperate without consensus'
 short_label: "Boundary objects"
 statement: >-
@@ -26,17 +29,17 @@ tags:
 - philosophy-of-science
 date: '2026-12-30'
 summary: >-
-  Read in [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md). The paper that introduced the boundary object. The sharp
+  Read in [NOTE-2605](../notes.d/NOTE-2605.md). The paper that introduced the boundary object. The sharp
   edge: the looseness of the shared objects is only half the account. The
   other half is strictness about method, which the authors call necessary
   though not sufficient. Mutual misunderstanding is not part of it.
 ---
 
-# THEORY-tmpdnkma: Shared methods and loosely shared objects let groups cooperate without consensus
+# THEORY-2703: Shared methods and loosely shared objects let groups cooperate without consensus
 
 ## Source
 
-Star and Griesemer (1989), [LIT-2243](../literature.d/LIT-2243.md), read in [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md).
+Star and Griesemer (1989), [LIT-2243](../literature.d/LIT-2243.md), read in [NOTE-2605](../notes.d/NOTE-2605.md).
 
 ## What was actually shown
 
@@ -49,7 +52,7 @@ Star and Griesemer (1989), [LIT-2243](../literature.d/LIT-2243.md), read in [NOT
 ## What this does not say
 
 - **That the parties misunderstood each other,** or that saying plainly how
-  they differed would have ended the work ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md)).
+  they differed would have ended the work ([ARG-355](../arguments.d/ARG-355.md)).
 - **That looseness is enough.** The standardized methods "played a critical
   part" (p. 406) and were "necessary for the sort of sweeping ecological work
   undertaken", though not sufficient (p. 408).
@@ -64,4 +67,4 @@ Star and Griesemer (1989), [LIT-2243](../literature.d/LIT-2243.md), read in [NOT
   ambiguity. The paper does not speak of ambiguity or of a first case that
   separates the readings.
 
-<!-- pattern-ok-file: retired-citations ARG-tmppdzty — Rejected; the inference from this account that the record declines -->
+<!-- pattern-ok-file: retired-citations ARG-355 — Rejected; the inference from this account that the record declines -->

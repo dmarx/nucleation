@@ -1,5 +1,8 @@
 ---
+number: 2702
 status: Proposed
+formerly:
+- THEORY-tmp4us39
 title: 'The counterexamples to Euler''s formula refuted it by stretching its concept'
 short_label: "Refuting by stretching"
 statement: >-
@@ -19,21 +22,21 @@ promote_when: >-
   episode, in which counterexamples are shown from the sources to have lain
   outside the concept as its first users meant it.
 source:
-- LIT-tmpj6r7l
+- LIT-4360
 tags:
 - philosophy-of-mathematics
 - epistemology
 date: '2026-12-30'
 summary: >-
-  Read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md). The sharp edge: monster-barring, which looks like shifting
+  Read in [NOTE-2606](../notes.d/NOTE-2606.md). The sharp edge: monster-barring, which looks like shifting
   one's ground, kept the old concept, and the critics were the ones who moved.
 ---
 
-# THEORY-tmp4us39: The counterexamples to Euler's formula refuted it by stretching its concept
+# THEORY-2702: The counterexamples to Euler's formula refuted it by stretching its concept
 
 ## Source
 
-Lakatos (1963–64), [LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), §§4, 8 and 9, read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md).
+Lakatos (1963–64), [LIT-4360](../literature.d/LIT-4360.md), §§4, 8 and 9, read in [NOTE-2606](../notes.d/NOTE-2606.md).
 
 ## What was actually shown
 
@@ -49,7 +52,7 @@ Lakatos (1963–64), [LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), §§4, 8 a
 - **That refutation is arbitrary.** Stretching without limit "will leave no true
   statement whatsoever" (p. 330), and some stretching is called irrational
   (pp. 333–334).
-- **That a case separates readings by being met** ([ARG-tmp3cowt](../arguments.d/ARG-tmp3cowt.md)).
+- **That a case separates readings by being met** ([ARG-353](../arguments.d/ARG-353.md)).
 
 ## Parallels
 
@@ -59,4 +62,4 @@ Lakatos (1963–64), [LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), §§4, 8 a
 - [CLAIM-1317](../claims.d/CLAIM-1317.md). Who decides whether a case counts is a matter of who controls the
   definition. Lakatos does not speak of power.
 
-<!-- pattern-ok-file: retired-citations ARG-tmp3cowt — Rejected; an inference from this account that the record declines -->
+<!-- pattern-ok-file: retired-citations ARG-353 — Rejected; an inference from this account that the record declines -->

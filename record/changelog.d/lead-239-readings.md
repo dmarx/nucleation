@@ -1,7 +1,7 @@
 ### Added
 
-- Three readings for [LEAD-239](record/leads.d/LEAD-239.md): Lakatos's *Proofs and Refutations* ([LIT-tmpj6r7l](record/literature.d/LIT-tmpj6r7l.md)), Mörike on working misunderstanding ([LIT-tmpztn4c](record/literature.d/LIT-tmpztn4c.md)), and Shapiro and Roberts on open texture ([LIT-tmpwbo35](record/literature.d/LIT-tmpwbo35.md)), read in place of Waismann. Two arguments from them are filed as Rejected: [ARG-tmp3cowt](record/arguments.d/ARG-tmp3cowt.md), that Lakatos's cases show the first separating case making an ambiguity matter, and [ARG-tmpee9om](record/arguments.d/ARG-tmpee9om.md), that the Mumbai case shows a misunderstanding productive because it is unresolved.
-- Four works registered and not read: [LIT-tmppxy77](record/literature.d/LIT-tmppxy77.md), [LIT-tmps7o6y](record/literature.d/LIT-tmps7o6y.md), [LIT-tmpf6883](record/literature.d/LIT-tmpf6883.md) and [LIT-tmpl5o2j](record/literature.d/LIT-tmpl5o2j.md).
+- Three readings for [LEAD-239](record/leads.d/LEAD-239.md): Lakatos's *Proofs and Refutations* ([LIT-4360](record/literature.d/LIT-4360.md)), Mörike on working misunderstanding ([LIT-4365](record/literature.d/LIT-4365.md)), and Shapiro and Roberts on open texture ([LIT-4364](record/literature.d/LIT-4364.md)), read in place of Waismann. Two arguments from them are filed as Rejected: [ARG-353](record/arguments.d/ARG-353.md), that Lakatos's cases show the first separating case making an ambiguity matter, and [ARG-354](record/arguments.d/ARG-354.md), that the Mumbai case shows a misunderstanding productive because it is unresolved.
+- Four works registered and not read: [LIT-4362](record/literature.d/LIT-4362.md), [LIT-4363](record/literature.d/LIT-4363.md), [LIT-4359](record/literature.d/LIT-4359.md) and [LIT-4361](record/literature.d/LIT-4361.md).
 
 ### Changed
 

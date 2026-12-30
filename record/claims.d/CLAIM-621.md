@@ -37,7 +37,7 @@ history:
   date: '2026-12-30'
   note: >-
     The body called Star and Griesemer "not registered". They are LIT-2243,
-    now read, and the contrast drawn with a boundary object holds (NOTE-tmpqw4b6).
+    now read, and the contrast drawn with a boundary object holds (NOTE-2605).
     No other change.
 role: thesis
 warrant: interpretive
