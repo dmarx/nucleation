@@ -10,7 +10,7 @@ statement: >-
   each party's reading is satisfied on every case the cooperation meets,
   keeping the ambiguity lets incompatible understandings cooperate, and
   clarifying it would force a disagreement the arrangement cannot afford
-version: 2
+version: 3
 role: counter
 warrant: interpretive
 objects_to:
@@ -21,6 +21,14 @@ history:
 - version: 2
   date: '2026-12-02'
   note: metadata
+- version: 3
+  date: '2026-12-30'
+  note: >-
+    Star and Griesemer (LIT-2243) read, in NOTE-tmpqw4b6. The body said the
+    boundary-object literature describes this claim's pattern, on a phrase
+    not yet checked. The phrase is right; the paper supports cooperation
+    without consensus and not the claim's reason (ARG-tmppdzty, Rejected). The
+    summary and the paragraph now say so. The statement is unchanged.
 tags:
 - epistemology
 - society-and-governance
@@ -35,10 +43,10 @@ summary: >-
   The assistant's objection to the owner's [CLAIM-1329](CLAIM-1329.md), filed under the
   dialectic regime on 2026-11-24, put at full strength. Cooperation across
   communities often runs on what anthropologists have called a working
-  misunderstanding, and on what Star and Griesemer called boundary objects
-  ([LIT-2243](../literature.d/LIT-2243.md), not yet read here): each side reads a shared object its own
-  way, and the arrangement works because no case it meets separates the
-  readings. Productivity there lies in not clarifying. The objection
+  misunderstanding: each side reads a shared object its own way, and the
+  arrangement works because no case it meets separates the readings. Star
+  and Griesemer's boundary objects ([LIT-2243](../literature.d/LIT-2243.md)) show the cooperation
+  without consensus, but not that a misunderstanding sustains it. Productivity there lies in not clarifying. The objection
   narrows the thesis rather than refuting it: what is productive is
   managing when a latent distinction becomes consequential, and
   clarification is one way to manage it. The wording is the assistant's
@@ -59,10 +67,14 @@ would have to give it up or leave. The misunderstanding is productive
 because it is kept, and because the cases that would separate the readings
 are avoided, deferred, or cheap when they come.
 
-The pattern is described in the literature on boundary objects, objects
+Part of the pattern is documented. Star and Griesemer's boundary objects are
 "plastic enough to adapt to local needs … yet robust enough to maintain a
-common identity" in Star and Griesemer's phrase, which the record has not
-yet checked against the text ([LIT-2243](../literature.d/LIT-2243.md), Deferred). It also runs through
+common identity across sites" ([LIT-2243](../literature.d/LIT-2243.md), p. 393), and groups cooperated
+through them without consensus. The paper does not supply the reason given
+here. Its groups differed in purpose, at least partly in the open, and
+relied on methods they had agreed; no one's misunderstanding is shown to hold
+the work together (ARG-tmppdzty). The objection stands on its own argument until
+a case of that kind is read. The pattern also runs through
 the record's own [CLAIM-621](CLAIM-621.md), where an expression stays in circulation
 precisely because communities contest what it means.
 
@@ -95,3 +107,5 @@ ambiguity a defect. So the objection is the exchange's as well as the
 assistant's, and its risk, asymmetric invocation, is that same claim's
 main point. The wording is the assistant's (Claude, in this session);
 adopting it is the owner's call.
+
+<!-- pattern-ok-file: retired-citations ARG-tmppdzty — Rejected; the inference to this claim that fails, cited as such -->
