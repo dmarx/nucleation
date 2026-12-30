@@ -11,7 +11,7 @@ statement: >-
   distinction's relevance rather than its existence, and clarifying it can
   coarsen as well as refine: readings found to agree on every case that
   matters are merged
-version: 3
+version: 4
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,6 +26,13 @@ history:
 - version: 3
   date: '2026-12-07'
   note: status
+- version: 4
+  date: '2026-12-30'
+  note: >-
+    Section added on what two readings for LEAD-239 show against the claim:
+    Lakatos (NOTE-tmpw9mt0) and Shapiro and Roberts on open texture
+    (NOTE-tmp0yrtq). The statement is unchanged; whether to narrow it is the
+    owner's call.
 tags:
 - epistemology
 - individuation
@@ -101,3 +108,25 @@ parties' joint partition with the distinctions that cases have made
 consequential, in either direction. "Productive" then has a test borrowed
 from [CLAIM-762](CLAIM-762.md): the clarified partition is reused, and is closed under the
 parties' later dealings.
+
+## What the readings show against it
+
+LEAD-239 asked for this claim to be tested on worked cases. Three limits came of it,
+and none defeats it.
+
+- **A separating case can be met and passed over.** In Lakatos's history of Euler's
+  formula, authors who knew of solids that break it went on stating it for all
+  polyhedra. The case made the word's two readings matter only when someone took it
+  as a case the word had to cover (LIT-tmpj6r7l, pp. 238 n, 315 n, 324; ARG-tmp3cowt,
+  Rejected). So the first clause dates relevance by the first case *taken up*, not the
+  first met.
+- **There may be no earlier readings to separate.** Where a word has open texture, its
+  use simply gives out at an unforeseen case (LIT-tmpwbo35, p. 190). That is the
+  second origin above, without the two readings the first section starts from.
+- **Clarifying can replace.** The concepts Lakatos's proofs leave behind neither
+  refine the old one nor merge its readings; they cut across it (pp. 319–320). The
+  second section's two directions are not the only ones.
+
+The wording is the assistant's (Claude, in this session).
+
+<!-- pattern-ok-file: retired-citations ARG-tmp3cowt — Rejected; the inference to this claim that fails, cited as such -->

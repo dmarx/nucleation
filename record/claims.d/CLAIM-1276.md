@@ -10,7 +10,7 @@ statement: >-
   each party's reading is satisfied on every case the cooperation meets,
   keeping the ambiguity lets incompatible understandings cooperate, and
   clarifying it would force a disagreement the arrangement cannot afford
-version: 3
+version: 4
 role: counter
 warrant: interpretive
 objects_to:
@@ -29,6 +29,12 @@ history:
     not yet checked. The phrase is right; the paper supports cooperation
     without consensus and not the claim's reason (ARG-tmppdzty, Rejected). The
     summary and the paragraph now say so. The statement is unchanged.
+- version: 4
+  date: '2026-12-30'
+  note: >-
+    Mörike (LIT-tmpztn4c) read, in NOTE-tmp1peic: the paragraph that waited for a
+    case of a working misunderstanding now says what that one shows and does not
+    (ARG-tmpee9om, Rejected). The statement is unchanged.
 tags:
 - epistemology
 - society-and-governance
@@ -73,8 +79,12 @@ common identity across sites" ([LIT-2243](../literature.d/LIT-2243.md), p. 393),
 through them without consensus. The paper does not supply the reason given
 here. Its groups differed in purpose, at least partly in the open, and
 relied on methods they had agreed; no one's misunderstanding is shown to hold
-the work together ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md)). The objection stands on its own argument until
-a case of that kind is read. The pattern also runs through
+the work together ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md)). A study
+of a misunderstanding proper does better by half. An anthropologist and an office's
+staff worked together for weeks on different notions of collaboration, each satisfied
+by every case met (LIT-tmpztn4c); but that clearing it up would have done harm is her
+conjecture (ARG-tmpee9om). So the objection still stands on its own argument, and the
+reason it gives has no case behind it yet. The pattern also runs through
 the record's own [CLAIM-621](CLAIM-621.md), where an expression stays in circulation
 precisely because communities contest what it means.
 
@@ -108,4 +118,4 @@ assistant's, and its risk, asymmetric invocation, is that same claim's
 main point. The wording is the assistant's (Claude, in this session);
 adopting it is the owner's call.
 
-<!-- pattern-ok-file: retired-citations ARG-tmppdzty — Rejected; the inference to this claim that fails, cited as such -->
+<!-- pattern-ok-file: retired-citations ARG-tmppdzty, ARG-tmpee9om — Rejected; the inferences to this claim that fail, cited as such -->
