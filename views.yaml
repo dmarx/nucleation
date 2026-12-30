@@ -62,6 +62,12 @@ fields:
   works:
     display: pill
     palette: categorical
+# What search results can be filtered by, in the order the menus are shown
+# (mantle's ADR-032). A reader may tick several values in each: a result
+# holds any of those ticked in one menu, and satisfies every menu. `scheme`
+# is the kind of document.
+search:
+  filters: [scheme, status, tags, line, warrant]
 # The text a link to a document shows when the pointer rests on it,
 # wherever prose links a code (mantle's ADR-027): a format over the
 # document's fields. A scheme may give its own under `schemes`.
