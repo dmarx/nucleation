@@ -25,7 +25,7 @@ first_author: 'Bohannan'
 keywords: []
 implementations: []
 summary: >-
-  Bohannan (1964) is where LIT-tmpztn4c finds the first ethnographic use of
+  Bohannan (1964) is where [LIT-tmpztn4c](LIT-tmpztn4c.md) finds the first ethnographic use of
   "working misunderstanding": in the colonies Europeans and Africans each read
   the situation through their own culture, and neither side really knew the
   other's codes. Not read.
@@ -37,5 +37,5 @@ Paul Bohannan (1964). *Africa and Africans*. Garden City, NY: Natural History Pr
 
 ## Standing in the record
 
-The originating use LEAD-239 asked for, on LIT-tmpztn4c's word (¶3), which quotes
+The originating use [LEAD-239](../leads.d/LEAD-239.md) asked for, on [LIT-tmpztn4c](LIT-tmpztn4c.md)'s word (¶3), which quotes
 pp. 12–13. The quotation has not been checked against the book.

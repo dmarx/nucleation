@@ -88,7 +88,7 @@ footnotes (p. 7).
 
 ## Bearing on the record
 
-- **CLAIM-1298 (qualifies the first clause; supports one origin; adds an
+- **[CLAIM-1298](../claims.d/CLAIM-1298.md) (qualifies the first clause; supports one origin; adds an
   outcome).** Three findings.
   - *Meeting a case is not enough.* The claim says an ambiguity becomes
     consequential on the first case that separates its readings. Here cases were
@@ -96,7 +96,7 @@ footnotes (p. 7).
     not prevent him from concluding" that all polyhedra obey the formula (p. 238
     n); Cauchy knew of star-polyhedra and "ignored" them when stating general
     theorems (p. 315 n); "for a long period the counterexamples were either hushed
-    up or exorcised as monsters, or listed as exceptions" (p. 227 n). ARG-tmp3cowt
+    up or exorcised as monsters, or listed as exceptions" (p. 227 n). [ARG-tmp3cowt](../arguments.d/ARG-tmp3cowt.md)
     holds the verdict.
   - *Origins.* The claim's second origin, a distinction neither party had until
     the case came, is how Lakatos takes the main cases. Of a lemma said to have
@@ -106,21 +106,21 @@ footnotes (p. 7).
   - *Outcomes.* The claim has clarifying refine a partition or coarsen it. The
     outcome Lakatos prizes is neither. The concept is replaced, and the new one
     cuts across the old: a globe with a map on it now counts (p. 319).
-- **CLAIM-1329 (qualifies).** The claim calls the achievement detection. Lakatos
+- **[CLAIM-1329](../claims.d/CLAIM-1329.md) (qualifies).** The claim calls the achievement detection. Lakatos
   gives a reason to be wary of the word: after the event, a distinction the case
   brought in looks like one that was there, and to say so is "rewriting history to
   purge it from error" (p. 225). He also has a pupil call
   reorganizations around real distinctions no growth at all (p. 329), so "consequential" has to carry
   that part of the claim. For him what makes a new distinction fertile is that a
   proof uses it.
-- **CLAIM-1276 (supports the title by another route; does not support the
+- **[CLAIM-1276](../claims.d/CLAIM-1276.md) (supports the title by another route; does not support the
   statement's reason).** Theta says criticism at first stretches a concept only
   slightly, and "It has to be slight, so that we do not notice it; if its
   real—stretching—nature were discovered, it might not be accepted as legitimate
   criticism" (p. 334). So the exchange was fertile because the parties did not see
   that they meant different things. But the claim's reason is that both readings are
   satisfied by every case met, and here a case divided them.
-- **LEAD-239 (answers its first question).** The sorting into detected, transferred
+- **[LEAD-239](../leads.d/LEAD-239.md) (answers its first question).** The sorting into detected, transferred
   and created distinctions fits in part: the main cases are created ones, no main
   case is a transfer, and two outcomes, refusing the case and replacing the
   concept, are missing from it.

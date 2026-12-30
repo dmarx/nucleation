@@ -23,9 +23,9 @@ line:
 - learning-and-inquiry
 - pragmatic-transport
 summary: >-
-  The test LEAD-239 set for CLAIM-1298. The history fits its picture of a latent
+  The test [LEAD-239](../leads.d/LEAD-239.md) set for [CLAIM-1298](../claims.d/CLAIM-1298.md). The history fits its picture of a latent
   difference made to matter by a case, and tells against "first case" as the date.
-  The conclusion's standing lives on CLAIM-1298, which stays Active: its own
+  The conclusion's standing lives on [CLAIM-1298](../claims.d/CLAIM-1298.md), which stays Active: its own
   condition for defeat, that such cases be common and pass unnoticed, is not shown
   to be met. The wording is the assistant's (Claude, in this session).
 ---
@@ -35,8 +35,8 @@ summary: >-
 
 ## The inference
 
-CLAIM-1298 holds that an ambiguity "becomes consequential only when a case first
-gives its readings different consequences". Lakatos's history (THEORY-tmp4us39)
+[CLAIM-1298](../claims.d/CLAIM-1298.md) holds that an ambiguity "becomes consequential only when a case first
+gives its readings different consequences". Lakatos's history ([THEORY-tmp4us39](../theory.d/THEORY-tmp4us39.md))
 supplies a word, "polyhedron", used by everyone; a formula true on one reading and
 false on another; and a run of solids on which the readings part. The step needs a
 premise Lakatos does not state, that a dispute over what a concept covers is a
@@ -66,7 +66,7 @@ of the place "where communication broke down" (p. 18).
 Rejected as stated. What the cases do support is weaker: a separating case is needed,
 and is not enough. It dates the difference's relevance only for those who take it as
 a case their word must answer to. Mörike's fieldwork shows the same gap on a scale of
-hours: the first mismatch was put down to her own notes (THEORY-tmp3u0q7, NOTE-tmp1peic,
+hours: the first mismatch was put down to her own notes ([THEORY-tmp3u0q7](../theory.d/THEORY-tmp3u0q7.md), [NOTE-tmp1peic](../notes.d/NOTE-tmp1peic.md),
 ¶31).
 
 This does not defeat the claim. Its `defeated_if` asks for readings that had diverged

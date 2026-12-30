@@ -25,7 +25,7 @@ tags:
 - epistemology
 date: '2026-12-30'
 summary: >-
-  Read in NOTE-tmpw9mt0. The sharp edge: monster-barring, which looks like shifting
+  Read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md). The sharp edge: monster-barring, which looks like shifting
   one's ground, kept the old concept, and the critics were the ones who moved.
 ---
 
@@ -33,7 +33,7 @@ summary: >-
 
 ## Source
 
-Lakatos (1963–64), LIT-tmpj6r7l, §§4, 8 and 9, read in NOTE-tmpw9mt0.
+Lakatos (1963–64), [LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), §§4, 8 and 9, read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md).
 
 ## What was actually shown
 
@@ -49,14 +49,14 @@ Lakatos (1963–64), LIT-tmpj6r7l, §§4, 8 and 9, read in NOTE-tmpw9mt0.
 - **That refutation is arbitrary.** Stretching without limit "will leave no true
   statement whatsoever" (p. 330), and some stretching is called irrational
   (pp. 333–334).
-- **That a case separates readings by being met** (ARG-tmp3cowt).
+- **That a case separates readings by being met** ([ARG-tmp3cowt](../arguments.d/ARG-tmp3cowt.md)).
 
 ## Parallels
 
-- THEORY-1094. In counterexample-guided refinement of program models the property and
+- [THEORY-1094](THEORY-1094.md). In counterexample-guided refinement of program models the property and
   the possible answers are fixed, and a counterexample only splits the model's
   classes. Here a counterexample changes the language the question is put in (p. 324).
-- CLAIM-1317. Who decides whether a case counts is a matter of who controls the
+- [CLAIM-1317](../claims.d/CLAIM-1317.md). Who decides whether a case counts is a matter of who controls the
   definition. Lakatos does not speak of power.
 
 <!-- pattern-ok-file: retired-citations ARG-tmp3cowt — Rejected; an inference from this account that the record declines -->

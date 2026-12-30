@@ -37,7 +37,7 @@ three Mumbai offices.
 ## Key results
 
 - **The origin.** The term "was brought up first by Paul Bohannan" on colonialism in
-  Africa (LIT-tmpl5o2j), where "There were two sides and neither really knew" the
+  Africa ([LIT-tmpl5o2j](../literature.d/LIT-tmpl5o2j.md)), where "There were two sides and neither really knew" the
   other's codes (¶3, quoting pp. 12–13). By her report, colonial rule stayed
   "working" while the two systems were kept apart (¶4). Sahlins took it up for
   Captain Cook in Hawaii (¶4).
@@ -74,23 +74,23 @@ three Mumbai offices.
 
 ## Bearing on the record
 
-- **CLAIM-1276 (qualifies; support for part of it only).** Weeks of cooperation in
+- **[CLAIM-1276](../claims.d/CLAIM-1276.md) (qualifies; support for part of it only).** Weeks of cooperation in
   which each reading was satisfied by every case met is the claim's pattern. Its
   reason, that clarifying would force a disagreement the arrangement cannot
   afford, rests here on one conditional sentence about a disclosure she did not
-  make (¶36). ARG-tmpee9om holds the verdict.
-- **CLAIM-1298 (supports the dating; qualifies it).** The two notions had differed
+  make (¶36). [ARG-tmpee9om](../arguments.d/ARG-tmpee9om.md) holds the verdict.
+- **[CLAIM-1298](../claims.d/CLAIM-1298.md) (supports the dating; qualifies it).** The two notions had differed
   all along and nothing turned on it until she followed one project across two
   teams. That is a latent ambiguity made to matter by a separating case, and her
   account of the working phase is close to the claim's: the misunderstanding
   "continues un-noticed up to the point when the behavior reveals the difference"
   (¶16). It also shows a lag: the first mismatch read as her own error (¶31). By
   origin it is a transfer, since her interlocutors already drew the distinction.
-- **CLAIM-1329 (qualifies).** One party detected the distinction and reorganized her
+- **[CLAIM-1329](../claims.d/CLAIM-1329.md) (qualifies).** One party detected the distinction and reorganized her
   own conduct around it, and told no one. Detection and reorganization can come
   without the clarification the claim joins them to, and the joint arrangement
   carried on unchanged.
-- **LEAD-239 (answers part of its second question).** It gives the term's origin and
+- **[LEAD-239](../leads.d/LEAD-239.md) (answers part of its second question).** It gives the term's origin and
   a study. It also shows a separating case made cheap: asked about a project by a
   colleague, she answered with "something indifferent" and the question was dropped
   (¶39). That is one party handling the case, after discovery.

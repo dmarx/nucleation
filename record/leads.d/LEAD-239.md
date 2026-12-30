@@ -61,18 +61,18 @@ Read, under the read-and-file skill:
   ("polyhedron") to be split or redefined. This is the closest worked
   history of a misunderstanding detecting a distinction, and of the
   choice between refining the concept and excluding the case. **Read** on
-  2026-12-30 (LIT-tmpj6r7l), NOTE-tmpw9mt0.
+  2026-12-30 ([LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md)), [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md).
 - **Waismann, "Verifiability" (1945), on open texture.** That empirical
   concepts leave cases undecided that no one has yet met: the latency
   [CLAIM-1298](../claims.d/CLAIM-1298.md) describes, stated as a feature of concepts. **Not
-  reached** (LIT-tmppxy77, Unavailable); Shapiro and Roberts, who quote it at length,
-  read for it (LIT-tmpwbo35), NOTE-tmp0yrtq.
+  reached** ([LIT-tmppxy77](../literature.d/LIT-tmppxy77.md), Unavailable); Shapiro and Roberts, who quote it at length,
+  read for it ([LIT-tmpwbo35](../literature.d/LIT-tmpwbo35.md)), [NOTE-tmp0yrtq](../notes.d/NOTE-tmp0yrtq.md).
 - **Star and Griesemer 1989** ([LIT-2243](../literature.d/LIT-2243.md)): the boundary-object case for
   [CLAIM-1276](../claims.d/CLAIM-1276.md). **Read** on 2026-12-30, [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md).
 - **"Working misunderstanding"** in anthropology and history: find the
   originating use and one study of it. **Done:** the use is traced to Bohannan 1964
-  (LIT-tmpl5o2j, unread), and the study read is Mörike 2016 (LIT-tmpztn4c),
-  NOTE-tmp1peic.
+  ([LIT-tmpl5o2j](../literature.d/LIT-tmpl5o2j.md), unread), and the study read is Mörike 2016 ([LIT-tmpztn4c](../literature.d/LIT-tmpztn4c.md)),
+  [NOTE-tmp1peic](../notes.d/NOTE-tmp1peic.md).
 
 ## What it would settle
 
@@ -81,7 +81,7 @@ Read, under the read-and-file skill:
   **In part.** His main cases are created distinctions, and none is a transfer. Two
   outcomes are missing from the sorting: a case can be refused, and a concept can be
   replaced. Meeting a separating case was not enough to make the difference matter
-  (ARG-tmp3cowt, Rejected). Lakatos himself says his order of events is in part a
+  ([ARG-tmp3cowt](../arguments.d/ARG-tmp3cowt.md), Rejected). Lakatos himself says his order of events is in part a
   reconstruction (p. 315 n).
 - Whether the boundary-object literature describes the timing [CLAIM-1276](../claims.d/CLAIM-1276.md)
   proposes: separating cases avoided or made cheap, not merely absent.
@@ -91,14 +91,14 @@ Read, under the read-and-file skill:
   come from the "working misunderstanding" readings.
   **For the study read:** a case is handled cheaply, by a vague answer, after one party
   has found the difference; that clearing it up would have done harm is only supposed
-  (ARG-tmpee9om, Rejected).
+  ([ARG-tmpee9om](../arguments.d/ARG-tmpee9om.md), Rejected).
 
 ## What is left
 
-- **Watkins and Swidler 2013** (LIT-tmpf6883), on donors and villagers who work together
+- **Watkins and Swidler 2013** ([LIT-tmpf6883](../literature.d/LIT-tmpf6883.md)), on donors and villagers who work together
   under AIDS-programme phrases each takes differently. The likeliest case for
-  CLAIM-1276. Read it for whether anyone ever cleared a phrase up, and what followed.
-- **Dorward 1974** (LIT-tmps7o6y), on British rule among the Tiv, if a copy turns up:
+  [CLAIM-1276](../claims.d/CLAIM-1276.md). Read it for whether anyone ever cleared a phrase up, and what followed.
+- **Dorward 1974** ([LIT-tmps7o6y](../literature.d/LIT-tmps7o6y.md)), on British rule among the Tiv, if a copy turns up:
   a historian may show how such a misunderstanding ended.
 - **Waismann's own paper**, only if the record comes to lean on open texture.
 

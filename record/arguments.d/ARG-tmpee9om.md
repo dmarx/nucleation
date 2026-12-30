@@ -23,10 +23,10 @@ line:
 - learning-and-inquiry
 - pragmatic-transport
 summary: >-
-  ARG-tmppdzty said the case CLAIM-1276 needs was likelier to be found in the
+  [ARG-tmppdzty](ARG-tmppdzty.md) said the case [CLAIM-1276](../claims.d/CLAIM-1276.md) needs was likelier to be found in the
   literature on working misunderstanding. The one open study read shows the first half
   of the claim, cooperation in which each reading is satisfied by every case met, and
-  only supposes the second. The conclusion's standing lives on CLAIM-1276, which stays
+  only supposes the second. The conclusion's standing lives on [CLAIM-1276](../claims.d/CLAIM-1276.md), which stays
   Active on its own argument. The wording is the assistant's (Claude, in this
   session).
 ---
@@ -36,9 +36,9 @@ summary: >-
 
 ## The inference
 
-CLAIM-1276 needs three things of a case (ARG-tmppdzty): the parties are mistaken about
+[CLAIM-1276](../claims.d/CLAIM-1276.md) needs three things of a case ([ARG-tmppdzty](ARG-tmppdzty.md)): the parties are mistaken about
 each other, the mistake holds the cooperation together, and clearing it up ends or
-damages it. Mörike's case (THEORY-tmp3u0q7) looks like one. For weeks she took
+damages it. Mörike's case ([THEORY-tmp3u0q7](../theory.d/THEORY-tmp3u0q7.md)) looks like one. For weeks she took
 "collaboration" to mean open sharing while the staff rationed information, and nothing
 went wrong. On finding out she kept quiet, since openness "might have brought the
 carefully crafted collaboration system to a point of unravelling" (¶36).
@@ -63,5 +63,5 @@ and the third supposed. What the case adds to the claim is that keeping an ambig
 can be one party's doing, after discovery.
 
 A case that would do better: Watkins and Swidler on AIDS programmes in Malawi
-(LIT-tmpf6883), where, as Mörike reports it, donors and villagers join under one phrase
+([LIT-tmpf6883](../literature.d/LIT-tmpf6883.md)), where, as Mörike reports it, donors and villagers join under one phrase
 "without the need to confront the different meanings" (¶9). It could not be fetched.

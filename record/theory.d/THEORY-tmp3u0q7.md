@@ -22,7 +22,7 @@ tags:
 - social-science
 date: '2026-12-30'
 summary: >-
-  Read in NOTE-tmp1peic. Finding out and clearing up are separate steps, and one party
+  Read in [NOTE-tmp1peic](../notes.d/NOTE-tmp1peic.md). Finding out and clearing up are separate steps, and one party
   can take the first and withhold the second.
 ---
 
@@ -30,7 +30,7 @@ summary: >-
 
 ## Source
 
-Mörike (2016), LIT-tmpztn4c, ¶¶17–24 and 30–40, read in NOTE-tmp1peic.
+Mörike (2016), [LIT-tmpztn4c](../literature.d/LIT-tmpztn4c.md), ¶¶17–24 and 30–40, read in [NOTE-tmp1peic](../notes.d/NOTE-tmp1peic.md).
 
 ## What was actually shown
 
@@ -44,12 +44,12 @@ Mörike (2016), LIT-tmpztn4c, ¶¶17–24 and 30–40, read in NOTE-tmp1peic.
 
 - **That the others were mistaken throughout.** One colleague was "quite aware" of
   what she knew (¶39).
-- **That speaking up would have ended the work** (ARG-tmpee9om).
+- **That speaking up would have ended the work** ([ARG-tmpee9om](../arguments.d/ARG-tmpee9om.md)).
 - **That it is honest.** She leaves the line with deception open (¶45).
 
 ## Parallels
 
-- CLAIM-1317. The party who has found the difference controls when it is resolved,
+- [CLAIM-1317](../claims.d/CLAIM-1317.md). The party who has found the difference controls when it is resolved,
   which is that claim's asymmetry. Mörike does not discuss what it costs the others.
 
 <!-- pattern-ok-file: retired-citations ARG-tmpee9om — Rejected; an inference from this account that the record declines -->

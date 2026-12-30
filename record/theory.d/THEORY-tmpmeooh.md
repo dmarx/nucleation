@@ -24,7 +24,7 @@ tags:
 - epistemology
 date: '2026-12-30'
 summary: >-
-  Read in NOTE-tmpw9mt0. A third thing that can happen to a disputed concept, beside
+  Read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md). A third thing that can happen to a disputed concept, beside
   sharpening it and merging its readings: it is dropped for one made by the work.
 ---
 
@@ -32,7 +32,7 @@ summary: >-
 
 ## Source
 
-Lakatos (1963–64), LIT-tmpj6r7l, §§6(c) and 8(b), read in NOTE-tmpw9mt0.
+Lakatos (1963–64), [LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), §§6(c) and 8(b), read in [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md).
 
 ## What was actually shown
 
@@ -52,6 +52,6 @@ Lakatos (1963–64), LIT-tmpj6r7l, §§6(c) and 8(b), read in NOTE-tmpw9mt0.
 
 ## Parallels
 
-- CLAIM-762. Both make a new unit out of what an operation cannot tell apart: there, a
+- [CLAIM-762](../claims.d/CLAIM-762.md). Both make a new unit out of what an operation cannot tell apart: there, a
   process's own operations; here, a proof's (pp. 319–320). Lakatos does not speak of
   equivalence classes.

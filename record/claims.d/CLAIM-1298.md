@@ -111,17 +111,17 @@ parties' later dealings.
 
 ## What the readings show against it
 
-LEAD-239 asked for this claim to be tested on worked cases. Three limits came of it,
+[LEAD-239](../leads.d/LEAD-239.md) asked for this claim to be tested on worked cases. Three limits came of it,
 and none defeats it.
 
 - **A separating case can be met and passed over.** In Lakatos's history of Euler's
   formula, authors who knew of solids that break it went on stating it for all
   polyhedra. The case made the word's two readings matter only when someone took it
-  as a case the word had to cover (LIT-tmpj6r7l, pp. 238 n, 315 n, 324; ARG-tmp3cowt,
+  as a case the word had to cover ([LIT-tmpj6r7l](../literature.d/LIT-tmpj6r7l.md), pp. 238 n, 315 n, 324; [ARG-tmp3cowt](../arguments.d/ARG-tmp3cowt.md),
   Rejected). So the first clause dates relevance by the first case *taken up*, not the
   first met.
 - **There may be no earlier readings to separate.** Where a word has open texture, its
-  use simply gives out at an unforeseen case (LIT-tmpwbo35, p. 190). That is the
+  use simply gives out at an unforeseen case ([LIT-tmpwbo35](../literature.d/LIT-tmpwbo35.md), p. 190). That is the
   second origin above, without the two readings the first section starts from.
 - **Clarifying can replace.** The concepts Lakatos's proofs leave behind neither
   refine the old one nor merge its readings; they cut across it (pp. 319–320). The

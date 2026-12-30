@@ -26,7 +26,7 @@ keywords: []
 implementations: []
 summary: >-
   Dorward (1974) applies "working misunderstanding" to British rule among the Tiv
-  of Nigeria. LIT-tmpztn4c lists it among the term's users. What it argues is
+  of Nigeria. [LIT-tmpztn4c](LIT-tmpztn4c.md) lists it among the term's users. What it argues is
   unverified until read.
 ---
 
@@ -36,5 +36,5 @@ D. C. Dorward (1974). "Ethnography and Administration: a Study of Anglo-Tiv 'Wor
 
 ## Standing in the record
 
-A candidate for LEAD-239: a working misunderstanding followed over time by a
-historian, which is what CLAIM-1276 lacks.
+A candidate for [LEAD-239](../leads.d/LEAD-239.md): a working misunderstanding followed over time by a
+historian, which is what [CLAIM-1276](../claims.d/CLAIM-1276.md) lacks.

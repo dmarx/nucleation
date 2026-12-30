@@ -24,7 +24,7 @@ tags:
 - philosophy-of-language
 date: '2026-12-30'
 summary: >-
-  Read in NOTE-tmp0yrtq, standing in for LIT-tmppxy77. The gap is there before any hard
+  Read in [NOTE-tmp0yrtq](../notes.d/NOTE-tmp0yrtq.md), standing in for [LIT-tmppxy77](../literature.d/LIT-tmppxy77.md). The gap is there before any hard
   case turns up, and it is a gap in the use, not two rival readings of the word.
 ---
 
@@ -32,8 +32,8 @@ summary: >-
 
 ## Source
 
-Shapiro and Roberts (2019), LIT-tmpwbo35, §1 and §3, read in NOTE-tmp0yrtq. The thesis
-is Waismann's (1945), LIT-tmppxy77, unread here; the three remedies are the chapter's.
+Shapiro and Roberts (2019), [LIT-tmpwbo35](../literature.d/LIT-tmpwbo35.md), §1 and §3, read in [NOTE-tmp0yrtq](../notes.d/NOTE-tmp0yrtq.md). The thesis
+is Waismann's (1945), [LIT-tmppxy77](../literature.d/LIT-tmppxy77.md), unread here; the three remedies are the chapter's.
 
 ## What was actually shown
 
@@ -52,7 +52,7 @@ is Waismann's (1945), LIT-tmppxy77, unread here; the three remedies are the chap
 
 ## Parallels
 
-- THEORY-tmp4us39. Lakatos's early "polyhedron" was undecided about solids no one had
+- [THEORY-tmp4us39](THEORY-tmp4us39.md). Lakatos's early "polyhedron" was undecided about solids no one had
   thought of. Neither work cites the other.
 
 <!-- pattern-ok-file: retired-citations THEORY-tmp4us39 — Proposed; filed the same day and cited as a parallel -->

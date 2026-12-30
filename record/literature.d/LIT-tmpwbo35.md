@@ -25,7 +25,7 @@ summary: >-
   passages and compare it with his later papers on the analytic and the
   synthetic. Worth reading as a short, well-quoted account of the notion, with
   the authors' own list of what a language does when an unforeseen case turns
-  up. Read in NOTE-tmp0yrtq.
+  up. Read in [NOTE-tmp0yrtq](../notes.d/NOTE-tmp0yrtq.md).
 ---
 
 # LIT-tmpwbo35: Open Texture and Analyticity
@@ -43,7 +43,7 @@ Stewart Shapiro and Craige Roberts (2019). "Open Texture and Analyticity." In D.
 
 ## Standing in the record
 
-Its account is THEORY-tmpxmxn2. It was read for LEAD-239 in place of
-LIT-tmppxy77, and bears on CLAIM-1298 and CLAIM-1276.
+Its account is [THEORY-tmpxmxn2](../theory.d/THEORY-tmpxmxn2.md). It was read for [LEAD-239](../leads.d/LEAD-239.md) in place of
+[LIT-tmppxy77](LIT-tmppxy77.md), and bears on [CLAIM-1298](../claims.d/CLAIM-1298.md) and [CLAIM-1276](../claims.d/CLAIM-1276.md).
 
 <!-- pattern-ok-file: retired-citations THEORY-tmpxmxn2 — Proposed; the account filed from this work -->

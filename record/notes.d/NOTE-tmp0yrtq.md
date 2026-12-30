@@ -67,17 +67,17 @@ language itself is said to be open and always changing.
 
 ## Bearing on the record
 
-- **CLAIM-1298 (supports its second origin; marks a difference).** An unforeseen case
+- **[CLAIM-1298](../claims.d/CLAIM-1298.md) (supports its second origin; marks a difference).** An unforeseen case
   that use does not settle is one where "neither party drew it, and the separating
   case creates it for both". But the claim pictures two readings that agree until
   the case comes. In open texture there may be no two readings beforehand, only a
-  use that gives out. LEAD-239 expected this work to state the claim's latency "as a
+  use that gives out. [LEAD-239](../leads.d/LEAD-239.md) expected this work to state the claim's latency "as a
   feature of concepts"; it states a neighbour of it.
-- **CLAIM-1276 (qualifies).** The claim weighs keeping an ambiguity against
+- **[CLAIM-1276](../claims.d/CLAIM-1276.md) (qualifies).** The claim weighs keeping an ambiguity against
   clarifying it. Where the ambiguity is open texture, clarifying it beforehand is not
   fully on offer: no rules rule out every doubt, and trying is of little help
   (pp. 191, 196). The choice arises when a case does.
-- **LEAD-239 (does its Waismann reading, by a stand-in).** The original stays unread.
+- **[LEAD-239](../leads.d/LEAD-239.md) (does its Waismann reading, by a stand-in).** The original stays unread.
 
 ## Limitations
 

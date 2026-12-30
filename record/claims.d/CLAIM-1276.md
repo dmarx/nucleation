@@ -82,8 +82,8 @@ relied on methods they had agreed; no one's misunderstanding is shown to hold
 the work together ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md)). A study
 of a misunderstanding proper does better by half. An anthropologist and an office's
 staff worked together for weeks on different notions of collaboration, each satisfied
-by every case met (LIT-tmpztn4c); but that clearing it up would have done harm is her
-conjecture (ARG-tmpee9om). So the objection still stands on its own argument, and the
+by every case met ([LIT-tmpztn4c](../literature.d/LIT-tmpztn4c.md)); but that clearing it up would have done harm is her
+conjecture ([ARG-tmpee9om](../arguments.d/ARG-tmpee9om.md)). So the objection still stands on its own argument, and the
 reason it gives has no case behind it yet. The pattern also runs through
 the record's own [CLAIM-621](CLAIM-621.md), where an expression stays in circulation
 precisely because communities contest what it means.

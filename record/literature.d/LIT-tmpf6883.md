@@ -27,9 +27,9 @@ keywords: []
 implementations: []
 summary: >-
   Watkins and Swidler (2013) study donors, brokers and villagers in AIDS
-  programmes in Malawi. LIT-tmpztn4c reports that they work together under themes
+  programmes in Malawi. [LIT-tmpztn4c](LIT-tmpztn4c.md) reports that they work together under themes
   each understands differently. Unverified until read. The best next reading for
-  LEAD-239.
+  [LEAD-239](../leads.d/LEAD-239.md).
 ---
 
 # LIT-tmpf6883: Working Misunderstandings: Donors, Brokers, and Villagers in Africa's AIDS Industry
@@ -38,8 +38,8 @@ Susan Cotts Watkins and Ann Swidler (2013). "Working Misunderstandings: Donors, 
 
 ## Standing in the record
 
-LIT-tmpztn4c (¶9) reports its example of "fighting stigma": to donors it allows
+[LIT-tmpztn4c](LIT-tmpztn4c.md) (¶9) reports its example of "fighting stigma": to donors it allows
 work on HIV without mention of sex, and to villagers it restates duties to kin.
-That is close to the case CLAIM-1276 needs, several parties holding one phrase in
+That is close to the case [CLAIM-1276](../claims.d/CLAIM-1276.md) needs, several parties holding one phrase in
 different senses. Whether anyone clarified, and what followed, is what to read it
-for. LEAD-239 waits on it.
+for. [LEAD-239](../leads.d/LEAD-239.md) waits on it.

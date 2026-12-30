@@ -29,7 +29,7 @@ summary: >-
   argues that a counterexample usually works by stretching a concept, and that
   the concepts mathematics keeps come out of its proofs. Worth reading for the
   closest worked history of a concept revised under counterexample. Read in
-  NOTE-tmpw9mt0.
+  [NOTE-tmpw9mt0](../notes.d/NOTE-tmpw9mt0.md).
 ---
 
 # LIT-tmpj6r7l: Proofs and Refutations
@@ -48,7 +48,7 @@ Imre Lakatos (1963–64). "Proofs and Refutations", parts I–IV. *The British J
 
 ## Standing in the record
 
-Its accounts are THEORY-tmp4us39 and THEORY-tmpmeooh. It was read for LEAD-239 and
-bears on CLAIM-1298, CLAIM-1329 and CLAIM-1276.
+Its accounts are [THEORY-tmp4us39](../theory.d/THEORY-tmp4us39.md) and [THEORY-tmpmeooh](../theory.d/THEORY-tmpmeooh.md). It was read for [LEAD-239](../leads.d/LEAD-239.md) and
+bears on [CLAIM-1298](../claims.d/CLAIM-1298.md), [CLAIM-1329](../claims.d/CLAIM-1329.md) and [CLAIM-1276](../claims.d/CLAIM-1276.md).
 
 <!-- pattern-ok-file: retired-citations THEORY-tmp4us39, THEORY-tmpmeooh — Proposed; the accounts filed from this work -->
