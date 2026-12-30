@@ -267,8 +267,8 @@ vocabularies:
     alert: Closed. If the word you want means "this work's account has been overturned", that is a status on a THEORY, not on the work.
     terms:
       Active:
-        label: In the anthology
-        blurb: worth reading, whether or not an account was drawn from it
+        label: Worth reading
+        blurb: worth reading, whether or not the record drew an account from it
       Proposed:
         label: Watching
         blurb: promising and unproven; the note says what would settle it
@@ -289,7 +289,7 @@ vocabularies:
         blurb: retired with a reason — too narrow, too theoretical, or simply not interesting enough to carry
   note-statuses:
     label: Reading statuses
-    blurb: 'How deeply the paper was READ — not whether it is any good, which is `lit-statuses`. The two disagree in every direction: a foundational paper can carry a `Skimmed` note, and a paper in the attic can carry a `Read` one, since reading it carefully is often how it got there (ADR-025).'
+    blurb: 'How deeply the paper was READ — not whether it is any good, which is `lit-statuses`. The two disagree in every direction: a foundational paper can carry a `Skimmed` note, and a paper in the attic can carry a `Read` one, since reading it carefully is often how it got there (ANTH-ADR-025).'
     alert: 'Closed, and the value you want may be no note at all. **The absence of a NOTE means the paper is unread** — a note is written when somebody finishes a paper, so a LIT with no NOTE already says "nobody has reached this", and filing two hundred `Unread` stubs would buy a row in a table. `Unread` is for the case absence cannot cover: a deliberate judgement that a paper was looked at and set aside.'
     terms:
       Read:
@@ -297,17 +297,17 @@ vocabularies:
         blurb: the full text, closely enough to state its assumptions and results exactly — the only status that licenses a claims table
       Skimmed:
         label: Skimmed
-        blurb: abstract, figures and selected sections; honest, useful, and explicitly not enough to source a practice from
+        blurb: abstract, figures and selected sections; honest and useful, and not enough for the record to hold an account drawn from the work (ADR-161)
       Unread:
         label: Unread
-        blurb: looked at and deliberately set aside — a human judgement, not a backlog entry. A paper nobody has reached simply has no note (ADR-025)
+        blurb: looked at and deliberately set aside — a human judgement, not a backlog entry. A paper nobody has reached simply has no note (ANTH-ADR-025)
       Superseded:
         label: Re-read
         blurb: a later reading replaced this one, and names it
   theory-statuses:
-    label: Explanation statuses
-    blurb: Whether the record believes the ACCOUNT, which is not what the same word means on a practice. An explanation can be `Rejected` while the thing it explained goes on working exactly as well as it ever did (ADR-031).
-    alert: Closed. `Rejected` here means the reason is wrong, not the technique; if what you want to retire is the technique, that is a status on the practice.
+    label: Credence statuses
+    blurb: Whether the record holds what the entry itself asserts. For an argument that is its inference, not its premises or its conclusion (ADR-059). How the entry is supported is a different question, and on a claim or a reading it is the `warrant` (ADR-043, ADR-161).
+    alert: Closed. `Rejected` is for an entry the record disbelieves. One that a better account replaced is `Superseded`, and one nobody has judged is `Deferred`.
     terms:
       Active:
         label: The current account
@@ -320,7 +320,7 @@ vocabularies:
         blurb: filed because the question is real; no position taken on the answer
       Rejected:
         label: Disbelieved
-        blurb: tested and failed, or contradicted by later work — and the thing it explained may still work perfectly well
+        blurb: tested and failed, or contradicted by later work
       Superseded:
         label: Replaced
         blurb: a later account covers the same ground better, and this one names it
@@ -1109,10 +1109,10 @@ schemes:
         unique: true
     references:
       extends:
-        blurb: the earlier paper this one builds on and could not stand without. Papers fork where the DESIGNS differ, practices where the RECOMMENDATIONS do, so a fork can exist at one layer and not the other (ADR-011).
+        blurb: the earlier paper this one builds on and could not stand without.
       compared_against:
         label: Measured against
-        blurb: this paper evaluated itself against that one. Somebody ran the comparison; a shared topic is not one (ADR-011).
+        blurb: this paper evaluated itself against that one. Somebody ran the comparison; a shared topic is not one.
         scheme: LIT
         required: false
         many: true
@@ -1189,11 +1189,11 @@ schemes:
       which is the LIT's, and the two may disagree. No NOTE means the work is unread.
     dir: record/notes.d
     allocate: merge
-    uniform_ok: absence of a NOTE means unread (ADR-025), so every filed note is a finished reading; `Unread` is reserved for a paper deliberately set aside
+    uniform_ok: absence of a NOTE means unread (ANTH-ADR-025), so every filed note is a finished reading; `Unread` is reserved for a paper deliberately set aside
     references:
       paper:
         label: Reading of
-        blurb: the paper this note is a close reading of. Absence of a note means the paper is unread (ADR-025).
+        blurb: the paper this note is a close reading of. Absence of a note means the paper is unread (ANTH-ADR-025).
         scheme: LIT
         required: true
         many: false
@@ -1248,7 +1248,7 @@ schemes:
         blurb: the leads that would advance this reading, as a replication that would meet its `promote_when` (ADR-111)
       source:
         label: Evidence
-        blurb: 'the work this account comes from. Same test as a practice''s: what the explanation could not survive losing.'
+        blurb: 'the work this account comes from: what it could not survive losing.'
         scheme: LIT
         required: true
         many: true
