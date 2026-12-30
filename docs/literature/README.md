@@ -245,13 +245,13 @@ this directory, then run `luria index`.
 
 **Novelty unchecked** (0) — a curation flag, not a subject — an idea of the record's own not yet checked against what others have written, on a lead or on the claim, question or case that holds it; removed, with a note, when someone checks; carried after the topics, never first (ADR-171).
 
-**By status:** In the anthology (2502) · Watching (32) · Unreviewed (1038) · No copy reached (565) · Copy found, not fetched (205) · Superseded (8) · Attic (15)
+**By status:** Worth reading (2502) · Watching (32) · Unreviewed (1038) · No copy reached (565) · Copy found, not fetched (205) · Superseded (8) · Attic (15)
 
 What the status column means in this scheme — the words are luria's, the meanings are this project's.
 
 | Status | | Means |
 |---|---|---|
-| `Active` | In the anthology | Worth reading, whether or not an account was drawn from it |
+| `Active` | Worth reading | Worth reading, whether or not the record drew an account from it |
 | `Proposed` | Watching | Promising and unproven; the note says what would settle it |
 | `Deferred` | Unreviewed | In the corpus, not yet read closely enough to place, and no failed search for a copy is recorded — nobody has tried yet, or reading stopped at the abstract or a skim |
 | `Unavailable` | No copy reached | A lawful full text was looked for and none could be obtained — none was found, or only a paywalled one; the status note says where and when. Not a judgement on merit, and a supplied copy returns it to reading (ADR-041, narrowed by ADR-053) |

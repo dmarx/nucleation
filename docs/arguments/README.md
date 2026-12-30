@@ -247,7 +247,7 @@ What the status column means in this scheme — the words are luria's, the meani
 | `Active` | The current account | The account the record holds and argues in; how it is supported is its warrant, not its status |
 | `Proposed` | Offered | Stated and plausible, not yet held — the document says what would make the record hold it |
 | `Deferred` | Not yet judged | Filed because the question is real; no position taken on the answer |
-| `Rejected` | Disbelieved | Tested and failed, or contradicted by later work — and the thing it explained may still work perfectly well |
+| `Rejected` | Disbelieved | Tested and failed, or contradicted by later work |
 | `Superseded` | Replaced | A later account covers the same ground better, and this one names it |
 
 | # | Title | Summary | Status |

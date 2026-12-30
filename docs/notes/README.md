@@ -246,8 +246,8 @@ What the status column means in this scheme — the words are luria's, the meani
 | Status | | Means |
 |---|---|---|
 | `Read` | Read | The full text, closely enough to state its assumptions and results exactly — the only status that licenses a claims table |
-| `Skimmed` | Skimmed | Abstract, figures and selected sections; honest, useful, and explicitly not enough to source a practice from |
-| `Unread` | Unread | Looked at and deliberately set aside — a human judgement, not a backlog entry. A paper nobody has reached simply has no note (ADR-025) |
+| `Skimmed` | Skimmed | Abstract, figures and selected sections; honest and useful, and not enough for the record to hold an account drawn from the work (ADR-161) |
+| `Unread` | Unread | Looked at and deliberately set aside — a human judgement, not a backlog entry. A paper nobody has reached simply has no note (ANTH-ADR-025) |
 | `Superseded` | Re-read | A later reading replaced this one, and names it |
 
 | # | Title | Summary | Status |
