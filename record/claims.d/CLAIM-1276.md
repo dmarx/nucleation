@@ -73,7 +73,7 @@ common identity across sites" ([LIT-2243](../literature.d/LIT-2243.md), p. 393),
 through them without consensus. The paper does not supply the reason given
 here. Its groups differed in purpose, at least partly in the open, and
 relied on methods they had agreed; no one's misunderstanding is shown to hold
-the work together (ARG-tmppdzty). The objection stands on its own argument until
+the work together ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md)). The objection stands on its own argument until
 a case of that kind is read. The pattern also runs through
 the record's own [CLAIM-621](CLAIM-621.md), where an expression stays in circulation
 precisely because communities contest what it means.

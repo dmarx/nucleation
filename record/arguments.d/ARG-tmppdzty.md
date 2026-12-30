@@ -25,11 +25,11 @@ line:
 - pragmatic-transport
 - learning-and-inquiry
 summary: >-
-  CLAIM-1276 named the boundary-object literature as describing its pattern
-  before the paper was read. Read in NOTE-tmpqw4b6, the paper supports
+  [CLAIM-1276](../claims.d/CLAIM-1276.md) named the boundary-object literature as describing its pattern
+  before the paper was read. Read in [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md), the paper supports
   cooperation without consensus and not the claim's reason, that keeping a
   misunderstanding is what does the work. The conclusion's standing lives on
-  CLAIM-1276, which rests on its own argument and which this leaves where it
+  [CLAIM-1276](../claims.d/CLAIM-1276.md), which rests on its own argument and which this leaves where it
   was. The wording is the assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-tmpdnkma — Proposed; the account this inference starts from -->
@@ -38,10 +38,10 @@ summary: >-
 
 ## The inference
 
-CLAIM-1276 holds that where each party's reading is satisfied on every case
+[CLAIM-1276](../claims.d/CLAIM-1276.md) holds that where each party's reading is satisfied on every case
 the cooperation meets, "keeping the ambiguity lets incompatible
 understandings cooperate, and clarifying it would force a disagreement the
-arrangement cannot afford". The museum (THEORY-tmpdnkma) looks like an instance.
+arrangement cannot afford". The museum ([THEORY-tmpdnkma](../theory.d/THEORY-tmpdnkma.md)) looks like an instance.
 Its boundary objects "satisfy the informational requirements of each" group
 (p. 393), "Consensus is not necessary for cooperation" (p. 388), and
 differences of belief "tend to be displaced by a focus on 'how', not 'why'"
@@ -73,4 +73,4 @@ whose understandings differ can cooperate while the difference stays
 unsettled. For the rest, a case is needed in which the parties are mistaken
 about each other, the mistake holds the cooperation together, and clearing it
 up ends or damages it. The literature on "working misunderstanding", which
-LEAD-239 still has to read, is the likelier place to find one.
+[LEAD-239](../leads.d/LEAD-239.md) still has to read, is the likelier place to find one.

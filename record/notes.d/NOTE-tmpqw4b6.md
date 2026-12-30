@@ -27,7 +27,7 @@ bears_on:
 - CLAIM-621
 - TERM-119
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmpdnkma, ARG-tmppdzty — Proposed and Rejected; filed from this reading and cited with their standing -->
+<!-- pattern-ok-file: retired-citations ARG-tmppdzty — Proposed and Rejected; filed from this reading and cited with their standing -->
 
 # NOTE-tmpqw4b6: Star and Griesemer — Institutional Ecology, Translations and Boundary Objects
 
@@ -95,7 +95,7 @@ and it introduces the boundary object.
 
 ## Bearing on the record
 
-- **CLAIM-1276 (qualifies; support for part of it only).** The paper shows
+- **[CLAIM-1276](../claims.d/CLAIM-1276.md) (qualifies; support for part of it only).** The paper shows
   groups cooperating through objects that mean different things to each, with
   no consensus (pp. 388, 393), and shows differences of belief kept out of
   the way by a focus on how (p. 407). It does not describe a
@@ -103,8 +103,8 @@ and it introduces the boundary object.
   knew of them: of the regents' view of the museum in dollars he wrote, "They
   don't know any better" (p. 404). Nor does it say that clarifying would have
   broken the cooperation. It adds a condition the claim lacks: the meanings
-  could be left open because the methods were not. ARG-tmppdzty holds the verdict.
-- **LEAD-239 (answers one of its two questions, in part).** The lead asks
+  could be left open because the methods were not. [ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md) holds the verdict.
+- **[LEAD-239](../leads.d/LEAD-239.md) (answers one of its two questions, in part).** The lead asks
   whether this literature describes separating cases "avoided or made cheap,
   not merely absent". Avoided, yes: people can borrow from a repository
   "without having directly to negotiate differences in purpose" (p. 410), and
@@ -112,12 +112,12 @@ and it introduces the boundary object.
   exchange" (p. 408). Timing, no: when overlaps do cause mismatches they
   "become problems for negotiation" (p. 412), and no such case is followed
   through.
-- **CLAIM-621 (confirms the contrast it draws).** The claim sets an
+- **[CLAIM-621](../claims.d/CLAIM-621.md) (confirms the contrast it draws).** The claim sets an
   expression kept alive by opposed uses apart from a boundary object, which
   supports coordination. That is the paper's sense: such objects are "a means
   of translation" and serve "maintaining coherence across intersecting social
   worlds" (p. 393). Rivalry reproducing the object is not in the paper.
-- **TERM-119 (a predecessor, with a difference).** An indexed repository
+- **[TERM-119](../terms.d/TERM-119.md) (a predecessor, with a difference).** An indexed repository
   used by groups with different purposes is close to a record several
   collaborators keep. But the term puts agreement on what a relation or a
   status means first, and the museum did without it: it standardized the

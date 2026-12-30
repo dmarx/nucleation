@@ -99,7 +99,7 @@ A41 §10 named the type "An antagonistic focal symbol", "as a proposed
 category for this inquiry", one that "persists partly because opposing
 perspectives continually respond to each other's use of it". It set it
 apart from a boundary object, which supports coordination across
-perspectives (Star and Griesemer, LIT-2243), and from a cultural
+perspectives (Star and Griesemer, [LIT-2243](../literature.d/LIT-2243.md)), and from a cultural
 attractor ([TERM-027](../terms.d/TERM-027.md)), a convergence of reconstructions. A43 §5 added that
 the opposed efforts reproduce the expression without forming one will: the
 symbolic system "may be dynamically coherent without being a unified

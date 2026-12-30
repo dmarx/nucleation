@@ -56,7 +56,7 @@ Read, under the read-and-file skill:
   concepts leave cases undecided that no one has yet met: the latency
   [CLAIM-1298](../claims.d/CLAIM-1298.md) describes, stated as a feature of concepts.
 - **Star and Griesemer 1989** ([LIT-2243](../literature.d/LIT-2243.md)): the boundary-object case for
-  [CLAIM-1276](../claims.d/CLAIM-1276.md). **Read** on 2026-12-30, NOTE-tmpqw4b6.
+  [CLAIM-1276](../claims.d/CLAIM-1276.md). **Read** on 2026-12-30, [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md).
 - **"Working misunderstanding"** in anthropology and history: find the
   originating use and one study of it.
 
@@ -68,7 +68,7 @@ Read, under the read-and-file skill:
   proposes: separating cases avoided or made cheap, not merely absent.
   **For the founding paper:** avoided, yes, by standardizing how and leaving
   why open; the timing, no. And its parties are not shown to misunderstand
-  each other (ARG-tmppdzty, Rejected), so the case [CLAIM-1276](../claims.d/CLAIM-1276.md) needs has to
+  each other ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md), Rejected), so the case [CLAIM-1276](../claims.d/CLAIM-1276.md) needs has to
   come from the "working misunderstanding" readings.
 
 <!-- pattern-ok-file: retired-citations ARG-tmppdzty — Rejected; cited as the result of the reading -->

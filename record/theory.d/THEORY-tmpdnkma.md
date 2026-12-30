@@ -26,7 +26,7 @@ tags:
 - philosophy-of-science
 date: '2026-12-30'
 summary: >-
-  Read in NOTE-tmpqw4b6. The paper that introduced the boundary object. The sharp
+  Read in [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md). The paper that introduced the boundary object. The sharp
   edge: the looseness of the shared objects is only half the account. The
   other half is strictness about method, which the authors call necessary
   though not sufficient. Mutual misunderstanding is not part of it.
@@ -36,7 +36,7 @@ summary: >-
 
 ## Source
 
-Star and Griesemer (1989), LIT-2243, read in NOTE-tmpqw4b6.
+Star and Griesemer (1989), [LIT-2243](../literature.d/LIT-2243.md), read in [NOTE-tmpqw4b6](../notes.d/NOTE-tmpqw4b6.md).
 
 ## What was actually shown
 
@@ -49,7 +49,7 @@ Star and Griesemer (1989), LIT-2243, read in NOTE-tmpqw4b6.
 ## What this does not say
 
 - **That the parties misunderstood each other,** or that saying plainly how
-  they differed would have ended the work (ARG-tmppdzty).
+  they differed would have ended the work ([ARG-tmppdzty](../arguments.d/ARG-tmppdzty.md)).
 - **That looseness is enough.** The standardized methods "played a critical
   part" (p. 406) and were "necessary for the sort of sweeping ecological work
   undertaken", though not sufficient (p. 408).
@@ -59,7 +59,7 @@ Star and Griesemer (1989), LIT-2243, read in NOTE-tmpqw4b6.
 
 ## Parallels
 
-- CLAIM-1298. Differences in belief that a focus on "how" displaces (p. 407)
+- [CLAIM-1298](../claims.d/CLAIM-1298.md). Differences in belief that a focus on "how" displaces (p. 407)
   are readings that agree on every case the work meets, the claim's latent
   ambiguity. The paper does not speak of ambiguity or of a first case that
   separates the readings.
