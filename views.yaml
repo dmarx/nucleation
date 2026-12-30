@@ -74,7 +74,8 @@ hover: "{title}"
 # the site's link colour. mantle/neighbourhood.py gives every key; a kind may
 # have its own under `schemes`, or `graph: false`. A node shows its document's
 # `short_label`; `controls` puts a gear on the
-# graph, where a reader changes how long the labels are. `shape_by` adds a
+# graph, where a reader changes how many documents it shows
+# and how long the labels are. `shape_by` adds a
 # choice of field there: each of the field's values has a mark, and a node
 # wears one for every value its document holds. A key below says what the
 # colours and marks mean; `legend` would turn it off or reword it.
@@ -82,7 +83,7 @@ graph:
   max_nodes: 10
   hide_relations: [line, works]
   label_by: short_label
-  controls: [label_length]
+  controls: [max_nodes, label_length]
   shape_by: [tags, line, works]
   color_by: scheme
   colors:
