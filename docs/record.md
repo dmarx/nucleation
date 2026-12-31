@@ -119,7 +119,7 @@ A passage of prose a page mantle composes carries: the style guide's, a brief's,
 
 **`BRIEF`** — Briefs
 
-The brief a delegated worker is given (a reader, a filer, a writer, a checker), one document per brief, kept so that it is reused and improved, not written afresh (ADR-163). Its `preface` is the standing instructions of its kind of worker, and mantle publishes it with them to docs/briefs/<slug>.md, the page a worker is pointed at (ADR-189, ADR-211). Its slug is the brief's value in `briefs`; its `used:` list records each run. A brief is changed by editing its document and bumping its `revision`, with the change in its Changes section.
+The brief a delegated worker is given (a reader, a filer, a writer, a checker), one document per brief, kept so that it is reused and improved, not written afresh (ADR-163). Its `preface` is the standing instructions of its kind of worker, and mantle publishes it with them to docs/briefs/<slug>.md, the page a worker is pointed at (ADR-189; ADR-211). Its slug is the brief's value in `briefs`. A brief is no log of its runs: their commits name it. A brief is changed by editing its document and bumping its staging `revision`, with the change in its Changes section.
 
 ## What an entry must carry
 
