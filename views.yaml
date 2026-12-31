@@ -288,9 +288,10 @@ queries:
     select: sql
     sql: >-
       SELECT k.title AS kind, r.code, n.title, n.status,
+        row_number() OVER (PARTITION BY k.scheme ORDER BY r.rank DESC, r.code) AS place,
         (SELECT count(DISTINCT l.source) FROM rank_links l WHERE l.target = r.code) AS linked
       FROM (VALUES (1, 'QUESTION', 'Questions'), (2, 'CLAIM', 'Claims'), (3, 'TERM', 'Terms'),
-                   (4, 'THEORY', 'Readings')) k(position, scheme, title)
+                   (4, 'THEORY', 'Accounts')) k(position, scheme, title)
       JOIN nodes n ON n.scheme = k.scheme JOIN entry_ranks r ON r.code = n.code
       WHERE coalesce(n.status, '') NOT IN ('Superseded', 'Rejected')
       QUALIFY row_number() OVER (PARTITION BY k.scheme ORDER BY r.rank DESC, r.code) <= 5
@@ -302,6 +303,7 @@ queries:
     then:
       layout: table
       columns:
+      - {header: rank, value: "{place}"}
       - {header: entry, value: "{code}: {title}"}
       - {header: status, value: "{status}"}
       - {header: linked from, value: "{linked}"}

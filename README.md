@@ -1,12 +1,12 @@
 <div align="center">
 <p>
-  <img src="static/ice-crystal-nucleation.jpeg" width="480" height="360" alt="Link to the published site for this inquiry" href="https://dmarx.github.io/nucleation/">
+  <a href="https://dmarx.github.io/nucleation/"><img src="static/ice-crystal-nucleation.jpeg" width="480" height="360" alt="Ice crystals: the published site for this inquiry"></a>
 </p>
 
 <h1>Nucleation</h1> 
 
 <p>
-A space for ideas to crystalize amidst an ongoing philosophical inquiry.   
+A space for ideas to crystallize amidst an ongoing philosophical inquiry.   
 </p>
 
 
