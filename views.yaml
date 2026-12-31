@@ -282,20 +282,29 @@ files:
     layout: record-description
     output: docs/record.md
 queries:
-  # The front page's list: the highest by `entry_ranks` that are still in play.
+  # The front page's lists: of each kind named here, in this order, the five
+  # highest by `entry_ranks` that are still in play.
   top-entries:
     select: sql
     sql: >-
-      SELECT r.code, n.title, n.status,
+      SELECT k.title AS kind, r.code, n.title, n.status,
         (SELECT count(DISTINCT l.source) FROM rank_links l WHERE l.target = r.code) AS linked
-      FROM entry_ranks r JOIN nodes n ON n.code = r.code
+      FROM (VALUES (1, 'QUESTION', 'Questions'), (2, 'CLAIM', 'Claims'), (3, 'TERM', 'Terms'),
+                   (4, 'THEORY', 'Readings')) k(position, scheme, title)
+      JOIN nodes n ON n.scheme = k.scheme JOIN entry_ranks r ON r.code = n.code
       WHERE coalesce(n.status, '') NOT IN ('Superseded', 'Rejected')
-      ORDER BY r.rank DESC, r.code LIMIT 15
-    layout: table
-    columns:
-    - {header: entry, value: "{code}: {title}"}
-    - {header: status, value: "{status}"}
-    - {header: linked from, value: "{linked}"}
+      QUALIFY row_number() OVER (PARTITION BY k.scheme ORDER BY r.rank DESC, r.code) <= 5
+      ORDER BY k.position, r.rank DESC, r.code
+    layout: sections
+    by: kind
+    heading: "{kind}"
+    level: 3
+    then:
+      layout: table
+      columns:
+      - {header: entry, value: "{code}: {title}"}
+      - {header: status, value: "{status}"}
+      - {header: linked from, value: "{linked}"}
   # The style guide's rules: each decision tagged `style`, its Decision
   # section under its title and code. `path` makes the section's links
   # resolve from the decision it is read from.

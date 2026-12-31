@@ -25,7 +25,7 @@ and [how to cite it](../../README.md#citing-this-work).
 
 ## What the record leans on most
 
-*The entries ranked highest by PageRank over the record's links: an entry
-ranks high when many entries link to it, and more so when those rank high
+*The five of each kind ranked highest by PageRank over the record's links: an
+entry ranks high when many entries link to it, and more so when those rank high
 themselves. That is where the links gather, not how well supported an entry
 is; its status says how it stands.*
