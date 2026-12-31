@@ -477,8 +477,17 @@ queries:
         FROM docs d JOIN vals v ON v.code = d.code AND v.field = 'line'
         WHERE d.scheme = 'EXEC' AND d.status = 'Current'),
       acc AS (SELECT lv.value, count(*) AS n FROM live_accounts l JOIN lv ON list_contains(l.lines, lv.value) GROUP BY lv.value),
+      top AS (
+        SELECT d.code, d.status,
+          trim(regexp_extract(d.body, '\n## The question\n([\s\S]*?)(\n## |$)', 1)) AS question
+        FROM docs d WHERE d.scheme = 'EXEC' AND d.status IN ('Current', 'Proposed')
+          AND EXISTS (SELECT 1 FROM edges e WHERE e.source = d.code AND e.relation = 'summarizes' AND e.target LIKE 'EXEC-%')
+          AND NOT EXISTS (SELECT 1 FROM edges e WHERE e.target = d.code AND e.relation = 'summarizes')),
       rows AS (
-        SELECT [lv.position, 0] AS k, '## ' || lv.label AS text, NULL AS src FROM lv JOIN ex ON ex.line = lv.value
+        SELECT [-1, 0] AS k, question AS text, code AS src FROM top
+        UNION ALL SELECT [-1, 1], '**Read on:** the whole summary, ' || code
+          || CASE WHEN status = 'Proposed' THEN ' (offered, not yet reviewed by the owner).' ELSE '.' END, NULL FROM top
+        UNION ALL SELECT [lv.position, 0], '## ' || lv.label, NULL FROM lv JOIN ex ON ex.line = lv.value
         UNION ALL SELECT [lv.position, 1], ex.question, ex.code FROM lv JOIN ex ON ex.line = lv.value
         UNION ALL SELECT [lv.position, 2], '**Read on:** the full summary, ' || ex.code || ', and [the line''s map](#/page/line/' || lv.value || ')'
           || CASE WHEN coalesce(acc.n, 0) = 0 THEN '.' WHEN acc.n = 1 THEN ' with its account.' ELSE ' with its ' || acc.n || ' accounts.' END, NULL
