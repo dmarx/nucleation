@@ -959,7 +959,7 @@ tables:
 
 pages:
   home:
-    root: SEC-tmp4gw00
+    root: SEC-040
     title: Home
   backlog:
     root: SEC-018
