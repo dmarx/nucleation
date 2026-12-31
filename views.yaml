@@ -118,9 +118,11 @@ palettes:
 # published beside the record: each numbered file is a chapter, and each
 # document's page lists the chapters that cite it (mantle's decision on
 # manuscripts). The folders are values of `works`, which names them.
+# `graph` draws what each chapter cites beside it, by the settings of `graph:`.
 manuscripts:
   dir: scratch/manuscripts
   field: works
+  graph: true
 
 # `files`: the markdown files mantle publishes into the record, each a
 # composition of passages (record/passages.d/) laid out from its root
@@ -970,6 +972,7 @@ pages:
   current-account:
     root: SEC-004
     title: The current account
+    graph: {max_nodes: 30, height: 480}  # it cites over a hundred
   dialectic:
     root: SEC-023
     title: Objections and replies
