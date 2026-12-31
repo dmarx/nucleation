@@ -967,11 +967,11 @@ relations:
     many: true
     required: false
     label: Summarizes
-    blurb: the SYNTHESIS this summary is the reading of, where the line or part has one; a summary written from the line view alone names none (ADR-162)
+    blurb: the SYNTHESIS this summary is the reading of, where the line or part has one, or the narrower executive summaries a broader one reads, so summaries nest from the whole record down to a line's parts; a summary written from the line view alone names no SYNTHESIS (ADR-162)
     converse_label: Summarized in
-    converse_blurb: the executive summary (EXEC) that reads this account for a person, one per account
+    converse_blurb: the executive summary (EXEC) that reads this account, or this narrower summary, for a person
     between:
-      EXEC: SYNTHESIS
+      EXEC: [SYNTHESIS, EXEC]
   superseded_by:
     field: superseded_by
     converse: supersedes
