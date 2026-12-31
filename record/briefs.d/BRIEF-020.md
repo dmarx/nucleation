@@ -12,7 +12,6 @@ preface:
 purpose: 'Draft rewordings, for the owner to choose from, of entries a dated note
   found overstated or wrong and whose restatement waits on the owner. Read-only:
   proposes, never edits.'
-used: []
 ---
 
 # BRIEF-020: Restatement proposals
