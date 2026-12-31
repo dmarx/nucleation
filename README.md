@@ -1,6 +1,6 @@
 <div align="center">
 <p>
-  <a href="https://dmarx.github.io/nucleation/"><img src="static/ice-crystal-nucleation.jpeg" width="480" height="360" alt="Ice crystals: the published site for this inquiry"></a>
+  <a href="https://dmarx.github.io/nucleation/"><img src="static/nucleus.svg" width="720" alt="Scattered points settling into sunflower spirals around three seeds: the published site for this inquiry"></a>
 </p>
 
 <h1>Nucleation</h1> 
