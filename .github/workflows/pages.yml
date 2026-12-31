@@ -20,13 +20,14 @@
 # At most one deploy every two hours (ADR-081). A merge still triggers this
 # workflow, but the `gate` job skips the build when the last deploy to the
 # `github-pages` environment is less than two hours old, or already
-# published this commit. A scheduled run every two hours applies the same
-# gate, so a skipped merge is published by the next one. A manual run
-# (workflow_dispatch) always builds.
+# published this commit with the mantle there is now. A scheduled run every
+# two hours applies the same gate, so a skipped merge is published by the
+# next one. A manual run (workflow_dispatch) always builds.
 #
-# mantle is its main as it stands when the build runs (ADR-198). A change
-# there does not start a build: the site takes it with this record's next
-# published commit, or a manual run.
+# mantle is its main as it stands when the build runs (ADR-198). The
+# published site says which mantle built it (`build.mantle` in its
+# data/manifest.json), and the gate compares that with mantle's main, so a
+# change there is published by the next run too.
 # The action exports the record with the luria named in its `luria` input,
 # the same pin the Docs workflow runs, rather than mantle's own. The site's
 # title is views.yaml `title`, which `luria upgrade publication` moved
@@ -38,7 +39,7 @@ on:
     workflows: [Docs]
     types: [completed]
     branches: [main]
-  # Catches up merges the gate skipped. Off the hour, as scheduled runs
+  # Catches up merges the gate skipped, and changes to mantle. Off the hour, as scheduled runs
   # that start on the hour are the likeliest to be delayed.
   schedule:
     - cron: '23 */2 * * *'
@@ -52,9 +53,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Decides whether to build: always on a manual run; otherwise only if this
-  # commit is not yet published and the last deploy is at least two hours
-  # old. The last deploy is read from the `github-pages` environment's
+  # Decides whether to build: always on a manual run; otherwise only if the
+  # last deploy is at least two hours old, and this commit is not yet
+  # published or mantle has changed since. Where it can't tell, it builds. The last deploy is read from the `github-pages` environment's
   # deployments, which `deploy-pages` writes, so runs the gate skipped do
   # not count.
   gate:
@@ -72,6 +73,7 @@ jobs:
           EVENT: ${{ github.event_name }}
           SHA: ${{ github.sha }}
           MIN_INTERVAL: '7200'
+          MANTLE: dmarx/mantle
         run: |
           if [ "$EVENT" = workflow_dispatch ]; then
             echo "Manual run: building."; echo build=true >> "$GITHUB_OUTPUT"; exit 0
@@ -83,13 +85,24 @@ jobs:
             echo "No earlier deploy found: building."; echo build=true >> "$GITHUB_OUTPUT"; exit 0
           fi
           age=$(( $(date -u +%s) - $(date -u -d "$last_at" +%s) ))
-          if [ "$last_sha" = "$SHA" ]; then
-            echo "Commit $SHA is already published: skipping."; echo build=false >> "$GITHUB_OUTPUT"
-          elif [ "$age" -lt "$MIN_INTERVAL" ]; then
-            echo "Last deploy was ${age}s ago, under ${MIN_INTERVAL}s: skipping; the scheduled run will publish it."
+          if [ "$age" -lt "$MIN_INTERVAL" ]; then
+            echo "Last deploy was ${age}s ago, under ${MIN_INTERVAL}s: skipping; the scheduled run will publish anything new."
+            echo build=false >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "$last_sha" != "$SHA" ]; then
+            echo "Commit $SHA is not published, and the last deploy was ${age}s ago: building."
+            echo build=true >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # The same commit: only a newer mantle makes a different site.
+          site="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}"
+          built=$(curl -fsSL --max-time 60 "$site/data/manifest.json" | jq -r '.build.mantle // empty' || true)
+          now=$(gh api "repos/$MANTLE/commits/main" --jq .sha 2>/dev/null) || now=''
+          if [ -n "$built" ] && [ "$built" = "$now" ]; then
+            echo "Commit $SHA is already published, by mantle's main ($now): skipping."
             echo build=false >> "$GITHUB_OUTPUT"
           else
-            echo "Last deploy was ${age}s ago: building."; echo build=true >> "$GITHUB_OUTPUT"
+            echo "Commit $SHA was published by mantle ${built:-(not said)}, and mantle's main is ${now:-(not known)}: building."
+            echo build=true >> "$GITHUB_OUTPUT"
           fi
 
   build:
