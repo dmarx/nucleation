@@ -62,6 +62,9 @@ fields:
   works:
     display: pill
     palette: categorical
+# What the site opens on: a page under `pages` (mantle's ADR-031). The README
+# stays the repository's own.
+home: {page: home}
 # What search results can be filtered by, in the order the menus are shown
 # (mantle's ADR-032). A reader may tick several values in each: a result
 # holds any of those ticked in one menu, and satisfies every menu. `scheme`
@@ -279,6 +282,29 @@ files:
     layout: record-description
     output: docs/record.md
 queries:
+  # The front page's lists: of each kind named here, in this order, the five
+  # highest by `entry_ranks` that are still in play.
+  top-entries:
+    select: sql
+    sql: >-
+      SELECT k.title AS kind, r.code, n.title, n.status,
+        (SELECT count(DISTINCT l.source) FROM rank_links l WHERE l.target = r.code) AS linked
+      FROM (VALUES (1, 'QUESTION', 'Questions'), (2, 'CLAIM', 'Claims'), (3, 'TERM', 'Terms'),
+                   (4, 'THEORY', 'Readings')) k(position, scheme, title)
+      JOIN nodes n ON n.scheme = k.scheme JOIN entry_ranks r ON r.code = n.code
+      WHERE coalesce(n.status, '') NOT IN ('Superseded', 'Rejected')
+      QUALIFY row_number() OVER (PARTITION BY k.scheme ORDER BY r.rank DESC, r.code) <= 5
+      ORDER BY k.position, r.rank DESC, r.code
+    layout: sections
+    by: kind
+    heading: "{kind}"
+    level: 3
+    then:
+      layout: table
+      columns:
+      - {header: entry, value: "{code}: {title}"}
+      - {header: status, value: "{status}"}
+      - {header: linked from, value: "{linked}"}
   # The style guide's rules: each decision tagged `style`, its Decision
   # section under its title and code. `path` makes the section's links
   # resolve from the decision it is read from.
@@ -896,7 +922,45 @@ tables:
   # An entry as one step of a list: its code, its title and its status.
   map_steps: SELECT code, code || ' — ' || title || coalesce(' *(' || nullif(status, '') || ')*', '') AS step FROM nodes
 
+  # The entries PageRank is worked out over. Left out: the record reasoning
+  # about itself (ADR, DP, RETRO, POSTMORTEM), and the kinds that sort or
+  # present entries (LINE, WORK, SEC, BRIEF), which every entry filed under
+  # one links to and which would otherwise take every top place.
+  rank_members: >-
+    SELECT code FROM nodes
+    WHERE scheme NOT IN ('ADR', 'DP', 'RETRO', 'POSTMORTEM', 'LINE', 'WORK', 'SEC', 'BRIEF')
+  # Two entries linked by several relations are linked once.
+  rank_links: >-
+    SELECT DISTINCT e.source, e.target FROM edges e
+    SEMI JOIN rank_members a ON a.code = e.source SEMI JOIN rank_members b ON b.code = e.target
+    WHERE e.source <> e.target
+  # PageRank: each step an entry hands 0.85 of its rank on, in equal parts, to
+  # what it links to, and the rest is spread over all; one that links to
+  # nothing spreads all of it. After 50 steps the ranks have settled to
+  # within 0.03%.
+  entry_ranks: >-
+    WITH RECURSIVE
+    degree AS (SELECT source, count(*) AS n FROM rank_links GROUP BY source),
+    size AS (SELECT count(*) AS n FROM rank_members),
+    walk AS (
+      SELECT m.code, CAST(1 AS DOUBLE) / s.n AS rank, 0 AS step FROM rank_members m CROSS JOIN size s
+      UNION ALL
+      SELECT m.code, 0.15 / s.n + 0.85 * (coalesce(got.rank, 0) + loose.rank / s.n), loose.step + 1
+      FROM rank_members m CROSS JOIN size s
+      CROSS JOIN (
+        SELECT coalesce(sum(w.rank) FILTER (WHERE d.n IS NULL), 0) AS rank, max(w.step) AS step
+        FROM walk w LEFT JOIN degree d ON d.source = w.code) loose
+      LEFT JOIN (
+        SELECT l.target, sum(w.rank / d.n) AS rank
+        FROM walk w JOIN degree d ON d.source = w.code JOIN rank_links l ON l.source = w.code
+        GROUP BY l.target) got ON got.target = m.code
+      WHERE loose.step < 50)
+    SELECT code, rank FROM walk WHERE step = 50
+
 pages:
+  home:
+    root: SEC-tmp4gw00
+    title: Home
   backlog:
     root: SEC-018
     title: Backlog
