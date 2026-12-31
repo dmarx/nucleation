@@ -1,5 +1,8 @@
 ---
+number: 25
 status: 'Proposed'
+formerly:
+- EXEC-tmpjs14u
 title: 'The current account'
 short_label: "The current account"
 version: 1
@@ -59,7 +62,7 @@ summarizes:
 - EXEC-012
 ---
 
-# EXEC-tmpjs14u: The current account
+# EXEC-025: The current account
 
 ## The question
 
