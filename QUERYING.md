@@ -60,10 +60,10 @@ rebuild the record just to read it, and don't start a deployment yourself.
    With a GitHub connector that can't list artifacts by name, list the runs of
    the Pages workflow on `main` and then each run's artifacts. Most successful
    runs have none: they skipped the build because the last deploy was recent
-   or the commit was already published. An artifact lasts one day, to save
-   storage ([ADR-214](record/decisions.d/ADR-214.md)), so after a day without a deploy there is none. Then
-   ask the owner to run the Pages workflow by hand, which always builds, or
-   say that the published record couldn't be reached.
+   or the commit was already published. Only the latest
+   build is kept, until the next deploy replaces it ([ADR-214](record/decisions.d/ADR-214.md)), so if a
+   download fails, list again. If there is none, ask the owner to run the
+   Pages workflow by hand, which always builds.
 2. **Download it** as a ZIP, with the connector's artifact download or:
 
    ```sh
