@@ -89,12 +89,12 @@ categories, and the world decides which of them work.
 
 ## Bearing on the record
 
-- **QUESTION-028 (a candidate answer in general form).** A category is a real
+- **[QUESTION-028](../questions.d/QUESTION-028.md) (a candidate answer in general form).** A category is a real
   kind to the extent that using it helps fit inference to causal structure
   (p. 141), and arbitrary when an alternative would do as well (p. 176). The
   second half can be failed, which the question asks for. It still needs a
-  version for communicative categories. THEORY-tmp50nkp holds the account.
-- **THEORY-273 (presses on it; does not refute it).** That account says
+  version for communicative categories. [THEORY-tmp50nkp](../theory.d/THEORY-tmp50nkp.md) holds the account.
+- **[THEORY-273](../theory.d/THEORY-273.md) (presses on it; does not refute it).** That account says
   inductive and explanatory usefulness is not enough for a natural kind. Boyd
   makes a causal version of usefulness the whole of it (p. 141), and accepts
   the consequence that everyday kinds count (p. 160 and after). The added
@@ -102,7 +102,7 @@ categories, and the world decides which of them work.
   clause" the account allows for. Lemeire's reported objection, that
   conventional classifications also succeed by deferring to the world, is not
   one Boyd meets here.
-- **THEORY-057 (qualifies one step).** The account argues that emotion
+- **[THEORY-057](../theory.d/THEORY-057.md) (qualifies one step).** The account argues that emotion
   categories have no essence and so are not natural kinds. On Boyd's view the
   step does not follow by itself: kinds need no common property (pp. 143–144).
   What would have to be missing is any causal reason for the properties to

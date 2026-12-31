@@ -69,14 +69,14 @@ empiricists should accept it as well as realists.
 
 ## Bearing on the record
 
-- **CLAIM-402 (compatible; it limits what the claim can be used for).** The
+- **[CLAIM-402](../claims.d/CLAIM-402.md) (compatible; it limits what the claim can be used for).** The
   claim says that a category's success is weak evidence of a kind when its own
   use produces the regularities. Boyd's point is about the kind, not the
   evidence: a regularity that classification helps to cause is still a causal
   regularity, and the kind can be real (pp. 143–145). So the claim should not
   be read as saying that a looping category is no kind. Its own second route,
   modelling the effect of the use, is what Boyd's view asks for.
-- **QUESTION-028 (offers part of a criterion).** A category is more than an
+- **[QUESTION-028](../questions.d/QUESTION-028.md) (offers part of a criterion).** A category is more than an
   arbitrary taxonomy to the extent that inductive or explanatory use forces us
   to revise its definition in the light of evidence (p. 140). That says what
   kind of thing would answer the question. It gives no test that a
@@ -86,7 +86,7 @@ empiricists should accept it as well as realists.
 
 - The reply to Hacking's epistemic worry, that looping is too deep to track,
   is mostly a shift of the burden of proof.
-- Homeostatic clusters are summarized from earlier papers; LIT-tmphfq4x gives the
+- Homeostatic clusters are summarized from earlier papers; [LIT-tmphfq4x](../literature.d/LIT-tmphfq4x.md) gives the
   full statement.
 - No social kind is worked through as a homeostatic cluster.
 

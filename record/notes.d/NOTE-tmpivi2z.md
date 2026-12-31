@@ -23,7 +23,6 @@ summary: >-
 bears_on:
 - THEORY-058
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp50nkp, THEORY-tmpg7ch5, LIT-tmpfiah4 — Proposed and Deferred; accounts filed with this reading, and a neighbour not yet read -->
 
 # NOTE-tmpivi2z: Fried — Mental Disorders as Homeostatic Property Clusters
 
@@ -59,7 +58,7 @@ diagnostic lines on that map for stated purposes.
 
 - **It keeps the causes.** Properties favouring one another, and common causes
   that hold them together, are the two halves of Boyd's condition 2
-  (LIT-tmphfq4x, p. 143). What it says it sets aside is "evolutionary principles
+  ([LIT-tmphfq4x](../literature.d/LIT-tmphfq4x.md), p. 143). What it says it sets aside is "evolutionary principles
   driving homeostasis" (p. E2).
 - **It opposes what Boyd joins.** The abstract has theorists moving "away from
   the natural kind view" toward homeostatic clusters. For Boyd the clusters
@@ -91,7 +90,7 @@ comparison is the reader's.
 
 ## Bearing on the record
 
-- **THEORY-058 (agrees in part, and is wider).** That account says disorders
+- **[THEORY-058](../theory.d/THEORY-058.md) (agrees in part, and is wider).** That account says disorders
   are kept going by loops rather than expressing a common cause. Fried counts
   the network view as an ally (p. E7) and has properties favour one another,
   but also lets common causes hold a cluster together (p. E4). So Fried's
@@ -111,7 +110,7 @@ comparison is the reader's.
   (loading 0.73, Figure 4), so their lying to one side is expected.
 - **Purposes are listed, not weighed.** How to choose when a scheme that serves
   billing misleads research is left open.
-- **The predecessor gets one clause.** Kendler, Zachar and Craver (LIT-tmpfiah4)
+- **The predecessor gets one clause.** Kendler, Zachar and Craver ([LIT-tmpfiah4](../literature.d/LIT-tmpfiah4.md))
   proposed property-cluster kinds for psychiatry in 2011. Fried cites them for
   the framework having been "only scarcely discussed" (p. E2), without saying
   that by their abstract they reached a more realist conclusion.

@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-31 (NOTE-tmpwfl5l); worth reading as the source of the
+  read in full 2026-12-31 ([NOTE-tmpwfl5l](../notes.d/NOTE-tmpwfl5l.md)); worth reading as the source of the
   homeostatic property cluster account in its fullest form, eleven numbered
   conditions, and of the accommodation thesis that says what makes a kind
   real.
@@ -55,8 +55,8 @@ Richard Boyd (1999), in Robert A. Wilson (ed.), *Species: New Interdisciplinary 
 
 ## Standing in the record
 
-The primary source for a view the record held only through LIT-244 and
-LIT-487. THEORY-tmp50nkp is filed from it. It is also what LIT-tmpeb2cm adapts to mental
-disorders, and NOTE-tmpivi2z compares the two.
+The primary source for a view the record held only through [LIT-244](LIT-244.md) and
+[LIT-487](LIT-487.md). [THEORY-tmp50nkp](../theory.d/THEORY-tmp50nkp.md) is filed from it. It is also what [LIT-tmpeb2cm](LIT-tmpeb2cm.md) adapts to mental
+disorders, and [NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md) compares the two.
 
 <!-- pattern-ok-file: retired-citations THEORY-tmp50nkp — Proposed; named as the account filed from this work -->

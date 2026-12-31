@@ -29,7 +29,7 @@ tags:
 - philosophy-of-science
 date: '2026-12-31'
 summary: >-
-  Boyd (1991), read in NOTE-tmpqg5m6. It separates two questions that looping runs
+  Boyd (1991), read in [NOTE-tmpqg5m6](../notes.d/NOTE-tmpqg5m6.md). It separates two questions that looping runs
   together: whether the kind is real, which looping leaves open, and whether
   we can know it, where Boyd mostly shifts the burden of proof.
 ---
@@ -38,7 +38,7 @@ summary: >-
 
 ## Source
 
-Boyd (1991), LIT-tmpf8hse, pp. 143–147, read in NOTE-tmpqg5m6.
+Boyd (1991), [LIT-tmpf8hse](../literature.d/LIT-tmpf8hse.md), pp. 143–147, read in [NOTE-tmpqg5m6](../notes.d/NOTE-tmpqg5m6.md).
 
 ## What was actually shown
 
@@ -54,5 +54,5 @@ Boyd (1991), LIT-tmpf8hse, pp. 143–147, read in NOTE-tmpqg5m6.
 - **That looping is unimportant.** Boyd is "sure the opposite is the case"
   (p. 146).
 - **That such a kind is easy to know.** The regularities that a category's own
-  use produces are poor evidence for it, which is CLAIM-402. The two are
+  use produces are poor evidence for it, which is [CLAIM-402](../claims.d/CLAIM-402.md). The two are
   compatible: one is about what is real, the other about what shows it.

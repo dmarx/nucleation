@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-31 (NOTE-tmpivi2z); worth reading as a clear proposal that
+  read in full 2026-12-31 ([NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md)); worth reading as a clear proposal that
   diagnoses are drawn on a landscape of associated properties, and as a
   psychiatrist-facing use of Boyd. Read it knowing that it departs from Boyd
   on whether kinds are found or only defined.
@@ -57,10 +57,9 @@ Eiko I. Fried (2026), *JAMA Psychiatry* 83(6):645, online 11 March 2026 — DOI-
 
 ## Standing in the record
 
-It joins the network theory of mental disorders, LIT-547, which it cites as
-an ally, and the philosophy of psychiatry around LIT-552. It takes its
-central idea from LIT-tmphfq4x; NOTE-tmpivi2z says where it follows Boyd and where it does
-not. The application to psychiatry has a predecessor in LIT-tmpfiah4, registered and
+It joins the network theory of mental disorders, [LIT-547](LIT-547.md), which it cites as
+an ally, and the philosophy of psychiatry around [LIT-552](LIT-552.md). It takes its
+central idea from [LIT-tmphfq4x](LIT-tmphfq4x.md); [NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md) says where it follows Boyd and where it does
+not. The application to psychiatry has a predecessor in [LIT-tmpfiah4](LIT-tmpfiah4.md), registered and
 unread, which Fried cites.
 
-<!-- pattern-ok-file: retired-citations LIT-552, LIT-tmpfiah4 — Unavailable and Deferred; named as unread neighbours -->

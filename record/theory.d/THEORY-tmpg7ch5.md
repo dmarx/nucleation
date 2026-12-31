@@ -2,7 +2,7 @@
 status: Proposed
 status_note: >-
   A framework argued by analogy, with an illustration and no test. Its third
-  premise departs from the account of kinds it is built on (NOTE-tmpivi2z).
+  premise departs from the account of kinds it is built on ([NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md)).
 title: 'Diagnoses are laid over fuzzy clusters of mental health properties, not discovered in them'
 short_label: "Diagnoses superimposed"
 statement: >-
@@ -29,18 +29,18 @@ tags:
 - psychometrics
 date: '2026-12-31'
 summary: >-
-  Fried (2026), read in NOTE-tmpivi2z. It explains heterogeneity, comorbidity and
+  Fried (2026), read in [NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md). It explains heterogeneity, comorbidity and
   modest reliability as what fuzzy clusters would produce, though rival
   accounts expect them too. The sharp edge is "not discovered": Boyd, whose
   idea it uses, held that what defines such a cluster is found out.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp50nkp, LIT-tmpfiah4 — Proposed and Deferred; the account of kinds it departs from, and an unread neighbour -->
+<!-- pattern-ok-file: retired-citations THEORY-tmp50nkp — Proposed and Deferred; the account of kinds it departs from, and an unread neighbour -->
 
 # THEORY-tmpg7ch5: Diagnoses are laid over fuzzy clusters of mental health properties, not discovered in them
 
 ## Source
 
-Fried (2026), LIT-tmpeb2cm, read in NOTE-tmpivi2z.
+Fried (2026), [LIT-tmpeb2cm](../literature.d/LIT-tmpeb2cm.md), read in [NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md).
 
 ## What was actually shown
 
@@ -62,7 +62,7 @@ Fried (2026), LIT-tmpeb2cm, read in NOTE-tmpivi2z.
 
 ## Connections
 
-- **THEORY-tmp50nkp**, Boyd's account of kinds, would accept several classifications and
+- **[THEORY-tmp50nkp](THEORY-tmp50nkp.md)**, Boyd's account of kinds, would accept several classifications and
   add a constraint: each is real only so far as it tracks causes.
-- **LIT-tmpfiah4** made the same application earlier. By its abstract it called
+- **[LIT-tmpfiah4](../literature.d/LIT-tmpfiah4.md)** made the same application earlier. By its abstract it called
   disorders "objectively grounded features" of causal structure. It is unread.
