@@ -470,45 +470,36 @@ queries:
   current-account:
     select: sql
     sql: >-
-      WITH RECURSIVE comp AS (
-        SELECT code, unnest(integrates) AS target, generate_subscripts(integrates, 1) AS pos FROM live_accounts),
-      parts AS (SELECT DISTINCT c.target AS code FROM comp c JOIN live_accounts l ON l.code = c.target),
-      lv AS (SELECT value, label, blurb, position FROM terms WHERE vocabulary = 'lines'),
-      tree AS (
-        SELECT l.code, 3 AS depth, [lv.position, 1, l.rank] AS path
-        FROM live_accounts l JOIN lv ON l.lines[1] = lv.value WHERE l.code NOT IN (SELECT code FROM parts)
-        UNION ALL
-        SELECT c.target, t.depth + 1, list_concat(t.path, [6, c.pos])
-        FROM tree t JOIN comp c ON c.code = t.code JOIN live_accounts l ON l.code = c.target),
+      WITH lv AS (SELECT value, label, position FROM terms WHERE vocabulary = 'lines'),
+      ex AS (
+        SELECT d.code, v.value AS line,
+          trim(regexp_extract(d.body, '\n## The question\n([\s\S]*?)(\n## |$)', 1)) AS question
+        FROM docs d JOIN vals v ON v.code = d.code AND v.field = 'line'
+        WHERE d.scheme = 'EXEC' AND d.status = 'Current'),
+      acc AS (SELECT lv.value, count(*) AS n FROM live_accounts l JOIN lv ON list_contains(l.lines, lv.value) GROUP BY lv.value),
+      top AS (
+        SELECT d.code, d.status,
+          trim(regexp_extract(d.body, '\n## The question\n([\s\S]*?)(\n## |$)', 1)) AS question
+        FROM docs d WHERE d.scheme = 'EXEC' AND d.status IN ('Current', 'Proposed')
+          AND EXISTS (SELECT 1 FROM edges e WHERE e.source = d.code AND e.relation = 'summarizes' AND e.target LIKE 'EXEC-%')
+          AND NOT EXISTS (SELECT 1 FROM edges e WHERE e.target = d.code AND e.relation = 'summarizes')),
       rows AS (
-        SELECT [lv.position, 0] AS k, '## ' || lv.label || chr(10) || chr(10) || lv.blurb AS text, NULL AS src FROM lv
-        WHERE EXISTS (SELECT 1 FROM live_accounts l WHERE list_contains(l.lines, lv.value))
-        UNION ALL
-        SELECT [lv.position, 1, l.rank, 0], '- ' || l.code || ', set out under its first line: ' || l.title, NULL
-        FROM live_accounts l JOIN lv ON list_contains(l.lines, lv.value)
-        WHERE l.lines[1] <> lv.value AND l.code NOT IN (SELECT code FROM parts)
-        UNION ALL SELECT list_concat(t.path, [0]), repeat('#', t.depth) || ' ' || l.code || ': ' || l.title, NULL
-        FROM tree t JOIN live_accounts l USING (code)
-        UNION ALL SELECT list_concat(t.path, [1]), '*' || l.status || ' · version ' || l.version || '*', NULL
-        FROM tree t JOIN live_accounts l USING (code)
-        UNION ALL SELECT list_concat(t.path, [2]), l.summary, l.code FROM tree t JOIN live_accounts l USING (code) WHERE l.summary IS NOT NULL
-        UNION ALL SELECT list_concat(t.path, [3]), '| component | kind | its status | what it holds |' || chr(10) || '|---|---|---|---|', NULL
-        FROM tree t
-        UNION ALL SELECT list_concat(t.path, [4, c.pos]), '| ' || c.target || ' | ' || split_part(c.target, '-', 1) || ' | '
-          || coalesce(n.status, '') || ' | ' || replace(coalesce(n.title, ''), '|', '\|') || ' |', NULL
-        FROM tree t JOIN comp c ON c.code = t.code LEFT JOIN nodes n ON n.code = c.target
-        WHERE c.target NOT IN (SELECT code FROM live_accounts)
-        UNION ALL SELECT list_concat(t.path, [5]), '**What would show the account unfaithful:** ' || coalesce(l.defeated_if, ''), l.code
-        FROM tree t JOIN live_accounts l USING (code)
-        UNION ALL SELECT [1000000, 0], '## Lines with no account yet', NULL
-        WHERE EXISTS (SELECT 1 FROM lv WHERE NOT EXISTS (SELECT 1 FROM live_accounts l WHERE list_contains(l.lines, lv.value)))
-        UNION ALL SELECT [1000000, 1 + lv.position], '- ' || lv.label, NULL FROM lv
-        WHERE NOT EXISTS (SELECT 1 FROM live_accounts l WHERE list_contains(l.lines, lv.value)))
-      SELECT CASE WHEN text LIKE '|%' AND text NOT LIKE '| component%' THEN text ELSE chr(10) || text || chr(10) END AS text, n.path
-      FROM rows LEFT JOIN nodes n ON n.code = rows.src ORDER BY k
+        SELECT [-1, 0] AS k, question AS text, code AS src FROM top
+        UNION ALL SELECT [-1, 1], '**Read on:** the whole summary, ' || code
+          || CASE WHEN status = 'Proposed' THEN ' (offered, not yet reviewed by the owner).' ELSE '.' END, NULL FROM top
+        UNION ALL SELECT [lv.position, 0], '## ' || lv.label, NULL FROM lv JOIN ex ON ex.line = lv.value
+        UNION ALL SELECT [lv.position, 1], ex.question, ex.code FROM lv JOIN ex ON ex.line = lv.value
+        UNION ALL SELECT [lv.position, 2], '**Read on:** the full summary, ' || ex.code || ', and [the line''s map](#/page/line/' || lv.value || ')'
+          || CASE WHEN coalesce(acc.n, 0) = 0 THEN '.' WHEN acc.n = 1 THEN ' with its account.' ELSE ' with its ' || acc.n || ' accounts.' END, NULL
+        FROM lv JOIN ex ON ex.line = lv.value LEFT JOIN acc ON acc.value = lv.value
+        UNION ALL SELECT [1000000, 0], '## Lines with no summary yet', NULL
+        WHERE EXISTS (SELECT 1 FROM lv WHERE lv.value NOT IN (SELECT line FROM ex))
+        UNION ALL SELECT [1000000, 1 + lv.position], '- [' || lv.label || '](#/page/line/' || lv.value || ')', NULL
+        FROM lv WHERE lv.value NOT IN (SELECT line FROM ex))
+      SELECT CASE WHEN text LIKE '- %' THEN text ELSE chr(10) || text || chr(10) END AS text, n.path FROM rows LEFT JOIN nodes n ON n.code = rows.src ORDER BY k
     layout: lines
     item: "{text}"
-    empty: "*No account is filed yet.*"
+    empty: "*No executive summary is filed yet.*"
   dialectic-threads:
     select: sql
     sql: >-
