@@ -1,6 +1,6 @@
 <div align="center">
 <p>
-  <a href="https://dmarx.github.io/nucleation/"><img src="static/nucleus.svg" width="720" alt="Scattered points settling into sunflower spirals around three seeds: the published site for this inquiry"></a>
+  <a href="https://dmarx.github.io/nucleation/"><img src="static/nucleus.webp" width="720" alt="Hollow hexagonal ice cups grown one from another, rising at both ends: the published site for this inquiry"></a>
 </p>
 
 <h1>Nucleation</h1> 
