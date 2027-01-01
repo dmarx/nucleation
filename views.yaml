@@ -41,8 +41,8 @@ terms: [tags, line, works]
 # groups luria.yaml declares on it; the first rule a value matches wins, so
 # a value in two groups (LIT's Deferred is citable and undecided) takes the
 # earlier rule. A status in no group (Unread, Draft) is an uncoloured pill.
-# tags, line and works take colours from a palette, picked from the value
-# itself, so a new term needs no change here.
+# tags, line and works take colours from a palette, each value its own, in
+# the order the record declares them, so a new term needs no change here.
 fields:
   status:
     display: pill
@@ -80,7 +80,8 @@ hover: "{title}"
 # by how many documents it is linked to. `line` and `works` don't count as
 # links here: most of an argument shares one, so they say little about how
 # two documents stand to each other. A kind not listed under `colors` takes
-# the site's link colour. mantle/neighbourhood.py gives every key; a kind may
+# the next free colour of `palette`, and one made up once that runs out, so a
+# new kind of document needs no change here. mantle/neighbourhood.py gives every key; a kind may
 # have its own under `schemes`, or `graph: false`. A node shows its document's
 # `short_label`; `controls` puts a gear on the
 # graph, where a reader changes how many documents it shows
@@ -107,6 +108,8 @@ graph:
     TERM: "#76b7b2"
     NOTE: "#8a8478"
     LIT: "#bab0ab"
+    EXEC: "#e15759"
+  palette: tableau10
   size_by: links
 # The published site (Pages), against which a file links one of its
 # routes (`#/page/...`): the argument pages are files and pages both.

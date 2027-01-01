@@ -122,7 +122,7 @@ jobs:
       - id: mantle
         uses: dmarx/mantle@main
         with:
-          luria: luria==3.2.0
+          luria: luria
       # Kept for agents that can't reach the site (QUERYING.md). `prune`
       # deletes it once a newer build is live, so one is stored at a time;
       # the expiry only matters if nothing is deployed for a month.
