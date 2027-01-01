@@ -79,9 +79,10 @@ could access its justification."
 
 "The fourth does not follow automatically from the first three." A4 §1
 had drawn the same four as duties, the fourth "Duty to sustain
-justifiability". Answerability is [TERM-126](TERM-126.md) in the record; the forward
-sense of it this term leans on is [TERM-216](TERM-216.md). No DISTINCTION binds them
-yet.
+justifiability". The first is justifiability (TERM-tmp2tz2w), a property of the
+action. Answerability is [TERM-126](TERM-126.md) in the record; the forward
+sense of it this term leans on is [TERM-216](TERM-216.md). DISTINCTION-tmpvn7ow
+holds the first two apart. No DISTINCTION binds the others yet.
 
 ## What would settle it
 
