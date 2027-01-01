@@ -57,7 +57,7 @@ need any warrant answers, and A3's "further authorization":
   regime, the threat environment itself ([CLAIM-445](../claims.d/CLAIM-445.md));
 
 - **the standards and evidence by which it is judged**, the standard being
-  CLAIM-1334's authority to define success: the disciplinary record in the
+  [CLAIM-1334](../claims.d/CLAIM-1334.md)'s authority to define success: the disciplinary record in the
   Mississippi prisons ([CASE-496](../cases.d/CASE-496.md)), diagnostic coding in Medicare
   Advantage ([CASE-478](../cases.d/CASE-478.md)), the timing of defaults at for-profit colleges
   ([CASE-491](../cases.d/CASE-491.md));
@@ -96,7 +96,7 @@ the adjudication of challenges against it, are signs of this conversion. [CLAIM-
 those who judge it". The scoring rule is the standard, which the definition
 did not name until this date: an authority that sets the standard it is judged by need not touch the evidence or the
 judges. It is added to the second object and not as a sixth, on the suggestion of an outside reviewer (ChatGPT, in a
-review the owner shared). CLAIM-1980's test "how it is judged to perform" takes in both, so its prediction about which
+review the owner shared). [CLAIM-1980](../claims.d/CLAIM-1980.md)'s test "how it is judged to perform" takes in both, so its prediction about which
 mechanisms can stand in for one another is unchanged. Whether capture of the standard and capture of the evidence
 behave as one test or two is a question for cases, and open.
 

@@ -11,6 +11,6 @@
   463, 469, 482 and 488 follow.
 - [TERM-261](record/terms.d/TERM-261.md) notes that its lag and [CLAIM-1943](record/claims.d/CLAIM-1943.md)'s criterion are answerability to
   different parties.
-- Warrant conversion (TERM-262) and recursive misalignment (TERM-261) name "the
+- Warrant conversion ([TERM-262](record/terms.d/TERM-262.md)) and recursive misalignment ([TERM-261](record/terms.d/TERM-261.md)) name "the
   standards and evidence" an authority is judged by, where they had "the
   evidence".

@@ -122,12 +122,12 @@ permeability and correctability. They are listed, with a question each, not desi
 *maintained* dimensions: whether challenges to the authority can become consequential, and whether that stays so
 as the authority accumulates. The actor is the accumulated authority. The party is those with standing in the
 evaluative processes it derives from, which is why a cycle can be healthy among its members and unjust to outsiders
-(CLAIM-1942): being affected by an authority is not by itself standing in its evaluation. Whether the authority also *owes* them an answer, the term's normative dimension, the
+([CLAIM-1942](CLAIM-1942.md)): being affected by an authority is not by itself standing in its evaluation. Whether the authority also *owes* them an answer, the term's normative dimension, the
 claim does not say. The reading is the filer's, not A's.
 
 **Standing, not present membership.** If the party were whoever the authority still lets evaluate it, expelling its
-critics would make it look more answerable. So "standing" here is not operational standing (TERM-174), the
-eligibility an arrangement grants and can withdraw, but the justified claim to take part (TERM-210), which
+critics would make it look more answerable. So "standing" here is not operational standing ([TERM-174](../terms.d/TERM-174.md)), the
+eligibility an arrangement grants and can withdraw, but the justified claim to take part ([TERM-210](../terms.d/TERM-210.md)), which
 exclusion does not end. Who has it in a given process, and on what ground, the claim leaves open.
 
 **How it is lost.** The record's design rule for delegated influence names three controls a curator should not
