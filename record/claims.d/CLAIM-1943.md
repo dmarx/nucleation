@@ -105,31 +105,31 @@ permeability and correctability. They are listed, with a question each, not desi
 
 ## Gap filled
 
-"Answerable" is not specified in A49 or A55. It is read here as answerability in TERM-126's *effective* and
+"Answerable" is not specified in A49 or A55. It is read here as answerability in [TERM-126](../terms.d/TERM-126.md)'s *effective* and
 *maintained* dimensions: whether challenges to the authority can become consequential, and whether that stays so
 as the authority accumulates. The actor is the accumulated authority. The party is the evaluators whose
 evaluations it derives from, which is why a cycle can be healthy among its members and unjust to outsiders
-(CLAIM-1942). Whether the authority also *owes* those evaluators an answer, the term's normative dimension, the
+([CLAIM-1942](CLAIM-1942.md)). Whether the authority also *owes* those evaluators an answer, the term's normative dimension, the
 claim does not say. The reading is the filer's, not A's.
 
 **How it is lost.** The record's design rule for delegated influence names three controls a curator should not
-gain (CLAIM-1933), and A55 §8 names nearly the same three: "the curators must not acquire authority over the
+gain ([CLAIM-1933](CLAIM-1933.md)), and A55 §8 names nearly the same three: "the curators must not acquire authority over the
 conditions of their own evaluation, the admission of competitors or the legitimacy of challenges against them".
 Each is a way an authority can empty its answerability, and each has a fuller account elsewhere:
 
-- **the rules by which it is scored**: interpretive capture (TERM-066), an evaluation driven by the party
+- **the rules by which it is scored**: interpretive capture ([TERM-066](../terms.d/TERM-066.md)), an evaluation driven by the party
   evaluated;
 - **the entry of rival evaluators**: how independent of the authority its evaluators must be is open
-  (QUESTION-482);
+  ([QUESTION-482](../questions.d/QUESTION-482.md));
 - **the adjudication of challenges against it**: authority over a decision does not carry authority over its
-  challenge (CLAIM-727), and protected contestability (TERM-130) is what is lost.
+  challenge ([CLAIM-727](CLAIM-727.md)), and protected contestability ([TERM-130](../terms.d/TERM-130.md)) is what is lost.
 
-**The controls are not what answerability is.** An authority can hold one and stay answerable: CLAIM-727 says such
+**The controls are not what answerability is.** An authority can hold one and stay answerable: [CLAIM-727](CLAIM-727.md) says such
 control "needs its own justification" and may be legitimately delegated, as when an institution administers its
 own ordinary complaints procedure under review. Held without answering for it, the same control is domination
-(TERM-124). And an authority can hold none of the three while challenges to it come to nothing, because those
+([TERM-124](../terms.d/TERM-124.md)). And an authority can hold none of the three while challenges to it come to nothing, because those
 entitled to challenge can no longer do so (the notes below), or depend on it too much to act on what they find
-(the route CASE-488 shows, as A reports it, with no evaluation biased). So the controls are signs to look for, and the question they bear on is whether a challenge can still change
+(the route [CASE-488](../cases.d/CASE-488.md) shows, as A reports it, with no evaluation biased). So the controls are signs to look for, and the question they bear on is whether a challenge can still change
 anything.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4
@@ -186,17 +186,17 @@ answerability, and the feedback runs only when both are present. It is a
 healthy positive feedback as A4 §IV's Social Security is, and the
 evidence is Fox's as A reports it, unverified until read.
 
-## Note of 2027-01-01: the capability criterion, once "answerable" is TERM-126's
+## Note of 2027-01-01: the capability criterion, once "answerable" is [TERM-126](../terms.d/TERM-126.md)'s
 
 The note of 2026-12-08 set the constituents' capacity to contest beside answerability as a second criterion,
 because "Gap filled" then read answerability as the absence of the three controls. Read as effective
 answerability, it already takes in that capacity: a challenge comes to nothing if the authority controls the
-process, and equally if no one can mount it. CLAIM-732's stages of an effective objection show both, since
+process, and equally if no one can mount it. [CLAIM-732](CLAIM-732.md)'s stages of an effective objection show both, since
 formulating an objection and sustaining it are the objector's, and an authorized channel the institution's. So
 the two are better read as two ways one thing is lost than as two criteria.
 
 That changes what the choice left to the owner is about. The statement need not add a criterion to cover
-capacity; it could still name it, so that a reader looks for both. LEAD-488's test is unaffected: whether
+capacity; it could still name it, so that a reader looks for both. [LEAD-488](../leads.d/LEAD-488.md)'s test is unaffected: whether
 capacity and the three controls come apart in practice is the same question on either reading.
 
-The wording is the assistant's (Claude, in this session), on the owner's question whether TERM-126 had been missed.
+The wording is the assistant's (Claude, in this session), on the owner's question whether [TERM-126](../terms.d/TERM-126.md) had been missed.
