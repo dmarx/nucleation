@@ -104,6 +104,7 @@ through it.
 - [NOTE-1996](../../record/notes.d/NOTE-1996.md) — Cerrato, Sahlgren and Heilmann (2026) — Taking the Whys Seriously: Limitations of Counterfactual Explanations in Justification and Recourse *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2016](../../record/notes.d/NOTE-2016.md) — Alfrink, Keller, Kortuem and Doorn (2022) — Contestable AI by Design: Towards a Framework *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [NOTE-2037](../../record/notes.d/NOTE-2037.md) — Arnstein — A Ladder of Citizen Participation *(Read)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [NOTE-2608](../../record/notes.d/NOTE-2608.md) — Boyd — Realism, Anti-Foundationalism and the Enthusiasm for Natural Kinds *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
 
 ## Possible black sheep
 

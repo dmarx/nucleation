@@ -482,12 +482,12 @@ Promotion candidates are the Proposed among them on which five or more rest.
 - [CLAIM-1424](../../record/claims.d/CLAIM-1424.md) — Cognitive load theory is the theory of legibility to an observer bounded by working memory *(Proposed)*: 16 rest on it, interpretive
 - [CLAIM-275](../../record/claims.d/CLAIM-275.md) — Intervention can precede interpretation *(Active)*: 15 rest on it, interpretive
 - [CLAIM-1382](../../record/claims.d/CLAIM-1382.md) — A sycophantic chatbot can counterfeit all three basic needs *(Proposed)*: 15 rest on it, interpretive
+- [TERM-083](../../record/terms.d/TERM-083.md) — moral standing *(Active)*: 15 rest on it
 - [TERM-093](../../record/terms.d/TERM-093.md) — correspondence structure *(Active)*: 15 rest on it
 - [CASE-175](../../record/cases.d/CASE-175.md) — CECOT removals, 2025 *(Active)*: 15 rest on it
 - [CLAIM-154](../../record/claims.d/CLAIM-154.md) — Reify when effect-to-noise beats Occam cost *(Active)*: 14 rest on it, demonstrated
 - [CLAIM-445](../../record/claims.d/CLAIM-445.md) — Protective regimes become self-maintaining *(Active)*: 14 rest on it, interpretive
 - [CLAIM-566](../../record/claims.d/CLAIM-566.md) — Assembly, persistence, regeneration differ *(Active)*: 14 rest on it, interpretive
-- [TERM-083](../../record/terms.d/TERM-083.md) — moral standing *(Active)*: 14 rest on it
 - [CASE-006](../../record/cases.d/CASE-006.md) — Open Horizon *(Active)*: 14 rest on it
 - [CASE-138](../../record/cases.d/CASE-138.md) — Challenger to Columbia *(Active)*: 14 rest on it
 - [CASE-396](../../record/cases.d/CASE-396.md) — Inquiry under five governance regimes *(Active)*: 14 rest on it
@@ -3911,8 +3911,8 @@ lines.
 - [TERM-071](../../record/terms.d/TERM-071.md), Active, 23 rest on it: persistence [complements [TERM-074](../../record/terms.d/TERM-074.md), [TERM-084](../../record/terms.d/TERM-084.md), [TERM-088](../../record/terms.d/TERM-088.md); draws_on [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-418](../../record/theory.d/THEORY-418.md), [THEORY-465](../../record/theory.d/THEORY-465.md)] (also: organization-of-perspective)
 - [TERM-103](../../record/terms.d/TERM-103.md), Active, 19 rest on it: conferral
 - [TERM-088](../../record/terms.d/TERM-088.md), Active, 17 rest on it: individuation [complements [TERM-070](../../record/terms.d/TERM-070.md), [TERM-071](../../record/terms.d/TERM-071.md), [TERM-074](../../record/terms.d/TERM-074.md); draws_on [THEORY-1276](../../record/theory.d/THEORY-1276.md), [THEORY-1288](../../record/theory.d/THEORY-1288.md)]
+- [TERM-083](../../record/terms.d/TERM-083.md), Active, 15 rest on it: moral standing [complements [TERM-081](../../record/terms.d/TERM-081.md); draws_on [THEORY-449](../../record/theory.d/THEORY-449.md), [THEORY-554](../../record/theory.d/THEORY-554.md), [THEORY-699](../../record/theory.d/THEORY-699.md)] (also: organizational-normativity)
 - [TERM-093](../../record/terms.d/TERM-093.md), Active, 15 rest on it: correspondence structure [complements [TERM-090](../../record/terms.d/TERM-090.md); draws_on [THEORY-1088](../../record/theory.d/THEORY-1088.md)]
-- [TERM-083](../../record/terms.d/TERM-083.md), Active, 14 rest on it: moral standing [complements [TERM-081](../../record/terms.d/TERM-081.md); draws_on [THEORY-449](../../record/theory.d/THEORY-449.md), [THEORY-554](../../record/theory.d/THEORY-554.md), [THEORY-699](../../record/theory.d/THEORY-699.md)] (also: organizational-normativity)
 - [TERM-171](../../record/terms.d/TERM-171.md), Active, 13 rest on it: agnotological character [complements [TERM-172](../../record/terms.d/TERM-172.md)] (also: organizational-normativity)
 - [TERM-166](../../record/terms.d/TERM-166.md), Active, 11 rest on it: pseudo-self [complements [TERM-161](../../record/terms.d/TERM-161.md)]
 - [TERM-055](../../record/terms.d/TERM-055.md), Active, 10 rest on it: operational availability [complements [TERM-064](../../record/terms.d/TERM-064.md), [TERM-085](../../record/terms.d/TERM-085.md)]

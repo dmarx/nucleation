@@ -587,6 +587,7 @@ through it.
 - [NOTE-2523](../../record/notes.d/NOTE-2523.md) — Towards Understanding Sycophancy in Language Models *(Read)* ← [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)
 - [NOTE-2533](../../record/notes.d/NOTE-2533.md) — Are Human Judgments of Real and Fake Faces Quantum-like Contextual? *(Read)* ← [CASE-053](../../record/cases.d/CASE-053.md), [CASE-329](../../record/cases.d/CASE-329.md)
 - [NOTE-2596](../../record/notes.d/NOTE-2596.md) — Peng, Kleinberg and Garg, A Testable Theory of Atomic Features, read for what SAEs of different widths and data share, and what the recovery principle explains of feature splitting *(Read)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md), [CLAIM-193](../../record/claims.d/CLAIM-193.md)
+- [NOTE-2608](../../record/notes.d/NOTE-2608.md) — Boyd — Realism, Anti-Foundationalism and the Enthusiasm for Natural Kinds *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md), [QUESTION-028](../../record/questions.d/QUESTION-028.md)
 - [THEORY-001](../../record/theory.d/THEORY-001.md) — Contrastive losses share one population optimum *(Proposed)* ← [QUESTION-052](../../record/questions.d/QUESTION-052.md)
 - [THEORY-003](../../record/theory.d/THEORY-003.md) — HSIC with identity maximizes average squared MMD *(Active)* ← [QUESTION-052](../../record/questions.d/QUESTION-052.md)
 - [THEORY-005](../../record/theory.d/THEORY-005.md) — Spectral features are E[·|view] eigenfunctions *(Proposed)* ← [QUESTION-052](../../record/questions.d/QUESTION-052.md)
@@ -766,6 +767,7 @@ through it.
 - [THEORY-2701](../../record/theory.d/THEORY-2701.md) — A working misunderstanding can be kept up on purpose by the party who has found it *(Proposed)* ← [ARG-354](../../record/arguments.d/ARG-354.md)
 - [THEORY-2702](../../record/theory.d/THEORY-2702.md) — The counterexamples to Euler's formula refuted it by stretching its concept *(Proposed)* ← [ARG-353](../../record/arguments.d/ARG-353.md)
 - [THEORY-2703](../../record/theory.d/THEORY-2703.md) — Shared methods and loosely shared objects let groups cooperate without consensus *(Proposed)* ← [ARG-355](../../record/arguments.d/ARG-355.md)
+- [THEORY-2706](../../record/theory.d/THEORY-2706.md) — A kind is real by how far using it fits our inferences to causes *(Proposed)* ← [QUESTION-028](../../record/questions.d/QUESTION-028.md)
 - [LIT-184](../../record/literature.d/LIT-184.md) — Effective Ontic Structural Realism *(Active)* ← [CLAIM-477](../../record/claims.d/CLAIM-477.md)
 - [LIT-196](../../record/literature.d/LIT-196.md) — Ontological Priority: The Conceptual Basis of Non-eliminative, Ontic Structural Realism *(Active)* ← [CLAIM-134](../../record/claims.d/CLAIM-134.md)
 - [LIT-221](../../record/literature.d/LIT-221.md) — Yoneda lemma *(Active)* ← [CLAIM-142](../../record/claims.d/CLAIM-142.md)
@@ -957,6 +959,7 @@ through it.
 - [NOTE-2583](../../record/notes.d/NOTE-2583.md) — Gonnet — Orden social y conflicto en la teoría de los sistemas de Niklas Luhmann *(Read)* ← [CLAIM-621](../../record/claims.d/CLAIM-621.md)
 - [NOTE-2592](../../record/notes.d/NOTE-2592.md) — Guizzardi — Ontological Foundations for Structural Conceptual Models, chapter 4 and parts of chapters 5 and 6 *(Read)* ← [CLAIM-136](../../record/claims.d/CLAIM-136.md)
 - [NOTE-2597](../../record/notes.d/NOTE-2597.md) — Garg, Kleinberg and Peng, How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?, read for what a linear readout costs in superposition and what it fixes of a feature's direction *(Read)* ← [CLAIM-148](../../record/claims.d/CLAIM-148.md)
+- [NOTE-2609](../../record/notes.d/NOTE-2609.md) — Boyd — Homeostasis, Species, and Higher Taxa *(Read)* ← [QUESTION-028](../../record/questions.d/QUESTION-028.md)
 
 ## Lines the reply rule implies
 

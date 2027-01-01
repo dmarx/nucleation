@@ -1201,6 +1201,7 @@ through it.
 - [NOTE-2585](../../record/notes.d/NOTE-2585.md) — Pellis, Pas and Duineveld — The Persistence of Tightly Coupled Conflicts *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 - [NOTE-2588](../../record/notes.d/NOTE-2588.md) — Godfrey-Smith — Darwinian Populations and Natural Selection, Chapter 4 (2008 sample) *(Skimmed)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
 - [NOTE-2592](../../record/notes.d/NOTE-2592.md) — Guizzardi — Ontological Foundations for Structural Conceptual Models, chapter 4 and parts of chapters 5 and 6 *(Read)* ← [CLAIM-329](../../record/claims.d/CLAIM-329.md)
+- [NOTE-2608](../../record/notes.d/NOTE-2608.md) — Boyd — Realism, Anti-Foundationalism and the Enthusiasm for Natural Kinds *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
 
 ## Possible black sheep
 

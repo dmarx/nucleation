@@ -301,6 +301,7 @@ through it.
 - [NOTE-2562](../../record/notes.d/NOTE-2562.md) — Bhattacharjee and Mahajan — a learner with room for a few facts, facing an arbitrary stream of facts and questions, can nearly match the best of several memory-bounded experts at choosing what to keep *(Skimmed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
 - [NOTE-2564](../../record/notes.d/NOTE-2564.md) — Kane, Lovett, Moran and Zhang — inference dimension, defined relative to the permitted queries, gives labels of n points in logarithmically many queries when finite and needs linearly many when not *(Skimmed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
 - [NOTE-2565](../../record/notes.d/NOTE-2565.md) — Hopkins, Kane, Lovett and Mahajan — under bounded or low noise, comparisons let a learner make no errors with high probability by keeping only answers that noisy sorting has made reliable, never withdrawing any *(Skimmed)* ← [QUESTION-611](../../record/questions.d/QUESTION-611.md)
+- [NOTE-2608](../../record/notes.d/NOTE-2608.md) — Boyd — Realism, Anti-Foundationalism and the Enthusiasm for Natural Kinds *(Read)* ← [CLAIM-402](../../record/claims.d/CLAIM-402.md)
 
 ## Lines the reply rule implies
 
