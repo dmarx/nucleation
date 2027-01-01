@@ -10,11 +10,18 @@ statement: >-
   for a purpose justified independently of it (a contribution to make or
   a threat to avert): the conversion of capabilities that its exercise of
   that authority yields into authority over the conditions of its own
-  continuation, namely the need its warrant answers, the evidence by
-  which it is judged, the authority of those who judge it, the
+  continuation, namely the need its warrant answers, the standards and
+  evidence by which it is judged, the authority of those who judge it, the
   capacities of those it affects and its further authorization; a description of what the authority comes to
   bear on, not a verdict that the conversion is unwarranted
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2027-01-01'
+  note: >-
+    The second object is "the standards and evidence by which it is judged",
+    where it was "the evidence": setting the standard need not touch the
+    evidence or the judges (CLAIM-1334). Still five objects.
 tags:
 - society-and-governance
 - self-governance
@@ -49,7 +56,8 @@ need any warrant answers, and A3's "further authorization":
   shapes the crime it later observes ([THEORY-1927](../theory.d/THEORY-1927.md)), and, for a protective
   regime, the threat environment itself ([CLAIM-445](../claims.d/CLAIM-445.md));
 
-- **the evidence by which it is judged**: the disciplinary record in the
+- **the standards and evidence by which it is judged**, the standard being
+  CLAIM-1334's authority to define success: the disciplinary record in the
   Mississippi prisons ([CASE-496](../cases.d/CASE-496.md)), diagnostic coding in Medicare
   Advantage ([CASE-478](../cases.d/CASE-478.md)), the timing of defaults at for-profit colleges
   ([CASE-491](../cases.d/CASE-491.md));
@@ -80,15 +88,16 @@ route to warrant conversion, not the same thing.
 None filed. The one that matters, from recursive misalignment, is a
 refinement (the lag added), held by `refines` on that term.
 
-## Note of 2027-01-01: the three controls, and whether the standard is on the list
+## Note of 2027-01-01: the three controls, and the standard
 
 [CLAIM-1933](../claims.d/CLAIM-1933.md)'s three controls, over the rules by which an authority is scored, the entry of rival evaluators and
 the adjudication of challenges against it, are signs of this conversion. [CLAIM-1943](../claims.d/CLAIM-1943.md) had used them to say what
 "answerable" means, and now uses [TERM-126](TERM-126.md). Entry and adjudication fall under the definition's "authority of
-those who judge it". The scoring rule fits less well: an authority that sets the standard it is judged by need
-not touch the evidence or the judges. [CLAIM-1334](../claims.d/CLAIM-1334.md) treats it as an authority of its own, the authority to define
-success. Whether the definition should name the standard as a sixth object, or read "the evidence
-by which it is judged" as covering it, is open. [CLAIM-1980](../claims.d/CLAIM-1980.md) favours the second: its test "how it is judged to
-perform" takes in both, and splitting them would change which mechanisms it predicts can stand in for one another. The definition is unchanged.
+those who judge it". The scoring rule is the standard, which the definition
+did not name until this date: an authority that sets the standard it is judged by need not touch the evidence or the
+judges. It is added to the second object and not as a sixth, on the suggestion of an outside reviewer (ChatGPT, in a
+review the owner shared). CLAIM-1980's test "how it is judged to perform" takes in both, so its prediction about which
+mechanisms can stand in for one another is unchanged. Whether capture of the standard and capture of the evidence
+behave as one test or two is a question for cases, and open.
 
 The wording is the assistant's (Claude, in this session).

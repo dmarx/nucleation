@@ -6,15 +6,16 @@ formerly:
 title: 'An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show'
 short_label: "Authority must answer"
 statement: >-
-  Recursive conferral can produce two regimes, one in which authority
-  helps reproduce the conditions of its own warranted evaluation and one
-  in which it acquires control over them, and both can yield capable,
-  cohesive organizations; what tells them apart is whether accumulated
-  authority stays answerable to the evaluations it derives from, so that
-  it can become durable without becoming sovereign over the conditions of
-  its own renewal, and not the shape of the network, since reciprocal
-  endorsement, concentrated expertise and durable authority may each be
-  justified
+  Recursive conferral can produce two regimes, one in which accumulated
+  authority stays effectively answerable, as it grows, to those with
+  standing in the evaluative processes it derives from, and one in which
+  that answerability is lost or eroded, and both can yield capable,
+  cohesive organizations; neither the shape of the network nor the
+  authority's gaining control over aspects of its own evaluation is enough
+  by itself to tell them apart, since reciprocal endorsement, concentrated
+  expertise, durable authority and some such control may each be
+  justified; a healthy cycle lets authority become durable without becoming
+  sovereign over the conditions of its own renewal
 version: 2
 history:
 - version: 2
@@ -26,15 +27,22 @@ history:
     had read the word as the absence of three controls; they are now signs
     of warrant conversion and ways answerability can be lost, not what it
     is. The defeaters, which tested the three controls and sustained
-    performance, now test effective answerability and correction. The
-    statement is unchanged.
+    performance, now test effective answerability and correction.
+    The statement follows, in wording worked out with an outside reviewer
+    (ChatGPT) whose review the owner shared. It had described the regimes as
+    "one in which authority helps reproduce the conditions of its own
+    warranted evaluation and one in which it acquires control over them",
+    told apart by "whether accumulated authority stays answerable to the
+    evaluations it derives from"; an authority can gain some such control
+    and stay answerable.
 role: thesis
 warrant: interpretive
 defeated_if: >-
   A body of cases in which cycles alike in how effectively their authority
-  answers to the evaluators it derives from, judged by whether warranted
+  answers to those with standing in the evaluations it derives from, judged by whether warranted
   challenges to it can get a consequential assessment, differ
-  systematically in entrenchment or capture by their network shape alone;
+  systematically in entrenchment or capture by their network shape alone,
+  or by the authority's control over its own evaluation alone;
   or cycles whose authority has lost that answerability and is yet
   corrected, when changed conditions call its warrant into question, as
   readily as in cycles that kept it. Good performance while nothing
@@ -112,10 +120,15 @@ permeability and correctability. They are listed, with a question each, not desi
 
 "Answerable" is not specified in A49 or A55. It is read here as answerability in [TERM-126](../terms.d/TERM-126.md)'s *effective* and
 *maintained* dimensions: whether challenges to the authority can become consequential, and whether that stays so
-as the authority accumulates. The actor is the accumulated authority. The party is the evaluators whose
-evaluations it derives from, which is why a cycle can be healthy among its members and unjust to outsiders
-([CLAIM-1942](CLAIM-1942.md)). Whether the authority also *owes* those evaluators an answer, the term's normative dimension, the
+as the authority accumulates. The actor is the accumulated authority. The party is those with standing in the
+evaluative processes it derives from, which is why a cycle can be healthy among its members and unjust to outsiders
+(CLAIM-1942): being affected by an authority is not by itself standing in its evaluation. Whether the authority also *owes* them an answer, the term's normative dimension, the
 claim does not say. The reading is the filer's, not A's.
+
+**Standing, not present membership.** If the party were whoever the authority still lets evaluate it, expelling its
+critics would make it look more answerable. So "standing" here is not operational standing (TERM-174), the
+eligibility an arrangement grants and can withdraw, but the justified claim to take part (TERM-210), which
+exclusion does not end. Who has it in a given process, and on what ground, the claim leaves open.
 
 **How it is lost.** The record's design rule for delegated influence names three controls a curator should not
 gain ([CLAIM-1933](CLAIM-1933.md)), and A55 §8 names nearly the same three: "the curators must not acquire authority over the
@@ -209,8 +222,8 @@ process, and equally if no one can mount it. [CLAIM-732](CLAIM-732.md)'s stages 
 formulating an objection and sustaining it are the objector's, and an authorized channel the institution's. So
 the two are better read as two ways one thing is lost than as two criteria.
 
-That changes what the choice left to the owner is about. The statement need not add a criterion to cover
-capacity; it could still name it, so that a reader looks for both. [LEAD-488](../leads.d/LEAD-488.md) still asks whether capacity
+That settles the choice the earlier note left to the owner: the statement as revised the same day asks for
+effective answerability, which covers capacity without a second criterion. [LEAD-488](../leads.d/LEAD-488.md) still asks whether capacity
 and the three controls come apart in practice. What that would show changes: answerability lost by one route and
 not the other, no longer two criteria of health diverging.
 

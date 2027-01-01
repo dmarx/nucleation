@@ -91,7 +91,7 @@ these tests. The six tests sort A4's nine mechanisms:
 | Test of continued delegation | Object of conversion ([TERM-262](../terms.d/TERM-262.md)) | A4's mechanisms | Case |
 |---|---|---|---|
 | Is it needed? | the need its warrant answers | demand amplification | predictive policing ([THEORY-1927](../theory.d/THEORY-1927.md)) |
-| How does it perform, or how much does it need? | the evidence by which it is judged | metric capture; epistemic capture; need representation; accountability displacement | [CASE-484](../cases.d/CASE-484.md); [CASE-428](../cases.d/CASE-428.md); [CASE-478](../cases.d/CASE-478.md); [CASE-491](../cases.d/CASE-491.md) |
+| How does it perform, or how much does it need? | the standards and evidence by which it is judged | metric capture; epistemic capture; need representation; accountability displacement | [CASE-484](../cases.d/CASE-484.md); [CASE-428](../cases.d/CASE-428.md); [CASE-478](../cases.d/CASE-478.md); [CASE-491](../cases.d/CASE-491.md) |
 | Who judges? | the authority of those who judge it | none of A4's; issuer-pays ratings in part | [CASE-487](../cases.d/CASE-487.md) |
 | Could it be replaced? | its further authorization | dependency accumulation (by capability); regulatory embedding (by rule) | [CASE-488](../cases.d/CASE-488.md); [CASE-487](../cases.d/CASE-487.md) |
 | Can those it affects contest it? | the capacities of those it affects | constituent disempowerment | [CLAIM-1987](CLAIM-1987.md) |

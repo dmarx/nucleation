@@ -21,9 +21,9 @@ statement: >-
   fails, as in a cartel healthy among its members and unjust to
   outsiders (CLAIM-1942).
 criterion: >-
-  Whose relation to the authority is assessed: only the members whose
-  evaluations the authority derives from and must stay answerable to
-  (cycle health), or also those outside the cycle who are affected by it
+  Whose relation to the authority is assessed: only those with standing
+  in the evaluations the authority derives from, to whom it must stay
+  answerable (cycle health), or also those outside the cycle who are affected by it
   and whose standing must be recognized (A6's institutional health, which
   includes relational adequacy).
 tells_apart: >-
@@ -50,7 +50,9 @@ history:
     CLAIM-1943's "answerable" is now read as TERM-126's effective
     answerability, so the observation that tells the sides apart is whether
     members' warranted challenges get a consequential assessment, no longer the absence of three controls.
-    The sides and the criterion are unchanged.
+    The
+    criterion says "those with standing in the evaluations" for "the
+    members", as CLAIM-1943 now does. The sides are unchanged.
 tags:
 - ethics
 - society-and-governance

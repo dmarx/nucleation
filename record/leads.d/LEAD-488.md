@@ -16,14 +16,13 @@ history:
   date: '2027-01-01'
   note: >-
     CLAIM-1943 now reads "answerable" as effective answerability, which takes
-    in the constituents' capacity to contest. The blocker and the last two
-    outcomes follow: capacity and control are two ways answerability is
+    in the constituents' capacity to contest. The blocker on that
+    criterion is cleared and the last two outcomes follow: capacity and control are two ways answerability is
     lost, not two criteria.
 stage: specified
 delegation: human
 blocked_on:
 - 'Copies of Weaver and Lerman (2010, American Political Science Review), Lerman and Weaver (2014, University of Chicago Press) and Campbell (2003, Princeton University Press): OpenAlex lists no open copy of any of them; the owner to supply them or say they cannot be had.'
-- the owner's ruling on whether CLAIM-1943's statement should name the constituents' capacity to contest, which its answerability already takes in (CLAIM-1943, note of 2027-01-01)
 urgency: high
 priority: 15
 method:
@@ -69,8 +68,8 @@ one has read. The note of 2026-12-08 on [CLAIM-1943](../claims.d/CLAIM-1943.md) 
 second criterion of a healthy cycle (what happens to the constituents'
 governing capabilities), from Campbell and Fox, and leaves to the owner
 whether that criterion joins [CLAIM-1943](../claims.d/CLAIM-1943.md)'s statement. Its note of 2027-01-01
-reads the criterion as part of effective answerability ([TERM-126](../terms.d/TERM-126.md)), so what
-is left is whether the statement should name it.
+reads the criterion as part of effective answerability ([TERM-126](../terms.d/TERM-126.md)), and its revised
+statement asks for that, so no ruling is waiting.
 
 Read in this order:
 

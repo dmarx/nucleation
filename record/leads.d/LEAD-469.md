@@ -63,8 +63,8 @@ authority from oligarchy and Diefenbach ([LIT-4051](../literature.d/LIT-4051.md)
 against inevitability. For each case, say:
 
 1. three things, scored apart:
-   - whether authority stayed effectively answerable ([TERM-126](../terms.d/TERM-126.md)) to those
-     whose evaluations it derived from, [CLAIM-1943](../claims.d/CLAIM-1943.md)'s sense, judged by
+   - whether authority stayed effectively answerable ([TERM-126](../terms.d/TERM-126.md)) to those with
+     standing in the evaluations it derived from, expelled critics included, [CLAIM-1943](../claims.d/CLAIM-1943.md)'s sense, judged by
      whether warranted challenges could get a consequential assessment
      ([TERM-130](../terms.d/TERM-130.md)). Challenges that succeeded are evidence of this, not its
      measure;

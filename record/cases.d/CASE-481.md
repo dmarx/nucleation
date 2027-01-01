@@ -64,9 +64,8 @@ the durability of an institution establishes capture."
 ## What it can show
 
 Documented, so a specimen of a positive feedback that is not capture. It
-illustrates **[CLAIM-1943](../claims.d/CLAIM-1943.md)**: recursive conferral can yield a regime in
-which authority helps reproduce the conditions of its own warranted
-evaluation, and durability alone does not tell it from capture. A's
+illustrates **[CLAIM-1943](../claims.d/CLAIM-1943.md)**: a cycle can reinforce itself and last without that
+alone showing that its authority has been captured. A's
 criterion here, what happens to "the **governing capabilities of its
 constituents**", is part of [CLAIM-1943](../claims.d/CLAIM-1943.md)'s answerability as that claim now reads it: whether
 challenges can become consequential depends on there being someone able to

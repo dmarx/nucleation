@@ -290,7 +290,8 @@ Looks wrong on the record, found by this check:
 CLAIM-1943 now reads "answerable" as effective answerability (TERM-126): whether
 a warranted challenge can still get a consequential assessment. The three
 controls it used (the scoring rule, rivals' entry, adjudication of challenges)
-are signs of warrant conversion (TERM-262), and its defeaters have changed.
+are signs of warrant conversion (TERM-262), and its statement and defeaters have
+changed, so quotations of the old ones no longer match the record.
 
 Part 7 carries the old reading whole: §22.2 defines answerability by the three
 powers and applies them to curators, later passages quote DISTINCTION-040's old
@@ -298,4 +299,4 @@ test and CLAIM-1987's contrast of control with capacity, and the old defeaters
 may be quoted. Part 8's joins J15 and J18 repeat it. This needs the argument
 revised, not a citation swapped.
 
-Not yet redrafted; for the next refresh.
+The arguments affected await revision; do not read them as reconciled.
