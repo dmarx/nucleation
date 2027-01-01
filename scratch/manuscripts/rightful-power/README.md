@@ -383,3 +383,16 @@ Noticed in the record (for the owner; not changed here):
   checked here" and does not cite CASE-467, the fuller report of the same
   controls filed from the same exchange (which illustrates CLAIM-1881 and
   CLAIM-1869, not CLAIM-1894).
+
+## Open item, 2027-01-01: CLAIM-1943 no longer defines "answerable" by the three controls
+
+CLAIM-1943 now reads "answerable" as effective answerability (TERM-126): whether
+a warranted challenge can still get a consequential assessment. The three
+controls it used (the scoring rule, rivals' entry, adjudication of challenges)
+are signs of warrant conversion (TERM-262), and its defeaters have changed.
+
+§9 and §10 (join J15) call the three powers a held "test of health", and §9
+quotes CLAIM-1982's "operationalized by three powers", which that claim no
+longer says.
+
+Not yet redrafted; for the next refresh.

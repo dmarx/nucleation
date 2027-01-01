@@ -315,3 +315,18 @@ Looks wrong on the record, found by this check:
   not registered (LEAD-415)"; all fourteen works are registered, Deferred.
 - **CLAIM-1903's Gap** names CLAIM-511 as the nearest normative form but
   not CLAIM-727, which the claim rests on and which is normative.
+
+## Open item, 2027-01-01: CLAIM-1943 no longer defines "answerable" by the three controls
+
+CLAIM-1943 now reads "answerable" as effective answerability (TERM-126): whether
+a warranted challenge can still get a consequential assessment. The three
+controls it used (the scoring rule, rivals' entry, adjudication of challenges)
+are signs of warrant conversion (TERM-262), and its defeaters have changed.
+
+Parts 2, 4, 5, 6 and 7, the outline and this README rely on the old reading:
+§2.2 quotes the old "Gap filled", Part 6's prediction 2 tests it, and Part 7
+lists "the three powers that specify answerability" among its joins. Part 5's
+join J6 compares delegation with the "unhealthy regime" of control and needs
+checking against the new one.
+
+Not yet redrafted; for the next refresh.

@@ -97,5 +97,5 @@ normative form.
 A55 §8: "The institutions designed to facilitate healthy endorsement cycles must themselves participate in healthy
 endorsement cycles", with the safeguards "the curators must not acquire authority over the conditions of their own
 evaluation, the admission of competitors or the legitimacy of challenges against them merely because they have
-become successful." That is this claim and [CLAIM-1933](CLAIM-1933.md) said of the cycle ([CLAIM-1943](CLAIM-1943.md) complements both, and
-reads its "answerable" through [CLAIM-1933](CLAIM-1933.md)'s three powers). No new entry. The note is the assistant's (Claude, in this session).
+become successful." That is this claim and [CLAIM-1933](CLAIM-1933.md) said of the cycle ([CLAIM-1943](CLAIM-1943.md) complements both; its
+"answerable" is TERM-126's, and the three are signs that an authority has come to bear on how it is judged). No new entry. The note is the assistant's (Claude, in this session).

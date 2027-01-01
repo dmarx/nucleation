@@ -5,8 +5,15 @@ formerly:
 - LEAD-tmpmmql8
 title: 'Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowers the capacity to contest it, and what builds that capacity instead'
 short_label: "Read prison and politics"
-version: 2
+version: 3
 history:
+- version: 3
+  date: '2027-01-01'
+  note: >-
+    CLAIM-1943 now reads "answerable" as effective answerability, which takes
+    in the constituents' capacity to contest. The blocker and the last two
+    outcomes follow: capacity and control are two ways answerability is
+    lost, not two criteria.
 - version: 2
   date: '2026-12-22'
   note: >-
@@ -16,7 +23,7 @@ stage: specified
 delegation: human
 blocked_on:
 - 'Copies of Weaver and Lerman (2010, American Political Science Review), Lerman and Weaver (2014, University of Chicago Press) and Campbell (2003, Princeton University Press): OpenAlex lists no open copy of any of them; the owner to supply them or say they cannot be had.'
-- the owner's ruling on whether the constituents'-capability criterion joins CLAIM-1943's statement or is filed as a claim that complements it (CLAIM-1943, note of 2026-12-08)
+- the owner's ruling on whether CLAIM-1943's statement should name the constituents' capacity to contest, which its answerability already takes in (CLAIM-1943, note of 2027-01-01)
 urgency: high
 priority: 15
 method:
@@ -61,7 +68,9 @@ It is Proposed because it rests on one literature, which A reports and no
 one has read. The note of 2026-12-08 on [CLAIM-1943](../claims.d/CLAIM-1943.md) sets beside it A's
 second criterion of a healthy cycle (what happens to the constituents'
 governing capabilities), from Campbell and Fox, and leaves to the owner
-whether that criterion joins [CLAIM-1943](../claims.d/CLAIM-1943.md)'s statement.
+whether that criterion joins CLAIM-1943's statement. Its note of 2027-01-01
+reads the criterion as part of effective answerability (TERM-126), so what
+is left is whether the statement should name it.
 
 Read in this order:
 
@@ -102,9 +111,10 @@ File a reading for each work read.
   constituents' capacities.
 - The effects are on turnout only, or vanish with selection controlled:
   [CLAIM-1987](../claims.d/CLAIM-1987.md) is narrowed to political participation or defeated.
-- Campbell and Fox show capacity growing with answerability, and either
-  without the other failing to sustain the loop: support for reading the
-  capability criterion and answerability as joint conditions in
-  [CLAIM-1943](../claims.d/CLAIM-1943.md), which is the owner's choice the note leaves open.
-- A capacity loss in a cycle whose three powers stayed open would show
-  the two criteria coming apart, as the note on [CLAIM-1943](../claims.d/CLAIM-1943.md) predicts.
+- Campbell and Fox show capacity growing with the institution's
+  responsiveness, and either without the other failing to sustain the loop:
+  support for reading both as parts of the effective answerability
+  CLAIM-1943 asks for.
+- A capacity loss in a cycle whose authority gained none of CLAIM-1933's
+  three controls would show answerability lost through the constituents
+  alone, the route CLAIM-1943 says the controls miss.

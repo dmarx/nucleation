@@ -31,7 +31,7 @@ summary: >-
   resist oligarchization with those that do not".
 ---
 
-<!-- pattern-ok-file: retired-citations CLAIM-1933, TERM-262 — Proposed; named as the record's statement of authority conversion -->
+<!-- pattern-ok-file: retired-citations CLAIM-1933, TERM-261, TERM-262 — Proposed; named as the record's statement of authority conversion -->
 
 # LEAD-469: Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman
 
@@ -62,10 +62,15 @@ Read both, with Leach ([LIT-4057](../literature.d/LIT-4057.md)) for a way to tel
 authority from oligarchy and Diefenbach ([LIT-4051](../literature.d/LIT-4051.md)) for the argument
 against inevitability. For each case, say:
 
-1. two things, scored apart:
+1. three things, scored apart:
    - whether authority stayed effectively answerable ([TERM-126](../terms.d/TERM-126.md)) to those
      whose evaluations it derived from, [CLAIM-1943](../claims.d/CLAIM-1943.md)'s sense, judged by
-     whether members' challenges had effect;
+     whether warranted challenges could get a consequential assessment
+     (TERM-130). Challenges that succeeded are evidence of this, not its
+     measure;
+   - whether it stayed so to those whose purposes warrant it, the party
+     TERM-261 and QUESTION-614 name. In a union or party the members may be
+     both; say so where they are, and score the two apart where they are not;
    - how far it came to control how it was judged ([TERM-262](../terms.d/TERM-262.md)), by
      [CLAIM-1933](../claims.d/CLAIM-1933.md)'s three controls (the scoring rule, the entry of
      rivals, the adjudication of challenges);
@@ -86,4 +91,5 @@ concentrated authority that stayed answerable would illustrate [CLAIM-1943](../c
   in shape that differ in entrenchment as they differ in answerability
   would support it.
 - Cases in which authority gained the controls and stayed answerable, or
-  did not, bear on whether conversion brings the loss ([QUESTION-614](../questions.d/QUESTION-614.md)).
+  did not, bear on whether conversion brings the loss (QUESTION-614), by
+  the score for those whose purposes warrant it, not the evaluators'.

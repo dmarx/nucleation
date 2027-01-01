@@ -24,17 +24,21 @@ history:
     own: it is TERM-126's, in the effective and maintained dimensions.
     The term was missed when the claim was filed. "Gap filled"
     had read the word as the absence of three controls; they are now signs
-    of warrant conversion and ways answerability can be lost, not what it is. The defeaters, which tested the three controls,
-    now test effective answerability. The statement is unchanged.
+    of warrant conversion and ways answerability can be lost, not what it
+    is. The defeaters, which tested the three controls and sustained
+    performance, now test effective answerability and correction. The
+    statement is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
   A body of cases in which cycles alike in how effectively their authority
-  answers to the evaluators it derives from, judged by whether challenges
-  to it have effect, differ systematically in entrenchment or capture by
-  their network shape alone; or a cycle whose authority has lost that
-  answerability and yet keeps tracking independently assessed merit over a
-  long run.
+  answers to the evaluators it derives from, judged by whether warranted
+  challenges to it can get a consequential assessment, differ
+  systematically in entrenchment or capture by their network shape alone;
+  or cycles whose authority has lost that answerability and is yet
+  corrected, when changed conditions call its warrant into question, as
+  readily as in cycles that kept it. Good performance while nothing
+  calls the warrant into question does not count.
 tags:
 - society-and-governance
 - network-science
@@ -131,7 +135,10 @@ own ordinary complaints procedure under review. Held without answering for it, t
 ([TERM-124](../terms.d/TERM-124.md)). And an authority can hold none of the three while challenges to it come to nothing, because those
 entitled to challenge can no longer do so (the notes below), or depend on it too much to act on what they find
 (the route [CASE-488](../cases.d/CASE-488.md) shows, as A reports it, with no evaluation biased).
-So whether the authority is answerable is judged by whether a challenge can still change anything.
+So whether the authority is answerable is judged by whether a warranted challenge can still get a consequential
+assessment, in TERM-130's sense, which is not a guarantee of success. Challenges that succeed are evidence of that
+capability, not its measure: an answerable authority rightly rejects an unwarranted challenge, and an
+unanswerable one may concede a point to quiet opposition.
 
 **What the controls show.** Together they mark an authority that has come to bear on how it is itself judged.
 That is warrant conversion ([TERM-262](../terms.d/TERM-262.md)), or in [CLAIM-1982](CLAIM-1982.md)'s terms the gaining of constitutional authority, and it
@@ -203,7 +210,8 @@ formulating an objection and sustaining it are the objector's, and an authorized
 the two are better read as two ways one thing is lost than as two criteria.
 
 That changes what the choice left to the owner is about. The statement need not add a criterion to cover
-capacity; it could still name it, so that a reader looks for both. [LEAD-488](../leads.d/LEAD-488.md)'s test is unaffected: whether
-capacity and the three controls come apart in practice is the same question on either reading.
+capacity; it could still name it, so that a reader looks for both. LEAD-488 still asks whether capacity
+and the three controls come apart in practice. What that would show changes: answerability lost by one route and
+not the other, no longer two criteria of health diverging.
 
 The wording is the assistant's (Claude, in this session), on the owner's question whether [TERM-126](../terms.d/TERM-126.md) had been missed.

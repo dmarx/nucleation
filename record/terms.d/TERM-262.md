@@ -32,7 +32,7 @@ summary: >-
   authorization" and A4's criterion 3, "recursive conversion", from the
   exchange "Academic Research on Prisons" (ChatGPT, 2026-12-08). The wording is the assistant's (Claude, in this session).
 ---
-<!-- pattern-ok-file: retired-citations TERM-261, CLAIM-1982, CLAIM-1933, THEORY-1927 — Proposed; the term that refines this one and the claims on conversion between kinds of authority -->
+<!-- pattern-ok-file: retired-citations TERM-261, CLAIM-1980, CLAIM-1982, CLAIM-1933, THEORY-1927 — Proposed; the term that refines this one and the claims on conversion between kinds of authority -->
 
 # TERM-262: warrant conversion
 
@@ -88,6 +88,7 @@ the adjudication of challenges against it, are signs of this conversion. [CLAIM-
 those who judge it". The scoring rule fits less well: an authority that sets the standard it is judged by need
 not touch the evidence or the judges. [CLAIM-1334](../claims.d/CLAIM-1334.md) treats it as an authority of its own, the authority to define
 success. Whether the definition should name the standard as a sixth object, or read "the evidence
-by which it is judged" as covering it, is open. The definition is unchanged.
+by which it is judged" as covering it, is open. CLAIM-1980 favours the second: its test "how it is judged to
+perform" takes in both, and splitting them would change which mechanisms it predicts can stand in for one another. The definition is unchanged.
 
 The wording is the assistant's (Claude, in this session).

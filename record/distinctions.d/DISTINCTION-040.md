@@ -28,7 +28,8 @@ criterion: >-
   includes relational adequacy).
 tells_apart: >-
   A cycle whose authority stays effectively answerable to its members
-  (TERM-126), so that their challenges to it have effect, while it
+  (TERM-126), so that their warranted challenges to it get a
+  consequential assessment, while it
   excludes or burdens outsiders whose standing it does not
   recognize: CLAIM-1942's cartel, with transparent internal relationships,
   reliable evaluations and productive cooperation. It is healthy in the
@@ -48,7 +49,7 @@ history:
   note: >-
     CLAIM-1943's "answerable" is now read as TERM-126's effective
     answerability, so the observation that tells the sides apart is whether
-    members' challenges have effect, no longer the absence of three controls.
+    members' warranted challenges get a consequential assessment, no longer the absence of three controls.
     The sides and the criterion are unchanged.
 tags:
 - ethics

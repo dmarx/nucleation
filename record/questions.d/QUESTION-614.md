@@ -44,7 +44,9 @@ possible:
   [CLAIM-1987](../claims.d/CLAIM-1987.md) in the incarceration case.
 - **It does not.** Answerability can grow with the conversion. Social
   Security builds its constituents' participation ([CASE-481](../cases.d/CASE-481.md)), and
-  [CLAIM-1943](../claims.d/CLAIM-1943.md) allows durable, concentrated authority that stays answerable.
+  CLAIM-1943 allows durable, concentrated authority that stays answerable.
+  Its party is the evaluators the authority derives from, so it bears here
+  only where they are also those whose purposes warrant the authority.
 
 ## What would count as an answer
 

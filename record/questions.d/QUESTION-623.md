@@ -46,7 +46,8 @@ catalogued before U5. The question has two parts:
 
 - [CLAIM-1943](../claims.d/CLAIM-1943.md) holds the two regimes: a cycle whose accumulated authority
   stays answerable to the evaluations it derives from, and one in which it
-  acquires control over them. It says what tells them apart, not how a
+  does not. Gaining control over them is one way to pass from the first to
+  the second, and need not by itself amount to it. It says what tells them apart, not how a
   cycle passes from one to the other.
 - [CLAIM-1942](../claims.d/CLAIM-1942.md) crosses the cycle's health with the justice of what it
   sustains, giving four regimes. A passage can therefore be between health
