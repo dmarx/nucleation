@@ -101,12 +101,12 @@ would be the evidence it lacks.
 ## What it does not say
 
 - That the capacity to contest is one of the three powers of answerability
-  A3 §5 attributes to CLAIM-1943 (who controls the criteria, the admission
+  A3 §5 attributes to [CLAIM-1943](CLAIM-1943.md) (who controls the criteria, the admission
   of rival evaluators and the adjudication of challenges). Those powers are
   [CLAIM-1933](CLAIM-1933.md)'s, and they concern control; this claim concerns capacity, and
   the exchange states no link between the two. The record does: losing the
   capacity to contest and losing control of the process are two ways
-  effective answerability (TERM-126) is lost (CLAIM-1943).
+  effective answerability ([TERM-126](../terms.d/TERM-126.md)) is lost ([CLAIM-1943](CLAIM-1943.md)).
 - That the loop is specific to private prisons, or that its operators
   intend it.
 - That lowered participation is the whole of the reduced capacity. A names

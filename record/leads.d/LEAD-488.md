@@ -68,8 +68,8 @@ It is Proposed because it rests on one literature, which A reports and no
 one has read. The note of 2026-12-08 on [CLAIM-1943](../claims.d/CLAIM-1943.md) sets beside it A's
 second criterion of a healthy cycle (what happens to the constituents'
 governing capabilities), from Campbell and Fox, and leaves to the owner
-whether that criterion joins CLAIM-1943's statement. Its note of 2027-01-01
-reads the criterion as part of effective answerability (TERM-126), so what
+whether that criterion joins [CLAIM-1943](../claims.d/CLAIM-1943.md)'s statement. Its note of 2027-01-01
+reads the criterion as part of effective answerability ([TERM-126](../terms.d/TERM-126.md)), so what
 is left is whether the statement should name it.
 
 Read in this order:
@@ -114,7 +114,7 @@ File a reading for each work read.
 - Campbell and Fox show capacity growing with the institution's
   responsiveness, and either without the other failing to sustain the loop:
   support for reading both as parts of the effective answerability
-  CLAIM-1943 asks for.
-- A capacity loss in a cycle whose authority gained none of CLAIM-1933's
+  [CLAIM-1943](../claims.d/CLAIM-1943.md) asks for.
+- A capacity loss in a cycle whose authority gained none of [CLAIM-1933](../claims.d/CLAIM-1933.md)'s
   three controls would show answerability lost through the constituents
-  alone, the route CLAIM-1943 says the controls miss.
+  alone, the route [CLAIM-1943](../claims.d/CLAIM-1943.md) says the controls miss.

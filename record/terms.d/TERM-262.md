@@ -88,7 +88,7 @@ the adjudication of challenges against it, are signs of this conversion. [CLAIM-
 those who judge it". The scoring rule fits less well: an authority that sets the standard it is judged by need
 not touch the evidence or the judges. [CLAIM-1334](../claims.d/CLAIM-1334.md) treats it as an authority of its own, the authority to define
 success. Whether the definition should name the standard as a sixth object, or read "the evidence
-by which it is judged" as covering it, is open. CLAIM-1980 favours the second: its test "how it is judged to
+by which it is judged" as covering it, is open. [CLAIM-1980](../claims.d/CLAIM-1980.md) favours the second: its test "how it is judged to
 perform" takes in both, and splitting them would change which mechanisms it predicts can stand in for one another. The definition is unchanged.
 
 The wording is the assistant's (Claude, in this session).

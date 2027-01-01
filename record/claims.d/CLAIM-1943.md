@@ -136,7 +136,7 @@ own ordinary complaints procedure under review. Held without answering for it, t
 entitled to challenge can no longer do so (the notes below), or depend on it too much to act on what they find
 (the route [CASE-488](../cases.d/CASE-488.md) shows, as A reports it, with no evaluation biased).
 So whether the authority is answerable is judged by whether a warranted challenge can still get a consequential
-assessment, in TERM-130's sense, which is not a guarantee of success. Challenges that succeed are evidence of that
+assessment, in [TERM-130](../terms.d/TERM-130.md)'s sense, which is not a guarantee of success. Challenges that succeed are evidence of that
 capability, not its measure: an answerable authority rightly rejects an unwarranted challenge, and an
 unanswerable one may concede a point to quiet opposition.
 
@@ -210,7 +210,7 @@ formulating an objection and sustaining it are the objector's, and an authorized
 the two are better read as two ways one thing is lost than as two criteria.
 
 That changes what the choice left to the owner is about. The statement need not add a criterion to cover
-capacity; it could still name it, so that a reader looks for both. LEAD-488 still asks whether capacity
+capacity; it could still name it, so that a reader looks for both. [LEAD-488](../leads.d/LEAD-488.md) still asks whether capacity
 and the three controls come apart in practice. What that would show changes: answerability lost by one route and
 not the other, no longer two criteria of health diverging.
 

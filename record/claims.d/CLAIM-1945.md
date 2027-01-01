@@ -88,6 +88,6 @@ to go, or a forum the organization does not control). Dependence of the kind tha
 dependence on terms the organization controls, which is the kind that removes alternatives. So where the first
 half holds because of controlled dependence, the second half tends to hold too. Where dependence is on terms the
 constituent shares control of, the inversion need not arise. Shared control is one way an
-organization can stay answerable to its constituents (TERM-126), not the same thing as answerability, and
-CLAIM-1943 concerns answerability to an authority's evaluators, who need not be those constituents. The derivation
+organization can stay answerable to its constituents ([TERM-126](../terms.d/TERM-126.md)), not the same thing as answerability, and
+[CLAIM-1943](CLAIM-1943.md) concerns answerability to an authority's evaluators, who need not be those constituents. The derivation
 is the filer's.

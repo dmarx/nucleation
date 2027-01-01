@@ -68,7 +68,7 @@ illustrates **[CLAIM-1943](../claims.d/CLAIM-1943.md)**: recursive conferral can
 which authority helps reproduce the conditions of its own warranted
 evaluation, and durability alone does not tell it from capture. A's
 criterion here, what happens to "the **governing capabilities of its
-constituents**", is part of CLAIM-1943's answerability as that claim now reads it: whether
+constituents**", is part of [CLAIM-1943](../claims.d/CLAIM-1943.md)'s answerability as that claim now reads it: whether
 challenges can become consequential depends on there being someone able to
 bring them (its notes of 2026-12-08 and 2027-01-01). The capabilities at
 stake are constitutional in [TERM-180](../terms.d/TERM-180.md)'s sense: taking part in determining

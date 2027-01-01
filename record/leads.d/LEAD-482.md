@@ -102,9 +102,9 @@ File a reading for each work read.
   contrast stands, and [TERM-261](../terms.d/TERM-261.md)'s second-order sense is shown to be what
   the model leaves out.
 - Dorfman and Harel's objection turns on answerability: say to whom. To
-  those who evaluate the contractor, it supports CLAIM-1943's criterion from
+  those who evaluate the contractor, it supports [CLAIM-1943](../claims.d/CLAIM-1943.md)'s criterion from
   a literature it did not come from. To the public in whose name it acts, it
-  bears on TERM-261's sense instead. If it
+  bears on [TERM-261](../terms.d/TERM-261.md)'s sense instead. If it
   turns on the source of authority alone, it is a rival account and may
   call for a claim of its own.
 - Crewe et al. or Dorfman and Harel 2016 showing better measured outcomes

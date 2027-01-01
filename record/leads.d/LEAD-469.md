@@ -66,10 +66,10 @@ against inevitability. For each case, say:
    - whether authority stayed effectively answerable ([TERM-126](../terms.d/TERM-126.md)) to those
      whose evaluations it derived from, [CLAIM-1943](../claims.d/CLAIM-1943.md)'s sense, judged by
      whether warranted challenges could get a consequential assessment
-     (TERM-130). Challenges that succeeded are evidence of this, not its
+     ([TERM-130](../terms.d/TERM-130.md)). Challenges that succeeded are evidence of this, not its
      measure;
    - whether it stayed so to those whose purposes warrant it, the party
-     TERM-261 and QUESTION-614 name. In a union or party the members may be
+     [TERM-261](../terms.d/TERM-261.md) and [QUESTION-614](../questions.d/QUESTION-614.md) name. In a union or party the members may be
      both; say so where they are, and score the two apart where they are not;
    - how far it came to control how it was judged ([TERM-262](../terms.d/TERM-262.md)), by
      [CLAIM-1933](../claims.d/CLAIM-1933.md)'s three controls (the scoring rule, the entry of
@@ -91,5 +91,5 @@ concentrated authority that stayed answerable would illustrate [CLAIM-1943](../c
   in shape that differ in entrenchment as they differ in answerability
   would support it.
 - Cases in which authority gained the controls and stayed answerable, or
-  did not, bear on whether conversion brings the loss (QUESTION-614), by
+  did not, bear on whether conversion brings the loss ([QUESTION-614](../questions.d/QUESTION-614.md)), by
   the score for those whose purposes warrant it, not the evaluators'.

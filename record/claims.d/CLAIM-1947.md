@@ -73,4 +73,4 @@ mechanism connecting epistemic reproduction to justice and authoritarian suscept
 A55 says these institutions are "imperfect realizations"; each also has incumbents (editors, senior scientists,
 maintainers) whose validation can gate advancement. The claim holds to the extent that their cycles are
 independent of the organizations they correct. That independence helps keep their own authority answerable
-(CLAIM-1943) but does not secure it: an institution can be independent of those it corrects and answer to no one.
+([CLAIM-1943](CLAIM-1943.md)) but does not secure it: an institution can be independent of those it corrects and answer to no one.
