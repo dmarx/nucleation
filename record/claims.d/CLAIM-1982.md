@@ -103,9 +103,11 @@ regime, not a demonstrated necessary or sufficient condition".
   authority to define success apart from the authority to pursue it bars
   a conversion from allocative into epistemic authority.
 - **[CLAIM-1943](CLAIM-1943.md)**: answerability tells a healthy endorsement cycle from a
-  captured one, operationalized by three powers (scoring rule, entry of
-  rivals, adjudication of challenges). All three are constitutional in
-  A's sense; [CLAIM-1943](CLAIM-1943.md) does not divide authority by kind.
+  captured one. Three controls (over the scoring rule, the entry of rivals
+  and the adjudication of challenges) are signs that an authority has come to
+  bear on how it is judged, not the measure of its answerability. All
+  three are constitutional in A's sense, so they mark the conversion this
+  claim is about; [CLAIM-1943](CLAIM-1943.md) does not divide authority by kind.
 - **[CLAIM-1903](CLAIM-1903.md)**: an institution supplying a governance capability should
   hold its functions (investigation, standard-setting, evaluation,
   delivery, adjudication, revision) apart. It divides by function, a
