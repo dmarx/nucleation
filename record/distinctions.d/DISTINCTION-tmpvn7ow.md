@@ -25,8 +25,9 @@ tells_apart: >-
   decline to explain to those it affects (CLAIM-749). Both are the exchange's
   sketches; the record has no documented case chosen to separate them.
 defeated_if: >-
-  A showing that an answer is owed for exactly the acts that lack adequate
-  reasons, or for exactly those that have them; or an account of adequate
+  An account on which an agent's owing an answer for an act consists in the
+  act's having, or lacking, adequate reasons, so that nothing about the
+  relation between agent and party is left to settle; or an account of adequate
   reasons on which an act counts as supported only if its agent owes, and
   could give, its reasons to those it affects.
 version: 1
