@@ -10,6 +10,7 @@ promote_when: >-
   agent generating goals from its experienced states does not, under
   matched experience.
 title: 'Autotelic agents stay near the goals their own experience affords, and internalizing language and culture can widen them'
+short_label: "Language widens AI goals"
 statement: >-
   Colas, Karch, Moulin-Frier and Oudeyer argue that autotelic agents,
   which build skill repertoires by generating and pursuing their own goals

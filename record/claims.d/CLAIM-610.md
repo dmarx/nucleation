@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp2ka9y
 title: 'Agency and autonomy organize the same unit'
+short_label: "Agency in the same unit"
 statement: >-
   If the record's hypotheses held, agency and autonomy would be further
   organizations of the same individuated unit: the relations deciding which

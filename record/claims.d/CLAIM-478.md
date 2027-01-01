@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmx2ql
 title: 'Rate differences make structure'
+short_label: "Rate gaps make structure"
 statement: >-
   Rate differences help make structure and not only mark it: where some
   degrees of freedom settle faster than others by more than the rates vary

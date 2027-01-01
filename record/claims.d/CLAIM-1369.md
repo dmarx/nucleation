@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6toz6
 title: 'Derived projections inflate retrieval prominence'
+short_label: "Views inflate prominence"
 statement: >-
   Generated projections multiply an entry's retrieval prominence without
   adding evidence: a search over a record and its generated views meets the

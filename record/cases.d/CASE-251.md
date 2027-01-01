@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp8rg2s
 title: 'Curation completeness study'
+short_label: "Curation completeness"
 statement: >-
   A proposed study of curation completeness: an agent given a source and the
   record as it stood before a filing produces the filing's accounting,

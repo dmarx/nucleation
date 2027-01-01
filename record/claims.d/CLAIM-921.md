@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9mpn0
 title: 'Use-following budgets can lose a capability'
+short_label: "Use budgets lose skills"
 statement: >-
   Where competence decays without funded maintenance and a capability is
   committed only when competent enough, a budget that follows observed use

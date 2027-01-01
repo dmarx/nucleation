@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpp0chc
 title: 'Justificatory stewardship'
+short_label: "Stewardship of reasons"
 statement: >-
   justificatory stewardship, of an agent acting within a practice whose
   responsibilities are distributed among agents and over time: taking
@@ -78,9 +79,10 @@ could access its justification."
 
 "The fourth does not follow automatically from the first three." A4 §1
 had drawn the same four as duties, the fourth "Duty to sustain
-justifiability". Answerability is [TERM-126](TERM-126.md) in the record; the forward
-sense of it this term leans on is [TERM-216](TERM-216.md). No DISTINCTION binds them
-yet.
+justifiability". The first is justifiability ([TERM-273](TERM-273.md)), a property of the
+action. Answerability is [TERM-126](TERM-126.md) in the record; the forward
+sense of it this term leans on is [TERM-216](TERM-216.md). [DISTINCTION-042](../distinctions.d/DISTINCTION-042.md)
+holds the first two apart. No DISTINCTION binds the others yet.
 
 ## What would settle it
 

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdrkvl
 title: 'Slowed operation: easier pushed, slower governed'
+short_label: "Slow groups resist rules"
 statement: >-
   Where an organization's operation relaxes at rate γ toward a governed
   configuration h(θ) and can also be pushed directly, ẋ = −γ(x − h(θ)) + bu,

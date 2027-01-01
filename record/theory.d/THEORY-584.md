@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmfcjz
 title: 'Fidelity is minimized Bhattacharyya overlap'
+short_label: "Fidelity as min overlap"
 statement: >-
   The quantum fidelity tr√(ρ1^{1/2}ρ0ρ1^{1/2}) is exactly the classical
   Bhattacharyya overlap of the two states' outcome distributions minimized

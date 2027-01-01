@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpda363
 title: 'SPRT saves about half of fixed-sample size'
+short_label: "SPRT halves sample size"
 statement: >-
   For independent identically distributed observations, and neglecting how
   far the log-likelihood-ratio walk overshoots its boundaries, Wald's

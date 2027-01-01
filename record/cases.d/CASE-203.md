@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp4op8y
 title: 'US fire reporting of cancelled dispatches'
+short_label: "Cancelled dispatches"
 statement: >-
   The U.S. fire incident reporting guidance on cancelled dispatches, 2023:
   units assigned, arrived and turned back are recorded, while a call a

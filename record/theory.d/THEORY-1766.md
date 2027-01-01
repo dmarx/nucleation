@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphkpxr
 title: 'A programme statement with no findings'
+short_label: "SAIL-ON: no findings"
 statement: >-
   None recommended: the work is a programme statement with no findings
 version: 1

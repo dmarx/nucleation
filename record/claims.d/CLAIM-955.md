@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvn59f
 title: 'Fit and stability favour exposure-made clusters'
+short_label: "Fit can't warrant genres"
 statement: >-
   Fit to engagement data and stability over time favour clusters that
   exposure made, and classes a platform uses, over genres that exist in

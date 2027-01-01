@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk30id
 title: 'Integration need not increase a member''s vulnerability'
+short_label: "Integration isn't risk"
 statement: >-
   Becoming part of a more integrated whole does not by itself make a
   member more vulnerable: vulnerability in Fineman's sense is universal

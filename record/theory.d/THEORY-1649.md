@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp0xlx0
 title: 'Informed consent is a resilient core plus a rim'
+short_label: "Consent's core and rim"
 statement: >-
   Eyal (2011/2025) surveys the justifications of informed consent —
   protection, autonomy, abuse-prevention, trust, self-ownership,

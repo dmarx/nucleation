@@ -9,6 +9,7 @@ promote_when: >-
   finite uniform tree showing a power-law window with that exponent ending
   in exponential decay.
 title: 'Ultrametric diffusion decays as a power law'
+short_label: "Power-law tree diffusion"
 statement: >-
   Bachas and Huberman show that a random walk among the leaves of an
   ultrametric tree, with rates set by the height of the common ancestor,
@@ -17,11 +18,16 @@ statement: >-
   factor g per level the autocorrelation decays as a power of time with
   exponent ln b/(ln(1/g) − ln b) when gb < 1, while on any finite tree it
   ends in exponential decay
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - complex-systems
 - probabilistic-modeling
@@ -30,10 +36,9 @@ date: '2026-11-21'
 source:
 - LIT-2950
 summary: >-
-  Ultradiffusion, read as the stand-in for Ogielski and Stein. It is what
-  a tree of rate differences ([CLAIM-780](../claims.d/CLAIM-780.md)'s limit) looks like from one
-  state over time: a power law, not an exponential. Proposed until its
-  promote_when is met.
+  Ultradiffusion, read as the stand-in for Ogielski and Stein. It is what a
+  tree of rate differences ([CLAIM-780](../claims.d/CLAIM-780.md)'s limit)
+  looks like from one state over time: a power law, not an exponential.
 ---
 
 # THEORY-2141: Ultrametric diffusion decays as a power law

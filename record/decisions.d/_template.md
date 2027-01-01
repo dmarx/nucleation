@@ -36,6 +36,11 @@ title: Decision, stated as the thing you did
 # superseded by a new one, not edited. Bump it when the same choice is restated
 # more broadly — scope widened, wording generalized — and say what changed in a
 # `history:` entry. Shown in the index only when it is not 1.
+# REQUIRED. What the graph on a document's page calls this one, 24 characters
+# at most: the only text under its dot, so it must say the subject on its own
+# and tell it from the documents linked to it. BRIEF-032 says how to write one.
+short_label: ''
+
 version: 1
 
 # Browsing categories, pushed down onto the decision itself. One is normal; more

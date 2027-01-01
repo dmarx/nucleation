@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpx1g4r
 status: Active
 title: 'Four distinct judgments about an authority'
+short_label: "Four tests of authority"
 statement: >-
   Four judgments about an authority are distinct: the warrant of the
   obligations it is to serve, its jurisdiction over the matter, its

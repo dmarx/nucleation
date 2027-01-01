@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmpyfboy
 title: "The governance-of-becoming stretch, 2026-11-24 to 2026-11-25: an exchange filed, a manuscript series drafted, reviewed, refreshed and rewritten, and two recomputation passes; what went right was independent review, joins testing, fact-checking and reruns by readers who did no drafting, each of which found real errors, and what went wrong was a search for work already done that missed held results three times, joins filed as notes before they were tested, drafts written as audits of the record rather than as manuscripts, and steps held for the owner that the owner did not mean to hold"
+short_label: "Becoming series drafted"
 tags:
 - record
 date: '2026-11-25'

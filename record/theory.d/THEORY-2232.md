@@ -12,6 +12,7 @@ promote_when: >-
   circle structure across the genus. Whether the pattern is nonadaptive
   is the authors' reading, outside this title.
 title: 'Hodgkinia split differently in each cicada'
+short_label: "Hodgkinia splits vary"
 statement: >-
   Campbell and colleagues report that in every periodical cicada species
   Hodgkinia exists as a complex of at least twenty circular molecules, with

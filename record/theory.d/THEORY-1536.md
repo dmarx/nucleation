@@ -12,6 +12,7 @@ promote_when: >-
   whose weaning failed is read that finds about half still on invasive
   ventilation at one year.
 title: 'Weaning splits into simple, difficult, prolonged'
+short_label: "Ventilator weaning types"
 statement: >-
   Readiness to come off invasive ventilation is tested by withdrawing
   support for a spontaneous breathing trial of 30 to 120 minutes, since

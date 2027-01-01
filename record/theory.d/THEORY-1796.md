@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmptc3ih
 title: 'Autonomic elements run on human-set policy'
+short_label: "Autonomy on human policy"
 statement: >-
   Kephart and Chess (2003) propose that self-managing computing systems be
   built as collections of autonomic elements, each an autonomic manager that

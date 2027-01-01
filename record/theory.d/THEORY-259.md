@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpetzzi
 title: 'Ideal MDL and MAP agree when data are random'
+short_label: "When MDL and MAP agree"
 statement: >-
   For a recursive family of likelihoods and the universal prior, the
   Bayesian two-part code length −log Pr(D|H) − log m(H) equals the ideal-MDL

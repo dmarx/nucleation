@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4qs11
 title: 'Affective integration may help individuate a composite agent'
+short_label: "Affect forms composites"
 statement: >-
   The affective integration of interacting perspectives may take part in
   constituting the composite agent and not only in regulating one already

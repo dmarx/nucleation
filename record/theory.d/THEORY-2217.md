@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp4gziy
 title: 'Recommenders inflate confidence via fluency'
+short_label: "Feeds inflate confidence"
 statement: >-
   Dorsch, Coeckelbergh and Vierkant (2026) argue, as an untested mechanism,
   that engagement-optimizing recommender systems threaten deliberative

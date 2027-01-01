@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3bqph
 title: 'A bound on adaptive exposure fixes the finest improvement a benchmark can certify'
+short_label: "Reuse limits benchmarks"
 statement: >-
   If an adaptively selected statistic, bounded in [0, 1], has at most k
   bits of max-information about an i.i.d. evaluation sample of n points,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpijy6i
 title: 'Transfer entropy is not information flow'
+short_label: "TE misattributes flow"
 statement: >-
   Transfer entropy is not a measure of information flow, if flow means
   information in the target attributable solely to the source's past: as a

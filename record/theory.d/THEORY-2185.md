@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8sxta
 title: 'Neural collapse hides fine-class sub-clusters'
+short_label: "Collapse keeps subgroups"
 statement: >-
   Yang, Steinhardt and Hu find that ResNet-18 trained on CIFAR-10 with
   labels merged into five two-class super-classes meets neural collapse on

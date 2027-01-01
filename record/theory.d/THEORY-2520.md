@@ -9,6 +9,7 @@ promote_when: >-
   and is one mechanism that yields many kinds of learning. Whether the
   account is right is not asserted.
 title: 'Chunking, which stores the result of each resolved impasse as a production, is a general learning mechanism'
+short_label: "Chunking learns broadly"
 statement: >-
   Laird, Rosenbloom and Newell propose that Soar learns by chunking:
   when problem solving in a subgoal resolves an impasse, a production is

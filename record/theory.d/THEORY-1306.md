@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4nt8x
 title: 'Organizational levels split by rate asymmetry'
+short_label: "Levels split by rate"
 statement: >-
   Juarrero, restating the hierarchy theory of Salthe, Allen and Starr, and
   Allen, O'Neill and Hoekstra, holds that boundaries between levels of

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvd640
 title: 'Existential risk estimates have moved little'
+short_label: "Existential risk update"
 statement: >-
   Ord reports that since The Precipice existential risk from climate change
   has fallen, risk from nuclear war has risen, and risk from pandemics and

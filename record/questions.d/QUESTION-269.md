@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpds4rq
 title: 'Does the potential account of valence need the will-organization''s other relations, accessibility, jurisdiction, suspension and transformation, beside the priority, persistence and resumption it reads off which side wins, and does a system''s valence change when one of them changes and the record of wins does not?'
+short_label: "Is valence just winning?"
 version: 1
 tags:
 - emotion-and-affect

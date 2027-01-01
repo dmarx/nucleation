@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfaknx
 title: 'Topos quantum logic is Heyting, not orthomodular'
+short_label: "Topos logic is Heyting"
 statement: >-
   In the topos programme quantum propositions form a distributive Heyting
   algebra, not an orthocomplemented lattice, and its negation is a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4q7ea
 title: Intelligence on this account is relative to a trajectory
+short_label: "Intelligence is relative"
 statement: >-
   If intelligence is a low-error model of how an inquiry's question
   distribution moves, and the region that distribution can occupy is

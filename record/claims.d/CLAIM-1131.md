@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmplgnjf
 title: 'A demand specification is not a regulation'
+short_label: "Demand isn't regulation"
 statement: >-
   A demand specification is not a regulation: regulations are constraints on
   conduct meant to induce constraints on outcomes, and a regime succeeds

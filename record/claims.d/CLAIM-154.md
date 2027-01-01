@@ -2,6 +2,7 @@
 number: 154
 status: Active
 title: 'Reify when effect-to-noise beats Occam cost'
+short_label: "Reify above Occam cost"
 statement: >-
   A candidate structure is worth naming as a unit when its effect-to-noise
   ratio outruns the Occam cost of keeping it: reify when d'² exceeds the log

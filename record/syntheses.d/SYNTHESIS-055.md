@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmptxoa2
 title: 'Competence fixes a world model, not a mechanism'
+short_label: "World-model ascription"
 statement: >-
   Competent behaviour across a family of goals fixes the world model an
   observer must ascribe without identifying any mechanism inside the agent,

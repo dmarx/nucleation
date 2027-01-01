@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpazqjk
 title: 'The label confirmed by resistance'
+short_label: "Label confirmed by anger"
 statement: >-
   The label confirmed by resistance: a critic calls someone hostile, the
   person answers the characterization angrily, and the critic cites the

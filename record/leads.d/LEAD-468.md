@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpj01op
 title: 'Characterize the memory a correction-safe condensation needs as a function of its declared correction family and correction budget, beyond the threshold class'
+short_label: "Bound correctable memory"
 version: 1
 stage: idea
 delegation: agent

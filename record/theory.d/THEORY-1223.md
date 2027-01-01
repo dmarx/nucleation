@@ -16,6 +16,7 @@ promote_when: >-
   the organelle's absence turn up once the hypothetical proteins are
   characterized.
 title: 'Monocercomonoides lost mitochondria in steps'
+short_label: "Stepwise organelle loss"
 statement: >-
   Monocercomonoides exilis lost its mitochondrion only after the organelle's
   essential functions had been removed in steps, Fe–S cluster assembly to a

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppeear
 title: 'Stabilizing identity always costs adaptability'
+short_label: "Identity slows change"
 statement: >-
   Stabilizing an organization's identity always makes some later demanded
   change slower or costlier, so identity stabilization and adaptability

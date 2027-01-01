@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpm2589
 title: 'Agent factorizations differ only in grain'
+short_label: "Agent splits always nest"
 statement: >-
   At a fixed level and target the self-consistent factorizations into agents
   form a nested hierarchy of coarsenings of a unique finest partition: two

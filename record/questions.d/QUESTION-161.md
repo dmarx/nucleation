@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpfmvmj
 title: "Do trained language models learn in context by implicit Bayesian inference over a latent concept: do their in-context predictions track the posterior predictive of a latent-concept mixture fitted to their pretraining data, or carry a readable posterior that concentrates as the theorems say?"
+short_label: "Is ICL Bayesian in LLMs?"
 version: 1
 tags:
 - learning-theory

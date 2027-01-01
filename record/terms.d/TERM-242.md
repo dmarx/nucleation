@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpsih6i
 title: 'developmental preconditioning'
+short_label: "Preconditioning learning"
 statement: >-
   developmental preconditioning: the acquisition of retained organization
   that improves the cost, reliability or reach of later acquisitions, by

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpo4zca
 title: 'Meaningful control needs tracking and tracing'
+short_label: "Control: track and trace"
 statement: >-
   Santoni de Sio and van den Hoven argue that an autonomous system is under
   meaningful human control only if it tracks the relevant moral reasons of

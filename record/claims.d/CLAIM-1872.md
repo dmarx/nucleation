@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp42j84
 title: "Influence that bypasses a community's curatorial relations can disindividuate it as an agent while leaving its members in place"
+short_label: "Targeting unmakes groups"
 statement: >-
   If distributed curation is partly constitutive of a collective agent,
   then influence that reaches its members while circumventing their

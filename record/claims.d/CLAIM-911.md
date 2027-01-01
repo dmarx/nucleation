@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn0ocj
 title: 'Status reasons explain the allocation of powers'
+short_label: "Status explains powers"
 statement: >-
   Alternative reading (b) of the discriminating variants: where what a
   power's holder would do is fixed and known, an arrangement in which the

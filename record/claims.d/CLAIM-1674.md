@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbqq0r
 title: 'Answerability can enable conduct as well as correct violations'
+short_label: "Answerability can enable"
 statement: >-
   Second-order answerability has two forms: corrective, maintaining the
   conditions under which violations can be identified and remedied, and

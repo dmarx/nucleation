@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmphiinp
 title: 'Does the rate-distortion function of an optimisation trajectory given its sample, with the coupling coefficient M bounded or estimated and the 4Lε term kept, account for the generalisation of trained networks?'
+short_label: "Trajectory bound enough?"
 version: 1
 tags:
 - learning-theory

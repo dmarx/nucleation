@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplkq92
 title: "How is the joint inquiry frontier indexed by the contractual ecology among an organization's processes to be defined, and can changing the contracts alone, with every process's own capabilities held fixed, change which question–answer pairs the organization can bring about?"
+short_label: "Contracts shape inquiry?"
 version: 1
 tags:
 - epistemology

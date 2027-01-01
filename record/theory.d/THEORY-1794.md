@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsx3qh
 title: 'Agents rarely improve how models learn'
+short_label: "LLMs weak on AI research"
 statement: >-
   Chi et al. (2026) report that on AI4AI-Bench, ten frozen research
   repositories whose training algorithm an agent may rewrite in four hours

@@ -15,6 +15,7 @@ promote_when: >-
   field identification of fairy circles with hybrid states, which the
   title attributes to the authors.
 title: 'Climate pulses birth and kill fairy circles'
+short_label: "Fairy circles by pulses"
 statement: >-
   On Zelnik, Meron and Bel, in a soil-water–biomass model fitted to Namibian
   fairy-circle grassland the rainfall range where uniform grass and a

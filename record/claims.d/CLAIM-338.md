@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpj10k0
 title: 'Authority plays active inference''s selectivity'
+short_label: "Authority as selectivity"
 statement: >-
   The selectivity active inference gives action, sampling what one expects
   to experience, is played in the coupled meaning–authority model by the

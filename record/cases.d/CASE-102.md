@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpljl7c
 title: 'A college program''s lasting strength or weakness'
+short_label: "College sports program"
 statement: >-
   A college program stays good, or bad, at a sport for decades while its
   whole roster turns over every four or five years

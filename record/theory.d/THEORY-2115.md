@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmplxowv
 title: 'Consciousness theories are meat-neutral'
+short_label: "Meat-neutral theories"
 statement: >-
   Block argues that because we can attribute consciousness to other systems
   only by extrapolating from ourselves, and our consciousness may depend on

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4p426
 title: 'Under what structural conditions does one organization of distinctions confer a resource advantage over others that are equally sufficient for the same task and budget?'
+short_label: "Which distinctions pay?"
 version: 1
 tags:
 - learning-theory

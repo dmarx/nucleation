@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj7zc1
 title: 'Linear connectivity implies feature linearity'
+short_label: "Feature linearity in LMC"
 statement: >-
   In image classifiers, between two networks linearly connected by spawning
   from a shared checkpoint or by permutation alignment (MLPs, and VGG-16,

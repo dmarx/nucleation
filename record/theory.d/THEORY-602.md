@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpotoox
 title: 'Coding theorems, not axioms, justify entropy'
+short_label: "Coding justifies entropy"
 statement: >-
   An ergodic source's entropy is the least average rate at which it can be
   encoded, a noisy channel has a capacity below which any rate can be sent

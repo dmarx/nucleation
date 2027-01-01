@@ -9,6 +9,7 @@ promote_when: >-
   positioning errors of the stated size with one actuator and feed-forward
   control, as titled.
 title: 'Compliant underactuated hand grasps open-loop'
+short_label: "Compliant hand grasps"
 statement: >-
   Dollar and Howe report that a four-fingered hand with compliant polymer
   joints and an adaptive tendon transmission, driven by one actuator under

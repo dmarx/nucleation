@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpuy2yw
 title: 'governance of susceptibility'
+short_label: "Governing susceptibility"
 statement: >-
   governance of susceptibility: the allocation and constraint of the
   authority to establish, maintain and revise the mechanisms through which

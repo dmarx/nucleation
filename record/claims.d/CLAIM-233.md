@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphn6za
 title: 'Defeat tests ignore rivals that predict the same'
+short_label: "Fidelity rivals untested"
 statement: >-
   The central theses' defeat conditions pit them only against embedding,
   propositional or surface similarity, and two rivals the record holds,

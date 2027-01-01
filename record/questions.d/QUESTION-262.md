@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp29kxz
 title: 'When cooperation across a relation''s prevailing perspective changes how one party takes the other, does it change only the state of that party''s interpretive organization or also its coupling, how far outcomes may revise the governing interpretation, and can taking part be told experimentally from receiving information of equal favourable content?'
+short_label: "Joint work shifts views?"
 version: 4
 history:
 - version: 4

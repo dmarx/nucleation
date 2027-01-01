@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6e1nh
 title: 'Which predictive and causal query capabilities are implied by competence across specified goal families, which are available to the agent under its actual resource constraints, and which require distinct internal modeling mechanisms; and under what conditions can those mechanisms and capabilities be maintained, revised or reconstructed endogenously?'
+short_label: "World model from skill?"
 version: 1
 tags:
 - agency

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbr0mt
 title: 'Symmetry is invariance; Noether is the point'
+short_label: "Symmetry is invariance"
 statement: >-
   Symmetry is a kind of invariance, and Noether's theorem is the point:
   invariance under transformation yields conservation

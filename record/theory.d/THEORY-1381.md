@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp960op
 title: 'Degree-4 vertices have two closed-form modes'
+short_label: "Degree-4 folding modes"
 statement: >-
   Foschi, Hull and Ku give closed-form equations in the tangents of half the
   folding angles, one for opposite and one for adjacent folding angles, that

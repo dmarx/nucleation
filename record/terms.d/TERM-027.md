@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpranvj
 title: 'cultural attractor'
+short_label: "Cultural attractor"
 version: 1
 tags:
 - philosophy-of-language

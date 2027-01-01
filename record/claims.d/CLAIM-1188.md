@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpx030o
 title: 'Governance as co-developing inquiry and response'
+short_label: "Governance as inquiry"
 statement: >-
   Regulation governs the evolving relationship between the demands an
   industrial ecology can recognize and formulate and the responses it can

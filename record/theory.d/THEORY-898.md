@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2890h
 title: 'Locals ignored launches, feared a malfunction'
+short_label: "Routine launches ignored"
 statement: >-
   In Gangneung, South Korea, in 2022, people the authors observed by chance
   in beach-front cafés outwardly ignored routine retaliatory missile

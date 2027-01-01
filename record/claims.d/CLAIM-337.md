@@ -18,6 +18,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp9cjyo
 title: 'Active inference already runs an inner loop'
+short_label: "Inference has inner loop"
 statement: >-
   Active inference already runs an internal loop: mental action selects
   among higher-level cognitive states and sets the precision of lower-level

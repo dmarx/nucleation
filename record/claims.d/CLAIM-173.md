@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmpw0mrc
 title: 'Coupling is not constitution'
+short_label: "Coupling vs constitution"
 statement: >-
   The threshold criterion measures coupling strength, and coupling is not
   constitution: a metronome driving a musician, or a nerve driving a muscle,

@@ -9,6 +9,7 @@ promote_when: >-
   attribute the gap to distribution shift rather than adaptive
   overfitting. Whether the account is right is not asserted.
 title: 'On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting'
+short_label: "New test sets keep ranks"
 statement: >-
   Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10
   and ImageNet by following the original data-collection procedures
@@ -19,7 +20,7 @@ statement: >-
   mostly transferred; they attribute the drop mainly to the new sets'
   slightly harder distribution, finding no adaptivity gap growing from
   years of reuse, without excluding a roughly constant one
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-08'
@@ -28,6 +29,11 @@ history:
     statement is corrected: the authors' attribution stated as theirs:
     the distribution gap the primary reason, a constant adaptivity drop
     not excluded (NOTE-2532, p. 11; CASE-475).
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2532), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - learning-theory
 - mathematical-statistics
@@ -38,15 +44,12 @@ corroborates:
 - CLAIM-1801
 summary: >-
   Recht and colleagues, do ImageNet classifiers generalize to ImageNet?
-  (2019). The account the record expects to draw from the work, attributed
+  (2019). The account the record expected to draw from the work, attributed
   at the owner's direction of 2026-12-04 ("file anticipated readings from
-  here forward. register the LITs deferred."). It is stated from the
-  assistant's prior knowledge of the work. The work is unread, so the
-  statement is unverified until read, and the record may build on it
-  meanwhile: a claim resting on it carries its Proposed standing, and is a
-  reason to read the work sooner (the owner, 2026-12-02). The wording is
-  the assistant's (Claude, in this session); adopting it is the owner's
-  call.
+  here forward. register the LITs deferred."). It was first stated from the
+  assistant's prior knowledge, before the work was read; the reading of
+  2026-12-08 ([NOTE-2532](../notes.d/NOTE-2532.md)) confirms it with corrections, which the statement
+  carries. The wording is the assistant's (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations THEORY-2619, ARG-306 — Proposed, Rejected or new; entries the readings run of 2026-12-08 cites -->
 <!-- pattern-ok-file: retired-citations CLAIM-1749, CLAIM-1801 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -59,8 +62,8 @@ Recht and colleagues, do ImageNet classifiers generalize to ImageNet? (2019).
 
 Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10 and ImageNet by following the original data-collection procedures and evaluated many published models on them; accuracy fell by several to more than ten percentage points, yet the models' order was largely kept and accuracy on the new sets was close to a linear function of accuracy on the old, so gains on the original test sets mostly transferred; they attribute the drop to the new sets' slightly harder distribution rather than to adaptive overfitting from years of reuse.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2532](../notes.d/NOTE-2532.md).
 
 ## Bearing on the record
 

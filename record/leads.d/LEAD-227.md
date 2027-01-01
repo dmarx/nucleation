@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmponn7c
 title: 'Compare collaborators working across sessions from a shared transcript, shared searchable documents and a governed record, measuring stability, synchronization, belief convergence, retained plurality, governance overhead, experienced flow and corrective capacity separately'
+short_label: "Compare shared records"
 version: 2
 history:
 - version: 2

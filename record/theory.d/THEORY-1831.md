@@ -14,6 +14,7 @@ promote_when: >-
   to have been run, or either mechanism to be shown to operate in a real
   dryland.
 title: 'Vegetation patterns don''t say how collapse comes'
+short_label: "Plant patterns ambiguous"
 statement: >-
   On Martinez-Garcia and colleagues, dryland vegetation models in which
   plants only compete over a finite range, and models in which they

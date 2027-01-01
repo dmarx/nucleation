@@ -18,6 +18,7 @@ promote_when: >-
   endomorphism generates a free internal monad by reflexive–transitive
   closure (Proposition 37, Corollary 38).
 title: 'Profunctor endomorphisms generate free monads'
+short_label: "Free profunctor monads"
 statement: >-
   Every endomorphism in Marsden and Zwart's categories of quantale-enriched
   profunctors generates a free internal monad, its reflexive–transitive

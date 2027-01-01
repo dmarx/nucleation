@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkjv7u
 title: 'Three-condition test for dominating dependence'
+short_label: "Domination's three marks"
 statement: >-
   A dependence becomes presumptively dominating by those who control it when
   three conditions coincide: participation in an important sphere of life

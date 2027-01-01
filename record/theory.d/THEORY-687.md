@@ -15,6 +15,7 @@ promote_when: >-
   assume the identity of indiscernibles in another form. More examples of
   dualities, or more ways of reading one, cannot settle it.
 title: 'Naive duals need metaphysics to pick a world'
+short_label: "Duals need metaphysics"
 statement: >-
   For empirically equivalent dual theories read naively, adding the common
   core as a candidate world does not break the underdetermination, and

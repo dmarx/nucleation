@@ -11,6 +11,7 @@ promote_when: >-
   the strong-coupling phase; χ = 2 − z from the tilt symmetry; and
   χ ≈ 0.387 in d = 2.
 title: 'KPZ exponents depend on dimension'
+short_label: "KPZ varies by dimension"
 statement: >-
   Le Doussal's retrospective holds that for d > 2 the KPZ coupling has an
   intermediate fixed point separating a weak-noise phase where the

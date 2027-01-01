@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpewm5i
 title: 'Short correlation is not near-decomposability'
+short_label: "Uncorrelated ≠ decoupled"
 statement: >-
   Decay of correlation between blocks is not weak interaction between them,
   so a finite correlation length does not make a system nearly decomposable

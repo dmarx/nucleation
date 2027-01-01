@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphtb8j
 title: 'Residual control acts ex ante, through anticipated bargaining'
+short_label: "Control rights act early"
 statement: >-
   In the incomplete-contracts account, the allocation of residual control
   rights has its effect before any uncovered contingency arises and

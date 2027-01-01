@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp8w5n1
 title: 'Train on synthetic data with a known tree and spectral strength per level varied independently of the tree, and map when acquisition is coarse-first, fine-first, simultaneous or mixed'
+short_label: "Train on a known tree"
 version: 3
 history:
 - version: 2

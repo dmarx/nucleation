@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxcaq5
 title: 'Change a structural variable in a community or a multi-session argument with members'' reasoning held fixed, as the anchoring-rate test proposes'
+short_label: "Vary community structure"
 version: 2
 history:
 - version: 2

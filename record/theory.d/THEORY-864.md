@@ -14,6 +14,7 @@ promote_when: >-
   human testimony, so that amplification works, if at all, only through
   hearers' existing prejudice. More conceptual analyses cannot settle it.
 title: 'AI testimonial injustice via credibility excess'
+short_label: "AI credibility excess"
 statement: >-
   When a generative model reproduces a prejudiced narrative learned from its
   training data, the resulting testimonial injustice runs through a

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpz8i47
 title: 'fidelity (distortion profile)'
+short_label: "Fidelity (profile)"
 statement: >-
   fidelity, as a profile of directed distortions compared component by
   component

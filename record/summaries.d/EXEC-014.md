@@ -4,6 +4,7 @@ status: Current
 formerly:
 - EXEC-tmpfmxfc
 title: 'Wholes, parts and dependence'
+short_label: "Wholes and dependence"
 version: 3
 date: '2026-12-02'
 history:

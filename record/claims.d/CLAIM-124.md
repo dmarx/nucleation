@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpzxah5
 title: 'Translation transports local constraint structures'
+short_label: "Constraint transport"
 statement: >-
   Communicative objects are characterized through overlapping constraints on
   observables at partially ordered levels; translation transports these

@@ -6,6 +6,7 @@ formerly:
 title: 'When a system names a category, which criterion is it meeting: that the
   data supports the distinction, that a deadline forces it, or that it survives
   refinement and compression, and do the three ever pick the same categories?'
+short_label: "When to name a category?"
 version: 2
 history:
 - version: 2

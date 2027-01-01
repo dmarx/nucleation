@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpth0ig
 title: 'Compare how readily targeted and publicly observable campaigns of equal reach are detected and corrected'
+short_label: "Compare scrutiny of ads"
 version: 1
 stage: idea
 method:

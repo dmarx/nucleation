@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpfk3w1
 title: 'Shared affect can outlast a withdrawn hub past a coupling threshold, and persistence does not show a collective'
+short_label: "Affect outlasts its hub"
 statement: >-
   In A22's model of three communities driven by a common hub and coupled
   to one another, a_i(t+1) = tanh(0.8 a_i + (k/2)Σ_{j≠i} a_j + b h(t)), the

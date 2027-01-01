@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpapplq
 title: 'Governing the conditions under which an influence becomes effective differs from resisting each of its occurrences, and in a model where control gain is acquired the investment pays when its cost and upkeep are below the saved per-encounter cost'
+short_label: "Restraint vs self-rule"
 statement: >-
   Repeatedly resisting an influence and reorganizing the conditions under
   which it becomes effective are different achievements of self-

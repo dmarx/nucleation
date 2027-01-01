@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp4qgbo
 title: 'Memoryless collaboration loses the argument'
+short_label: "Arguments lose identity"
 statement: >-
   In the record's exchanges with collaborators who keep no memory, the
   argument repeatedly loses identity: concepts are redefined silently,

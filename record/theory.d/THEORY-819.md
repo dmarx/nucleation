@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgukcy
 title: 'Wiener projection removes Mori–Zwanzig memory'
+short_label: "Memory-free Mori–Zwanzig"
 statement: >-
   For an invertible map with an invariant measure, projecting onto the
   closed span of the whole past of chosen functions of the resolved

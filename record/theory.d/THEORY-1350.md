@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzxpp8
 title: 'Post-training conditions a persona posterior'
+short_label: "Persona as posterior"
 statement: >-
   The Persona Selection Model holds that pre-training gives a language model
   a distribution over personas, that post-training updates it into a

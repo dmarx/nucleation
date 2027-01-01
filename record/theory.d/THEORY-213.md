@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppei8o
 title: 'Weight decay puts minima on mirror subspaces'
+short_label: "Weight decay to symmetry"
 statement: >-
   Every mirror symmetry of a network's per-sample loss makes its symmetric
   subspace invariant under gradient descent and SGD, and when the loss's

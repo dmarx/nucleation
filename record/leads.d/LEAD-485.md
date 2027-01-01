@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpissgu
 title: 'Read Mukherjee and the Inspector General''s review of contract prisons for who records the conduct that lengthens a per-diem stay'
+short_label: "Read on per-diem prisons"
 version: 1
 stage: specified
 delegation: agent

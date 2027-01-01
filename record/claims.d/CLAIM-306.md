@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmp3ejtf
 title: '"If I can''t find it, it isn''t there"'
+short_label: "Unfound-as-absent rule"
 statement: >-
   Under a deadline, search can establish presence by finding one item but
   absence only by exhausting the collection, so "If I can't find it, it

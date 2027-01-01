@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgypur
 title: 'Defences against manipulation are mostly load interventions'
+short_label: "Easing load blocks sway"
 statement: >-
   If much manipulative influence depends on the target's shortage of
   capacity (CLAIM-1358), defences against it work by restoring capacity at

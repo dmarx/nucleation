@@ -12,6 +12,7 @@ promote_when: >-
   nonadaptive and irreversible, is not part of this title and cannot
   promote or refute it.
 title: 'Hodgkinia split six times in Tettigades'
+short_label: "Hodgkinia's six splits"
 statement: >-
   Łukasik and colleagues report that in the cicada genus Tettigades a single
   ancestral Hodgkinia lineage has split at least six independent times in

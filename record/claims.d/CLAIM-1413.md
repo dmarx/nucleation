@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpi0oub
 title: "In Lewin's sense, valence is an outcome's pull"
+short_label: "Lewin's valence as pull"
 statement: >-
   "Valence toward indecision" uses valence in Lewin's sense, the directed
   pull an outcome exerts on a system's movement, and not in TERM-076's,

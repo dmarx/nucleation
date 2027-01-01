@@ -23,6 +23,7 @@ promote_when: >-
   meta-analyses cannot settle it, because both accounts were fitted to
   the same patterns.
 title: 'Control lowers motivation; competence info raises'
+short_label: "Control saps motivation"
 statement: >-
   Whether an external event lowers or raises intrinsic motivation depends on
   whether it is experienced as controlling or as information about

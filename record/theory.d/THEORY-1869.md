@@ -13,6 +13,7 @@ promote_when: >-
   holds at λ = 1 and for large λ. Whether such strings are physical
   (cosmic strings) is not asserted and not asked.
 title: 'Thin Higgs vortices follow Nambu–Goto strings'
+short_label: "Thin vortices as strings"
 statement: >-
   In the abelian Higgs model a thin vortex line follows a Nambu–Goto string:
   for a timelike minimal surface with zero initial velocity there are

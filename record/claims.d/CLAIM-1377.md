@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp87zug
 title: 'What freed effort builds leaves the withdrawal cost unchanged'
+short_label: "New skill, same reliance"
 version: 1
 role: thesis
 warrant: demonstrated

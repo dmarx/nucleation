@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmapw3
 title: 'Repeated sampling raises coverage log-linearly'
+short_label: "Samples raise coverage"
 statement: >-
   Brown and colleagues find that drawing more independent samples from a
   language model raises coverage, the fraction of problems at least one

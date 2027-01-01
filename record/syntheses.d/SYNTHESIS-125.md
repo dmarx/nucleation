@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp4tvbr
 title: 'Memes, Contracts exchange: norms from reliance'
+short_label: "Memes, contracts, norms"
 statement: >-
   The argument filed from the exchange Memes, Contracts, and Systemic
   Normativity, mapped: from the owner's memes as nucleation sites and as

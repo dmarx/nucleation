@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppm1d1
 title: 'When does shared evaluation become coordinated exclusion?'
+short_label: "When is rating a cartel?"
 version: 1
 tags:
 - society-and-governance

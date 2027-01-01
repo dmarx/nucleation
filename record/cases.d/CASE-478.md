@@ -8,6 +8,7 @@ status_note: >-
   and not read; A itself says the recursive mechanism "remains to be
   demonstrated".
 title: 'Medicare Advantage insurers shaping the diagnoses their payments are indexed to'
+short_label: "Medicare Advantage"
 statement: >-
   Medicare Advantage, as A reports the research on coding intensity:
   insurers receive risk-adjusted payments set partly by recorded

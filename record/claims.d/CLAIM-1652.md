@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptkuii
 title: "A rule's precedence in a model's context does not settle its effect where the model classifies its applicability"
+short_label: "Rule rank isn't control"
 statement: >-
   Where the model a rule governs is itself what classifies whether a
   circumstance falls under the rule, or whether an exception or an earlier

@@ -38,6 +38,7 @@ promote_when: >-
 # The claim. Repeat it as the body's `# THEORY-823:` heading; the lint checks
 # that the two agree.
 title: 'Tetris rotations are epistemic actions'
+short_label: "Epistemic Tetris moves"
 statement: >-
   Tetris players rotate pieces more often than planning a placement and then
   executing it would require, rotate them early and check the column more

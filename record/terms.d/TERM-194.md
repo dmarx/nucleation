@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpauo0b
 title: 'evaluative capability'
+short_label: "Evaluative capability"
 statement: >-
   evaluative capability: of a process or organization, the capacity to
   construct and maintain an evaluative relation over the encounters it can

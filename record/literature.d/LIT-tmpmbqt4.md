@@ -10,6 +10,7 @@ status_note: >-
   copy, the first author's could not be reached; two web searches found no
   manuscript. The authors' own summary, [LIT-tmpis0ws](LIT-tmpis0ws.md), is read in its place
 title: 'Deeper Roots: Historical Causal Inference and the Political Legacy of Slavery'
+short_label: "Slavery's deeper roots"
 version: 1
 history:
 - version: 1

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmp36e3d
 title: 'frame (interpretive lens)'
+short_label: "Frame (lens)"
 statement: >-
   frame, as an interpretive lens on the original
 version: 1

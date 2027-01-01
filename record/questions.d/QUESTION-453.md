@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6knzg
 title: 'When partners in an organization cooperate at a cost to themselves, which of the evolutionary routes to cooperation, relatedness, repeated meeting or conventions backed by retaliation, does its structure realize, and does any of them need the extended self the owner''s thesis posits?'
+short_label: "How is cooperation kept?"
 version: 1
 tags:
 - game-theory

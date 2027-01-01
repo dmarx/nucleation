@@ -33,6 +33,7 @@ promote_when: >-
   THEORY-122 is confirmed first-hand. More surveys restating the 1971
   apparatus cannot settle it: the paper is now read.
 title: 'Free will is identification with one''s motives'
+short_label: "Free will as endorsement"
 statement: >-
   A motive is the agent's own, and she acts of her own free will, when she
   identifies with it, and that is all the freedom moral responsibility

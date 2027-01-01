@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnjz70
 title: 'Concepts individuated by transmission'
+short_label: "Concepts by transmission"
 statement: >-
   Concepts are individuated over time by the transmission criterion that
   governs organized individuals, so in reflexive social systems the coupling

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5wc3y
 title: 'Read Bramsen and Wæver on conflictualization, for whether the owner''s feud-as-organization claim restates theirs'
+short_label: "Read Bramsen and Wæver"
 stage: specified
 delegation: agent
 method:

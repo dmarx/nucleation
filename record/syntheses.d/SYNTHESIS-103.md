@@ -23,6 +23,7 @@ history:
     CLAIM-705, which CLAIM-740 complements, is named and not integrated.
     Arm B is run again with the readings; no candidate passes.
 title: 'Answerability is proposed as a directed relation'
+short_label: "Answering and contesting"
 statement: >-
   Answerability and contestability: answerability is proposed as a directed
   relation, owed on several grounds to a party with a claim and not to

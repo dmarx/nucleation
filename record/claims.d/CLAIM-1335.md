@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxkeu9
 title: 'A luria record is an atlas of charts'
+short_label: "Luria record as atlas"
 statement: >-
   A luria record is an atlas of charts over an inquiry
 version: 1

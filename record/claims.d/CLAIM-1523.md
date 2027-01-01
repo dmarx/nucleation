@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6dzsh
 title: 'Cheaper production makes scarce the developed capacity to direct attention, not attention as such'
+short_label: "Curation becomes scarce"
 version: 1
 role: thesis
 warrant: interpretive

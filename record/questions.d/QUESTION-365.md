@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3wvgk
 title: "When a conflict among an agent's processes is settled neither by local accommodation nor by escalation, can it be settled by another organization taking up the demand the agent's arbitration leaves ungranted, and what would tell that apart from suppression of the demand or a change in the agent's own arbitration?"
+short_label: "Export inner conflict?"
 version: 1
 tags:
 - behavioral-integration

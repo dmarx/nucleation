@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpszrpp
 title: 'motivating perspective'
+short_label: "Motivating perspective"
 statement: >-
   motivating perspective: an organizational perspective whose
   interpretations give circumstances a significance relative to concerns it

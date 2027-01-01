@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpk2ltq
 title: 'Fidelity is relative to learning history'
+short_label: "Learning shifts fidelity"
 statement: >-
   Fidelity is relative to the interpreter's learning history: what the
   current context supplies and what earlier experience has left in the

@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmp0wx69
 status: Active
 title: 'Self-made incapacity does not excuse'
+short_label: "Self-disabling no excuse"
 statement: >-
   A present incapacity to recognize a violation does not show that the
   incapacitated party is not responsible for the incapacity: where it

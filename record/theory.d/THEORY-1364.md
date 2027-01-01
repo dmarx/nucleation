@@ -11,6 +11,7 @@ promote_when: >-
   early switch positivity or the decoded attention to the context dimension
   and later positive transfer.
 title: 'Task-set structure shows in prefrontal EEG'
+short_label: "Task sets in EEG"
 statement: >-
   Collins, Cavanagh and Frank propose that the latent task-set structure
   people build incidentally during simple reinforcement learning shows in

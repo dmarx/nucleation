@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpr1f20
 title: 'The watermark-reading classifier'
+short_label: "Watermark classifier"
 statement: >-
   A classifier right on every item of its declared test family because it
   reads a watermark that, in that family, always accompanies the class:

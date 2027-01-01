@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpsb006
 title: 'Read Greif and Laitin, Repenning and Sterman, Morrison and Wears, Sedlar and Boettiger and Hastings for how ordinary operation erodes its own evaluation, and what can warn of it'
+short_label: "Read on eroding checks"
 version: 1
 stage: specified
 delegation: agent

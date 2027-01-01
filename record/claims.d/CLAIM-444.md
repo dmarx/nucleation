@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1xoac
 title: 'Replicator dynamics as a special case'
+short_label: "Replicator special case"
 statement: >-
   A replicator dynamic on the distribution of authority among an
   organization's processes is the special case of the

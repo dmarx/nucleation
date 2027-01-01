@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpovvk2
 title: 'Topological charge individuates kinds, not tokens'
+short_label: "Topology fixes kind only"
 statement: >-
   A conserved topological charge individuates a kind, not a token: it fixes
   the sector a configuration is in and its net count of defects, but not

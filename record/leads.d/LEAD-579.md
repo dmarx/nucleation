@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow053
 title: Decide whether the supply-decides-dependency claim gains a third clause
   for a supply taken by the dependent, as in parasitism
+short_label: "Cover parasitic supply?"
 stage: specified
 delegation: human
 method:

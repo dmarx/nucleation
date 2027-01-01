@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpkdnvu
 title: 'Loot-box design features are largely unstudied'
+short_label: "Loot-box design gaps"
 statement: >-
   Ivern and Carbonell (2026), scoping 72 empirical studies of 2017–2026,
   catalogue 136 loot-box design features that the literature treats as

@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the drawing-new-distinctions synthesis's claims take
   `learning-and-inquiry` beside `learned-structure`, as the decision adding
   that line gave three other claims
+short_label: "Tag claims with inquiry?"
 stage: specified
 delegation: human
 method:

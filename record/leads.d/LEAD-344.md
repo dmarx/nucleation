@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpw557e
 title: "Test what an organization's governing capability inherits across model replacement, in a two-by-two of model and developed organization under disturbance"
+short_label: "Test model replacement"
 version: 2
 history:
 - version: 2

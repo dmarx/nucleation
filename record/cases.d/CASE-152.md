@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpj2xb7
 title: 'Absent attempt or unresponsive receiver'
+short_label: "No attempt or no uptake"
 statement: >-
   Absent attempt or unresponsive receiver: with Y ∼ N(ab, 1), a the strength
   of an attempted influence and b the receiver's responsiveness, the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpud4qt
 title: 'Read Azam, Devarajan and O''Connell''s own sense of "locally stable" for the high-aid equilibrium, from its phase diagram and Appendix, and square it with the reconstruction'
+short_label: "Check high-aid stability"
 version: 1
 stage: idea
 delegation: agent

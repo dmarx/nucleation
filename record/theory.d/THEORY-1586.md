@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp8vjtt
 title: 'Discourse meaning as gluing of sections'
+short_label: "Discourse as gluing"
 statement: >-
   Abramsky and Sadrzadeh model a basic discourse representation structure as
   a section of a presheaf of consistent literals, a choice of anaphoric

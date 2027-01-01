@@ -10,6 +10,7 @@ promote_when: >-
   judgment and of regard, with anger the response proper to
   accountability. Whether the theory is true is not asked.
 title: 'Responsibility has three independent types'
+short_label: "Three responsibilities"
 statement: >-
   Shoemaker holds that moral responsibility comes in three independent
   types, attributability, answerability and accountability, grounded in the

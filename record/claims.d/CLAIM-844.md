@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv5asv
 title: 'Slow training may be singular, not critical'
+short_label: "Singular slow training"
 statement: >-
   Some of the slow, power-law-like relaxation seen in training deep networks
   may be the algebraic relaxation of degenerate singular modes rather than

@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpohafo
 status: Active
 title: 'Explanation, contestation, interruption differ'
+short_label: "Explain, contest, halt"
 statement: >-
   For a party affected by a decision, explanation (understanding why it was
   reached), contestation (challenging it or the principles behind it) and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9k2la
 title: 'Manufactured doubt raises the action threshold'
+short_label: "Sown doubt delays action"
 statement: >-
   Manufactured doubt can work on the threshold of evidence for action rather
   than on belief: an organization of interpretation in which residual

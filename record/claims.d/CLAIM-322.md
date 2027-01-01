@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpumwtu
 title: 'Probe agreement counts only if probes independent'
+short_label: "Independent probes count"
 statement: >-
   Agreement under a probe family is evidence that two objects share
   structure only to the degree that the family was chosen independently of

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpn026x
 title: 'State–society synergy can be constructed'
+short_label: "States can build synergy"
 statement: >-
   Evans holds that state-society synergy combines complementarity, in which
   government dependably supplies inputs citizens cannot produce and citizens

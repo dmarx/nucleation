@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmphawe9
 title: 'Frozen circuit computing x²'
+short_label: "Frozen x² circuit"
 statement: >-
   A frozen circuit that computes x² exactly on every input and cannot learn:
   it tracks the function under every change of input that preserves it and

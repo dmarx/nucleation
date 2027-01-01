@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn07if
 title: 'The quadratic cost of a linear readout is a worst-case cost'
+short_label: "k² readout is worst case"
 statement: >-
   Garg, Kleinberg and Peng's k² is the price of interference that an
   adversary lines up in one direction, not of sparsity. If the nonzero

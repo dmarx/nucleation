@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpntty3
 title: 'View upkeep is non-additive; greedy can fail'
+short_label: "View upkeep foils greedy"
 statement: >-
   Under a budget on maintenance time, a stored view's upkeep depends on
   which other views are stored, so upkeep is not additive and adding a view

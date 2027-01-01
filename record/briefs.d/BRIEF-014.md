@@ -2,21 +2,17 @@
 number: 14
 status: Active
 title: Label a sample of dated notes by what they do
+short_label: "Label dated notes"
 slug: note-kinds-check
 summary: labelling a sample of the record's dated notes by what each does for its
   entry, blind to the lead's classifier ([LEAD-502](../leads.d/LEAD-502.md))
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Label a sample of the record's dated notes by what each does for the entry
   it is written on, blind to the lead's classifier, so the classifier's kinds can
   be checked by hand (LEAD-502, plan step 1).
-used:
-- date: '2026-12-21'
-  pr: https://github.com/dmarx/nucleation/pull/1137
-  outcome: Two blind labellers, 154 sampled notes; the lead's sorter agreed on 89,
-    and the labels set which kinds the sweep took (CASE-509).
 ---
 
 # BRIEF-014: Label a sample of dated notes by what they do

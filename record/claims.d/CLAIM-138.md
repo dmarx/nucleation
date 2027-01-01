@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpayhau
 title: 'Newman objection is the collapse objection'
+short_label: "Newman's collapse charge"
 statement: >-
   The Newman objection is the collapse objection at the level of ontology,
   and the remedy offered for both, independently specified relations,

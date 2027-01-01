@@ -10,6 +10,7 @@ promote_when: >-
   the six unlearning methods, on at least one of TOFU, MUSE-News or
   WMDP-Bio.
 title: 'Unlearned content survives in hidden states'
+short_label: "Unlearning leaves traces"
 statement: >-
   On Reisizadeh and colleagues, output-level unlearning can leave forget-set
   content in a language model's hidden states: in a Gaussian model the

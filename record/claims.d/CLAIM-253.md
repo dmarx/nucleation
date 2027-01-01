@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpvmzx9
 title: 'Intertwining defects are unidentified'
+short_label: "Intertwining not in data"
 statement: >-
   The intertwining defects are defined on unobservable interpretive-state
   spaces, so they are not identified from judgement data, and the commutator

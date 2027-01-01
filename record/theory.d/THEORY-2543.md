@@ -10,6 +10,7 @@ promote_when: >-
   longer tokens on predictable content and shorter ones on content hard
   to predict. Whether the account is right is not asserted.
 title: 'Alternating vocabulary expansion with model training makes language-model pretraining more efficient and puts long tokens on predictable text'
+short_label: "Growing vocabulary helps"
 statement: >-
   Yu proposes a vocabulary curriculum for language-model pretraining,
   which alternates entropy-guided expansion of the vocabulary with

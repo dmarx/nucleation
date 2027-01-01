@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpmc61y
 title: 'Verifier quality decides evolved constructions'
+short_label: "Verifiers shape AI math"
 statement: >-
   Georgiev, Gómez-Serrano, Tao and Wagner (2025) report that an LLM-guided
   evolutionary coding agent, run over 67 mathematical construction problems,

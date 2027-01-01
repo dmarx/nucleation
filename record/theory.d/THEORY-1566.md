@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2jk4m
 title: 'Nullification acts as an exponential discount'
+short_label: "Nullification discount"
 statement: >-
   Tarsney argues that the chance an intervention's effect is nullified acts
   as an exponential discount, so that under expectational utilitarianism and

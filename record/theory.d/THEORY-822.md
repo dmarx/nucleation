@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz4ja2
 title: 'Strong lumpability gives informational closure'
+short_label: "Lumpable chains close"
 statement: >-
   For a Markov chain and a partition of its states, strong lumpability,
   every state of a block sending the same probability into each block, is

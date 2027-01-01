@@ -16,6 +16,7 @@ promote_when: >-
   examples of authors running the two projects together, cannot settle
   it.
 title: 'Teleology line depends on the account''s purpose'
+short_label: "Teleology's line varies"
 statement: >-
   Whether an account of organismal goal-directedness must separate genuine
   teleology from mere self-organisation, such as a candle flame, depends on

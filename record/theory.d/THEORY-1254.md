@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp78ls3
 title: 'Uniformly safe controllers forfeit committed value'
+short_label: "Safety forfeits value"
 statement: >-
   A controller that must stay safe under every model it has not ruled out
   cannot use the evidence its committing action produces: if the information

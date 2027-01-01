@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdllj7
 title: 'Small-world search is fast only at r = 2'
+short_label: "Fast small-world search"
 statement: >-
   On an n × n lattice whose nodes also get long-range links drawn with
   probability proportional to lattice distance to the power −r, a searcher

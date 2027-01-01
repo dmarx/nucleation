@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp4yyu5
 title: 'Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria'
+short_label: "Build router vs governor"
 version: 2
 history:
 - version: 2

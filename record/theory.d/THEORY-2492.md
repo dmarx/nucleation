@@ -10,6 +10,7 @@ promote_when: >-
   life that is not yet life. Whether the account is right is not
   asserted.
 title: 'Basic autonomy is thermodynamically grounded self-construction, a step short of life'
+short_label: "Autonomy before life"
 statement: >-
   Ruiz-Mirazo and Moreno propose that basic autonomy, the minimal
   organization from which life could be synthesized, is a

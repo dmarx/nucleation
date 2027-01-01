@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqtonx
 title: 'Grammar types laws reliably, components less so'
+short_label: "Grammar sorts laws well"
 statement: >-
   Basurto et al. (2010) report that Crawford and Ostrom's grammar can be
   applied to legislation, coding each institutional statement by attribute,
@@ -12,11 +13,16 @@ statement: >-
   while agreement on units, attributes and conditions fell below 80% for the
   more complex bill and aims and conditions were the hardest components to
   tell apart.
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - society-and-governance
 - social-science
@@ -30,8 +36,8 @@ promote_when: >-
 corroborates:
 - CLAIM-086
 summary: >-
-  The central account of [LIT-2486](../literature.d/LIT-2486.md), read in [NOTE-1866](../notes.d/NOTE-1866.md). Proposed until
-  its promote_when is met.
+  The central account of [LIT-2486](../literature.d/LIT-2486.md), read in
+  [NOTE-1866](../notes.d/NOTE-1866.md).
 ---
 
 # THEORY-1787: Grammar types laws reliably, components less so

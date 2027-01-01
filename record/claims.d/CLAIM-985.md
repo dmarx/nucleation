@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpo8u76
 title: 'Change predicates fit neither sort'
+short_label: "Change predicates differ"
 statement: >-
   A predicate about how an entry may change, rather than what it is now, is
   neither passed nor failed when it is added, since its test is on versions

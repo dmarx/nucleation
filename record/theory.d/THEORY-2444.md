@@ -11,6 +11,7 @@ promote_when: >-
   competitiveness in 2D and the importance of the absolute value (§4.1.3,
   §6).
 title: 'A teacher that picks subtasks by the student''s absolute learning progress on each can match hand-designed curricula'
+short_label: "Progress picks subtasks"
 statement: >-
   Matiisen, Oliver, Cohen and Schulman show that a teacher choosing among
   predefined subtasks by the absolute slope of the student's learning

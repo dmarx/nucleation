@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjvznc
 title: 'Precariousness is definitionally true of any individual we observe, as the anthropic principle is of any observer, and so does not explain its individuality'
+short_label: "Precariousness: a truism"
 statement: >-
   Where an individual is defined as an organization that takes part in
   producing the conditions of its own existence, precariousness, that it

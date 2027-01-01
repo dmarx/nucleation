@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpv6tw7
 title: 'Maintained connector shows ignition and collapse'
+short_label: "Connector can't relight"
 statement: >-
   With a supply multiplying its production terms, a maintained connector
   shows the ignition threshold, the collapse below a supply fold and the

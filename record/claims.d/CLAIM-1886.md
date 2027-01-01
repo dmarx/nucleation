@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb3a9g
 title: 'Maintenance is illegible to allocation that tracks the consumption of its outputs'
+short_label: "Maintenance goes unseen"
 statement: >-
   The work that keeps a shared capability usable (review, documentation,
   security, dependency upkeep, succession) yields value that appears in no

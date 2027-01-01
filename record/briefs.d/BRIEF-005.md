@@ -2,27 +2,18 @@
 number: 5
 status: Active
 title: Promote a workshop summary to an EXEC entry
+short_label: "Promote summary to EXEC"
 slug: exec-promote
 summary: promoting a workshop summary to an EXEC entry, refreshed against the current
   view
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Promote a line''s executive summary, written from its line view in a workshop,
   to an EXEC entry on the record: its six sections refreshed against the current
   view, its black-sheep section turned into a statement of what was applied and
   what waits, its workshop notes left behind.'
-used:
-- date: '2026-12-02'
-  pr: the pull request promoting the twenty line summaries
-  outcome: 'v1, twenty lines, seven workers (gamed-evaluators first rewritten with
-    summary-from-view v2 for its grown line). Every entry passed the title, heading,
-    code and directive checks. The refresh found the promotion candidates badly
-    undercounted everywhere (e.g. distributed-agency 13 → 41). Flaws, fixed in v2:
-    the refresh was limited to "Its standing", so stale counts and pointers into
-    the dropped workshop notes stayed elsewhere (several workers bent the rule to
-    fix them); APPLIED was taken on trust where the pull request was not merged.'
 ---
 
 # BRIEF-005: Promote a workshop summary to an EXEC entry

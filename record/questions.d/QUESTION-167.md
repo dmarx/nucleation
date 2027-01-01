@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp2pp7t
 title: 'Do word learners reason about an informative speaker, or only apply the size principle, when displays are built so that the two predict different bets?'
+short_label: "Size principle suffices?"
 version: 1
 tags:
 - pragmatics

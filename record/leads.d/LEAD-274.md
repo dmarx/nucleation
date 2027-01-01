@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpsgkxe
 title: "Generate a coverage report of the record's lines against its works, giving for each view the entries it draws on with their standings, whether it has been reviewed, and its missing dependencies, unsupported joins and unchecked overlaps"
+short_label: "Report view coverage"
 version: 1
 stage: idea
 delegation: human

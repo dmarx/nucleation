@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpx11vu
 title: 'Read the tokenizer priority papers to tell apart input-dependent segmentation, vocabulary revision in training and restructuring after capability gains'
+short_label: "Read tokenizer papers"
 version: 1
 stage: idea
 method:

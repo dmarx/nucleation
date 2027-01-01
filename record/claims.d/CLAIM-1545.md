@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp37qi2
 title: 'Silence from fear and silence from futility are separate, and so are actual protection and perceived safety'
+short_label: "Two causes of silence"
 statement: >-
   A constituent can withhold what it knows because speaking would expose it
   to adverse consequences or because speaking would make no difference, and

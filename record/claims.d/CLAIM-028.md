@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8w5c7
 title: 'No experiment reached a later draft'
+short_label: "Drafts omit experiments"
 statement: >-
   No result from the exchange's four experiments reached a later draft: the
   authored chains were excluded by rule, and the synthetic constructions

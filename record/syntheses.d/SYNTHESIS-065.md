@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpg8qer
 title: 'Saussurean value is contrast, not reference'
+short_label: "Saussurean value"
 statement: >-
   Saussure's value, as distinct from signification, is fixed by contrast
   with the coexisting terms of one language state and is not set against

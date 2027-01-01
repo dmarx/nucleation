@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp4q1hz
 title: 'Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model''s two channels are perspectives'
+short_label: "Read valence off conduct"
 version: 3
 history:
 - version: 3

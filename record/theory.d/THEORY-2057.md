@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp0lbb1
 title: 'Easy-first curricula lower final test error'
+short_label: "Easy-first curricula"
 statement: >-
   Bengio, Louradour, Collobert and Weston report that training first on
   easier examples and then on the target distribution lowers final test

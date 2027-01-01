@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpe4ypw
 title: 'Does an implemented model-based or latent-cause model of human avoidance, compared on the same data with the model-free two-factor implementations, reproduce the phenomena Mancinelli and Bach rate A or B, including residual avoidance after signalled outcome omission, and does a model without an inferential component fail them?'
+short_label: "Avoidance by inference?"
 version: 1
 tags:
 - learning-and-conditioning

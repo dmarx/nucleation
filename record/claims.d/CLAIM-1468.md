@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpa4257
 title: 'Uptake of an affective communication is not a grant'
+short_label: "Being moved isn't assent"
 statement: >-
   An affective communication can be taken up without being granted: its
   reaching another process, its acquiring significance there, its changing

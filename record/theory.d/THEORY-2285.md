@@ -11,6 +11,7 @@ promote_when: >-
   timeline without naming who made it. Whether real postmortems look like
   this is not asserted.
 title: 'Example postmortem stops blame at engineers'
+short_label: "Postmortem spares bosses"
 statement: >-
   Google's example postmortem traces a fictional outage to a latent bug and
   a traffic surge, assigns every action item to an engineer of the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpee999
 title: 'Revising how a principle is represented is not revising the principle'
+short_label: "Rewording isn't amending"
 statement: >-
   Changing how a constitution represents, interprets or realizes a
   principle is distinct from changing the principle it commits to: a system

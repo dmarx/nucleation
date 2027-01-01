@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0ja6g
 title: 'Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes'
+short_label: "Q&A kin to production"
 version: 2
 history:
 - version: 2

@@ -29,6 +29,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp8ci5a
 title: 'Wanting and liking are perspective-relative'
+short_label: "Wanting, liking relative"
 statement: >-
   'Wanting' and 'liking' are saliences relative to different, overlapping
   processes, pursuit and consummation, each ranking states by their bearing

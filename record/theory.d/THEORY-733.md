@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7brn5
 title: 'Exact dynamical independence is non-generic'
+short_label: "Exact independence rare"
 statement: >-
   For a stable linear Gaussian VAR(p), a linear coarse-graining is exactly
   dynamically independent iff its row space is invariant under the transpose

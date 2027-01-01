@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpvsepl
 title: 'Is the distortion of a composite of approximate transports bounded by the sum of its parts'' distortions, and does that additive bound survive when the distortion lacks a triangle inequality or a later kernel stretches distances?'
+short_label: "Does distortion add up?"
 version: 1
 tags:
 - mathematics

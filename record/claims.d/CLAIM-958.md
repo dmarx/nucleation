@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmps1ll3
 title: 'Closing-nucleus loop is autocatalysis'
+short_label: "Nucleus as autocatalysis"
 statement: >-
   The closing-nucleus loop is autocatalysis, not organizational closure in
   the sense the question on self-maintaining nuclei distinguishes: the

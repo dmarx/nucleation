@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmprfpxq
 title: 'Precommitment curbs capture only conditionally'
+short_label: "Precommitment vs capture"
 statement: >-
   In the linearized meaning–authority model, committing predictions before
   the evidence removes capture only when the interpretation bends the

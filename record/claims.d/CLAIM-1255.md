@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpazcha
 title: 'Specification fidelity can coexist with drift'
+short_label: "Faithful orgs can drift"
 statement: >-
   An organization's formative specification and the relationships,
   capacities and dependencies acquired through its continuing realization

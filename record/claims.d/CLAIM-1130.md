@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpl9022
 title: 'Unbounded learnability leaves no optimal policy'
+short_label: "Unbounded learnability"
 statement: >-
   When each period of learning multiplies what every later period can earn
   by more than discounting shrinks it, no learning policy is optimal:

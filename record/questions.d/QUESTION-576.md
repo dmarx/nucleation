@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpyeue0
 title: 'How should independently justified normative principles apply to developmental histories and accessible organizational transformations, and how are responsibilities for those transformations allocated?'
+short_label: "Justice in development?"
 version: 1
 tags:
 - ethics

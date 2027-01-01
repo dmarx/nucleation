@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpprff7
 title: 'Gluttony is reproductive pursuit that outruns countervailing concerns'
+short_label: "Gluttony as runaway loop"
 statement: >-
   Gluttony is not intense hedonic pursuit but a regime in which the
   feedback from consumption to its reproduction acquires disproportionate

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp03h8w
 title: 'Receiver-restricted order stands without Blackwell'
+short_label: "Order without Blackwell"
 statement: >-
   The receiver-restricted informativeness order has results of its own
   without Blackwell's garbling theorem: it is decided by inclusion of the

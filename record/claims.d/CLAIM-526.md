@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg3993
 title: 'Coexisting levels keep the question of levels'
+short_label: "Levels question remains"
 statement: >-
   Describing persons and organizations as coexisting levels of one process
   removes the question of how already-constituted agents add up to a

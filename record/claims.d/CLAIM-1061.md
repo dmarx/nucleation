@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpaj28t
 title: 'Stability vs adaptability is the wu-wei paradox'
+short_label: "Wu-wei identity paradox"
 statement: >-
   The tension between identity stabilization and adaptability has the shape
   of the paradox of wu-wei, that one cannot try to be effortless, and the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp519kx
 title: 'Can a community of individually sound inquirers settle on a belief none of them reasoned their way to, as an organized whole can settle on a course none of its members intends, and which community-level mechanisms set it?'
+short_label: "Beliefs nobody reasoned?"
 version: 2
 history:
 - version: 2

@@ -20,6 +20,7 @@ promote_when: >-
   univariate maps in samples too small to support a null cannot settle it,
   and neither can a contrast of reappraisal against suppression.
 title: 'Reappraisal partly runs apart from generation'
+short_label: "Reappraisal runs apart"
 statement: >-
   Instructed reappraisal of aversive pictures engages anterior prefrontal,
   temporo-parietal and cerebellar regions that show evidence of no response

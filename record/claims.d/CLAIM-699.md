@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwxs2x
 title: 'Recognition cost fixes the training–search trade'
+short_label: "Training vs search cost"
 statement: >-
   Where the reward used in RL post-training is also available as a verifier
   at test time, the RL model's single-sample gain is a cheaper route to what

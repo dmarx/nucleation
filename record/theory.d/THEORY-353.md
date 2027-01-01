@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpr0fcd
 title: 'AGM contractions are partial meet contractions'
+short_label: "Partial meet contraction"
 statement: >-
   For a logically closed theory, the contractions satisfying the six basic
   AGM postulates are exactly the partial meet contractions, and those

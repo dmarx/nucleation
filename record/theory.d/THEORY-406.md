@@ -31,6 +31,7 @@ promote_when: >-
   settle it, since the account predicts those and nothing else has been
   sampled.
 title: 'Networked publics collapse audience boundaries'
+short_label: "Context collapse"
 statement: >-
   Self-presentations that differ by audience coexist without trouble while
   the audiences are kept apart by spatial, social and temporal boundaries,

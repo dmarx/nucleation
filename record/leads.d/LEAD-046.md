@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp6my0v
 title: 'Settle the residue of the intention-based rival for teasing and reproach: read the intention-based line and run the elicited test the sounding case names, holding intention fixed and varying the audience''s standing'
+short_label: "Test intent in teasing"
 version: 2
 history:
 - version: 2

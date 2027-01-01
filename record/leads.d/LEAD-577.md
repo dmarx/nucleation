@@ -6,6 +6,7 @@ formerly:
 title: Decide whether part 1 of the rare-capabilities claim replaces the pooled
   decay rate with the task-type figures from the Tatel and Ackerman refit
   case
+short_label: "Revise skill-decay rate?"
 stage: specified
 delegation: human
 method:

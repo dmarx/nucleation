@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7slza
 title: 'Before each change to the record grammar, have the proposer predict which inquiries it will make cheaper, which it will make dearer and what it will cost to maintain, and score the predictions against what follows'
+short_label: "Predict schema effects"
 stage: idea
 delegation: human
 urgency: medium

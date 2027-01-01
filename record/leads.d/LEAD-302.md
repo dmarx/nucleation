@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpkh0uz
 title: 'Test whether question discovery valued on a different later task beats same-task valuation'
+short_label: "Test question discovery"
 version: 2
 history:
 - version: 2

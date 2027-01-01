@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3l7is
 title: 'Standing grants change the unit of authorization'
+short_label: "Standing grants pay once"
 statement: >-
   Authorization granted question by question puts its cost between
   formulating a question and investigating it, on the same budget, while a

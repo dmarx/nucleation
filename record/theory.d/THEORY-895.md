@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7r9j4
 title: 'Drugs sensitize wanting, not liking'
+short_label: "Drugs sensitize wanting"
 statement: >-
   Incentive sensitization: repeated drug exposure can make the mesolimbic
   'wanting' system lastingly hyper-reactive to drug cues and contexts, so

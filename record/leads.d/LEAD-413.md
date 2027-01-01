@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp50ulw
 title: 'Compare the donor disclosure available before and after consequential political decisions, measuring reconstructible provenance and capacity for scrutiny'
+short_label: "Compare donor disclosure"
 version: 1
 stage: idea
 delegation: human

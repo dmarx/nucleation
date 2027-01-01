@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpggu4v
 title: 'Anchoring by nucleation outlasts the anchor'
+short_label: "Anchoring by nucleation"
 statement: >-
   Beside insufficient adjustment and selective accessibility, an anchor may
   act by nucleation, helping a new response organization form that then

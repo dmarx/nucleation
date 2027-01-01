@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpzg55g
 title: 'Read the consumer-resource competition works'
+short_label: "Read competition models"
 version: 3
 history:
 - version: 2

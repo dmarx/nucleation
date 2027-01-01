@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpohyzz
 title: 'How the record as apparatus would be tested'
+short_label: "Testing the record"
 statement: >-
   How the record as an apparatus would be put to the test: whether governing
   schema change does work, whether a shared record moves distributed

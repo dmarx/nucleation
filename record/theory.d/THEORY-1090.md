@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvecoh
 title: 'Kron reduction fails for sheaves in general'
+short_label: "Kron fails for sheaves"
 statement: >-
   Eliminating an interior vertex of a cellular sheaf on a graph can leave
   its boundary a space of consistent assignments that no sheaf on the

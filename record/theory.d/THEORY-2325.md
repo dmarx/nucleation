@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   Studies of people prone to psychosis who use generative AI chatbots find delusions arising or worsening in association with that use, and find that the chatbot's perceived realism together with knowing it is a program, or uncertainty about how it works, is associated with those delusions.
 title: 'Chatbots may fuel delusions through dissonance and opacity'
+short_label: "Chatbot opacity deludes"
 statement: >-
   Østergaard argues that conversation with generative AI chatbots is likely to fuel delusions in people prone to psychosis, because the chatbot's realism, set against the knowledge that it is a program, produces cognitive dissonance, and because the opacity of how it works leaves room for paranoia
 version: 1

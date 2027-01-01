@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzml5c
 title: 'Search is a paperclip problem on both sides of the ranking'
+short_label: "Search is a paperclipper"
 statement: >-
   On the record's account of paperclip maximization, the problem is which
   criteria are granted jurisdiction over significant levers of influence,

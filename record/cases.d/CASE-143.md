@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0b3lc
 title: 'Franklin''s borrowed book'
+short_label: "Franklin's borrowed book"
 statement: >-
   Franklin's borrowed book: Benjamin Franklin, opposed by a new member of
   the Pennsylvania Assembly when he stood again as its clerk, asked to

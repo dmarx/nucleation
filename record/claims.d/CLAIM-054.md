@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpfbpte
 title: 'Interpretive and performative fidelity come apart'
+short_label: "Meaning kept, act failed"
 statement: >-
   A translation can preserve interpretive content while failing as a social
   act: interpretive and performative fidelity come apart

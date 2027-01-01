@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplyryk
 title: 'Coupled external stores can carry beliefs'
+short_label: "Stores can carry beliefs"
 statement: >-
   Clark and Chalmers argue that if belief is individuated by functional
   role, an external store that is constantly consulted, directly available

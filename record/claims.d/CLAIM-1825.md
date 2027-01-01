@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxmoxj
 title: 'In a linear structural model with every variable excited, developmental prediction error bounds the error in the direct causal couplings, scaled by the conditioning of the response'
+short_label: "Linear couplings bounded"
 statement: >-
   In a linear structural model x = Bx + u with I − B invertible, all
   variables observed and additive interventions on every structural

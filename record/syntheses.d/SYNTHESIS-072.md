@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp0hoh6
 title: 'A correspondence says only what it is anchored to'
+short_label: "Anchored correspondences"
 statement: >-
   A correspondence or a comparison of experiments says only what it is
   anchored to: an intertwining through an uninformative map is vacuous or

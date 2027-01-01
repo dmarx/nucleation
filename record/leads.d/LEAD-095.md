@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmphc6xs
 title: 'Build a small stochastic assembly model in which support can be withdrawn at chosen intermediate states and the nucleus''s relations switched on as a state and as a rate modifier separately'
+short_label: "Model support withdrawal"
 version: 3
 history:
 - version: 2

@@ -11,6 +11,7 @@ promote_when: >-
   must study the actual distribution of responsibility. Whether the account
   is right is not asserted.
 title: 'Morality is a socially embodied practice of distributing responsibilities, not a theory applied to cases'
+short_label: "Morality is a practice"
 statement: >-
   Walker argues for an expressive-collaborative model of morality against
   the dominant theoretical-juridical one: morality is a socially embodied

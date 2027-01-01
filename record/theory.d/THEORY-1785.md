@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpq26fh
 title: 'Judges agree with authors on hypotheses at chance'
+short_label: "LLM judges at chance"
 statement: >-
   Bao et al. (2026) report that when 6,749 authors of recent preprints rated
   hypotheses that 26 LLMs generated from their own papers, non-reasoning

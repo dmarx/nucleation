@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpv0sv7
 title: 'Webhosts can do the publisher''s job'
+short_label: "Webhosts as publishers"
 statement: >-
   Webhosts, various ones, can meet the demands normally met by a publisher,
   once editorial judgement has gone to editors and journals as feeds over

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp20lmg
 title: 'Where no relationship yet fixes the act, preference inference has no target, and prediction cannot stand in for forming the relationship'
+short_label: "No preference to infer"
 statement: >-
   Where what a service should do is constitutively indeterminate, no
   relationship yet fixing it, and the person's preference over the act

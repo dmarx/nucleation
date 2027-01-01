@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9av3u
 title: 'Reading B: one contributor, the director'
+short_label: "Juggernaut: one director"
 statement: >-
   Reading B of the Juggernaut testimony: the line reached the film through
   one identifiable contributor, the director, who saw a video its makers

@@ -2,26 +2,17 @@
 number: 6
 status: Active
 title: An executive summary says where its line is weak
+short_label: "Summary weak points"
 slug: exec-weak-points
 summary: refreshing an executive summary so its third section says where its line
   is weak and what would strengthen it ([ADR-199](../decisions.d/ADR-199.md))
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Refresh an executive summary to ADR-199: its third section, "Its standing",
   becomes "Where it is weak", read off warrant, evidence and objection; wording
   elsewhere that hung on a status the record has since changed is corrected.'
-used:
-- date: '2026-12-21'
-  pr: the pull request refreshing the twenty-three other summaries
-  outcome: 'v1, twenty-three summaries, six workers. Every summary got the new section,
-    a version bump and an exact directive, computed by a script each worker wrote.
-    Flaws, fixed in v2: step 5''s "questions that are not Open" contradicted the
-    configuration''s citable groups, so one worker excused an Answered question
-    and lint called the directive stale; two workers copied link targets from surrounding
-    prose; a merged pull request''s knock-on effects, and drifted counts, were outside
-    step 3''s list.'
 ---
 
 # BRIEF-006: An executive summary says where its line is weak

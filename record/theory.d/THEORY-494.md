@@ -15,6 +15,7 @@ promote_when: >-
   self-controlled and cooperative. More vignette mediation cannot settle it,
   since it measures perceptions of a hypothetical target.
 title: 'Puritanism is cooperative morality'
+short_label: "Cooperative puritanism"
 statement: >-
   Puritanical norms against harmless bodily pleasures are cooperative
   morality: people believe cooperation needs self-control, which indulgence

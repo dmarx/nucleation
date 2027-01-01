@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpaqihm
 title: 'Coupled competence and valuation model of interest'
+short_label: "Coupled interest model"
 statement: >-
   Two variables on [0, 1], competence c in an activity and the activity's
   motivational significance v, with ċ = αv(1 − c) − μc and v̇ = βc(1 − v)

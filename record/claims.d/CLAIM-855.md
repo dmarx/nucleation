@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9atj9
 title: 'Top directions may mark under-training'
+short_label: "Top modes undertrained"
 statement: >-
   An alternative to the stop-word half of the owner's truncated-band
   account: top spectral directions that track the data's leading principal

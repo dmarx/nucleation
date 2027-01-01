@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmphzndq
 title: 'Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity'
+short_label: "Model how bans cut skill"
 version: 2
 history:
 - version: 2

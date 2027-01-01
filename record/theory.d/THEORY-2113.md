@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpjqrp3
 title: 'Six-year-olds coordinate via false beliefs'
+short_label: "False-belief teamwork"
 statement: >-
   Grueneisen, Wyman and Tomasello show that six-year-olds use first- and
   second-order false-belief reasoning to coordinate with a peer without

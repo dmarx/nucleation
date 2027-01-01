@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9hirk
 title: 'Apes add a metacognitive control tier'
+short_label: "Apes monitor own control"
 statement: >-
   Tomasello proposes that great apes add a metacognitive tier of control to
   the executive tier common to mammals, monitoring their own executive

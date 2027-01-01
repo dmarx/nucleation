@@ -15,6 +15,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpansqo
 title: 'Framing should index the model, not its cover'
+short_label: "Index models by framing"
 statement: >-
   Conditioning on a communicative situation, intervening on it and
   intervening on what the interpreter is told are three different

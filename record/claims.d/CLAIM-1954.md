@@ -5,6 +5,7 @@ formerly:
 - CLAIM-tmpbr7di
 title: 'Occlusion and blocked uptake can occur without a regime reproducing itself through
   its success'
+short_label: "Occlusion without regime"
 statement: >-
   An organization can keep a standard from constraining it by occluding
   what the standard concerns and blocking the uptake of reports, with no

@@ -25,6 +25,7 @@ promote_when: >-
   can drive affect, which the account grants, not on whether they do in
   people.
 title: 'Gut–stress link strong in rodents, weak in people'
+short_label: "Human gut–stress is weak"
 statement: >-
   In rodents, gut microbes can drive stress and affect-related behaviour
   through vagal, immune, endocrine and metabolite routes, and faecal

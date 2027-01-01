@@ -12,6 +12,7 @@ promote_when: >-
   and Grodner et al., and predicts a larger garden-path effect for NP/Z
   than for NP/S sentences.
 title: 'Signalling fraction of language-model parses tracks garden-path difficulty'
+short_label: "Garden-path difficulty"
 statement: >-
   Modelling each word read as a step between two measurement contexts, a
   prefix and its extension, with probabilities over dependency parses from

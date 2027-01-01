@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcasth
 title: 'Attractor-switching genes reach positive circuits'
+short_label: "Genes switch attractors"
 statement: >-
   In an ensemble of sign-consistent Boolean rules on the 87-gene core of E.
   coli's regulatory network, a transient knockout or overexpression of one

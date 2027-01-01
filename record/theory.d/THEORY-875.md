@@ -21,6 +21,7 @@ promote_when: >-
   makes the gluing condition more than matching trials by label. More
   formal elaboration without measurement cannot settle it.
 title: 'Phenomenal binding modelled as a sheaf condition'
+short_label: "Binding as a sheaf"
 statement: >-
   Phenomenal binding of the parts of an experience can be modelled as
   agreement, on overlaps, of measured similarity structures assigned to the

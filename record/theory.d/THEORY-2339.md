@@ -10,6 +10,7 @@ promote_when: >-
   are entitled to expect of one's epistemic conduct. Whether the account
   is right is not asserted.
 title: 'Social expectations set standards of epistemic responsibility'
+short_label: "What one ought to know"
 statement: >-
   Goldberg argues that the standards by which a person's beliefs are
   epistemically assessed are partly set by what others are entitled to

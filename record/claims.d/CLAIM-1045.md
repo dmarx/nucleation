@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7pwo5
 title: 'Migration leaves no plurality–ecosystem divide'
+short_label: "Migration as integration"
 statement: >-
   Migration is an endogenous slow collective variable that presses harder
   than a predator–prey cycle: a route is followed by members as the group's

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmprmqsf
 title: 'A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion'
+short_label: "Addiction model's limits"
 statement: >-
   In A31's model, z = b + αc + βh + g with activity probability P =
   σ(κ(z − θ)) and motivational advantage g' = (1 − δ)g + ηP, a

@@ -4,6 +4,7 @@ formerly:
 - QUESTION-tmplax2r
 status: Open
 title: 'From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy?'
+short_label: "Source of legitimacy?"
 version: 2
 history:
 - version: 2
@@ -85,7 +86,7 @@ wouldn't collapse them into one principle yet":
   only where the consenting party possesses the relevant authority to
   confer, and where the conditions of consent preserve its legitimating
   significance.**" [CASE-128](../cases.d/CASE-128.md) is A's example.
-- **B. Justifiability to those affected**, after Scanlon's contractualism:
+- **B. Justifiability ([TERM-273](../terms.d/TERM-273.md)) to those affected**, after Scanlon's contractualism:
   principles that those subject to them could not reasonably reject.
   Applied to the litigation case ([CLAIM-748](../claims.d/CLAIM-748.md)), a rule permitting
   litigants to impose unnecessary costs when profitable is rejectable; a

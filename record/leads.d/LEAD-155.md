@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprt998
 title: 'File one corpus under two apparatuses and test whether the change of apparatus changes later inquiry beyond visualization'
+short_label: "File one corpus two ways"
 version: 3
 history:
 - version: 3

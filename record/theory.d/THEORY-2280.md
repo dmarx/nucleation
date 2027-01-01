@@ -12,6 +12,7 @@ promote_when: >-
   unrelated-pair association. A twin or ordinary family study cannot
   meet it.
 title: 'Parent depression transmits environmentally'
+short_label: "Depression by rearing"
 statement: >-
   Lewis and colleagues report that, in families with a child conceived by
   assisted reproduction, mothers' and fathers' depression symptoms went with

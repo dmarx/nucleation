@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9myih
 title: 'Whole''s intention is not members'' expectation'
+short_label: "Whole's aim not members'"
 statement: >-
   An organized whole's operative intention is not the expectation of its
   members' intentions; it is produced by systemic mechanisms that can evolve

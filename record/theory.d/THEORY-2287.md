@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpac7iw
 title: 'Coexistence needs fitness ratio within overlap'
+short_label: "Chesson coexistence rule"
 statement: >-
   On Chesson's account of MacArthur's consumer-resource model, the ratio of
   interspecific to intraspecific competition is a niche overlap, a weighted

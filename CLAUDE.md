@@ -8,6 +8,13 @@ before using a field, relation or vocabulary for the first time in a
 session. It says what each scheme's fields and relations may hold. Do not
 fill one in from memory.
 
+**Query the published record before saying what it holds or lacks**
+([ADR-214](record/decisions.d/ADR-214.md)). Use the `nucleation` record server's `search`, both engines,
+and `links`; grep misses meaning, and the links other entries make to an
+entry. Grep is for prose, exact text, `staging` and open pull requests.
+[QUERYING.md](QUERYING.md) has the details, and what to do when the server or
+the site can't be reached.
+
 Nucleation is the catchall companion to the
 [Anthology of the SOTA](https://github.com/dmarx/anthology-of-the-sota). It
 holds whatever reading the owner files here. Its memory is a Luria record,
@@ -57,8 +64,8 @@ file is wrong.
   once and regardless of the handsfree regime; the next RETRO answers each
   earmarked note ([ADR-126](record/decisions.d/ADR-126.md)).
 - `.claude/briefs/`: the briefs delegated workers are given (readers,
-  filers, summary writers, checkers), versioned with the runs they were
-  used in. Each is a BRIEF document (`record/briefs.d/`) that mantle
+  filers, summary writers, checkers), versioned; the commit of a run's work
+  names the brief it used. Each is a BRIEF document (`record/briefs.d/`) that mantle
   publishes with the standing instructions of its kind of worker
   ([ADR-189](record/decisions.d/ADR-189.md)): render it with
   `scratch/tools/render_brief.py`, then point the worker at the rendered
@@ -185,8 +192,8 @@ pull request into `staging`; docs-check runs on it as before. Temporary codes
 stay temporary on staging, so a unit that cites another's codes is cut from
 staging once that unit has merged there, not stacked on its branch. The
 Promote workflow merges staging into main nightly, or when run by hand,
-concretizes the batch's codes, regenerates the views, and merges main back
-into staging ([ADR-116](record/decisions.d/ADR-116.md)). **Merge a back-merge, or any pull request that
+then starts Docs on main, which concretizes the batch's codes, publishes
+mantle's files, and merges main back into staging ([ADR-116](record/decisions.d/ADR-116.md)). **Merge a back-merge, or any pull request that
 brings main into staging, with a merge commit, never a squash**: a squash
 keeps the files but drops main as a parent, so staging and main still read
 as diverged and the next promotion conflicts again ([RETRO-012](record/retrospectives.d/RETRO-012.md)). Only that workflow, or the owner, merges into

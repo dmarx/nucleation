@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmpazi8a
 status: Active
 title: 'Preempting intervention is a wrong of its own'
+short_label: "Preempting veto is wrong"
 statement: >-
   Acting before a recognized opportunity for intervention can take effect is
   a wrong of its own, apart from acting without consent: where a party has

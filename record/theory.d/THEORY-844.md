@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpetatd
 title: 'Information design attains exactly the BCE'
+short_label: "What signals can achieve"
 statement: >-
   A designer who commits to how players are informed, and may condition on
   the state and on their prior information but cannot choose their actions,

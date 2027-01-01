@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyulw1
 title: 'Partial-monitoring regret has four classes'
+short_label: "Four monitoring classes"
 statement: >-
   The minimax regret of every finite partial-monitoring game against an
   oblivious adversary, degenerate and duplicate actions included, is 0 when

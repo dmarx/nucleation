@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuw92f
 title: 'Empowerment is action-to-sensor channel capacity'
+short_label: "Empowerment as capacity"
 statement: >-
   Empowerment is the channel capacity from an agent's next n actions to its
   sensor n steps later, an open-loop, interventional measure of how many

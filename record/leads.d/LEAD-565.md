@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow039
 title: Decide whether to reopen the Microsoft specimen case, now that the
   owner has asked again about "What is it like to be Microsoft?"
+short_label: "Reopen Microsoft case?"
 stage: specified
 delegation: human
 method:

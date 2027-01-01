@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnz9ns
 title: 'Epistemic abundance is not epistemic resilience, since generated explanations cannot replace observations nobody collected'
+short_label: "AI needs live research"
 statement: >-
   A society can have more explanations, analyses and generated artifacts
   than ever while holding fewer independent sources of warranted knowledge;

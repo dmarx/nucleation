@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcs973
 title: 'Does available avoidance leave threat expectancy uncorrected in proportion to how few unavoided disconfirming trials it allows, in people with anxiety disorders as in healthy controls, and does performing and then losing an unsignalled avoidance response raise threat expectancy for a stimulus never paired with harm, scaling with how much the person avoided?'
+short_label: "Does avoiding feed fear?"
 version: 1
 tags:
 - learning-and-conditioning

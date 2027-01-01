@@ -10,6 +10,7 @@ promote_when: >-
   midway between adjacent levels, with an algorithm alternating the two
   conditions. Whether the account is right is not asserted.
 title: 'A quantizer minimizing mean squared error puts each level at the centroid of its cell and each boundary midway between levels, so its levels follow the input distribution'
+short_label: "Quantizers track density"
 statement: >-
   Lloyd shows that a quantizer with a fixed number of levels that
   minimizes mean squared error must place each output level at the

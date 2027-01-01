@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpr1vuv
 title: 'Capture and selectively admitted evidence'
+short_label: "Skewed evidence capture"
 statement: >-
   Capture and selectively admitted evidence in two lab realizations: in a
   four-variable model of authority, record and competence the equilibrium

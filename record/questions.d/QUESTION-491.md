@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcb0bf
 title: 'In a trained recurrent network with symmetry-related ordered phases, do domain walls, local causal-state coherent structures, concentrations of local transfer entropy and intervention-identified operative structures pick out the same features, and where do they come apart?'
+short_label: "Do wall measures agree?"
 version: 1
 tags:
 - representation-learning

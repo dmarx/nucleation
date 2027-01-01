@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp4z0a7
 title: 'AI support opens an attributability gap'
+short_label: "AI aid weakens ownership"
 statement: >-
   Zeiser argues that AI decision support threatens responsibility chiefly as
   attributability rather than accountability: a decision a human makes with

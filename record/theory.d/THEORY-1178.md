@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcdn7t
 title: 'Eligibility traces support three-factor learning'
+short_label: "Eligibility traces"
 statement: >-
   In slices of striatum, visual and prefrontal cortex and hippocampus,
   Hebbian co-activation leaves a synaptic eligibility trace, lasting about 1

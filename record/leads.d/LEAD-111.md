@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpj0f0f
 title: 'Construct the operational cover as a family of contexts with restriction maps, or give the operational notion its own name'
+short_label: "Build operational cover"
 version: 3
 history:
 - version: 2

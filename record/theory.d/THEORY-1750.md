@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbzy1i
 title: 'Graceful extensibility patterns found in Fyra'
+short_label: "Fyra fits extensibility"
 statement: >-
   Moerman and colleagues report that in the failed Fyra V250 rolling-stock
   introduction most of the patterns predicted by Woods's ten proto-theorems

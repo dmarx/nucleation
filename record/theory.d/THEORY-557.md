@@ -15,6 +15,7 @@ promote_when: >-
   it shows that retraining works rather than that a path exists, and
   neither can a paper that describes paths without reporting them.
 title: 'Mode connectivity holds beyond image classifiers'
+short_label: "Mode paths beyond images"
 statement: >-
   Low-loss paths between independently trained solutions are found outside
   supervised image classifiers: graph neural networks trained from different

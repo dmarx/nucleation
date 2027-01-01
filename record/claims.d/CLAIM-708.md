@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnw7ez
 title: 'Who structures a wrong answers for it too'
+short_label: "Enablers answer too"
 statement: >-
   Responsibility for one's own conduct and responsibility for the conditions
   under which another acts are distinct and can both hold of one outcome: a

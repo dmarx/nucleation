@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp29uzx
 title: 'Markov IBP rows are not IBP after step one'
+short_label: "Markov IBP isn't IBP"
 statement: >-
   Under the Markov Indian buffet process the expected number of features on
   at the first time step is α, as in the Indian buffet process, but it rises

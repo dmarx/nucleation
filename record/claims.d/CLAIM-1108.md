@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmphjm0q
 title: 'No optimum until commitments are declared'
+short_label: "No goal-free optimum"
 statement: >-
   There is no optimal regulation until the demand specification, the
   instruments, the horizon and the trade-offs among demands are declared,

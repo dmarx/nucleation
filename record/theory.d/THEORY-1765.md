@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphhyai
 title: 'Forcing thought cuts AI overreliance, liked less'
+short_label: "Thinking curbs reliance"
 statement: >-
   Buçinca, Malaya and Gajos report that in a lay nutrition task with a
   simulated AI advisor, interaction designs that make people think before or

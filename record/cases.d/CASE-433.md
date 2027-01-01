@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjq3qb
 title: 'Eating hyper-palatable food past fullness'
+short_label: "Eating past fullness"
 statement: >-
   Foods that combine fat with sugar or salt, or carbohydrate with salt, past
   quantitative thresholds are eaten past fullness and in larger amounts:

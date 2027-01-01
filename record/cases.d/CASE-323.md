@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp413kq
 title: 'Giving to a group''s cause and its future fund'
+short_label: "Giving to future members"
 statement: >-
   A proposed study: members of a group are asked to give to its present
   cause and to a fund for its members fifty years on, while the self's

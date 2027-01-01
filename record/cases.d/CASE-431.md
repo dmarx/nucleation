@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmptm1pi
 title: "Volkswagen's emissions defeat device"
+short_label: "VW defeat device"
 statement: >-
   Volkswagen's diesel cars, 2006 to 2015: software that recognized an
   emissions test ran the controls to pass it and ran them otherwise on the

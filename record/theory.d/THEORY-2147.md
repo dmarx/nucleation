@@ -10,6 +10,7 @@ promote_when: >-
   without task reward yields an interface users operate better than a
   random one.
 title: 'Command–transition MI scores assistive interfaces'
+short_label: "Interfaces scored by MI"
 statement: >-
   Reddy, Levine and Dragan propose that an assistive interface can be scored
   and trained, with no knowledge of the user's task, by the mutual
@@ -18,11 +19,16 @@ statement: >-
   less noisy; they find it ranks interfaces with task reward in four of five
   offline domains and learns usable interfaces online, with the time offset
   needing prior knowledge of the timescale of the user's desired influence
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - learning-theory
 - information-theory
@@ -33,10 +39,11 @@ source:
 bears_on:
 - QUESTION-404
 summary: >-
-  First Contact's central account, read locally on 2026-11-21 ([NOTE-2236](../notes.d/NOTE-2236.md)).
-  The record's use of it is [CLAIM-788](../claims.d/CLAIM-788.md) (a channel formed to repair a
-  failure of information) and [CLAIM-787](../claims.d/CLAIM-787.md) (the horizon as a level).
-  Proposed until an independent replication.
+  First Contact's central account, read locally on 2026-11-21
+  ([NOTE-2236](../notes.d/NOTE-2236.md)). The record's use of it is
+  [CLAIM-788](../claims.d/CLAIM-788.md) (a channel formed to repair a
+  failure of information) and [CLAIM-787](../claims.d/CLAIM-787.md) (the
+  horizon as a level).
 ---
 
 # THEORY-2147: Command–transition MI scores assistive interfaces

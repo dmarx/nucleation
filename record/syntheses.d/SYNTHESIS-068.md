@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpq17fb
 title: 'Probing a kind does not fix what constitutes it'
+short_label: "Communicative kinds"
 statement: >-
   A communicative kind is a repeatable relational organization that distinct
   events realize, proposed as partly constituted by relations to roles,

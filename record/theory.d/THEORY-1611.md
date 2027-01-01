@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppvd83
 title: 'Common identity removes helping bias'
+short_label: "Common group cuts bias"
 statement: >-
   Dovidio, Gaertner, Shnabel, Saguy and Johnson report that recategorizing
   two groups as one removed in-group bias in helping, that White students

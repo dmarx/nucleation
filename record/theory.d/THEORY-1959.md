@@ -10,6 +10,7 @@ promote_when: >-
   with forfeiture by fault excepted. Whether Locke's argument is sound is
   not asserted.
 title: 'Legislative power is fiduciary, never arbitrary'
+short_label: "Legislature is a trustee"
 statement: >-
   Locke argues in the Second Treatise that because no one has an absolute
   arbitrary power over his own life no one can by compact or consent give

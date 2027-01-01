@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpsuo85
 title: "Outside NASA, does an organization's first acceptance of a deviation, traced prospectively, predict widening acceptance and later failure more often than in comparable organizations that eliminate deviations, and does an independent safety function interrupt the pattern?"
+short_label: "Does deviance normalize?"
 version: 1
 tags:
 - social-science

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjs6hp
 title: 'Specs made of tests are not sets in type theory'
+short_label: "Test specs aren't sets"
 statement: >-
   In Martin-Löf's type theory a set is given by how its canonical elements
   are formed, not by tests on candidates; a specification made of tests is

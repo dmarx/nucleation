@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9xq6s
 title: 'Norms may break ties among pregnancy ontologies'
+short_label: "Norms pick ontologies"
 statement: >-
   Żuradzki argues that where biological evidence and standard theoretical
   virtues underdetermine competing ontologies of pregnancy and early human

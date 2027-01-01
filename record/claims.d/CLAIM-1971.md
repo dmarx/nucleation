@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmps0njr
 title: 'A history of coupling can constitute present experience, not only produce it'
+short_label: "History is in experience"
 statement: >-
   A subject's history of perception-action coupling to an environment can
   be among the constituents of a present conscious experience, and not only

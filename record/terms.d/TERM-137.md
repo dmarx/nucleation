@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpnxjq4
 title: 'weak direction'
+short_label: "Weak direction"
 statement: >-
   weak direction (in a learned model), in six senses that come apart
 version: 2

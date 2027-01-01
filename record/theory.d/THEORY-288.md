@@ -15,6 +15,7 @@ promote_when: >-
   reconstruction-error comparisons, which bear on whether the effect
   matters, not on whether it occurs.
 title: 'Activation symmetry makes latents discrete'
+short_label: "Activations discretize"
 statement: >-
   In small CIFAR and MNIST autoencoders whose only basis-privileging
   primitive is the activation function, elementwise tanh and Leaky-ReLU

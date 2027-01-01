@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp17sbe
 title: 'Staging experiment: home and staging spaces'
+short_label: "Staging experiment"
 statement: >-
   The staging experiment run on a model with a home and a staging
   architecture and one capacity: every kind of case A named occurs on an

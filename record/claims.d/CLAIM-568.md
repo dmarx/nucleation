@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpal9mc
 title: 'Four ways a transition can fail'
+short_label: "Four transition failures"
 statement: >-
   A transition can fail in four ways that call for different remedies: a
   feasible path exceeds a resource ceiling, no path exists in the fixed

@@ -18,6 +18,7 @@ promote_when: >-
   of the SEL matrix once training error is zero. More UFM simulations
   cannot settle it, nor can single-seed runs at one weight decay.
 title: 'Imbalance yields SELI, not simplex ETF'
+short_label: "Imbalance yields SELI"
 statement: >-
   Under class imbalance the last-layer geometry that unregularized
   cross-entropy prefers is not the simplex ETF but simplex-encoded-label

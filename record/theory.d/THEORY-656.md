@@ -15,6 +15,7 @@ promote_when: >-
   compatibility argument between events and some interpretation cannot
   settle it.
 title: 'Holistic power can''t ground effective ψ'
+short_label: "Holistic power fails ψ"
 statement: >-
   A single holistic power of the universe's configuration, carried by bare
   matter points, cannot ground a subsystem's effective wave function without

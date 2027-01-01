@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpxwn52
 title: 'Adaptation needs a second, parameter-changing loop'
+short_label: "Adaptation's second loop"
 statement: >-
   A system adapts by trial and error to an environment whose effect on its
   essential variables it does not know only if a second feedback, through

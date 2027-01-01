@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpj4l2c
 title: 'Implicit false-belief findings fail replication'
+short_label: "Infant belief tests fail"
 statement: >-
   Rakoczy reviews theory-of-mind development as a perception–goal psychology
   from about nine months, which supports joint attention and joint

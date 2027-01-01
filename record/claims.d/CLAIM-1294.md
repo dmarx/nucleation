@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplc0vv
 title: 'Preservationism mistakes endurance for adequacy'
+short_label: "Endurance isn't adequacy"
 statement: >-
   Strong preservationist conservatism is deficient where it treats
   preserving an established arrangement as preserving the capacities it

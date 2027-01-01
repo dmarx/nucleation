@@ -2,26 +2,18 @@
 number: 25
 status: Active
 title: Put the owner's open choices into leads
+short_label: "Turn choices into leads"
 slug: owner-waits-to-leads
 summary: reading each dated note that puts a choice to the owner, and drafting the
   lead that holds the choice where none does
 revision: 2
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Read each dated note that puts a choice to the owner, decide whether the
   choice is still open and whether a lead already holds it, and draft the lead that
   would hold it if none does, so that the owner's open choices are in one place
   and not spread over the entries they concern.
-used:
-- date: '2026-12-22'
-  pr: https://github.com/dmarx/nucleation/pull/1149
-  outcome: 'v1, five readers over the 232 notes that put a real choice to the owner
-    (of 515 that name the owner; 283 were only the attribution sentence): 42 settled,
-    65 covered, 88 new leads, 35 "not the owner''s", 2 attribution. The owner ruled
-    the 35 and the choices left on Done leads be filed as leads too; two drafters
-    made 46 more from an addendum. 43 titles carried codes, because the brief never
-    said they must not; fixed before filing.'
 ---
 
 # BRIEF-025: Put the owner's open choices into leads

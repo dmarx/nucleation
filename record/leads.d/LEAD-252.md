@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpc0rqa
 title: 'Recompute, in a session other than the filer''s, the demonstrated claims and executed studies the manuscript governance-of-becoming leans on that only their filers have checked, from their kept scripts where there are scripts and from their stated derivations where there are none, recording each result on its entry'
+short_label: "Recheck unchecked claims"
 version: 2
 history:
 - version: 2

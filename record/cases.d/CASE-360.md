@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpo9u3y
 title: 'Information-bottleneck nesting on simplex grids'
+short_label: "IB nesting on grids"
 statement: >-
   Information-bottleneck nesting computed by lower convex envelopes on
   simplex grids: decoder intervals widened with β on all 300 random sources

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpvrbdt
 title: 'Bulk-and-tail as support gap is not criticality'
+short_label: "Tail gap not criticality"
 statement: >-
   Read as a gap in support, a bulk separated from a sparse tail is not what
   a continuous transition shows from below, where the size distribution

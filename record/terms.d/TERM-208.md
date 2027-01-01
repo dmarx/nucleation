@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpirhuh
 title: 'behavioural addiction'
+short_label: "Behavioural addiction"
 statement: >-
   behavioural addiction: a persistent pattern in which an activity, rather
   than a substance taken, repeatedly takes precedence over an agent's other

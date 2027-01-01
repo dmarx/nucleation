@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptpfvz
 title: 'Disclosure is adequate only on the timescale of the decision it is meant to govern'
+short_label: "Late disclosure fails"
 statement: >-
   Disclosure serves its corrective function only if what it makes legible
   becomes legible before the decision it is meant to inform has been taken,

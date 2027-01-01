@@ -21,6 +21,7 @@ promote_when: >-
   examples in which continuity of action is redescribed as transduction,
   since any change can be.
 title: 'Communication is transduction, not exchange'
+short_label: "Communication transduces"
 statement: >-
   Communication can be treated as transduction, the continuity of an action
   through processes that it transforms, rather than as exchange between

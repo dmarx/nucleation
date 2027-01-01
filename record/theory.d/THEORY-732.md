@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyjtkq
 title: 'Layerwise linearity explains mode connectivity'
+short_label: "LMC from layer linearity"
 statement: >-
   For ReLU networks interpolated linearly between two endpoints, weak
   additivity and commutativity at every layer make each layer's features

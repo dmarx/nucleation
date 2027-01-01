@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpae88o
 title: 'Place-cell correlations look hyperbolic'
+short_label: "Place cells hyperbolic"
 statement: >-
   In twelve sessions of rat dorsal CA1 from three data sets, pairwise
   correlations among place cells have the Betti-curve signature of points

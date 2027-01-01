@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt93dp
 title: 'Ecosystems have slow variables too'
+short_label: "Slow modes in ecosystems"
 statement: >-
   Ecosystems are governed by slow collective variables, such as tides, day
   and night, lunar cycles, seasons, predator–prey oscillations, boundary

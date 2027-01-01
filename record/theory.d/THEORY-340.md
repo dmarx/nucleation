@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpczun3
 title: 'Sorted binary search is optimal only narrowly'
+short_label: "When sorted search wins"
 statement: >-
   For answering membership in a static set of n keys with the fewest
   worst-case cell reads, sorted order with binary search is optimal only

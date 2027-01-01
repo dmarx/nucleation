@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9uzkw
 title: 'Head learning coefficients cluster by function'
+short_label: "Heads sort by function"
 statement: >-
   In a two-layer attention-only transformer trained on the Pile, the
   weight-refined local learning coefficients of individual attention heads

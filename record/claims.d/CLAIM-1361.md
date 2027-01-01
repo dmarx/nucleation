@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp48l62
 title: 'Most new entries are short-lived, by hypothesis'
+short_label: "Most entries die young"
 statement: >-
   Many newly filed distinctions in a record of inquiry are exploratory and
   see little later use, while a smaller share survive criticism, acquire

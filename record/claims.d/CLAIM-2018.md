@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgj3yx
 title: 'Capacity lost to a feud outlasts the feud only if the capacity is sustained by use'
+short_label: "When feud damage lasts"
 statement: >-
   In A8's coupled model of antagonism b and capacity for relational
   transformation c, ċ = ρ(C − c) − ηbc, capacity returns to C from any

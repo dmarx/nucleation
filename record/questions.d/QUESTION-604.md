@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpai5xl
 title: 'When does adopting a perspective transform the unit of agency rather than change what an existing agent knows or wants?'
+short_label: "New agent or new view?"
 version: 1
 tags:
 - agency

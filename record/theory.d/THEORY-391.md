@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp644mk
 title: 'Non-Gaussian ℓ₁ transitions approach Gaussian''s'
+short_label: "Non-Gaussian ℓ₁ recovery"
 statement: >-
   Recovery of a k-sparse vector by ℓ₁ minimization from n random
   measurements in dimension N switches, as N grows with δ = n/N and ρ = k/n

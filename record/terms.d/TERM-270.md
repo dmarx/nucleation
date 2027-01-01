@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpxs8r5
 title: 'leaving a relationship'
+short_label: "Leaving a relationship"
 statement: >-
   leaving a relationship, and which sense: physical separation (contact and
   proximity end), functional independence (reliance on the other's

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9o12p
 title: 'Ablating J-space cuts experiential language'
+short_label: "J-space drives feel-talk"
 statement: >-
   In Claude Sonnet 4.5, Opus 4.5 and Opus 4.6, Gurnee, Sofroniew et al.
   found that projecting out the ten most active J-space directions in layers

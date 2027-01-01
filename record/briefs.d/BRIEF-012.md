@@ -2,27 +2,18 @@
 number: 12
 status: Active
 title: A membership sweep of one work
+short_label: "Sweep a work's members"
 slug: membership-sweep
 summary: 'applying [ADR-178](../decisions.d/ADR-178.md) (a citation is membership) to one work''s manuscript:
   members added (claims filed for it included), mispairings noted, a curation entry'
 revision: 6
 date: '2026-12-24'
 preface:
-- SEC-tmpk4d7t
+- SEC-025
 purpose: 'Apply ADR-178 (a citation is membership) to one work: find every CLAIM
   or ARG its manuscript cites that is not yet a member, read each citation against
   the entry, and add the members, note the mispairings, and record the pass in a
   curation entry, in one pull request.'
-used:
-- date: '2026-12-07'
-  pr: 'The sweep of 2026-12-07, one pull request per work: dmarx/nucleation#989
-    (governance-of-possibility), #990 (hyperarticles), #991 (from-obstruction-to-reorganization),
-    #992 (atlas), #993 (organizational-origins-of-misalignment), #994 (governance-of-becoming).'
-  outcome: 'v1. Five workers over every work; 1,067 members added, five citations
-    mispaired. v1 was silent on claims filed for the manuscript, and two workers
-    split: one held them for the owner under ADR-144''s gap-fill clause, one added
-    them. The owner ruled they are members (fixed in v2). No worker could write
-    the report file; each returned it as its reply.'
 ---
 
 # BRIEF-012: A membership sweep of one work

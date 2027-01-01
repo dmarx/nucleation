@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpsluko
 title: 'Hierarchical features emerge one at a time'
+short_label: "Features emerge in turn"
 statement: >-
   For a hierarchical multi-index target with isotropic Gaussian inputs and
   even, separable links, direction k becomes weakly recoverable by the

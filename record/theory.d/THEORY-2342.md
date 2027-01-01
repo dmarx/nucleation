@@ -10,6 +10,7 @@ promote_when: >-
   justification, which explainability does not by itself supply. Whether
   the account is right is not asserted.
 title: 'Patients are owed justification, not only explanation, of AI-supported decisions'
+short_label: "Patients owed AI reasons"
 statement: >-
   Muralidharan, Savulescu and Schaefer argue that what a patient is owed
   when an AI system informs a clinical decision is a justification of the

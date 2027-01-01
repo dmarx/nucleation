@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpktrsb
 title: 'Index selection is NP-hard; tools are heuristic'
+short_label: "Index choice is NP-hard"
 statement: >-
   Choosing indexes for a known mix of queries and updates, to minimize query
   cost plus a per-index upkeep, is NP-hard as the number of attributes and

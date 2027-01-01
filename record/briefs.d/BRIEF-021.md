@@ -2,21 +2,15 @@
 number: 21
 status: Active
 title: Write an executive summary from its line's view
+short_label: "Write executive summary"
 slug: summary-from-view
 summary: writing a line's executive summary from its line view
 revision: 4
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Write a line's executive summary from its generated line view and the entries,
   with a black-sheep section, under ADR-162.
-used:
-- date: '2026-12-02'
-  pr: https://github.com/dmarx/nucleation/pull/913
-  outcome: 'v1, eighteen lines (two more came from the experiment it grew from).
-    The arguments were reconstructed well. The black-sheep sections were wrong in
-    kind: writers judged membership by their own narrative and took `line` as single-valued,
-    so 971 members were proposed to move. Fixed in v2.'
 ---
 
 # BRIEF-021: Write an executive summary from its line's view

@@ -28,6 +28,7 @@ promote_when: 'Listener judgements in reference or signalling games whose altern
 # The claim. Repeat it as the body's `# THEORY-785:` heading; the lint checks
 # that the two agree.
 title: 'Meaning depends on what speaker could have said'
+short_label: "Alternatives set meaning"
 statement: >-
   Listeners interpret an utterance by inverting a model of a speaker who
   chooses among alternatives by informativeness, so what a fixed form

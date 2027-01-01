@@ -6,6 +6,7 @@ formerly:
 title: Decide how the flames-and-organisms theory's account is worded, now
   that its authors keep closure and differentiation at distinct time scales
   as two conditions
+short_label: "Reword flames account?"
 stage: specified
 delegation: human
 method:

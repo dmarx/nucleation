@@ -13,6 +13,7 @@ promote_when: >-
   optimizer would. Whether such optimization occurs in language models is
   not asserted.
 title: 'Trained transformers bind tokens, then optimize in context'
+short_label: "In-context least squares"
 statement: >-
   von Oswald and colleagues propose that Transformers trained only by
   next-token prediction on synthetic sequences whose generating parameters

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpr8p2x
 title: 'State recovery can''t locate maintenance'
+short_label: "Recovery hides its maker"
 statement: >-
   Recovery under interventions on state cannot show where maintenance is
   realized: an outside controller that measures the constraint capacities

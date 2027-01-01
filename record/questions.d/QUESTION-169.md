@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4zyze
 title: 'On a contested shared canvas, do lasting artworks as a population receive sustained overwrites and repairs, and does adding interaction features make coalition survival predictable early?'
+short_label: "Does r/place art endure?"
 version: 1
 tags:
 - social-science

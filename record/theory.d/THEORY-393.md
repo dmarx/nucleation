@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbh0v2
 title: 'Cross inner products embed below JL dimension'
+short_label: "Inner products beat JL"
 statement: >-
   Any two families of n vectors of norm at most 1 have images in ⌊C log(2 +
   ε²n)/ε²⌋ dimensions whose cross inner products ⟨x_i, y_j⟩ are each within

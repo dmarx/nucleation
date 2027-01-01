@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp7f2fy
 title: 'volitional provenance'
+short_label: "Volitional provenance"
 statement: >-
   volitional provenance, of an activity: the organization whose will the
   activity realizes, as distinct from the computational process that

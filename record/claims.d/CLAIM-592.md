@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpy6y22
 title: 'Probe-cost order decides partition agreement'
+short_label: "Probe-cost order matters"
 statement: >-
   Whether a system's own reachable classes ever coincide with what an
   observer can tell apart depends on the order of the observer's probe costs

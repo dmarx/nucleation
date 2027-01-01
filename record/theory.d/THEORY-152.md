@@ -12,6 +12,7 @@ promote_when: >-
   account is in trouble if recovery tracks exit alone. More illustrative
   cases, of the kind the essay offers, cannot settle it.
 title: 'Exit and voice both aid recovery'
+short_label: "Exit and voice both help"
 statement: >-
   When a firm, public service or other organization deteriorates, its
   members' exit and voice are both recuperation mechanisms: voice carries
@@ -21,11 +22,16 @@ statement: >-
   floor levels of both for feedback but disintegrates or is disrupted beyond
   ceiling levels, while its managers may favour whichever response least
   threatens their hold on power
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - social-science
 - society-and-governance
@@ -35,11 +41,12 @@ source:
 corroborates:
 - CLAIM-686
 summary: >-
-  Hirschman (1974; Milbank reprint 1980), [LIT-750](../literature.d/LIT-750.md), revisiting his 1970
-  book ([LIT-748](../literature.d/LIT-748.md), unread). Exit and voice are the two ways members
-  respond to decline and the two channels of feedback. Voice deserves more
-  weight than the book gave it; exit is neither free nor always
-  informative; managers manage both. Proposed: argued from examples, and
+  Hirschman (1974; Milbank reprint 1980),
+  [LIT-750](../literature.d/LIT-750.md), revisiting his 1970 book
+  ([LIT-748](../literature.d/LIT-748.md), unread). Exit and voice are the
+  two ways members respond to decline and the two channels of feedback.
+  Voice deserves more weight than the book gave it; exit is neither free nor
+  always informative; managers manage both. It is argued from examples, and
   loyalty's role is presupposed from the book rather than developed.
 bears_on:
 - QUESTION-041

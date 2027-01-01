@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4o2p3
 title: 'Cover-changing simulations add no contextuality'
+short_label: "Cover-change simulations"
 statement: >-
   Classical simulations between no-signalling empirical models on finite
   scenarios, which may change the cover, never create contextuality: a model

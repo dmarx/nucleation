@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpyepkb
 title: 'Sign descent is gradient descent on a new clock'
+short_label: "Sign descent reclocks GD"
 statement: >-
   In the Geometry model of independent skills, with task vectors generic to
   the coordinates and many dimensions, sign descent follows gradient

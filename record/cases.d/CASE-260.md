@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpnqx8e
 title: 'The block in Conway''s Game of Life'
+short_label: "Game of Life block"
 statement: >-
   The block in Conway's Game of Life: one two-glider collision makes a block
   that is destroyed the next generation and later a block that lasts, the

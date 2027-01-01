@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpxq8z2
 title: 'Judge retention and drift with raters as the criterion: readers outside the project, blind to the hypothesis, score content units of the originating turn in each version against a rubric fixed in advance, with a second rater'
+short_label: "Judge drift with raters"
 version: 2
 history:
 - version: 1

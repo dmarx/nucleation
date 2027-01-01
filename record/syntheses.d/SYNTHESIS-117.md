@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpl9gor
 title: 'No present measure shows how open lives will go'
+short_label: "Measures of flourishing"
 statement: >-
   The flourishing line holds that neither preference satisfaction, the
   outcome assistance delivers now, nor a capability set at one moment

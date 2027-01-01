@@ -8,6 +8,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpo21gq
 title: 'Measure frame retention, not lexical similarity'
+short_label: "Score frames, not words"
 statement: >-
   Lexical similarity cannot distinguish preservation of communicative
   footing from a change of speech-act function, so the primary outcome of a

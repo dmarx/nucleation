@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzo7nw
 title: 'Under what conditions does a system itself acquire and maintain a representation of a persistent obstruction, and does that representation enable transferable relief beyond what local repair or ordinary adaptation achieves?'
+short_label: "Self-found obstructions?"
 version: 1
 tags:
 - individuation

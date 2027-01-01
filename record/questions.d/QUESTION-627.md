@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmph7lpw
 title: 'Is harm built into a way of life, as in parasitoidism, an evil, and at what level of organization are its harm and its value to be reckoned?'
+short_label: "Is parasitoidism evil?"
 version: 4
 history:
 - version: 1

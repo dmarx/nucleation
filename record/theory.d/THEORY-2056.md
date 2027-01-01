@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpzauel
 title: 'Meta-learners can memorize, ignoring support data'
+short_label: "Meta-learners memorize"
 statement: >-
   Yin and colleagues show that when meta-training tasks are not mutually
   exclusive, MAML and conditional neural processes can learn a single

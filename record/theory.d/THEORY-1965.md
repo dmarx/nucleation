@@ -11,6 +11,7 @@ promote_when: >-
   title as one liberty, one claim-right and two powers. The title asserts
   the entry's account, not its truth.
 title: 'Property allocates authority, so needs justifying'
+short_label: "Property as authority"
 statement: >-
   Waldron and Penner present private property as a system of rules assigning
   contested resources to the decisional authority of particular individuals,

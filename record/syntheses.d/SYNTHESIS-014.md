@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp7nvem
 title: 'Memoryless exchanges lose what was said'
+short_label: "How arguments drift"
 statement: >-
   In the record's exchanges with collaborators who keep no memory, the
   argument loses the identity of what was said: observed across six

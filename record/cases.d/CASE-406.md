@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpjfl6r
 title: 'Equal-budget interventions at different places'
+short_label: "Equal-budget evaluations"
 statement: >-
   Open evaluations coded, under rules written before coding, for
   interventions of equal budget at different places in one organization: one

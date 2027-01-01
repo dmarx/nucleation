@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmprrnq1
 title: 'Compare two theatrical organizations with similar artistic outputs and different labour arrangements, to tell exploitation from dependence and from domination'
+short_label: "Compare theatre labour"
 version: 2
 history:
 - version: 2

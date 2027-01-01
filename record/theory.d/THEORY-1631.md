@@ -16,6 +16,7 @@ promote_when: >-
   scale and most of the results chapters' text), finds nothing that
   changes the report as the title states.
 title: 'Lived immortality modes predict their consolation'
+short_label: "Lived immortality modes"
 statement: >-
   Sturesteps reports that in 440 Australian adults having a mode of symbolic
   immortality in one's life, such as children, predicted accepting it as

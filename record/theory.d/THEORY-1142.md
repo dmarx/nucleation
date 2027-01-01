@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkmtoo
 title: 'Satisfaction Condition lets provers be reused'
+short_label: "Satisfaction Condition"
 statement: >-
   A translation between two logics presented as institutions is correct, in
   the Satisfaction Condition's sense, when a translated sentence holds in a

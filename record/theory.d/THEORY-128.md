@@ -20,6 +20,7 @@ promote_when: >-
   correlations between fish biomass and coral cover at one time, which
   cannot separate cause from shared history.
 title: 'Coral recovery needs herbivores to curb algae'
+short_label: "Coral needs herbivores"
 statement: >-
   After mass bleaching, coral recovery on a reef crest depends on large
   herbivorous fishes keeping macroalgae down, because recovery runs through

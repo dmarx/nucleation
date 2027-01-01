@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplvh8e
 title: 'Does a state that meets a functional characterization of affect thereby have to be felt, or does feeling need a mechanism, such as a body acting on the neurons that map it, that an organization lacks?'
+short_label: "Must affect be felt?"
 version: 3
 history:
 - version: 2

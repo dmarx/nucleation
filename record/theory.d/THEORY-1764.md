@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmphftwv
 title: 'Hypothesis-to-test is AI discovery''s weak link'
+short_label: "AI's weak link: testing"
 statement: >-
   Hasib et al., mapping 87 studies of LLM and agent systems for scientific
   discovery (to July 2025) onto exploration, hypothesis generation and

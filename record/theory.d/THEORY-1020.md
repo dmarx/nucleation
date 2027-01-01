@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3gl09
 title: 'Standard induction circuit explains only 35%'
+short_label: "Induction circuit: 35%"
 statement: >-
   In a two-layer attention-only language model, on tokens where induction
   helps, the standard induction circuit (queries and values from the token

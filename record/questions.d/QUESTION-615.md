@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9b68y
 title: "Can one want another being's happiness for its own sake while wanting that happiness to stay dependent on oneself?"
+short_label: "Love wanting dependence?"
 version: 1
 tags:
 - ethics

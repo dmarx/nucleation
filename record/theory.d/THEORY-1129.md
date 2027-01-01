@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp7cnkm
 title: 'Fused GW anchors break ties only if they move'
+short_label: "Tie-breaking GW anchors"
 statement: >-
   Anchors entered as node features in fused Gromov–Wasserstein break a
   structural tie only when they move under it: with α strictly between 0 and

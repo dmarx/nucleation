@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp5jrhv
 title: 'Influential data shift from literature to STEM'
+short_label: "Influence shifts to STEM"
 statement: >-
   Nishida and colleagues find that if a pretraining example's influence is
   measured as how much its update shortens the parameter distance to the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp0st1e
 title: 'Contextuality tests on human judgement data'
+short_label: "Contextuality tests"
 statement: >-
   Contextuality tests on human meaning and judgement data: a held null, and
   positive results that miss pragmatic content or power

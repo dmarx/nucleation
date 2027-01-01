@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprozjp
 title: 'Effective reach bounds an optimizer''s possible consequences without settling their normative character'
+short_label: "Reach isn't permission"
 statement: >-
   An optimizer's effective reach determines the scope of its possible
   consequences but not their normative character, since the same

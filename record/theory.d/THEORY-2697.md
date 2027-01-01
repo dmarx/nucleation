@@ -11,6 +11,7 @@ promote_when: >-
   system in which the two models differ does not settle it, since both sides
   accept that they do.
 title: 'Failing some interventions does not make a causal graph inadequate'
+short_label: "Causal graphs by regime"
 statement: >-
   Weinberger (2021) argues that a causal model can be adequate though it
   makes false predictions about interventions on some of its variables.

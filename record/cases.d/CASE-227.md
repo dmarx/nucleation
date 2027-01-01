@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpn5x96
 title: 'Anti-phase mode kept by a decaying capacity'
+short_label: "Decaying anti-phase mode"
 statement: >-
   A coordination mode kept by a decaying capacity: in φ̇ = −sin φ − c sin 2φ
   anti-phase is stable only for c > ½, with relaxation time 1/(2c − 1) and

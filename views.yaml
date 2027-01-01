@@ -41,18 +41,18 @@ terms: [tags, line, works]
 # groups luria.yaml declares on it; the first rule a value matches wins, so
 # a value in two groups (LIT's Deferred is citable and undecided) takes the
 # earlier rule. A status in no group (Unread, Draft) is an uncoloured pill.
-# tags, line and works take colours from a palette, picked from the value
-# itself, so a new term needs no change here.
+# tags, line and works take colours from a palette, each value its own, in
+# the order the record declares them, so a new term needs no change here.
 fields:
   status:
     display: pill
     colors:
-      - group: retired
-        color: "#8a8478"
-      - group: undecided
-        color: "#b07d1a"
-      - group: citable
-        color: "#3b7d3a"
+    - group: retired
+      color: "#8a8478"
+    - group: undecided
+      color: "#b07d1a"
+    - group: citable
+      color: "#3b7d3a"
   tags:
     display: pill
     palette: categorical
@@ -62,10 +62,55 @@ fields:
   works:
     display: pill
     palette: categorical
+# What the site opens on: a page under `pages` (mantle's ADR-031). The README
+# stays the repository's own.
+home: {page: home}
+# What search results can be filtered by, in the order the menus are shown
+# (mantle's ADR-032). A reader may tick several values in each: a result
+# holds any of those ticked in one menu, and satisfies every menu. `scheme`
+# is the kind of document.
+search:
+  filters: [scheme, status, tags, line, warrant]
 # The text a link to a document shows when the pointer rests on it,
 # wherever prose links a code (mantle's ADR-027): a format over the
 # document's fields. A scheme may give its own under `schemes`.
 hover: "{title}"
+# The graph on a document's page, of the document and what it is linked to
+# (mantle's ADR-029). A node is coloured by its kind of document and sized
+# by how many documents it is linked to. `line` and `works` don't count as
+# links here: most of an argument shares one, so they say little about how
+# two documents stand to each other. A kind not listed under `colors` takes
+# the next free colour of `palette`, and one made up once that runs out, so a
+# new kind of document needs no change here. mantle/neighbourhood.py gives every key; a kind may
+# have its own under `schemes`, or `graph: false`. A node shows its document's
+# `short_label`; `controls` puts a gear on the
+# graph, where a reader changes how many documents it shows
+# and how long the labels are. `tools` adds a second tool beside the cursor,
+# with which a click on a node adds what it is linked to. `shape_by` adds a
+# choice of field there: each of the field's values has a mark, and a node
+# wears one for every value its document holds. A key below says what the
+# colours and marks mean; `legend` would turn it off or reword it.
+graph:
+  max_nodes: 10
+  hide_relations: [line, works]
+  label_by: short_label
+  controls: [max_nodes, label_length]
+  tools: [expand]
+  shape_by: [tags, line, works]
+  color_by: scheme
+  colors:
+    CLAIM: "#4e79a7"
+    QUESTION: "#edc948"
+    CASE: "#f28e2b"
+    ARG: "#b07aa1"
+    LEAD: "#9c755f"
+    THEORY: "#59a14f"
+    TERM: "#76b7b2"
+    NOTE: "#8a8478"
+    LIT: "#bab0ab"
+    EXEC: "#e15759"
+  palette: tableau10
+  size_by: links
 # The published site (Pages), against which a file links one of its
 # routes (`#/page/...`): the argument pages are files and pages both.
 site: https://dmarx.github.io/nucleation/
@@ -76,9 +121,11 @@ palettes:
 # published beside the record: each numbered file is a chapter, and each
 # document's page lists the chapters that cite it (mantle's decision on
 # manuscripts). The folders are values of `works`, which names them.
+# `graph` draws what each chapter cites beside it, by the settings of `graph:`.
 manuscripts:
   dir: scratch/manuscripts
   field: works
+  graph: true
 
 # `files`: the markdown files mantle publishes into the record, each a
 # composition of passages (record/passages.d/) laid out from its root
@@ -88,7 +135,7 @@ files:
   style-guide:
     output: docs/style-guide.md
     layout: composition
-    root: SEC-tmpxny38
+    root: SEC-037
   # A page per brief, the page a worker is pointed at: the BRIEF document,
   # its standing instructions laid out before it (`preface:`) and any
   # shared rule text after it (`parts:`). And their index.
@@ -100,7 +147,7 @@ files:
   briefs-index:
     output: docs/briefs/README.md
     layout: composition
-    root: SEC-tmpcd3xh
+    root: SEC-017
   # The argument pages, as the files luria used to write at these paths:
   # briefs send offline workers to a line's map and a work's, and the
   # record's prose links the rest. The site shows the same compositions as
@@ -108,19 +155,19 @@ files:
   current-account:
     output: docs/current-account.md
     layout: composition
-    root: SEC-tmp24rcf
+    root: SEC-004
   readings-by-line:
     output: docs/readings-by-line.md
     layout: composition
-    root: SEC-tmp205io
+    root: SEC-003
   dialectic:
     output: docs/dialectic.md
     layout: composition
-    root: SEC-tmphczzj
+    root: SEC-023
   works:
     output: docs/works/README.md
     layout: composition
-    root: SEC-tmpryub6
+    root: SEC-029
   # The LINE scheme's index lives in the maps' directory, which the `line`
   # binding owns and sweeps: so mantle writes it too.
   lines-index:
@@ -130,19 +177,141 @@ files:
   line:
     output: docs/lines/{term}.md
     layout: composition
-    root: SEC-tmp9dhij
+    root: SEC-012
     each: lines
   work:
     output: docs/works/{term}.md
     layout: composition
-    root: SEC-tmpakijd
+    root: SEC-015
     each: works
 
 # `queries`: what a passage's `query:` names. A `sql` query runs against
 # the record's tables (`docs`: one row per document, its frontmatter as
 # JSON; `nodes`: each document's `path`) and lays its rows out as a table,
 # a list, or sections grouped by a column.
+  lit-index:
+    layout: scheme-index
+    scheme: LIT
+    output: docs/literature/README.md
+  note-index:
+    layout: scheme-index
+    scheme: NOTE
+    output: docs/notes/README.md
+  theory-index:
+    layout: scheme-index
+    scheme: THEORY
+    output: docs/theory/README.md
+  adr-index:
+    layout: scheme-index
+    scheme: ADR
+    output: docs/decisions/README.md
+  question-index:
+    layout: scheme-index
+    scheme: QUESTION
+    output: docs/questions/README.md
+  claim-index:
+    layout: scheme-index
+    scheme: CLAIM
+    output: docs/claims/README.md
+  case-index:
+    layout: scheme-index
+    scheme: CASE
+    output: docs/cases/README.md
+  term-index:
+    layout: scheme-index
+    scheme: TERM
+    output: docs/terms/README.md
+  arg-index:
+    layout: scheme-index
+    scheme: ARG
+    output: docs/arguments/README.md
+  lead-index:
+    layout: scheme-index
+    scheme: LEAD
+    output: docs/leads/README.md
+  distinction-index:
+    layout: scheme-index
+    scheme: DISTINCTION
+    output: docs/distinctions/README.md
+  postmortem-index:
+    layout: scheme-index
+    scheme: POSTMORTEM
+    output: docs/postmortems/README.md
+  retro-index:
+    layout: scheme-index
+    scheme: RETRO
+    output: docs/retrospectives/README.md
+  synthesis-index:
+    layout: scheme-index
+    scheme: SYNTHESIS
+    output: docs/syntheses/README.md
+  work-index:
+    layout: scheme-index
+    scheme: WORK
+    output: docs/works/documents/README.md
+  exec-index:
+    layout: scheme-index
+    scheme: EXEC
+    output: docs/summaries/README.md
+  sec-index:
+    layout: scheme-index
+    scheme: SEC
+    output: docs/passages/README.md
+  brief-index:
+    layout: scheme-index
+    scheme: BRIEF
+    output: docs/briefs/documents/README.md
+  argued_for:
+    layout: outline
+    patterns:
+    - argued_for
+    - argued_for_undercut
+    output: docs/arguments-by-conclusion.md
+  curation-books:
+    layout: journal-book
+    journal: curation
+    output: docs/curation
+  workbench-books:
+    layout: journal-book
+    journal: workbench
+    output: docs/workbench
+  devlog-books:
+    layout: journal-book
+    journal: devlog
+    output: docs/devlog
+  dp-document:
+    layout: scheme-document
+    scheme: DP
+    output: docs/design-principles.md
+  record:
+    layout: record-description
+    output: docs/record.md
 queries:
+  # The front page's lists: of each kind named here, in this order, the five
+  # highest by `entry_ranks` that are still in play.
+  top-entries:
+    select: sql
+    sql: >-
+      SELECT k.title AS kind, r.code, n.title, n.status,
+        row_number() OVER (PARTITION BY k.scheme ORDER BY r.rank DESC, r.code) AS place,
+        (SELECT count(DISTINCT l.source) FROM rank_links l WHERE l.target = r.code) AS linked
+      FROM (VALUES (1, 'QUESTION', 'Questions'), (2, 'CLAIM', 'Claims'), (3, 'TERM', 'Terms'),
+                   (4, 'THEORY', 'Accounts')) k(position, scheme, title)
+      JOIN nodes n ON n.scheme = k.scheme JOIN entry_ranks r ON r.code = n.code
+      WHERE coalesce(n.status, '') NOT IN ('Superseded', 'Rejected')
+      QUALIFY row_number() OVER (PARTITION BY k.scheme ORDER BY r.rank DESC, r.code) <= 5
+      ORDER BY k.position, r.rank DESC, r.code
+    layout: sections
+    by: kind
+    heading: "{kind}"
+    level: 3
+    then:
+      layout: table
+      columns:
+      - {header: rank, value: "{place}"}
+      - {header: entry, value: "{code}: {title}"}
+      - {header: status, value: "{status}"}
+      - {header: linked from, value: "{linked}"}
   # The style guide's rules: each decision tagged `style`, its Decision
   # section under its title and code. `path` makes the section's links
   # resolve from the decision it is read from.
@@ -306,45 +475,36 @@ queries:
   current-account:
     select: sql
     sql: >-
-      WITH RECURSIVE comp AS (
-        SELECT code, unnest(integrates) AS target, generate_subscripts(integrates, 1) AS pos FROM live_accounts),
-      parts AS (SELECT DISTINCT c.target AS code FROM comp c JOIN live_accounts l ON l.code = c.target),
-      lv AS (SELECT value, label, blurb, position FROM terms WHERE vocabulary = 'lines'),
-      tree AS (
-        SELECT l.code, 3 AS depth, [lv.position, 1, l.rank] AS path
-        FROM live_accounts l JOIN lv ON l.lines[1] = lv.value WHERE l.code NOT IN (SELECT code FROM parts)
-        UNION ALL
-        SELECT c.target, t.depth + 1, list_concat(t.path, [6, c.pos])
-        FROM tree t JOIN comp c ON c.code = t.code JOIN live_accounts l ON l.code = c.target),
+      WITH lv AS (SELECT value, label, position FROM terms WHERE vocabulary = 'lines'),
+      ex AS (
+        SELECT d.code, v.value AS line,
+          trim(regexp_extract(d.body, '\n## The question\n([\s\S]*?)(\n## |$)', 1)) AS question
+        FROM docs d JOIN vals v ON v.code = d.code AND v.field = 'line'
+        WHERE d.scheme = 'EXEC' AND d.status = 'Current'),
+      acc AS (SELECT lv.value, count(*) AS n FROM live_accounts l JOIN lv ON list_contains(l.lines, lv.value) GROUP BY lv.value),
+      top AS (
+        SELECT d.code, d.status,
+          trim(regexp_extract(d.body, '\n## The question\n([\s\S]*?)(\n## |$)', 1)) AS question
+        FROM docs d WHERE d.scheme = 'EXEC' AND d.status IN ('Current', 'Proposed')
+          AND EXISTS (SELECT 1 FROM edges e WHERE e.source = d.code AND e.relation = 'summarizes' AND e.target LIKE 'EXEC-%')
+          AND NOT EXISTS (SELECT 1 FROM edges e WHERE e.target = d.code AND e.relation = 'summarizes')),
       rows AS (
-        SELECT [lv.position, 0] AS k, '## ' || lv.label || chr(10) || chr(10) || lv.blurb AS text, NULL AS src FROM lv
-        WHERE EXISTS (SELECT 1 FROM live_accounts l WHERE list_contains(l.lines, lv.value))
-        UNION ALL
-        SELECT [lv.position, 1, l.rank, 0], '- ' || l.code || ', set out under its first line: ' || l.title, NULL
-        FROM live_accounts l JOIN lv ON list_contains(l.lines, lv.value)
-        WHERE l.lines[1] <> lv.value AND l.code NOT IN (SELECT code FROM parts)
-        UNION ALL SELECT list_concat(t.path, [0]), repeat('#', t.depth) || ' ' || l.code || ': ' || l.title, NULL
-        FROM tree t JOIN live_accounts l USING (code)
-        UNION ALL SELECT list_concat(t.path, [1]), '*' || l.status || ' · version ' || l.version || '*', NULL
-        FROM tree t JOIN live_accounts l USING (code)
-        UNION ALL SELECT list_concat(t.path, [2]), l.summary, l.code FROM tree t JOIN live_accounts l USING (code) WHERE l.summary IS NOT NULL
-        UNION ALL SELECT list_concat(t.path, [3]), '| component | kind | its status | what it holds |' || chr(10) || '|---|---|---|---|', NULL
-        FROM tree t
-        UNION ALL SELECT list_concat(t.path, [4, c.pos]), '| ' || c.target || ' | ' || split_part(c.target, '-', 1) || ' | '
-          || coalesce(n.status, '') || ' | ' || replace(coalesce(n.title, ''), '|', '\|') || ' |', NULL
-        FROM tree t JOIN comp c ON c.code = t.code LEFT JOIN nodes n ON n.code = c.target
-        WHERE c.target NOT IN (SELECT code FROM live_accounts)
-        UNION ALL SELECT list_concat(t.path, [5]), '**What would show the account unfaithful:** ' || coalesce(l.defeated_if, ''), l.code
-        FROM tree t JOIN live_accounts l USING (code)
-        UNION ALL SELECT [1000000, 0], '## Lines with no account yet', NULL
-        WHERE EXISTS (SELECT 1 FROM lv WHERE NOT EXISTS (SELECT 1 FROM live_accounts l WHERE list_contains(l.lines, lv.value)))
-        UNION ALL SELECT [1000000, 1 + lv.position], '- ' || lv.label, NULL FROM lv
-        WHERE NOT EXISTS (SELECT 1 FROM live_accounts l WHERE list_contains(l.lines, lv.value)))
-      SELECT CASE WHEN text LIKE '|%' AND text NOT LIKE '| component%' THEN text ELSE chr(10) || text || chr(10) END AS text, n.path
-      FROM rows LEFT JOIN nodes n ON n.code = rows.src ORDER BY k
+        SELECT [-1, 0] AS k, question AS text, code AS src FROM top
+        UNION ALL SELECT [-1, 1], '**Read on:** the whole summary, ' || code
+          || CASE WHEN status = 'Proposed' THEN ' (offered, not yet reviewed by the owner).' ELSE '.' END, NULL FROM top
+        UNION ALL SELECT [lv.position, 0], '## ' || lv.label, NULL FROM lv JOIN ex ON ex.line = lv.value
+        UNION ALL SELECT [lv.position, 1], ex.question, ex.code FROM lv JOIN ex ON ex.line = lv.value
+        UNION ALL SELECT [lv.position, 2], '**Read on:** the full summary, ' || ex.code || ', and [the line''s map](#/page/line/' || lv.value || ')'
+          || CASE WHEN coalesce(acc.n, 0) = 0 THEN '.' WHEN acc.n = 1 THEN ' with its account.' ELSE ' with its ' || acc.n || ' accounts.' END, NULL
+        FROM lv JOIN ex ON ex.line = lv.value LEFT JOIN acc ON acc.value = lv.value
+        UNION ALL SELECT [1000000, 0], '## Lines with no summary yet', NULL
+        WHERE EXISTS (SELECT 1 FROM lv WHERE lv.value NOT IN (SELECT line FROM ex))
+        UNION ALL SELECT [1000000, 1 + lv.position], '- [' || lv.label || '](#/page/line/' || lv.value || ')', NULL
+        FROM lv WHERE lv.value NOT IN (SELECT line FROM ex))
+      SELECT CASE WHEN text LIKE '- %' THEN text ELSE chr(10) || text || chr(10) END AS text, n.path FROM rows LEFT JOIN nodes n ON n.code = rows.src ORDER BY k
     layout: lines
     item: "{text}"
-    empty: "*No account is filed yet.*"
+    empty: "*No executive summary is filed yet.*"
   dialectic-threads:
     select: sql
     sql: >-
@@ -760,31 +920,70 @@ tables:
   # An entry as one step of a list: its code, its title and its status.
   map_steps: SELECT code, code || ' — ' || title || coalesce(' *(' || nullif(status, '') || ')*', '') AS step FROM nodes
 
+  # The entries PageRank is worked out over. Left out: the record reasoning
+  # about itself (ADR, DP, RETRO, POSTMORTEM), and the kinds that sort or
+  # present entries (LINE, WORK, SEC, BRIEF), which every entry filed under
+  # one links to and which would otherwise take every top place.
+  rank_members: >-
+    SELECT code FROM nodes
+    WHERE scheme NOT IN ('ADR', 'DP', 'RETRO', 'POSTMORTEM', 'LINE', 'WORK', 'SEC', 'BRIEF')
+  # Two entries linked by several relations are linked once.
+  rank_links: >-
+    SELECT DISTINCT e.source, e.target FROM edges e
+    SEMI JOIN rank_members a ON a.code = e.source SEMI JOIN rank_members b ON b.code = e.target
+    WHERE e.source <> e.target
+  # PageRank: each step an entry hands 0.85 of its rank on, in equal parts, to
+  # what it links to, and the rest is spread over all; one that links to
+  # nothing spreads all of it. After 50 steps the ranks have settled to
+  # within 0.03%.
+  entry_ranks: >-
+    WITH RECURSIVE
+    degree AS (SELECT source, count(*) AS n FROM rank_links GROUP BY source),
+    size AS (SELECT count(*) AS n FROM rank_members),
+    walk AS (
+      SELECT m.code, CAST(1 AS DOUBLE) / s.n AS rank, 0 AS step FROM rank_members m CROSS JOIN size s
+      UNION ALL
+      SELECT m.code, 0.15 / s.n + 0.85 * (coalesce(got.rank, 0) + loose.rank / s.n), loose.step + 1
+      FROM rank_members m CROSS JOIN size s
+      CROSS JOIN (
+        SELECT coalesce(sum(w.rank) FILTER (WHERE d.n IS NULL), 0) AS rank, max(w.step) AS step
+        FROM walk w LEFT JOIN degree d ON d.source = w.code) loose
+      LEFT JOIN (
+        SELECT l.target, sum(w.rank / d.n) AS rank
+        FROM walk w JOIN degree d ON d.source = w.code JOIN rank_links l ON l.source = w.code
+        GROUP BY l.target) got ON got.target = m.code
+      WHERE loose.step < 50)
+    SELECT code, rank FROM walk WHERE step = 50
+
 pages:
+  home:
+    root: SEC-040
+    title: Home
   backlog:
-    root: SEC-tmpdb6jp
+    root: SEC-018
     title: Backlog
   backlog-method:
-    root: SEC-tmpduq29
+    root: SEC-019
     each: lead-methods
     title: "Backlog by method"
   works:
-    root: SEC-tmpryub6
+    root: SEC-029
     title: Works
   readings-by-line:
-    root: SEC-tmp205io
+    root: SEC-003
     title: Readings by line
   current-account:
-    root: SEC-tmp24rcf
+    root: SEC-004
     title: The current account
+    graph: {max_nodes: 30, height: 480}  # it cites over a hundred
   dialectic:
-    root: SEC-tmphczzj
+    root: SEC-023
     title: Objections and replies
   line:
-    root: SEC-tmp9dhij
+    root: SEC-012
     each: lines
     title: Line
   work:
-    root: SEC-tmpakijd
+    root: SEC-015
     each: works
     title: Work

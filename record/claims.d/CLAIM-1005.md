@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp20uni
 title: 'Tempe: criminal law convicted only the operator'
+short_label: "Operator alone convicted"
 statement: >-
   On the Tempe failure the criminal process, the process built to assign
   blame, charged and convicted only the operator and declined to charge the

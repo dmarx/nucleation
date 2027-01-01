@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7y162
 title: 'Reach can be non-monotone in the resource'
+short_label: "Reach isn't monotone"
 statement: >-
   When the resource that pays for crossing barriers also sets the costs it
   pays, as heat does when DNA origami folds, reaching a target within a time

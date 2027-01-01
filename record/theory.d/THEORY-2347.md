@@ -9,6 +9,7 @@ promote_when: >-
   and design, taking control of owned things from their owners, and that
   law should secure repair. Whether the account is right is not asserted.
 title: 'Manufacturers control repair through law, contract and design, against owners'
+short_label: "Makers restrict repair"
 statement: >-
   Perzanowski argues that manufacturers restrict the repair of what they
   sell through intellectual property, contract terms, software locks and

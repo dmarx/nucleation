@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnu4ar
 title: 'Reduction and differentiation move oppositely'
+short_label: "Learning vs compression"
 statement: >-
   Model reduction and feature differentiation may be movements in opposite
   directions through one stratified space of effective models: reduction

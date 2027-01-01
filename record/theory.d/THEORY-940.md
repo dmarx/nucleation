@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpq0hjk
 title: 'Nash clusters order by population performance'
+short_label: "Ordered Nash clusters"
 statement: >-
   In a finite symmetric zero-sum game, successive Nash clusters are weakly
   ordered by relative population performance, and a strategy that beats

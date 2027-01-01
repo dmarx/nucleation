@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpqweye
 title: 'Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general'
+short_label: "Seek reciprocity theorem"
 version: 1
 stage: idea
 delegation: agent

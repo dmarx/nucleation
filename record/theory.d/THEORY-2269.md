@@ -12,6 +12,7 @@ promote_when: >-
   model with the two peaks assumed and no reversion case does not meet
   it.
 title: 'Scaffolds can impose Darwinian properties first'
+short_label: "Scaffold-first evolution"
 statement: >-
   Bourrat, Black, Rainey and colleagues hold that the Darwinian properties
   of a new level of individuality can be imposed first by an environmental

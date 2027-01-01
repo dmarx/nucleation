@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpgs5bb
 title: 'Local causal states recover CA domains'
+short_label: "Causal states map CAs"
 statement: >-
   Rupe and Crutchfield define local causal states as classes of past
   lightcones with the same distribution over future lightcones, domains as

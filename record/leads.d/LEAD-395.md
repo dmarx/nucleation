@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpupahb
 title: 'Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance'
+short_label: "Read on owed reliance"
 version: 1
 stage: idea
 priority: 10

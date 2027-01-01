@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp2jbb1
 title: 'Lagged block test cannot see common drive'
+short_label: "Lag test misses drivers"
 statement: >-
   On populations matched in turnover and aggregate statistics, a priced
   lagged block test finds a population held together by delayed

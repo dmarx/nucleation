@@ -17,6 +17,7 @@ promote_when: >-
   More single-task demonstrations in GPT-2 Small cannot settle it, nor can
   comparisons that test only fine-grained nodes.
 title: 'Attribution patching fails on large, early patches'
+short_label: "Attribution patch limits"
 statement: >-
   In transformer language models, attribution patching agrees well with
   activation patching for small patches of single heads and their queries,

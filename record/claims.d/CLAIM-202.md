@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp351uu
 title: 'Context-indexed profile beats static pragmatics'
+short_label: "Beyond static pragmatics"
 statement: >-
   What the line adds to functional and relevance-theoretic accounts of
   translation is measured structure beyond a static pragmatic profile: the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpek9qw
 title: 'Model a public-interest third party in the two-institution evaluator model, as tripartism proposes'
+short_label: "Model tripartism"
 version: 1
 stage: idea
 delegation: agent

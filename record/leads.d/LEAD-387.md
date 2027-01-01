@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpieyln
 title: 'Write up the non-composition of alignment as a bounded paper of conditional counterexamples'
+short_label: "Write up non-composition"
 version: 1
 stage: idea
 delegation: agent

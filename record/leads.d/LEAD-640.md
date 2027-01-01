@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow124
 title: Decide whether the executed settling model moves the acyclic-record-as-artifact
   claim's warrant from interpretive to demonstrated
+short_label: "Legibility claim proven?"
 stage: specified
 delegation: human
 method:

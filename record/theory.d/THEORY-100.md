@@ -21,6 +21,7 @@ promote_when: >-
   mirror tests cannot settle it, and neither can anatomy alone, since the
   claim is about where a correlate of report is carried.
 title: 'Conscious report correlate needs no laminar cortex'
+short_label: "Crow report, no cortex"
 statement: >-
   A neural correlate of conscious report does not require laminar cortex: in
   crows it is carried by the nidopallium caudolaterale, a nuclear pallial

@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CASE-tmpsxrqq
 title: 'Stability AI''s churn and generic successor'
+short_label: "Stability AI's churn"
 statement: >-
   Stability AI: well-intentioned founders, near-total churn, generic
   successor

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpbzqyb
 title: 'Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve?'
+short_label: "Which claims in a paper?"
 version: 2
 history:
 - version: 2

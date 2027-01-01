@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp22xor
 title: 'Local transfer entropy picks out gliders'
+short_label: "Spotting CA gliders"
 statement: >-
   Transfer entropy is the average of a local transfer entropy, the log ratio
   at each observation of the destination's next-state probability with and

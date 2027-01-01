@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - SYNTHESIS-tmp73anp
 title: 'The wrong beyond violation breaches answerability'
+short_label: "Breach of answerability"
 statement: >-
   The wrong beyond violation that an organization commits by reproducing
   representations and allocations of authority that keep a justified

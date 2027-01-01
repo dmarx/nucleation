@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpaa1o3
 title: 'Can communities develop governing capabilities through ordinary economic participation?'
+short_label: "Self-rule through trade?"
 version: 1
 tags:
 - society-and-governance

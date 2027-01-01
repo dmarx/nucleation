@@ -13,6 +13,7 @@ promote_when: >-
   and friction that blocks passage until a condition is shown and so opens
   a governance seam, and that it reports no evidence of its own
 title: 'Mandated digital friction can pass scrutiny'
+short_label: "Digital friction lawful"
 statement: >-
   Frischmann and Benesch argue that state rules requiring friction with a
   functional purpose in digital code, architecture and interfaces can be

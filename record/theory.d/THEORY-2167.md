@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpx26x7
 title: 'Hyperribbon ubiquity is empirical, not proven'
+short_label: "Hyperribbon ubiquity"
 statement: >-
   Quinn, Abbott, Transtrum, Machta and Sethna call a model sloppy, and its
   model manifold a hyperribbon, when its Fisher eigenvalues and geodesic

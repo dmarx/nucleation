@@ -16,6 +16,7 @@ promote_when: >-
   argument over whether a pattern is "enough" to be a self cannot settle
   it, since the account says that dispute is about criteria.
 title: 'The self is real as a pattern, not a substance'
+short_label: "Self as a real pattern"
 statement: >-
   A self-model compresses the sensory effects of a system's own activity by
   positing one stable common cause, at fast and slow timescales; there is

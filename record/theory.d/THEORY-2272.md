@@ -12,6 +12,7 @@ promote_when: >-
   meta-metrics in use, so that the reversals are not artefacts of an
   unusual choice of comparison, aggregation or weighting.
 title: 'Fairness meta-metrics can reverse rankings'
+short_label: "Fairness rankings flip"
 statement: >-
   Monnier, George, Guyard, Tarnec and Kountouris (2026) show that turning
   intersectional subgroup fairness measurements into one score requires a

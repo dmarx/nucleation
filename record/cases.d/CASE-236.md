@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpbbfq8
 title: 'Chain and complete graph on n + 1 configurations'
+short_label: "Chain vs complete graph"
 statement: >-
   A chain of n moves and a complete graph on the same n + 1 configurations,
   every configuration and every move needing one unit of peak capacity and

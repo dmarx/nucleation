@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpn3p6u
 title: 'Pleasantness is the pull to pursue again just after consuming'
+short_label: "Pleasantness as pull"
 statement: >-
   The pleasantness of a consumed thing can be characterized as its
   propensity to motivate further or sustained pursuit immediately after

@@ -9,6 +9,7 @@ status_note: >-
   [CLAIM-2035](CLAIM-2035.md). It rests on a reading ([THEORY-2687](../theory.d/THEORY-2687.md)) that is
   Proposed.
 title: 'A persistence profile classifies organizations across kinds of individual, as a mixin does, without identifying any of them'
+short_label: "Persistence only sorts"
 statement: >-
   A profile across TERM-071's kinds of persistence is shared by
   organizations with different principles of identity (a feud, a firm, an

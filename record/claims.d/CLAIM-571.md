@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbi4ca
 title: 'Reaching a target can cost more than holding it'
+short_label: "Reaching vs holding cost"
 statement: >-
   For a fixed architecture and one resource that must be held at each
   moment, the resource threshold for reaching a target configuration need

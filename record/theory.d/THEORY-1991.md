@@ -10,6 +10,7 @@ promote_when: >-
   frequency and severity of violence are controlled. Not satisfied by a
   study that types couples by violent acts alone.
 title: 'High-control violence differs at equal severity'
+short_label: "High-control violence"
 statement: >-
   Hardesty, Crossman, Haselschwerdt, Raffaelli, Ogolsky and Johnson find, in
   190 divorcing mothers, that coercive control scored by the frequency of

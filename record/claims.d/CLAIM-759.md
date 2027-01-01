@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj540o
 title: 'Data symmetry partitions units only by permutation'
+short_label: "Symmetry permuting units"
 statement: >-
   A symmetry of the data gives a network a balanced partition of its units
   where the symmetry group acts on the units by permuting them: weights

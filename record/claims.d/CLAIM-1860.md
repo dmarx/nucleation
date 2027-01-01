@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb1ptv
 title: "Alignment's lasting part is not loading values into one system before it exists"
+short_label: "Alignment is ongoing"
 statement: >-
   The lasting part of what is called alignment is not loading suitable
   values into a single system before it exists: because a model enters an

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe2csg
 title: 'Disagreeing locals are not thereby incompatible'
+short_label: "Disagreement isn't clash"
 statement: >-
   Local descriptions that disagree are not thereby incompatible: whether
   there is an obstruction can be assessed only relative to a specified class

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpos9x7
 title: 'Allocation that registers realized consumption cannot register frustrated pursuits'
+short_label: "Thwarted wants go unseen"
 statement: >-
   Markets register realized transactions and advertising platforms
   register realized engagement, but neither registers the pursuits agents

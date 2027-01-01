@@ -15,6 +15,7 @@ promote_when: >-
   they show that coupling changes outcomes, and that this is a change in the
   boundary of a self is the paper's reading of them.
 title: 'Living systems are many nested agents'
+short_label: "Life as nested agents"
 statement: >-
   An agent is the set of parts that pursue a goal together, bounded by the
   farthest events it can sense and try to regulate; cells joined by

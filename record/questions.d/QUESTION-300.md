@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmprbq0b
 title: "Is any motivation aimed at another's good and at the good of no self, however far a self can extend to include others and groups?"
+short_label: "Is anything selfless?"
 version: 3
 history:
 - version: 3

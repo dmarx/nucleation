@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8swvm
 title: "Does the law of balance hold in a deep network trained on real data during its limiting dynamics: for parameter groups related by a rescaling symmetry, does the difference of squared norms move toward the value where the groups' gradient-noise traces are equal, at a rate that scales with learning rate over batch size?"
+short_label: "Law of balance in nets?"
 version: 1
 tags:
 - learning-theory

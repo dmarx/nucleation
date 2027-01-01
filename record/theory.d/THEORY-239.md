@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1iy33
 title: 'Top singular functions minimize probe error'
+short_label: "Optimal probe features"
 statement: >-
   For any joint law of an input and a context, symmetric or not, the top-d
   left singular functions of the conditional-expectation operator attain the

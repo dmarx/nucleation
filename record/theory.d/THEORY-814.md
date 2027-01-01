@@ -5,6 +5,7 @@ formerly:
 - THEORY-tmppuc79
 promote_when: 'A model in which the consensus has memory (a challenger must win repeatedly, or evidence accumulates) and in which scientists can learn. It must still find that a population whose proposals never put the true model against the consensus holds a false consensus with high reproducibility, while a population that keeps the model space connected does not. Alternatively, a meta-scientific study of a real field whose replications succeed at a high rate while independent evidence shows its standing model to be wrong, traced to which alternatives were tested. Further runs of the memoryless 14-model framework cannot settle it. Its result is already proven there.'
 title: 'Reproducibility needn''t indicate true consensus'
+short_label: "Stable false consensus"
 statement: >-
   In scientific communities that settle on a consensus model by sound model
   comparisons, high reproducibility of results is not evidence that the

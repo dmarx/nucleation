@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpelq9w
 title: 'The Chagossians, 1965 to now'
+short_label: "The Chagossians"
 statement: >-
   The Chagossians, 1965 to now: a people expelled from the Chagos
   Archipelago between 1967 and 1973 for the Diego Garcia base, dispersed to

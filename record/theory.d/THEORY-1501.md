@@ -12,6 +12,7 @@ promote_when: >-
   for the second clause, the 1965 letter read and found to report solitons
   emerging from a sine-wave initial condition.
 title: 'Solitons survive collisions unchanged'
+short_label: "Soliton collisions"
 statement: >-
   In a conservative system a soliton is a solitary wave, held by a balance
   between nonlinearity and dispersion, that keeps its shape at constant

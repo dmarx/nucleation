@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpwiyyr
 title: Only judgements need keeping in a feed's record
+short_label: "Log only feed judgements"
 statement: >-
   A record of a feed divides into the history of the feed's data, of its
   definition and of its decisions; where the feed is a deterministic query,

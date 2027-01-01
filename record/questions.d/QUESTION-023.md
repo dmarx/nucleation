@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpx51x0
 title: 'Can the opacity of insider vocabulary be a preservation target in its own right?'
+short_label: "Keep slang opaque?"
 version: 1
 tags:
 - philosophy-of-language

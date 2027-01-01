@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpiihve
 title: 'Work is degraded by removing judgment'
+short_label: "Judgment leaves the job"
 statement: >-
   Crawford argues that skilled manual work is cognitively demanding and a
   ground of agency, and that work is degraded cognitively, by moving

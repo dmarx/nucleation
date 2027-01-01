@@ -16,6 +16,7 @@ promote_when: >-
   hand-sorting of units, in this model or another, cannot settle it: that
   is the evidence it already rests on.
 title: 'Early vision units form cross-model families'
+short_label: "Early vision families"
 statement: >-
   The units of the early layers of trained vision networks fall largely into
   neuron families, sets of variants of one feature across orientation,

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy6639
 title: 'Minimal agency needs three sufficient marks'
+short_label: "Minimal agency: 3 marks"
 statement: >-
   Barandiaran, Di Paolo and Rohde propose that minimal agency requires
   individuality, interactional asymmetry and normativity set by the system's

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpy1ebu
 title: 'Procedure improvement across generations'
+short_label: "Generations of improvers"
 statement: >-
   A proposed study: a record-keeping collective improves its procedures over
   generations, an earlier and a later improver are compared from the same

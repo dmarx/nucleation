@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpsyjy0
 title: 'Setting staleness aside, under fixed known costs, when is an inferential structure worth filing?'
+short_label: "When is filing worth it?"
 version: 1
 tags:
 - design-rationale

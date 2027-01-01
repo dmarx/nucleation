@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp01jo
 title: 'Read the hyper-palatability and feed-engagement literature for a selection loop on the captured behaviour'
+short_label: "Read on food and feeds"
 version: 1
 stage: idea
 delegation: agent

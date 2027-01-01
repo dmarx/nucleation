@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpt2k3r
 title: 'Founding stimuli may be in training data'
+short_label: "Stimuli in training data"
 statement: >-
   The founding stimuli (Villon, Henley's Villon, Hofstadter's Marot) and
   commentary on them are likely in language models' training data, and what

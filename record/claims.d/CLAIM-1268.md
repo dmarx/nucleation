@@ -37,6 +37,7 @@ complements:
 - CLAIM-700
 - CLAIM-1251
 title: 'Monitoring can produce the conformity it records'
+short_label: "Watched, people conform"
 statement: >-
   Where observation carries anticipated consequences, those observed adapt
   to it, so monitoring can sharpen what an organization sees of expressed

@@ -14,6 +14,7 @@ status_note: >-
   wrong" could be culpability, remedial or constitutive. [CLAIM-742](../claims.d/CLAIM-742.md) and
   [CLAIM-751](../claims.d/CLAIM-751.md) name their senses.
 title: 'responsibility'
+short_label: "Responsibility"
 statement: >-
   responsibility, and which sense: causal (whose conduct contributed),
   attributability (whose action or process it was), culpability (who is to

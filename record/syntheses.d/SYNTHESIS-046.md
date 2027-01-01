@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmprngy2
 title: 'Persisting through modes; histories need not glue'
+short_label: "Identity through modes"
 statement: >-
   An organized individual that persists through changes of mode persists, on
   the record's proposed account, as the particular organization that keeps

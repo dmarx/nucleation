@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp0k78x
 title: 'An unconstituted purpose is not an inaccessible one'
+short_label: "Purposes not yet formed"
 statement: >-
   An end an organization cannot now realize may be inaccessible, valued
   but lacking resources, capability or authority, or unconstituted, a

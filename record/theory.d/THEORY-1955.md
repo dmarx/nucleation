@@ -11,6 +11,7 @@ promote_when: >-
   it. Either half of the title can be promoted alone by splitting the
   account.
 title: 'Administrative burden is often a political choice'
+short_label: "Admin burden by choice"
 statement: >-
   Administrative burden in citizen-state interactions consists of learning,
   psychological and compliance costs, and its level and its distribution

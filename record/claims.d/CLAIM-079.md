@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpm39cj
 title: 'Stability does not entail viability'
+short_label: "Stable isn't viable"
 statement: >-
   Stability does not entail viability: a system can occupy a stable regime
   while losing access to trajectories that keep satisfying its constraints

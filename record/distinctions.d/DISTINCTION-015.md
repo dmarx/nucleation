@@ -4,6 +4,7 @@ status: Active
 formerly:
 - DISTINCTION-tmpnhzl6
 title: "A criterion's validated domain, authorized jurisdiction, legitimate jurisdiction and effective reach can each come apart"
+short_label: "Four decision domains"
 between:
 - TERM-181
 - TERM-212

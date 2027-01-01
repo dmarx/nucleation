@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpgh0lh
 title: 'Adaptation to a given environment is judged by that environment; adaptation to an environment it helped produce is not'
+short_label: "Given vs self-made world"
 between:
 - TERM-263
 - TERM-266

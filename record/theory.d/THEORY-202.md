@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5vljo
 title: 'Trace and partition conditions don''t define RG'
+short_label: "Trace condition isn't RG"
 statement: >-
   In variational renormalization over general Boltzmann machines, neither a
   matched partition function nor Kadanoff's exact trace condition makes a

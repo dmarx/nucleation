@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmppiv05
 title: 'In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met'
+short_label: "Curation is resharing"
 statement: >-
   In a network whose members meet content through a feed, a cache of what
   their position has received over a window of time, the chance that a

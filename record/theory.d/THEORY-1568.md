@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp316ih
 title: 'Threshold harm answers the non-identity problem'
+short_label: "Threshold notion of harm"
 statement: >-
   Meyer argues that a threshold notion of harm lets a weakly
   person-affecting view state harms to future people despite the

@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp06kdp
 title: 'Conditional diffusion already covers transport'
+short_label: "Diffusion does transport"
 statement: >-
   The conditional-diffusion literature already covers directed transport
   between observational scenarios, including changing covers

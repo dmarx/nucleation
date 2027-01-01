@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmppr023
 title: 'Read Bayer and Pozen, Burkhardt, Dippel and Poyker, Galinato and Rohla, and Swanson and Katzenstein for whether the incentive to incarcerate follows how a provider is paid or who owns it'
+short_label: "Read on jailing for pay"
 version: 1
 stage: specified
 delegation: agent

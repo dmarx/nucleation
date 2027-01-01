@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpupq89
 title: 'Restoration does not mark shared perspective'
+short_label: "Copying restores views"
 statement: >-
   Restoring a deviation to the shared structure does not tell a population
   whose members evaluate one another's interpretations from one whose

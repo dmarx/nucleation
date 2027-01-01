@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0c365
 title: "If an arrangement alters a party's constitution so that it no longer suffers under, or registers, conditions that frustrated it, has it removed the wrong of those conditions or only the party's capacity to register it?"
+short_label: "Is an unfelt wrong gone?"
 version: 1
 tags:
 - ethics

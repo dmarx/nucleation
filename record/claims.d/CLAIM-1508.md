@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkgomx
 title: 'Under continuing fresh supply, recirculation bounds the odds unless a class is supercritical'
+short_label: "Fresh supply caps skew"
 statement: >-
   In the owner's feed model with new content arriving at rates u_X and u_Y
   and each item of a class reproduced, by resharing, at a mean rate R per

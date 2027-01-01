@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpphwqs
 title: "Under what conditions does opposition between independently individuated organizations become a constitutive process of a larger self-maintaining organization that compromises its constituents' capacity to develop apart from their opposition?"
+short_label: "When is a feud a system?"
 version: 1
 tags:
 - social-science

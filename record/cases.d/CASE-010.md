@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpagzmj
 title: 'Henley''s Villon: "Booze and the blowens"'
+short_label: "Henley's Villon"
 statement: >-
   Henley's rendering of Villon, "Booze and the blowens cop the lot"
 version: 2

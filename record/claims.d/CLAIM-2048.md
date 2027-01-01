@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpupk03
 title: 'Cited claims are touched more, not revised more per touch'
+short_label: "Citation draws touches"
 statement: >-
   The excess of substantive revision on claims with inbound rests_on or
   grounds edges is an excess of touching: at matched age they are touched

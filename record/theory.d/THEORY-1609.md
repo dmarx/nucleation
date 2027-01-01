@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpodil0
 title: 'Low future-self similarity predicts impatience'
+short_label: "Future self as stranger"
 statement: >-
   Hershfield reviews evidence, mostly from his own studies, that people who
   feel less similar to their future selves treat them more like strangers

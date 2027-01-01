@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow092
 title: Decide whether the line drawn at lost governing capabilities moves
   the Luddite-fallacy question toward Answered
+short_label: "Luddite worry answered?"
 stage: specified
 delegation: human
 method:

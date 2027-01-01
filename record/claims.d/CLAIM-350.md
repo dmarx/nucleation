@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpa1kmr
 title: 'Judgment preserved iff constant on fibres'
+short_label: "Fibre-constant judgments"
 statement: >-
   A coarse-graining preserves a deterministic judgment exactly when the
   judgment is constant on its fibres: the judgment then factors through the

@@ -16,6 +16,7 @@ defeated_if: >-
   an explicit relational model alone is shown to fix identity classes as
   well as the hybrid does, so that the genealogical term does no work.
 title: 'The identity of organisms in experimental practice is hybrid and bounded: an explicit partial closure completed by a genealogical term'
+short_label: "Hybrid organism identity"
 statement: >-
   Montévil and Mossio hold that organisms belong to one identity class for
   experimental purposes when they share a specific, explicitly modelled

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5gbzr
 title: 'Acquisitions valued by effects on later ones'
+short_label: "Learning that pays later"
 statement: >-
   An acquisition can be worth making for what it does to the cost of other
   acquisitions: valued only by its own savings on a fixed task distribution,

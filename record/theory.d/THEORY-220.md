@@ -31,6 +31,7 @@ promote_when: >-
   that etiological theories handle the swamp lion differently, which
   concern a rival account and not this one's adequacy.
 title: 'Self-maintenance grounds intrinsic function'
+short_label: "Function as self-upkeep"
 statement: >-
   A far-from-equilibrium system that contributes to its own maintenance has
   functions relative to itself, with no history or observer needed, and one

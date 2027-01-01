@@ -13,6 +13,7 @@ promote_when: >-
   the entry asserts what the update computes and what it can store, not
   what trained models do.
 title: 'Modern Hopfield update is transformer attention'
+short_label: "Hopfield is attention"
 statement: >-
   For N patterns stored on a sphere in R^d, the continuous Hopfield update ξ
   ← X softmax(βXᵀξ) descends an energy −lse(β, Xᵀξ) + ½ξᵀξ to a stationary

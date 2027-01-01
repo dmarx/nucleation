@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpnxzlm
 title: 'Practical authority, a grant of authority, claimed precedence and legitimate jurisdiction can each come apart'
+short_label: "Authority: four kinds"
 between:
 - TERM-229
 - TERM-101

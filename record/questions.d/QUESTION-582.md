@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn6qor
 title: "How much of a transformer's early-layer computation compensates for its tokenizer, and does adapting the tokenizer move that work?"
+short_label: "Layers fix tokenization?"
 version: 1
 tags:
 - representation-learning

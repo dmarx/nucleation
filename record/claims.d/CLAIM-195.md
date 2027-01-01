@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmptfikp
 title: 'Sameness of a claim is stipulated, not found'
+short_label: "Claim identity is chosen"
 statement: >-
   For an argument, the constraint set that persistence is relative to is
   fixed by an amendable decision, not discovered: the record stipulates what

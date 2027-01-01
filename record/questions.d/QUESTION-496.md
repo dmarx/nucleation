@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpiualy
 title: 'How should the record triage its open questions, so that the questions it hopes to answer choose the method, given that experiment is not the only way to advance them?'
+short_label: "How to triage questions?"
 version: 2
 history:
 - version: 2

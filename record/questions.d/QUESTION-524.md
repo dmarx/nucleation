@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn4we1
 title: "What are the query side's payoff and the equilibrium concept of a query–target game in its diagnostic and developmental forms, where the two sides are not opponents, and in coevolving dynamics where neither side's update is a best response?"
+short_label: "Query game equilibrium?"
 version: 1
 tags:
 - game-theory

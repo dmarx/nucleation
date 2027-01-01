@@ -4,7 +4,14 @@ status: Proposed
 formerly:
 - CLAIM-tmpfhvm8
 title: 'The mechanisms of recursive misalignment are told apart by which test of continued delegation they act on'
-version: 1
+short_label: "Misalignment's six tests"
+version: 2
+history:
+- version: 2
+  date: '2027-01-01'
+  note: >-
+    The first defeater names the standards of performance beside its evidence
+    and judges, as TERM-262 now does. The six tests are unchanged.
 role: thesis
 warrant: interpretive
 statement: >-
@@ -18,7 +25,7 @@ statement: >-
 defeated_if: >-
   A mechanism of recursive misalignment, documented in a case, that acts on
   no test of continued delegation (it changes neither the need, nor the
-  evidence or judges of performance, nor replaceability, nor the affected's
+  standards, evidence or judges of performance, nor replaceability, nor the affected's
   capacity to contest, nor the delegator's own stake, and still converts
   authority into authority over the agent's continuation); or cases in which
   a safeguard blocking one route shifts the agent's conversion to a
@@ -90,7 +97,7 @@ these tests. The six tests sort A4's nine mechanisms:
 | Test of continued delegation | Object of conversion ([TERM-262](../terms.d/TERM-262.md)) | A4's mechanisms | Case |
 |---|---|---|---|
 | Is it needed? | the need its warrant answers | demand amplification | predictive policing ([THEORY-1927](../theory.d/THEORY-1927.md)) |
-| How does it perform, or how much does it need? | the evidence by which it is judged | metric capture; epistemic capture; need representation; accountability displacement | [CASE-484](../cases.d/CASE-484.md); [CASE-428](../cases.d/CASE-428.md); [CASE-478](../cases.d/CASE-478.md); [CASE-491](../cases.d/CASE-491.md) |
+| How does it perform, or how much does it need? | the standards and evidence by which it is judged | metric capture; epistemic capture; need representation; accountability displacement | [CASE-484](../cases.d/CASE-484.md); [CASE-428](../cases.d/CASE-428.md); [CASE-478](../cases.d/CASE-478.md); [CASE-491](../cases.d/CASE-491.md) |
 | Who judges? | the authority of those who judge it | none of A4's; issuer-pays ratings in part | [CASE-487](../cases.d/CASE-487.md) |
 | Could it be replaced? | its further authorization | dependency accumulation (by capability); regulatory embedding (by rule) | [CASE-488](../cases.d/CASE-488.md); [CASE-487](../cases.d/CASE-487.md) |
 | Can those it affects contest it? | the capacities of those it affects | constituent disempowerment | [CLAIM-1987](CLAIM-1987.md) |
@@ -98,7 +105,8 @@ these tests. The six tests sort A4's nine mechanisms:
 
 The criterion explains the workbench's two unresolved pairs. Metric capture,
 epistemic capture and need representation "differ only in what is
-captured" because they act on one test, through different evidence.
+captured" because they act on one test, through its
+standards or through different evidence.
 Dependency accumulation and regulatory embedding "both make the
 institution hard to replace" because they act on another, through
 capability and through rule. Within a test the mechanisms are routes;

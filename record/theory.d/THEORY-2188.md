@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpvwv5n
 title: 'InfoNCE converges to a convex free energy'
+short_label: "InfoNCE as free energy"
 statement: >-
   Cai, Zhang, Liu and Shi show that as the number of negatives grows InfoNCE
   and its gradient converge to a deterministic energy over the

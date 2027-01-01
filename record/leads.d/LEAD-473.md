@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp1ocox
 title: 'Read Serres''s The Parasite, with Watkin, Burton and Tam, Thomson and Mill, for whether exploitation that is a condition of the exploiter''s existence changes the verdict on it'
+short_label: "Read Serres's Parasite"
 stage: specified
 method:
 - reading

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp6t2l2
 title: 'LysM+CD11c+ maternal cells sustain tolerance'
+short_label: "Maternal tolerance cells"
 statement: >-
   In mice, offspring's tolerance of non-inherited maternal antigens is
   sustained only by the small fraction of maternal microchimeric cells that

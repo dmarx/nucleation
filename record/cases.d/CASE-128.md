@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp361g3
 title: 'The voluntary delegation'
+short_label: "The voluntary delegation"
 statement: >-
   The voluntary delegation: a person gives a friend the password to a
   distracting application during a calm period and is refused it later under

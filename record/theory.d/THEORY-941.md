@@ -16,6 +16,7 @@ promote_when: >-
   reached, or about players who do not observe one another, are wider than
   this and neither promote nor refute it.
 title: 'Regret matching reaches correlated equilibria'
+short_label: "Regret play converges"
 statement: >-
   If every player of a finite game switches from its last action to each
   other action with probability proportional to its positive conditional

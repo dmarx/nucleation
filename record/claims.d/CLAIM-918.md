@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1u4m3
 title: 'Softmax shares make rare recovery competence-blind'
+short_label: "Softmax blind to skill"
 statement: >-
   When influence shares are a softmax of logits trained by gradient on any
   loss of the shares, the part of a rare operator's growth that depends on

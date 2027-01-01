@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpgbsxq
 title: 'Memory schemas and tokenizers are two instances of one principle: no fixed substantive representation is optimal apart from its demands, consumers and transformation costs'
+short_label: "No one best encoding"
 statement: >-
   Under finite resources and heterogeneous demands, no fixed substantive
   representational organization can in general be presumed optimal

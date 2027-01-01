@@ -28,6 +28,7 @@ promote_when: "A result that separates the number of examples a deep network nee
 # The claim. Repeat it as the body's `# THEORY-786:` heading; the lint checks
 # that the two agree.
 title: 'Nets learn grammar when correlations beat noise'
+short_label: "Patch-label correlations"
 statement: >-
   Deep networks learn hierarchically generated data from a number of
   examples set by when the correlations between input patches and the class

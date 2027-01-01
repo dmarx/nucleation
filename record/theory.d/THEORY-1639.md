@@ -6,6 +6,7 @@ formerly:
 promote_when: >-
   A second reading confirms, from Table 1, §4.3.1 and §5, the CLIP-I and CLIP-T scores against the fine-tuned image-prompt models, the reuse on SD v1.5-derived models without retraining, and the authors' statement that it does not reach subject-level consistency.
 title: '22M image adapter rivals fine-tuning, not identity'
+short_label: "Adapter loses identity"
 statement: >-
   An image-prompt adapter of about 22M parameters, trained once against a
   frozen Stable Diffusion v1.5, matches fully fine-tuned image-prompt models

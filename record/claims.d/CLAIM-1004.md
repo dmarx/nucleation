@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp1m3ba
 title: 'Persisted perspectives as nucleation sites'
+short_label: "Perspectives as nuclei"
 statement: >-
   Parallel processing may complicate the joint boundary of inquiry and
   response, and persisted alternative perspectives may serve as conceptual

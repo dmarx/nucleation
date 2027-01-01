@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmp2tgf8
 title: 'The session of 2026-12-07, continued: the retro''s recommendations filed, and the first promotion review of the manuscript-cited entries'
+short_label: "First promotion review"
 tags:
 - record
 - mechanism

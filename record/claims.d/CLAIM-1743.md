@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc0y7j
 title: 'A model of a learner''s development held by a researcher or a training organization is not evidence of the learner''s own intelligence, so the locus of a developmental model must be declared'
+short_label: "Declare whose foresight"
 statement: >-
   Developmental prediction has at least three loci, the researcher
   predicting what a network will learn in training, the network predicting

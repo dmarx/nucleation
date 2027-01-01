@@ -10,6 +10,7 @@ promote_when: >-
   no experiment contains a prerequisite whose practice yields no learning
   progress.
 title: 'A teacher sampling a continuous environment space by absolute learning progress outperforms random sampling and resists unfeasible tasks, valuing regions only by present progress'
+short_label: "Continuous-task teacher"
 statement: >-
   Portelas, Colas, Hofmann and Oudeyer show that a teacher which samples
   procedurally generated environments from a continuous parameter space in

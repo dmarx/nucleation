@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmplh9fr
 title: 'When does a process that destabilizes a whole''s prevailing pattern improve the organization rather than only disrupt it, and does that depend on others able to build on what it opens and on authority that can move to them?'
+short_label: "When does dissent help?"
 version: 5
 history:
 - version: 3

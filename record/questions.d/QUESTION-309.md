@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdyrwc
 title: 'Within one design, do contingent if-then plans outperform schedule plans for the same goal, sample and outcome, does recording the plan weaken it, and does rehearsal work through the accessibility of the cue or the strength of the cue–response link?'
+short_label: "What makes if-then work?"
 version: 1
 tags:
 - motivation

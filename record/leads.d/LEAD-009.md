@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpn5ruw
 title: 'Read the pretraining works that measure what the owner said the literature ought to show: Brown and colleagues on few-shot in-context learning (GPT-3) and Howard and Ruder on sample-efficient fine-tuning (ULMFiT)'
+short_label: "Read GPT-3 and ULMFiT"
 version: 2
 history:
 - version: 2

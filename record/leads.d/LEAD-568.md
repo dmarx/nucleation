@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow042
 title: Decide whether the distributed-alignment claim's statement names representation
   and institutional succession among the functions of alignment
+short_label: "Add alignment functions?"
 stage: specified
 delegation: human
 method:

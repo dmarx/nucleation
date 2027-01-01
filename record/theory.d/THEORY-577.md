@@ -22,6 +22,7 @@ promote_when: >-
   argument about which theories feel compatible with the challenge cannot
   settle it.
 title: 'Hard-problem judgments are an easy problem'
+short_label: "Meta-problem is easy"
 statement: >-
   Our judgments that consciousness poses a hard problem are behaviour, so
   explaining them is an easy problem that can be solved without mentioning

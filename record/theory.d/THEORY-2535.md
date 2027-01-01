@@ -10,6 +10,7 @@ promote_when: >-
   compute, most where tokenization heuristics are weak. Whether the
   account is right is not asserted.
 title: 'A hierarchical network that learns its own segmentation end to end matches or beats a tokenized transformer, most where tokenization heuristics are weak'
+short_label: "Learned chunks match BPE"
 statement: >-
   Hwang, Wang and Gu propose H-Net, a hierarchical sequence model whose
   dynamic chunking mechanism learns content- and context-dependent

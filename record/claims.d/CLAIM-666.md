@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpefs1h
 title: 'Faithful migration preserves accountability'
+short_label: "Migration keeps reasons"
 statement: >-
   A migration of the record's grammar is faithful when it preserves the
   record's accountability structure, not its old graph: where the old

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpw4ijo
 title: 'Reflexive developmental intelligence, anticipating the consequences of changing one''s own developmental mechanisms, is distinct both from developmental intelligence and from the self-governance that would act on it'
+short_label: "Foreseeing self-change"
 statement: >-
   An organization can model not only the questions it will encounter but
   the mechanisms through which it becomes susceptible to new kinds of

@@ -28,6 +28,7 @@ promote_when: >-
   constraint satisfaction, which presuppose the decomposition, or the
   essay's own illustrations.
 title: 'Agency grows when parts resolve constraints'
+short_label: "Agency eases frustration"
 statement: >-
   A whole can be compared in agency with its parts, relative to a chosen
   decomposition and the parts' goals: it is more agential when its

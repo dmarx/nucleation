@@ -17,6 +17,7 @@ promote_when: >-
   results, or by agreement with exact inversion, none of which the title
   asserts.
 title: 'HGF updates take the same form at every level'
+short_label: "HGF updates share a form"
 statement: >-
   Mathys and colleagues show that a hierarchy of any number of Gaussian
   random walks, each level setting the log-variance of the one below,

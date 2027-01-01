@@ -17,6 +17,7 @@ promote_when: >-
   curves at 32×32 do not settle the higher orders, which is where the
   claim is thinnest.
 title: 'Networks learn low-order statistics first'
+short_label: "Low-order stats first"
 statement: >-
   Early in training, image classifiers and language models act on the
   low-order statistics of their inputs, first-order before second-order, and

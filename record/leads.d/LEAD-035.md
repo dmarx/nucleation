@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3ol4v
 title: 'Check the SNR singular values against the predicted quarter-power law for neural collapse'
+short_label: "Test quarter-power law"
 version: 2
 history:
 - version: 2

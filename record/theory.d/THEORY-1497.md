@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpy3r99
 title: 'Burning Man gifts sustain generalized reciprocity'
+short_label: "St John on Burning Man"
 statement: >-
   St John holds that Burning Man's gifting carries no obligation on the
   recipient to reciprocate, yet sustains circulation through gratitude that

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpai35t
 title: 'Explications are judged satisfactory, not true'
+short_label: "Judging explications"
 statement: >-
   Carnap (1950) holds that an explication replaces an inexact concept by an
   exact one and is judged as more or less satisfactory, not right or wrong,

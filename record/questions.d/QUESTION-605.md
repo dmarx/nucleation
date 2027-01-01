@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpftfip
 title: 'Can the capacity to model another perspective develop out of the capacity to regulate one''s own?'
+short_label: "Self to other modelling?"
 version: 1
 tags:
 - cognition

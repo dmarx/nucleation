@@ -1,6 +1,7 @@
 ---
 status: Proposed
 title: 'Controls remove most antebellum slavery–politics correlations'
+short_label: "Slavery-vote confounders"
 statement: >-
   Acharya, Blackwell and Sen report that most of the prewar relations between
   slavery and votes found by Bateman and Schickler lose statistical

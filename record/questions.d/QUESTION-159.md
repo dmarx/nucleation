@@ -4,6 +4,7 @@ status: 'Open'
 formerly:
 - QUESTION-tmpw593l
 title: "Does an exact train-then-predict identity, of the kind proved for unnormalized linear attention and for softmax attention, hold for further sequence-layer classes such as delta-rule or mini-batch inner updates, and is there a standard attention layer whose dependence on its context admits no description as any learner's train-then-predict step?"
+short_label: "Is attention a learner?"
 version: 1
 tags:
 - learning-theory

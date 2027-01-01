@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpes2tv
 title: 'Joint-space Schrödinger bridges sample posteriors'
+short_label: "Joint Schrödinger bridge"
 statement: >-
   Sampling a posterior p(x|y) when only joint samples (X, Y) can be drawn is
   solved by a Schrödinger bridge on the joint space, with y held fixed along

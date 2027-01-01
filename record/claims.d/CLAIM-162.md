@@ -19,6 +19,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpf301t
 title: 'Flow is effortless because valuations coincide'
+short_label: "Flow needs no override"
 statement: >-
   In flow an activity's immediate reward and its longer-run value coincide,
   so no interest has to be overridden (synchronization as non-crossing

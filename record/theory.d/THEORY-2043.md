@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprpscg
 title: 'Contraction gives exponential convergence'
+short_label: "Contraction converges"
 statement: >-
   Lohmiller and Slotine show that if the generalized Jacobian F = (Θ̇ + Θ
   ∂f/∂x)Θ⁻¹ of a smooth system ẋ = f(x, t) is uniformly negative definite in

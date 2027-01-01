@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmps6q9o
 title: 'Can a relation of dynamical slaving realize the precedence, jurisdiction or suspension one process has over others in an organization, and does the authority it realizes go with the slower variable, the faster one, or neither?'
+short_label: "Slaving as authority?"
 version: 1
 tags:
 - agency

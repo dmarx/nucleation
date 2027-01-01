@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp8pacx
 title: 'Measure whether health-claim and supplement advertising on video platforms has grown'
+short_label: "Measure supplement ads"
 version: 1
 stage: idea
 method:

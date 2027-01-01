@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpik08u
 title: 'Is "psychopathic" a category error when said of a corporation, or can the construct, its affective features included, be assigned to a corporation functionally, and if so, what in a corporation would remorse, or its absence, be?'
+short_label: "Are firms psychopathic?"
 version: 1
 tags:
 - ethics

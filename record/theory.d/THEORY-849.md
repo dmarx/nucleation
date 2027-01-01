@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjtnjd
 title: 'Exact abstraction needs a commuting context map'
+short_label: "Commuting context map"
 statement: >-
   For deterministic causal models with a countable set of allowed
   interventions, a high-level model reproduces the coarse-grained

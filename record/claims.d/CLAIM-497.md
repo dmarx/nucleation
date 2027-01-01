@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxk5cy
 title: 'Causes sit at the coarsest unambiguous level'
+short_label: "Causes at coarsest level"
 statement: >-
   A system's causes are found at the coarsest description whose
   interventions are unambiguous: a macro description is causally

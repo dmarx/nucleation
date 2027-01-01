@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcfetq
 title: 'Do the primary studies behind Araki, Berejikian, Ford and Blouin''s Table 1 bear out hatchery salmonids'' relative fitness in the wild generally below one and lowest, at lifetime 0.02–0.37, for nonlocal segregated stocks, and does a reproduction of their Eqn (3) and Figs 2–3 show that on one trait a decline of more than 30% per generation needs strong truncation, high heritability and strong wild selection together?'
+short_label: "Hatchery fish less fit?"
 version: 2
 history:
 - version: 2

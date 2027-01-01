@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp34oop
 title: 'Folding complexity ranges from FPT to undecidable'
+short_label: "Folding hardness varies"
 statement: >-
   Eppstein shows that folding problems split by question: deciding whether a
   finite crease pattern folds flat is fixed-parameter tractable in ply and

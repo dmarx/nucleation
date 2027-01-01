@@ -33,6 +33,7 @@ promote_when: >-
   overlap is controlled. More cross-sectional AAQ correlations, more ACT
   outcome trials, or a larger effect size in either would not settle it.
 title: 'Psychological inflexibility is transdiagnostic'
+short_label: "Transdiagnostic rigidity"
 statement: >-
   Psychological inflexibility, in which verbal relations give private events
   aversive functions and make experiential avoidance a general strategy, is

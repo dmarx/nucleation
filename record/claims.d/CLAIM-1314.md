@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqteki
 title: 'Collaboration record grounds questioning'
+short_label: "LLM logs aid assessment"
 statement: >-
   A record of a student's collaboration with an LLM is not proof of
   understanding but a better basis for questioning it: who first proposed a

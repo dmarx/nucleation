@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp406qi
 title: 'Targeted advertising lets moneyed interests aim influence at chosen populations while those populations lose discretion over the influence they receive'
+short_label: "Targeted ads favor money"
 statement: >-
   As advertising becomes more precisely targeted, moneyed interests can aim
   influence campaigns at any population they choose, so that the authority

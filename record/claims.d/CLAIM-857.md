@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpf9qt9
 title: 'Power-law mixtures need weight at zero rate'
+short_label: "Slow rates fatten tails"
 statement: >-
   A mixture of exponentials over a rate or inverse temperature has a
   power-law tail exactly when the mixing distribution has power-law weight

@@ -22,6 +22,7 @@ promote_when: >-
   however strong, cannot settle it, and neither can a case of reasoning
   changing a judgment, which the model assigns to its rare links.
 title: 'Moral judgment is intuition; reasoning post hoc'
+short_label: "Intuitive moral judgment"
 statement: >-
   Moral judgment is usually caused by quick affective intuitions, and moral
   reasoning is usually a post-hoc search for supporting reasons that changes

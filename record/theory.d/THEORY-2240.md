@@ -12,6 +12,7 @@ promote_when: >-
   same corpora. A study measuring the neighbours' range of use rather
   than frequency would test a different claim and does not meet this.
 title: 'Rising words displace neighbours if topic stable'
+short_label: "Rising words oust others"
 statement: >-
   In five diachronic corpora, a sharply rising word's frequency gain is
   offset by losses among its nearest distributional neighbours more often

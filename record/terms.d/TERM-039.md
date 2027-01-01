@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp6ohuk
 title: 'measurement context'
+short_label: "Measurement context"
 statement: >-
   measurement context, as the elicitation protocol that enters the response
   and not the situation

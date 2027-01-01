@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpf5ymd
 title: 'bulk'
+short_label: "Bulk"
 statement: >-
   bulk, in two senses that come apart: by count, the many members or
   directions that make up most of a population or spectrum, and by weight,

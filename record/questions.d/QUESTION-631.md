@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpam27t
 title: 'Can a collective keep the solidarity a shared enemy produced without keeping its organizational need for an enemy?'
+short_label: "Unity without an enemy?"
 version: 1
 tags:
 - social-identity

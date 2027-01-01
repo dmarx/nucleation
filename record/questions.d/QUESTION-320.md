@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp619m4
 title: 'Do the precursors of abrupt overthrow found for crowd-maintained images on r/place (plural, partly the defenders'' restoring, accepting and coordinating, and absent for many overthrows) hold in a second collectively maintained system with its own record of attacks and repairs?'
+short_label: "r/place cues elsewhere?"
 version: 1
 tags:
 - complex-systems

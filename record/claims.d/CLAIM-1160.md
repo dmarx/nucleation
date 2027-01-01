@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqrmoy
 title: 'Where a budget enters matters more than its size'
+short_label: "Where money goes matters"
 statement: >-
   In one school system, interventions of equal yearly cost that acted at
   different points of how schools produce learning differed threefold in

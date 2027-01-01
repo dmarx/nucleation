@@ -26,6 +26,7 @@ promote_when: >-
   cannot settle it, since their force is the parity premise's, and neither
   can evidence that people rely on external stores, which no side disputes.
 title: 'Constantly used external stores can hold beliefs'
+short_label: "Notebooks hold beliefs"
 statement: >-
   If belief is individuated by functional role, an external store that is
   constantly consulted, directly available and automatically endorsed can

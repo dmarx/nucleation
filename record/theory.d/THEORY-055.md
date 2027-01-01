@@ -41,6 +41,7 @@ promote_when: >-
   produced by the same categorization, or further everyday examples like
   the ones the source paper argues from.
 title: 'Appraisal elicits emotion as action readiness'
+short_label: "Emotion readies action"
 statement: >-
   An appraisal of an event's pertinence to the agent's concerns elicits the
   emotion, as a state of action readiness, and emotions differ by their mode

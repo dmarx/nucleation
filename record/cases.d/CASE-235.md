@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp40vka
 title: 'Character consistency: LoRA or references'
+short_label: "LoRA vs reference images"
 statement: >-
   Keeping a character consistent in image generation, by training a
   character LoRA once or by conditioning on reference images at every

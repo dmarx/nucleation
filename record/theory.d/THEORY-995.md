@@ -14,6 +14,7 @@ promote_when: >-
   dropout cannot settle it, since that is the observation it would
   explain.
 title: 'Backup name movers arise from dropout'
+short_label: "Backup heads via dropout"
 statement: >-
   The attention heads in GPT-2 small that take over the indirect-object
   prediction when its main name mover heads are knocked out exist because

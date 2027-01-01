@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpywiwn
 title: 'Read the two semicontraction papers, to see whether contraction with respect to a seminorm states in one theory what the record puts together from Markov retention and partial contraction, and whether its conditions say which features a restatement conserves'
+short_label: "Read on semicontraction"
 version: 2
 history:
 - version: 2

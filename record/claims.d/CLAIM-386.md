@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp614wx
 title: 'Simon–Ando closure defect is exact'
+short_label: "Simon–Ando defect exact"
 statement: >-
   For x(t+1) = (A* + εC)x with A* block-diagonal, the Simon–Ando aggregate Â
   = QAV has one-step closure defect exactly QA − ÂQ = QA(I − VQ); the part

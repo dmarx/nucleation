@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp16i7x
 title: 'reorganization viability kernel under admissible revisions of policy'
+short_label: "Revisable-policy kernel"
 statement: >-
   V_adm, the reorganization viability kernel taken when the augmented
   dynamics admit every evolution that an admissible revision of policy

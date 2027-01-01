@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmph0fxi
 title: 'Direct and relay translations, three languages'
+short_label: "Relay translation study"
 statement: >-
   A proposed study: direct and relay translations of one set of source
   utterances through three languages, to find whether agreement between the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbnint
 title: 'Reflected appraisal yields a single leader'
+short_label: "Appraisal makes a leader"
 statement: >-
   In Friedkin's simulations of reflected appraisal with Friedkin–Johnsen
   anchoring on initial positions, 99.0–100% of 100,000 random strongly

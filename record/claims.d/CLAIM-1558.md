@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8yofo
 title: 'Displaced corrective burdens can deplete the capacity by which a whole corrects itself'
+short_label: "Correctors can burn out"
 version: 2
 history:
 - version: 2

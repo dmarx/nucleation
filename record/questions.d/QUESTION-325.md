@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8bdml
 title: 'Is persistent avoidance in anxiety maintained by an inflated uncertainty estimate about the avoided states, as Brown, Price and Dombrovski propose, or by a pessimistic evaluation of one''s own future avoidance, as Zorowitz, Momennejad and Daw propose, rather than by an inflated threat value?'
+short_label: "Why does avoidance last?"
 version: 1
 tags:
 - psychopathology-and-treatment

@@ -15,6 +15,7 @@ promote_when: >-
   threatening issues. More facilitator-reported workshop cases cannot
   settle it.
 title: 'Defensive routines block double-loop learning'
+short_label: "Defensive routines"
 statement: >-
   Organizations that espouse revising their governing values
   characteristically fail to, because the theory-in-use people actually act
@@ -22,24 +23,29 @@ statement: >-
   defensive routines make the inconsistency, and its undiscussability,
   undiscussable; so errors are corrected within the governing values
   (single-loop) while the values themselves go unexamined
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - social-science
 date: '2026-10-05'
 source:
 - LIT-745
 summary: >-
-  Argyris (2002), [LIT-745](../literature.d/LIT-745.md). Single-loop learning corrects errors within
-  governing values; double-loop learning changes them. People espouse the
-  second but act on Model I (control, winning, suppressing negative
-  feelings, appearing rational). Defensive routines then make the gap
-  undiscussable, and individual and organizational routines reinforce each
-  other. Proposed: the evidence is the author's own workshops, and the
-  universality claim is asserted from earlier work.
+  Argyris (2002), [LIT-745](../literature.d/LIT-745.md). Single-loop
+  learning corrects errors within governing values; double-loop learning
+  changes them. People espouse the second but act on Model I (control,
+  winning, suppressing negative feelings, appearing rational). Defensive
+  routines then make the gap undiscussable, and individual and
+  organizational routines reinforce each other. The evidence is the author's
+  own workshops, and the universality claim is asserted from earlier work.
 ---
 <!-- pattern-ok-file: retired-citations THEORY-144 — Proposed; Rasmussen, named for a contrast -->
 <!-- pattern-ok-file: retired-citations THEORY-151 — Proposed; Longino, named for a contrast -->

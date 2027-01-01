@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmplplcf
 title: 'dimension (of a representation)'
+short_label: "Representation dimension"
 statement: >-
   ambient, intrinsic, effective and spectral dimension (of a learned
   representation)

@@ -10,6 +10,7 @@ promote_when: >-
   a problem for a non-theist is an expectation that the world is not bad
   overall and fundamentally, which a pessimist lacks.
 title: 'Systemic evil, the system of natural selection that makes pain and suffering nomologically necessary, is an axiological evil without a chooser, and a problem for anyone who holds that the world is overall not bad'
+short_label: "Systemic evil in nature"
 statement: >-
   Nagasawa argues that the system of natural selection and evolution,
   which nomologically necessitates pain and suffering for all sentient

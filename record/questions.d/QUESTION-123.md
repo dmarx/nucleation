@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4yz9o
 title: 'How should an organization''s demands be tracked across differentiation, branching, merging and changes of organizational identity, when no one-to-one correspondence between earlier and later demands exists?'
+short_label: "Tracking split demands?"
 version: 1
 tags:
 - individuation

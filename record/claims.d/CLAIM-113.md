@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwnnx4
 title: 'Transformations and invariants define each other'
+short_label: "Maps define invariants"
 statement: >-
   Transformations and invariants define one another: translation preserves
   some structures exactly, carries some equivariantly, preserves some

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpekkm7
 title: 'Close-enough successors keep the viable set'
+short_label: "Near copies stay viable"
 statement: >-
   A successor regulator keeps a viable set positively invariant if, at every
   boundary context, its response distribution is within γ/L in total

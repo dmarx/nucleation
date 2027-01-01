@@ -10,6 +10,7 @@ promote_when: >-
   same readout on the raw inputs, and that retaining part of the
   configuration between steps lowers error on a sequential memory task.
 title: 'Multistable origami can be a reservoir computer'
+short_label: "Origami that classifies"
 statement: >-
   A multistable origami metamaterial driven by a fixed sequence of tension
   and compression can serve as the reservoir of a reservoir computer: a

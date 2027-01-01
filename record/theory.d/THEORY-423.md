@@ -15,6 +15,7 @@ promote_when: >-
   surviving cannot settle it, since the account was built from such
   examples.
 title: 'Costless visible falsehoods persist and pay'
+short_label: "Visible falsehoods pay"
 statement: >-
   Statements that are visibly false to anyone who checks, such as
   'long-term' for a three-day study or 'assault' contradicted by video,

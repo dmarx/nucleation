@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwpmt2
 title: 'Law schools changed to move their U.S. News rank'
+short_label: "Law schools chase rank"
 statement: >-
   In US law schools under the U.S. News ranking, administrators and faculty
   reported, and public sources corroborated, that schools changed what they

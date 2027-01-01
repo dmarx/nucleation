@@ -10,6 +10,7 @@ promote_when: >-
   default toward human disempowerment unless counteracted. Whether the
   account is right is not asserted.
 title: 'Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment'
+short_label: "Selfish AI outcompetes"
 statement: >-
   Hendrycks argues that the development of AI agents meets the conditions
   for natural selection, variation, retention and differential success under

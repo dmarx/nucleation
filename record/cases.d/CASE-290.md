@@ -4,6 +4,7 @@ formerly:
 - CASE-tmpohiyo
 status: Active
 title: 'Decomposing a fall in complaints'
+short_label: "Fall in complaints"
 statement: >-
   A proposed study of a fall in complaints: with working conditions held
   fixed, measure separately whether members find the conditions acceptable,

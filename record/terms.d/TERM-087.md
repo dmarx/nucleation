@@ -20,6 +20,7 @@ status_note: >-
 formerly:
 - TERM-tmp0est4
 title: 'cut'
+short_label: "Cut"
 statement: >-
   cut, and which sense: a Cartesian cut, Pattee's epistemic cut, or Barad's
   agential cut, enacted by an apparatus

@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmp50h9d
 title: 'The session of 2026-11-20 and 21: from an entry''s life cycle to transformer depth in six stacked pull requests and a round of sixteen readings; what went right was the record as memory, the owner''s challenges and reading after filing; what went wrong was claims stated before the record was searched, and a red check left unlooked-at'
+short_label: "Session of 20–21 Nov"
 version: 1
 tags:
 - record

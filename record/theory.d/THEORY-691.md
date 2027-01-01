@@ -17,6 +17,7 @@ promote_when: >-
   cases cannot settle it: the essay reads them through Gazzaniga, and they
   fit a self that is found as well as one that is posited.
 title: 'The self is a narrative centre of gravity'
+short_label: "Self as narrative centre"
 statement: >-
   A self is an abstractum like a centre of gravity, posited by interpreting
   a person's behaviour and talk, the brain's own autobiography included; it

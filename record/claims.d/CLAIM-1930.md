@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpw60tr
 title: 'Epistemic, volitional and normative significance must each persist independently of present activation'
+short_label: "Dormant concerns matter"
 statement: >-
   A question can keep its epistemic significance while nobody investigates
   it, a commitment its governing significance while nobody acts on it, and

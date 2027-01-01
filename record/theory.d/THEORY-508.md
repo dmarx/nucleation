@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe57v7
 title: 'BZ oscillation is a bromide-switched relaxation'
+short_label: "Bromide switches BZ"
 statement: >-
   The Belousov–Zhabotinsky oscillation is a relaxation cycle in which
   autocatalytic production of HBrO₂ oxidizes the catalyst until bromide,

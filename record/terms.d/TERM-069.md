@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmple6rq
 title: 'observational equivalence'
+short_label: "Equivalence under probes"
 statement: >-
   observational equivalence, under a probe family: two models, states or
   distributions agreeing on the outcome law of every probe in a declared

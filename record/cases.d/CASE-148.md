@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpbyihf
 title: 'Perspective transplantation'
+short_label: "Perspective transplant"
 statement: >-
   Perspective transplantation: two populations matched in behaviour exchange
   different combinations of learned interpretive rules, specialist

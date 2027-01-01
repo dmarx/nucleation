@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpa59p3
 title: 'Technical codes embody dominant groups'' values'
+short_label: "Design encodes dominance"
 statement: >-
   Feenberg argues that technology is neither neutral nor determined, that
   its design embodies a contingent technical code reflecting the values of

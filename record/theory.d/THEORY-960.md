@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpvqkp6
 title: 'DeGroot consensus needs one aperiodic closed class'
+short_label: "DeGroot consensus test"
 statement: >-
   In DeGroot's model, where each member repeatedly replaces its opinion by a
   fixed weighted average of all members' current opinions, F⁽ⁿ⁾ = PⁿF, the

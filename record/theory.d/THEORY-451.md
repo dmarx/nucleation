@@ -14,6 +14,7 @@ promote_when: >-
   neither can the formal point that a trial's result is not by its method
   about another population, which no party disputes.
 title: 'Singular causal claims need more than RCTs'
+short_label: "RCTs don't settle a case"
 statement: >-
   A singular causal claim, that C will contribute or did contribute to E in
   a particular setting, is warranted only by joint evidence on each step of

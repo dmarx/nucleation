@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpelp3h
 title: 'No validated measure of footing or stance'
+short_label: "No valid footing measure"
 statement: >-
   No validated measure of footing or stance exists in the record, and the
   one repeated assignment of footing, the analyst's own, changed between

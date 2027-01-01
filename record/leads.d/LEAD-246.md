@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp81wwz
 title: 'Build resource-bounded profiles of two organizations matched on their ordinary trajectories, under nested probe families and a pair of observing and acting budgets, and find whether and at which budget the profiles tell them apart'
+short_label: "Profile matched groups"
 version: 2
 history:
 - version: 2

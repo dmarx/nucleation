@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpf11gs
 title: 'Ito–Kaneko''s core is regenerated, not entrenched'
+short_label: "Ito–Kaneko core regrows"
 statement: >-
   Ito and Kaneko's core is a regime the dynamics regenerate, not an
   asymmetry entrenched in its first holders: removed, it is refilled from

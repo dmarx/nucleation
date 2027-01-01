@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkd2bw
 title: 'Connected Hungarian outlets got state ads'
+short_label: "State ads follow allies"
 statement: >-
   In Hungary, 1994–2016, state-owned firms' advertising, and not private
   firms', shifted sharply toward print and online outlets when they became

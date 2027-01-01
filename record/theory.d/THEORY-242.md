@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3gjfu
 title: 'Silence can inflate a minority''s apparent size'
+short_label: "Silence swells minority"
 statement: >-
   A spiral of silence can make a small, fixed minority opinion look far more
   widespread than it is without any member changing belief, and in the model

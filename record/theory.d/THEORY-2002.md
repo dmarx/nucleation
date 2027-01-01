@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp17fdp
 title: 'Structure learning''s problem is generating models'
+short_label: "Model generation is open"
 statement: >-
   Neacsu and colleagues argue that, within active inference, structure
   learning is Bayesian model selection by model evidence over a supplied set

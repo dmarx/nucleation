@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpjz519
 title: 'Best options now are best for the far future'
+short_label: "Far-future stakes decide"
 statement: >-
   Greaves and MacAskill argue that in the most important decisions facing
   agents today every near-best option is near-best for the far future and

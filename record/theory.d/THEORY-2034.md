@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpm09s4
 title: 'Meta-learning is optimizing a meta-objective'
+short_label: "Meta-objective learning"
 statement: >-
   Hospedales, Antoniou, Micaelli and Storkey characterize neural-network
   meta-learning as end-to-end optimization of an explicitly defined

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpybgcn
 title: 'observable'
+short_label: "Observable"
 version: 1
 tags:
 - philosophy-of-language

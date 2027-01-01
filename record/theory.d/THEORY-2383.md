@@ -11,6 +11,7 @@ promote_when: >-
   its user, whose preferences change through mutual influence. Whether the
   account is right is not asserted.
 title: 'Sustained human-AI relationships call for socioaffective alignment, since system and user shape each other'
+short_label: "AI bonds reshape users"
 statement: >-
   Kirk, Gabriel, Summerfield, Vidgen and Hale argue that as people form
   sustained, personal relationships with AI systems, alignment must become

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1g3ve
 title: 'Information is disparity, meaning is transduction'
+short_label: "Meaning as transduction"
 statement: >-
   In Simondon's ontology, as Iliadis and Bencherki read it, information is
   not a signal transmitted between finished entities but a disparity between

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmonrv
 title: 'Dynamical independence implies zero memory'
+short_label: "Independence ends memory"
 statement: >-
   In a stable linear Gaussian VAR(1), exact dynamical independence of a
   linear coarse-graining implies that its Mori–Zwanzig memory vanishes, but

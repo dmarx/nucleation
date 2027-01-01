@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbobud
 title: 'Fisher singularities cause learning plateaus'
+short_label: "Singularity plateaus"
 statement: >-
   Amari, Park and Ozeki show that in a multilayer perceptron or gaussian
   mixture the Fisher information degenerates on a continuum of finite

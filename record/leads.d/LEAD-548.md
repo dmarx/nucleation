@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the Mississippi per-diem private prisons case's last
   clause is reworded to say the operator writes much of the conduct record
   the state weighs
+short_label: "Reword Mississippi case?"
 stage: specified
 delegation: human
 method:

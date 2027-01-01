@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpgubhp
 title: 'Organizational achievements form a partial order'
+short_label: "No ladder to individuals"
 statement: >-
   From interconnection to individuation, the relationships are distinct
   achievements that form a partial order, not a nested sequence: none

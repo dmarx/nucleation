@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpo7igy
 title: 'Passive tests cannot tell drive from coupling'
+short_label: "Passive tests miss drive"
 statement: >-
   In a network of oscillators, passive tests of timing and of gluing cannot
   tell a shared drive from coupling among the members, while displacing the

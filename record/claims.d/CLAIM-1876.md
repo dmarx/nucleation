@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6qn48
 title: 'Delegation can pass four separable things: access to a judgment, authority to act on it, a part in collective decisions, and authority to revise the organization'
+short_label: "Four kinds of delegation"
 statement: >-
   What one delegates can be access to another's judgment, authority to act
   on that judgment, authority to take part in collective decisions in

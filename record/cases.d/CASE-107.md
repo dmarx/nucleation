@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpxgcq2
 title: 'Locked-in syndrome'
+short_label: "Locked-in syndrome"
 statement: >-
   Locked-in syndrome: consciousness preserved with anarthria and
   quadriplegia; in the classic form, vertical eye movement and blinking

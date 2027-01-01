@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpji66i
 title: 'Proposed quantities have no estimators'
+short_label: "Transport not estimable"
 statement: >-
   The line's proposed quantities have no finite-data estimators: plug-in
   signalling from one or a few occurrences per context is positive in

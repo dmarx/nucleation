@@ -11,6 +11,7 @@ promote_when: >-
   laboratory; or a field study finds that exogenously induced chronic
   stress in a poor population raises discounting or risk aversion.
 title: 'Poverty''s stress makes people present-biased'
+short_label: "Poverty skews choice"
 statement: >-
   Poverty causes stress and negative affect, and these in turn make people
   more present-biased and risk-averse independent of credit constraints and

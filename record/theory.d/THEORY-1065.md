@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbgffi
 title: 'Robust synchrony iff balanced partition'
+short_label: "Robust sync is balanced"
 statement: >-
   In a coupled cell network, a pattern of synchrony is invariant under every
   dynamics the network's architecture admits if and only if its partition of

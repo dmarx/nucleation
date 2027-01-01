@@ -9,6 +9,7 @@ promote_when: >-
   task reduce effort on unmeasured tasks, so that the best incentive for
   one task depends on how well the others can be measured.
 title: 'Unmeasured tasks can make fixed wages optimal'
+short_label: "Fixed pay can be optimal"
 statement: >-
   When an agent divides attention among tasks measured with different
   precision, incentive pay on the measurable tasks draws effort from the

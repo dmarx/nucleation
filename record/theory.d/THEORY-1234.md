@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpdpn31
 title: 'Replicator model fits FAQ, not plain Q-learning'
+short_label: "Replicator vs Q-learning"
 statement: >-
   The replicator-plus-entropy model of Boltzmann Q-learning in two-player
   stateless games is exact for frequency-adjusted Q-learning, not for

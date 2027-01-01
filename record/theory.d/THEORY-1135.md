@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpai3ho
 title: 'OT under a global linear map is a GW problem'
+short_label: "Linear-map OT is GW"
 statement: >-
   Optimal transport between two point sets related by one unknown global
   linear map from a Schatten ℓp ball reduces, when every admissible map

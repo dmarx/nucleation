@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpuc54q
 title: 'Two quadratic demands on one parameter'
+short_label: "Two quadratic demands"
 statement: >-
   Two incompatible quadratic demands on one shared parameter, L₁ = (θ − 1)²
   and L₂ = (θ + 1)², frustrated at θ = 0 for every update budget, and the

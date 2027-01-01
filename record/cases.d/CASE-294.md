@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmphsr99
 title: 'Acquisition budgets across Pythia checkpoints'
+short_label: "Pythia learning budgets"
 statement: >-
   A proposed study: across Pythia checkpoints of one pretraining run,
   measure the budget each checkpoint needs to acquire held-out synthetic

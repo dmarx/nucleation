@@ -19,6 +19,7 @@ promote_when: >-
   freedom, connectivity percolation and rigidity percolation are distinct
   and ordered ρ_i < ρ_c < ρ_r.
 title: 'Kirigami rigidity needs more links than connection'
+short_label: "Kirigami link thresholds"
 statement: >-
   Chen, Choi and Mahadevan show that in a quad kirigami sheet read as a
   linkage the fewest links that rigidify the sheet always outnumber the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmps9rwu
 title: 'Personal LLM alignment is not preference prediction'
+short_label: "Personal LLM alignment"
 statement: >-
   The alignment of a long-lived personal assistant is not exhausted by
   ever more accurate prediction of what its user wants: it has a second

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpxjies
 title: 'Parasitoids reset host growth via host hormones'
+short_label: "Parasitoids reset growth"
 statement: >-
   Cuny and Poelman review evidence that koinobiont parasitoids regulate the
   development and feeding of the herbivores they grow inside, usually

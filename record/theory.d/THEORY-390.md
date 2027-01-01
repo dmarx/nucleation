@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4mezl
 title: 'JL concentration implies the RIP'
+short_label: "JL implies the RIP"
 statement: >-
   Any distribution of n × N matrices whose norms concentrate as
   Johnson–Lindenstrauss proofs require gives the restricted isometry

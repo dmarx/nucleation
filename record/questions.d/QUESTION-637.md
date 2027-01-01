@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmptdr37
 title: "Does a basin of attraction in a conflict's dynamics suffice for the conflict to be one system?"
+short_label: "Is conflict one system?"
 version: 1
 tags:
 - complex-systems

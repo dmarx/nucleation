@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp6do6f
 title: 'Count, from the record''s git history, how often each claim takes a substantive revision before and after its first inbound rests_on or grounds edge, to see whether entries settle as relations accrue'
+short_label: "Count claim revisions"
 version: 3
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpr2qzg
 title: 'Originalism errs in assuming exhaustiveness'
+short_label: "Originalism overclaims"
 statement: >-
   Strong originalism is deficient where it assumes specification
   exhaustiveness, that recovering a constitution's formative specification

@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmpdbary
 title: 'Invariants forget; identifiability comes first'
+short_label: "What invariants forget"
 statement: >-
   What an invariant keeps and what it forgets: equal entropy does not give
   equal relational structure, characters classify representations only up to

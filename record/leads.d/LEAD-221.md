@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmph7m7s
 title: 'Intervene on a record-keeping team''s members and record one at a time, replacing a member while keeping the record, withdrawing the record while keeping the members, and giving one member justified dissent, to see whether team-level dispositions persist and how the team answers the dissent'
+short_label: "Perturb team and record"
 version: 2
 history:
 - version: 2

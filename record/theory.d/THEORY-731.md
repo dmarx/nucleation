@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpuga9q
 title: 'Class-centre term floors Gauss–Newton spectrum'
+short_label: "Gauss–Newton class floor"
 statement: >-
   For softmax cross-entropy with balanced classes, the Gauss–Newton matrix
   splits exactly into four positive semidefinite second-moment terms, the

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmprechi
 title: 'RUM-consistent data needn''t come from maximizers'
+short_label: "RUM without maximizers"
 statement: >-
   Caliari and Petri argue that aggregate choice data consistent with random
   utility maximization can, exactly when the population's preferences are

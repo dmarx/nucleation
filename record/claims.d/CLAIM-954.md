@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmph4j0u
 title: 'Only randomized exposure separates class roles'
+short_label: "Random exposure needed"
 statement: >-
   In a simulated engagement network, only engagement under randomized
   exposure tells classes inferred, classes used and classes that reshape

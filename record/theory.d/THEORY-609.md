@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmppylq2
 title: 'Finite-state automata can''t ground computation'
+short_label: "Automata run everywhere"
 statement: >-
   When implementing an automaton requires reliable,
   counterfactual-supporting transitions for every formal state, Putnam's

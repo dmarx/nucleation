@@ -2,47 +2,16 @@
 number: 19
 status: Active
 title: Register the works a source names, Deferred
+short_label: "Register named works"
 slug: register-works
 summary: registering the works a source names as Deferred LITs, unread, after checking
   the record and verifying identifiers
 revision: 7
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: Check a list of works a source names against the record, verify their identifiers,
   and register each one not held as a Deferred LIT, unread, in a shared tree.
-used:
-- date: '2026-12-08'
-  pr: https://github.com/dmarx/nucleation/pull/1040
-  outcome: 'Two registrars over the works thirteen new NOTEs quote at second hand,
-    the source being the NOTEs rather than a transcript: 63 works, 42 registered,
-    19 held, 2 not identified. The v5 remote search took under 40 seconds over 1,056
-    branches. Crossref returned 429 within six calls for both, and the filers''
-    lists named works the NOTEs did not contain (both fixed in v6).'
-- date: '2026-12-08'
-  pr: https://github.com/dmarx/nucleation/pull/1039
-  outcome: 'Three registrars over 41 works from A1 to A4 of the exchange "Susan
-    Hurley Themes": 41 registered, none held, none unidentified, open copies recorded
-    from OpenAlex. The per-ref remote search was killed at 1,040 branches, and parallel
-    registrars overwrote each other''s helper script (both fixed in v5). Crossref
-    rate-limited one registrar on its sixth call.'
-- date: '2026-12-05'
-  pr: https://github.com/dmarx/nucleation/pull/973
-  outcome: Three registrars over about 56 works from A5 to A7 of the exchange on
-    Nucleation's account of an organism. The model file the brief named by a temporary
-    code no longer existed under it (fixed in v2).
-- date: '2026-12-02'
-  pr: https://github.com/dmarx/nucleation/pull/930
-  outcome: 'First use; three registrars over 75 works named across the exchange:
-    56 registered, 18 held, one (an FTC report) not confirmed because its hosts
-    refused the lookups. Crossref rate-limited one registrar after about a dozen
-    calls.'
-- date: '2026-12-14'
-  pr: https://github.com/dmarx/nucleation/pull/1113
-  outcome: Five registrars over 141 works named in "Wars of the Roses", all registered
-    Deferred at the owner's request; v7 added the rule for citations that give only
-    a name. Crossref returned 429 again, so some dates rest on OpenAlex; one supplied
-    URL named a different, later work.
 ---
 
 # BRIEF-019: Register the works a source names, Deferred

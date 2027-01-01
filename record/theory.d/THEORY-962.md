@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwtj3m
 title: 'Local observability fixes learnable comparisons'
+short_label: "Local observability"
 statement: >-
   In a finite partial-monitoring game, the signals of a set D of actions
   determine the expected loss difference of actions i and j under every

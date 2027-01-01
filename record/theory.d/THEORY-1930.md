@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpep26k
 title: 'Ride-hail drivers make meaning through games'
+short_label: "Ride-hail work as games"
 statement: >-
   Cameron finds, in four years of fieldwork with ride-hail drivers, that
   without managers or coworkers drivers make their work meaningful through
@@ -12,7 +13,13 @@ statement: >-
   game tracked with their own tools and sometimes by manipulating the
   algorithm, in which it appears as an opponent, and that both games produce
   engagement
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    A remark removed from the `source` field, which now holds the code
+    alone.
 tags:
 - philosophy-of-technology
 - ethics
@@ -22,7 +29,7 @@ promote_when: >-
   two games, their relation to the app's tracking (facilitator and
   opponent), and that both are reported to produce engagement
 source:
-- LIT-2707 (the new LIT for Cameron 2022)
+- LIT-2707
 bears_on:
 - QUESTION-461
 ---

@@ -10,6 +10,7 @@ promote_when: >-
   baseline and penalizing them, with a simulated demonstration. Whether
   the account is right is not asserted.
 title: 'A recommender can be checked and penalized for the preference shifts it induces'
+short_label: "Preference-shift penalty"
 statement: >-
   Carroll, Dragan, Russell and Hadfield-Menell argue that a recommender
   optimizing engagement has an incentive to shift its users' preferences,

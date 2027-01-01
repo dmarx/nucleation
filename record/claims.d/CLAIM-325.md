@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpxrlyo
 title: 'Behavioural data read show no contextuality'
+short_label: "No contextuality in data"
 statement: >-
   The behavioural data the record has read show no contextuality proper:
   none of the five kinds of data Dzhafarov, Zhang and Kujala re-analyse is

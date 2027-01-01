@@ -12,6 +12,7 @@ promote_when: >-
   the others. It is refuted as a distinguishing pattern if the same channels
   are as common in emergencies that left democracy intact.
 title: 'Emergency powers go with democratic erosion'
+short_label: "Autocracy via emergency"
 statement: >-
   Formal emergency powers, extraordinary powers functionally equivalent to
   them and emergency rhetoric are linked to the accelerated erosion or

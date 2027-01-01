@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpykenz
 title: 'Communicative categories form a concept lattice'
+short_label: "Act kinds form a lattice"
 statement: >-
   Communicative categories form a concept lattice rather than a hierarchy:
   categories such as affectionate teasing and sarcastic condemnation share

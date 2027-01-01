@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpz87qo
 title: 'CEGAR revises the model, never the property'
+short_label: "CEGAR keeps its property"
 statement: >-
   In counterexample-guided abstraction refinement the property and the
   concrete system are fixed inputs: the property's atomic formulas help

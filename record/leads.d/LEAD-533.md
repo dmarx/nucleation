@@ -6,6 +6,7 @@ formerly:
 title: Decide whether grounding competent uptake in the partial constitution
   of the act is an independent argument or the circular case the target-relativity
   claim names
+short_label: "Uptake test circular?"
 stage: specified
 delegation: human
 method:

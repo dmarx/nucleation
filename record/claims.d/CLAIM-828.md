@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpl9zw4
 title: 'Gated features follow a partial order'
+short_label: "Parent features go first"
 statement: >-
   When a fine feature's factored contribution is gated by a parent feature,
   ŷ = g·abφ, the child switches on only when gs > λ, so acquisition follows

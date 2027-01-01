@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmptpq58
 title: 'Early moves to low poverty raise child earnings'
+short_label: "Moving early helps kids"
 statement: >-
   Chetty, Hendren and Katz find, in the Moving to Opportunity experiment,
   that a housing voucher requiring a family in high-poverty public housing

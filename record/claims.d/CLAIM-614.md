@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpagkxi
 title: 'Reproducing non-legibility is a further wrong'
+short_label: "Hiding harm wrongs again"
 statement: >-
   A self-maintaining organization that harms, and also reproduces the
   representational projections that make its harm non-legible, commits a

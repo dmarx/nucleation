@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpq0kil
 title: "Does a transient change to one regulator, released with the environment held fixed, leave a bacterium's other genes in a changed expression state for many generations once slow return is excluded?"
+short_label: "Lasting gene switches?"
 version: 2
 history:
 - version: 2

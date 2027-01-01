@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpoclez
 title: 'Realizability: four accounts, one separation'
+short_label: "Realizability"
 statement: >-
   The realizability line is four accounts, of reaching under resources, of
   budgeted individuation, of assembly and productive nucleation, and of

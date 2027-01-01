@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzry4t
 title: 'Learning, learning to learn and intelligence are distinct developmental achievements that need not move together'
+short_label: "Learning isn't foresight"
 statement: >-
   Learning curves conflate three developmental achievements that can come
   apart: learning, an improvement in what is presently realizable;

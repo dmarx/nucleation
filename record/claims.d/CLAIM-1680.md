@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptwlnl
 title: 'A capability an organization can reproduce is distinct from one it presently realizes'
+short_label: "Skill isn't transmission"
 statement: >-
   That an organization's present members can perform a capability does
   not establish that its arrangements and records can transmit or

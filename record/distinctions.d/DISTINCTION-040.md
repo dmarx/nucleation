@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpb86b3
 title: "An endorsement cycle's health is not institutional health that includes justice to those affected"
+short_label: "Cycle health vs justice"
 between:
 - CLAIM-1943
 - CLAIM-1940
@@ -17,31 +18,42 @@ statement: >-
   "relational adequacy", recognition of the legitimate standing of those
   who constitute, sustain and are affected by the organization, the
   demand CLAIM-1940 makes of justice; the first can hold where the second
-  fails, as in a cartel healthy among its members and unjust to
-  outsiders (CLAIM-1942).
+  fails, as in a cartel answerable to all with justified standing in its
+  evaluations and unjust to others it affects (CLAIM-1942).
 criterion: >-
-  Whose relation to the authority is assessed: only the members whose
-  evaluations the authority derives from and must stay answerable to
-  (cycle health), or also those outside the cycle who are affected by it
-  and whose standing must be recognized (A6's institutional health, which
+  Whose relation to the authority is assessed: only those with justified
+  standing in the evaluations the authority derives from, members or not,
+  to whom it must stay answerable (cycle health), or also those it affects
+  whose claims on it arise independently of those evaluations and must be
+  recognized (A6's institutional health, which
   includes relational adequacy).
 tells_apart: >-
-  A cycle whose authority stays answerable among its members, by
-  CLAIM-1943's three powers (it does not control its scoring rule, the
-  entry of rival evaluators or the adjudication of challenges against it),
-  while it excludes or burdens outsiders whose standing it does not
-  recognize: CLAIM-1942's cartel, with transparent internal relationships,
+  A cycle whose authority stays effectively answerable (TERM-126) to everyone
+  with justified standing in its evaluations, excluded evaluators among them,
+  so that their warranted challenges get a consequential assessment, while it
+  burdens people to whom it owes something on other grounds and does not
+  recognize their claims: CLAIM-1942's cartel, with transparent internal relationships,
   reliable evaluations and productive cooperation. It is healthy in the
   first sense and not in the second. The record has the cartel as A55 §4's
   example, not as a documented case.
 defeated_if: >-
   A showing that an endorsement cycle cannot keep its authority answerable
-  among its members while failing to recognize the standing of those it
+  to those with standing in its evaluations while failing to recognize the standing of those it
   affects, so that every cycle healthy in the first sense is healthy in
   the second; or an argument that answerability, rightly specified,
   already includes answerability to those affected, so that the two
   senses coincide.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2027-01-01'
+  note: >-
+    CLAIM-1943's "answerable" is now read as TERM-126's effective
+    answerability, so the observation that tells the sides apart is whether
+    warranted challenges get a consequential assessment, no longer the
+    absence of three controls. The party is those with justified standing in
+    the evaluations, where it was the members, and the burdened are owed
+    something on other grounds. The sides are unchanged.
 tags:
 - ethics
 - society-and-governance
@@ -74,9 +86,11 @@ summary: >-
 - **Cycle health** ([CLAIM-1943](../claims.d/CLAIM-1943.md)): an endorsement cycle is healthy when its
   accumulated authority "remains appropriately answerable to the
   processes from which it derives" (A55 §2 of the exchange "Contemporary
-  Advertising Ecosystem"), read through the three powers [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "Gap
-  filled" section names. Those processes are the evaluations of the
-  cycle's members.
+  Advertising Ecosystem"), read as [CLAIM-1943](../claims.d/CLAIM-1943.md)'s
+  "Gap filled" section reads it, as effective and maintained answerability
+  ([TERM-126](../terms.d/TERM-126.md)) to those with justified standing in
+  the evaluations its authority derives from. Present membership does not
+  settle who they are: an excluded evaluator may be one.
 - **Institutional health including justice** (A6 §5 of the exchange
   "Academic Research on Prisons"): "substantive adequacy", "relational
   adequacy" ("Does its organization recognize the legitimate standing of
@@ -90,8 +104,10 @@ summary: >-
 ## Telling them apart
 
 [CLAIM-1942](../claims.d/CLAIM-1942.md) holds that a cycle's health and the justice of what it
-sustains vary independently, and gives the cartel: healthy among its
-members, unjust toward outsiders. On the first sense the cartel is
+sustains vary independently, and gives the cartel: answerable to all with
+justified standing in its evaluations, and unjust to others it burdens. Not
+everyone affected is assumed to have that standing, or to lack it; where
+someone does, failing them counts on both sides. On the first sense the cartel is
 healthy; on A6's it is not, since relational adequacy counts those
 affected. A6 does not say that it departs from the record's use of the
 word. Without the distinction, a claim that a cycle is healthy can be

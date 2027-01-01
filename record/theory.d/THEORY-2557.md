@@ -11,6 +11,7 @@ promote_when: >-
   encapsulation and property rights forbid it. Whether the account is right
   is not asserted.
 title: 'What evolution selects for depends on an ecosystem''s rules: where encapsulation forbids theft, as in markets and designed computational systems, entities prosper by serving others'
+short_label: "Rules can select service"
 statement: >-
   Miller and Drexler argue, comparing biological ecosystems, markets and
   computational systems as evolving ecosystems, that what evolution selects

@@ -19,6 +19,7 @@ promote_when: >-
   it: more resting-state contrasts from the same datasets, or the
   non-robust increases.
 title: 'Unconsciousness cuts integration at gateways'
+short_label: "Gateway integration loss"
 statement: >-
   Loss of consciousness under propofol and in chronic disorders of
   consciousness goes with reduced pairwise integrated information between

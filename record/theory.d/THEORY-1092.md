@@ -13,6 +13,7 @@ promote_when: >-
   share a sensor does not settle it, and neither does a large consistency
   radius, which says that something is wrong and not where.
 title: 'Discrepancies can pinpoint a faulty sensor'
+short_label: "Locating a faulty sensor"
 statement: >-
   Read over the sensor domains, the discrepancies between each observation
   and the restrictions of others can single out a faulty sensor where the

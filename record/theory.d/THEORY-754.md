@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfcxzq
 title: 'Energy transfer is local in scale'
+short_label: "Energy cascade is local"
 statement: >-
   If a velocity field's third-order increments obey ‖δu(r)‖₃ ≤ C u_rms
   (r/L)^σ at every separation r, with 0 < σ < 1, then for a smooth, rapidly

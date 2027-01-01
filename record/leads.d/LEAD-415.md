@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp783zj
 title: 'Read the liquid democracy literature'
+short_label: "Read on liquid democracy"
 version: 1
 stage: idea
 method:

@@ -17,6 +17,7 @@ promote_when: >-
   Nothing about nonspherical perturbations, the upper radius bound or
   permanence is asked.
 title: 'Bubbles settle into long-lived oscillons'
+short_label: "Bubbles become oscillons"
 statement: >-
   In a spherically symmetric real scalar field with a double-well potential
   in 3+1 dimensions, subcritical bubbles with energy above a plateau value,

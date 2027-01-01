@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpp9650
 title: 'Colonial theatre''s story includes its enslaved'
+short_label: "Enslaved theatre labour"
 statement: >-
   Prest, restating her book in the H-France Forum, argues that the story of
   public theatre in colonial Saint-Domingue is inseparable from that of its

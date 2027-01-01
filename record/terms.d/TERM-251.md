@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpo1fi1
 title: 'productive constraint'
+short_label: "Productive constraint"
 statement: >-
   productive constraint: a constraint on a design or an inquiry that, by
   refusing the narrowest answer to a misfit while its own reason stays

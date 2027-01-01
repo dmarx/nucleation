@@ -9,6 +9,7 @@ promote_when: >-
   first-order preferences, subject to procedural independence. Whether the
   account is right is not asserted.
 title: 'Autonomy is the second-order capacity to reflect on one''s first-order preferences and to accept or change them, exercised under procedural independence'
+short_label: "Autonomy as reflection"
 statement: >-
   Dworkin characterizes autonomy as a second-order capacity of persons to
   reflect critically on their first-order preferences, desires and wishes

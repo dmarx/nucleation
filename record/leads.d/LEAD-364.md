@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpmutk5
 title: 'Test whether checkpoints that predict the consequences of acquisitions also come to encode the environment''s concealed causal dependencies, in self-play environments built with known ones'
+short_label: "Probe self-play learners"
 version: 3
 history:
 - version: 2

@@ -10,6 +10,7 @@ promote_when: >-
   datasets. Whether the shapes reflect capability, interest or ceilings
   is not asserted.
 title: 'State-of-the-art curves across 3,765 vision and language benchmarks fall into continuous growth, early saturation and late bursts, and benchmark use is heavy-tailed'
+short_label: "Benchmark curve shapes"
 statement: >-
   Ott, Barbosa-Silva, Blagec, Brauner and Samwald curate 3,765
   computer-vision and NLP benchmarks from Papers With Code and cluster

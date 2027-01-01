@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuk5nc
 title: 'From small random weights not aligned with the data''s eigenbasis, does a linear-attention layer trained on in-context regression come into alignment with that basis before or while its modes are learned, so that its learning is staged by the input spectrum without the alignment being assumed?'
+short_label: "Linear attention aligns?"
 version: 1
 tags:
 - learning-theory

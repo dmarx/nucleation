@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1rlu5
 title: 'Data leave open only a change of cover'
+short_label: "Translation shifts cover"
 statement: >-
   Over a fixed scenario, a change of global compatibility at small local
   distortion needs contextual judgements, which the behavioural data read so

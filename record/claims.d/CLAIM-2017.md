@@ -11,6 +11,7 @@ status_note: >-
   feud's profile across the kinds of persistence ([TERM-071](../terms.d/TERM-071.md)) has been
   worked out from a feud's record.
 title: 'A sustained feud can be an organization in its own right, distinct from either party to it'
+short_label: "Feuds as organizations"
 statement: >-
   A feud sustained across generations can be an organization in its own
   right, with dynamics, persistence conditions and a history of its own

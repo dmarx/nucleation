@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyx5bf
 title: 'Slavery''s legacy shapes white Southern attitudes'
+short_label: "Slavery shapes attitudes"
 statement: >-
   Among white Southerners today, those living in counties where a larger
   share of the 1860 population was enslaved are somewhat less Democratic,

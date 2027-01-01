@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptgrc7
 title: "Test the owner's truncated-band picture in trained language models: whether the unembedding's top singular directions track token frequency as stop words do, and where a low-signal floor sits below the discriminating band"
+short_label: "Test LM truncated band"
 version: 3
 history:
 - version: 2

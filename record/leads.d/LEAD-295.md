@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeqy94
 title: 'Compare retention policies on a frozen snapshot of the record: complete corpus, standing-filtered retrieval, availability tiers, tiers with condensation and aggressive removal, on tasks drawn from the record''s own work, with a historical replay'
+short_label: "Compare retention rules"
 version: 2
 history:
 - version: 2

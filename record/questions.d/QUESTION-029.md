@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpq4vt7
 title: 'What constitutes the identity of a relationally organized communicative act, how can it be recognized apart from any one representation, and under which transformations does it persist?'
+short_label: "What fixes act identity?"
 version: 2
 history:
 - version: 2

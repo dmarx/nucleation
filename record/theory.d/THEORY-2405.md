@@ -9,6 +9,7 @@ promote_when: >-
   traps and is a property of the sociotechnical system, not of the
   component. Whether the account is right is not asserted.
 title: 'Fairness abstracted from its sociotechnical system falls into five traps'
+short_label: "Five fairness traps"
 statement: >-
   Selbst, boyd, Friedler, Venkatasubramanian and Vertesi argue that fair
   machine learning, by abstracting a model away from the social system it

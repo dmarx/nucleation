@@ -12,6 +12,7 @@ promote_when: >-
   legitimate expectations are owed only partial compensation or a phase-in
   and not continuation.
 title: 'The protection a legitimate expectation of legal stability deserves is weighed, not owed outright'
+short_label: "Expectations are weighed"
 statement: >-
   Colla argues that whether an expectation of legal stability exists is
   fixed by who is likely reasonably to expect, not by actual belief; that

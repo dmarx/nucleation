@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpszumj
 title: 'KS proofs refute generalized noncontextuality'
+short_label: "KS proofs generalize"
 statement: >-
   Kochen–Specker noncontextuality is measurement noncontextuality plus
   outcome determinism for sharp measurements, and preparation

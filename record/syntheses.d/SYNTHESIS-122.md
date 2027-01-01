@@ -4,6 +4,7 @@ status: Current
 formerly:
 - SYNTHESIS-tmp4zamw
 title: 'First Contact RL exchange: the self thesis mapped'
+short_label: "First Contact RL: selves"
 statement: >-
   The argument filed from the exchange Explain First Contact RL, mapped: A's
   thesis about selves, revised six times at the owner's prompts, moves from

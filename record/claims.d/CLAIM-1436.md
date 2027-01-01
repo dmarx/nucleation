@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprxd1r
 title: 'Pressure tactics spend the target''s peak budget, and flooding spends its total budget'
+short_label: "Influence by overload"
 statement: >-
   Influence that exploits the target's bounds can work on either of
   CLAIM-1404's two budgets: pressure, urgency and distraction raise the

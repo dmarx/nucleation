@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpnfjln
 title: 'Blame can fall where control is least'
+short_label: "Blame lands downstream"
 statement: >-
   An organization can place control over the conditions of action upstream,
   the practical obligation to secure acceptable outcomes downstream, and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpuc919
 title: 'scenario-conditioned readiness'
+short_label: "Scenario readiness"
 statement: >-
   scenario-conditioned response readiness: the probability that an
   organization operating under a specified policy can deliver an effective

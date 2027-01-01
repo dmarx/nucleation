@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpbzfmr
 title: 'Unreturnable aid gifts breed resentment'
+short_label: "Marshall Plan resentment"
 statement: >-
   Heins, Unrau and Avram, following Mauss, hold that a gift carries no legal
   guarantee of return yet obliges one, and that an unreturned gift leaves

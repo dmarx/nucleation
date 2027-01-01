@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpejqc0
 title: 'The skeptic who delegates'
+short_label: "Skeptic who delegates"
 statement: >-
   The skeptic who delegates: a critic that cannot overturn an emerging
   consensus gives its authority to a process that can generate alternatives

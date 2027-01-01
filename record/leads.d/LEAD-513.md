@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpenow6
 title: 'Read the feud ethnographies, for feud records detailed enough to tell the sources of a feud''s persistence apart'
+short_label: "Read feud ethnographies"
 stage: idea
 delegation: human
 method:

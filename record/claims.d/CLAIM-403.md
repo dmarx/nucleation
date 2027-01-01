@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj163u
 title: 'Five separable stages of epistemic inclusion'
+short_label: "Access isn't uptake"
 statement: >-
   A contribution's admission to an organization's inquiry, its recognition
   in apt terms, its credibility, its uptake into judgements, and its

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpeqz27
 title: 'Attribution patching is a first-order estimate'
+short_label: "First-order patching"
 statement: >-
   Attribution patching estimates the effect of patching an activation from a
   clean run into a corrupted run as the difference between the two

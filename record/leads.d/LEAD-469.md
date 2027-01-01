@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpjabky
 title: 'Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman'
+short_label: "Compare oligarchic drift"
 version: 1
 stage: idea
 method:
@@ -30,7 +31,7 @@ summary: >-
   resist oligarchization with those that do not".
 ---
 
-<!-- pattern-ok-file: retired-citations CLAIM-1933 — Proposed; named as the record's statement of authority conversion -->
+<!-- pattern-ok-file: retired-citations CLAIM-1933, TERM-261, TERM-262 — Proposed; named as the record's statement of authority conversion -->
 
 # LEAD-469: Compare organizations that resisted oligarchization with those that did not, from Voss and Sherman and from Osterman
 
@@ -61,9 +62,20 @@ Read both, with Leach ([LIT-4057](../literature.d/LIT-4057.md)) for a way to tel
 authority from oligarchy and Diefenbach ([LIT-4051](../literature.d/LIT-4051.md)) for the argument
 against inevitability. For each case, say:
 
-1. whether authority stayed answerable in [CLAIM-1943](../claims.d/CLAIM-1943.md)'s sense, judged by
-   [CLAIM-1933](../claims.d/CLAIM-1933.md)'s three powers (the scoring rule, the entry of rivals, the
-   adjudication of challenges);
+1. three things, scored apart:
+   - effective answerability ([TERM-126](../terms.d/TERM-126.md)), for each of two parties: those with
+     justified standing in the evaluations the authority derived from,
+     expelled critics included ([CLAIM-1943](../claims.d/CLAIM-1943.md)), and those whose purposes warrant
+     it ([TERM-261](../terms.d/TERM-261.md), [QUESTION-614](../questions.d/QUESTION-614.md)). In a union or party the members may be
+     both; say so where they are. Judge it by whether warranted challenges
+     could get a consequential assessment ([TERM-130](../terms.d/TERM-130.md)); challenges that
+     succeeded are evidence of this, not its measure;
+   - for each party, two comparisons: with its own earlier level, whether it
+     was kept or eroded ([CLAIM-1943](../claims.d/CLAIM-1943.md)), and with the authority converted,
+     whether it kept pace or lagged ([TERM-261](../terms.d/TERM-261.md)). It can rise and still lag;
+   - how far the authority came to control how it was judged ([TERM-262](../terms.d/TERM-262.md)), by
+     [CLAIM-1933](../claims.d/CLAIM-1933.md)'s three controls (the scoring rule, the entry of
+     rivals, the adjudication of challenges);
 2. which of the factors the work names acts on a mechanism of
    persistence ([CLAIM-1990](../claims.d/CLAIM-1990.md)) and which is a symptom;
 3. whether the case is one of prevention or of recovery
@@ -76,7 +88,13 @@ concentrated authority that stayed answerable would illustrate [CLAIM-1943](../c
 
 ## Outcomes
 
-- Cases alike in the three powers that differ in entrenchment by their
-  network shape alone would be [CLAIM-1943](../claims.d/CLAIM-1943.md)'s defeater. Cases alike in
-  shape that differ in entrenchment as they differ in the three powers
-  would support it.
+- Cases alike in effective answerability that differ in entrenchment by
+  their network shape alone, or by the authority's control over its own
+  evaluation alone, would be [CLAIM-1943](../claims.d/CLAIM-1943.md)'s first defeater. Cases alike in
+  shape and in control that differ in entrenchment as they differ in
+  answerability would support it. This outcome uses the first party, and
+  whether answerability was kept or eroded.
+- Cases in which authority gained the controls and stayed answerable, or
+  did not, bear on whether conversion brings the lag ([QUESTION-614](../questions.d/QUESTION-614.md)). This
+  outcome uses the second party, and whether answerability kept pace with
+  the authority converted.

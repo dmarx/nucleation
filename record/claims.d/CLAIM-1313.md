@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqhxsz
 title: 'Unitarism rests on vesting and accountability'
+short_label: "Unitary executive's case"
 statement: >-
   Strong unitary executive theory, as its defenders state it, rests on the
   constitutional vesting of the executive power in one officer and on an

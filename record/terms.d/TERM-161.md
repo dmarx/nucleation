@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpm0s7g
 title: 'singularity'
+short_label: "Singularity (of a self)"
 statement: >-
   singularity, of a candidate self, in three senses that come apart: carrier
   singularity, one carrier at the declared level of description;

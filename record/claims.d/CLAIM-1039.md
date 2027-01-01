@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp7580l
 title: 'Members separable, perspectives not'
+short_label: "Team views may overlap"
 statement: >-
   A team's members are necessarily separable as carriers, but its
   perspectives need not be: one perspective can span members and one member

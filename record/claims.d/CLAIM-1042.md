@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp7iie0
 title: 'Duplicate perspectives add no coverage'
+short_label: "Copies add no coverage"
 statement: >-
   In the demand-weighted coverage of an ecosystem, the integral over
   future questions of the best readiness any one perspective offers, a

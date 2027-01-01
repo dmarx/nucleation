@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - POSTMORTEM-tmp7fylf
 title: 'The session''s changes to luria.yaml of 2026-11-19: a work for the owner''s manuscript, the explication form, and the LEAD scheme'
+short_label: "Schema edits (refiled)"
 version: 2
 history:
 - version: 2

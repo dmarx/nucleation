@@ -14,6 +14,7 @@ promote_when: >-
   when the eliminated alternatives are held fixed. The smoking and lung
   cancer case, resolved correctly and read in hindsight, cannot settle it.
 title: 'Causal warrant comes from eliminating rivals'
+short_label: "Causes by elimination"
 statement: >-
   Warrant for a type-level causal claim in biomedical and social science
   comes from eliminating the relevant alternative accounts of its support,

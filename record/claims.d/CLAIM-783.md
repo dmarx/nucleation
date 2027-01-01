@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp8v75o
 title: 'Projected predicates bound drift by intersection'
+short_label: "Predicates bound drift"
 statement: >-
   If restating an entry adds an error and then enforces its predicates, each
   a projection onto the closed convex set of versions passing its test, then

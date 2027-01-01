@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1jjkw
 title: 'Transfer entropy is directional, unlike TDMI'
+short_label: "TE is directional"
 statement: >-
   Transfer entropy from J to I is the Kullback entropy of assuming that I's
   next state, given its last k states, does not depend on J's last l states,

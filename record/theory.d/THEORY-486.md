@@ -15,6 +15,7 @@ promote_when: >-
   stated. More worked examples, and figures matching flowlines to
   augmentation terms, cannot settle it.
 title: 'Family Floer equals GMN non-abelianization'
+short_label: "Family Floer equals GMN"
 statement: >-
   For exact Betti Lagrangians in the cotangent bundle of a punctured
   surface, a finite creative spectral network exists, a point lies on its

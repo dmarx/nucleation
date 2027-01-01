@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpt64jh
 title: 'Does near-decomposability bound dynamical dependence: when the coupling into a block from the rest of the system is at most ε, is the dynamical dependence of the block''s aggregate small to a stated order in ε?'
+short_label: "Weakly coupled = closed?"
 version: 3
 history:
 - version: 2

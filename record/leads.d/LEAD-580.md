@@ -6,6 +6,7 @@ formerly:
 title: Decide whether the attention-revenue claim treats subsidy collapse
   as a joint mechanism with attention optimization or keeps it as the rival
   to its causal centre
+short_label: "Is subsidy loss a rival?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpka1qg
 title: 'Hyperbolic nets curve only through biases'
+short_label: "Curvature only via bias"
 statement: >-
   In Ganea et al.'s hyperbolic neural networks, linear maps and
   nonlinearities are Euclidean ones read through the chart at the origin, so

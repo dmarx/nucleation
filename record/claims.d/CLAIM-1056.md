@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9w3p9
 title: 'Reconstructions cannot test code protection'
+short_label: "Digests can't test codes"
 statement: >-
   The record's reconstructions of its exchanges report a restatement almost
   only when it fails, so they cannot measure whether a code protects content

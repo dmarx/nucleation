@@ -12,6 +12,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp95pjv
 title: 'Report and re-performance are different targets'
+short_label: "Report vs re-performance"
 statement: >-
   Fidelity as a report and fidelity as a re-performance are different
   decision targets: Blackwell's order compares a rendering with its source

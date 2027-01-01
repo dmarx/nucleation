@@ -6,6 +6,7 @@ formerly:
 title: Can a textual instruction, a retrieved structured record and an activation
   intervention preserve the same pragmatic obligations across context shifts, judged
   on the decisions that matter and not on outputs or embeddings?
+short_label: "Prompt same as steering?"
 version: 2
 history:
 - version: 2

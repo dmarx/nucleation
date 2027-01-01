@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp3j5li
 title: 'Justificatory access is usability, not volume'
+short_label: "Usable reasons beat bulk"
 statement: >-
   An organization can hold abundant documentation and lack justificatory
   continuity: its reasons must be discoverable, intelligible, contestable,

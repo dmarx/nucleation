@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpe5oaz
 title: 'An assistant that makes inquiry cheap removes a natural limit on exploration, so successful assistance can create a new problem of governing inquiry'
+short_label: "Cheap inquiry sprawls"
 statement: >-
   By lowering the cost of investigating questions, an intelligent
   assistant removes a natural limit on exploration and enlarges the set of

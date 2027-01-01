@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp7a7l4
 title: 'Can a collective that keeps its inquiry in a governed record become better at improving its own procedures, a later improver doing better than an earlier one from the same starting state at the same budget, without losing the capacity to detect failures in that apparatus?'
+short_label: "Can groups self-improve?"
 version: 1
 tags:
 - agency

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpe9pqt
 title: 'A memory should keep unresolved obstructions, not only solutions'
+short_label: "Keep unsolved problems"
 statement: >-
   An organization's memory should keep its unresolved obstructions as
   objects of their own, the requirements in conflict, the manifestations,

@@ -21,6 +21,7 @@ promote_when: >-
   cases (the bacterium, the cliff) cannot settle it, since they were chosen
   to illustrate it.
 title: 'Graded intrinsic norms need adaptivity'
+short_label: "Norms need adaptivity"
 statement: >-
   Self-production alone gives a system only an all-or-nothing norm, to go on
   or to die, and that distinction is available to an observer, not to the

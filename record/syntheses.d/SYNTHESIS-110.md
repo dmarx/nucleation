@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp40uze
 title: 'Drawing and naming a distinction are settled apart'
+short_label: "Distinguishing vs naming"
 statement: >-
   Whether a distinction must be drawn and whether it earns a name are
   settled in the record by different entries, the first by what acceptable

@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow067
 title: Choose between "or" and "and" in the definition shared by the claim
   on organizations and the term it uses
+short_label: "Contract \"or\" vs \"and\"?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqbucw
 title: 'Handing on an intervention owes its justification to the successor and the beneficiary'
+short_label: "Handovers owe reasons"
 statement: >-
   An agent who hands on an ongoing intervention, even a common and low-risk
   one, has a duty to communicate its justification, owed both to the
@@ -66,7 +67,7 @@ The owner, U2 of the exchange "Philosophical Discourse on Care Transfer"
 > maintained.
 
 Three things are the owner's here: the object of inquiry, a duty toward
-justifiability; the case ([CASE-446](../cases.d/CASE-446.md)), chosen low-risk so that the
+justifiability ([TERM-273](../terms.d/TERM-273.md)); the case ([CASE-446](../cases.d/CASE-446.md)), chosen low-risk so that the
 usual grounds of risk and consent do not carry the duty; and its two
 directions, to the successor and to the beneficiary. The owner's "risk of
 inadvertently discontinuing a justified intervention" names the failure that A4 §1 and

@@ -14,6 +14,7 @@ promote_when: >-
   own concession about physics invites. Sorting further examples into the
   two kinds cannot settle it.
 title: 'Wholes of separate bodies are fiat objects'
+short_label: "Fiat scattered wholes"
 statement: >-
   Spatial boundaries are bona fide where a spatial discontinuity or a
   heterogeneity of material is present and fiat where they exist only by

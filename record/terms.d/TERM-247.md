@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpylrr9
 title: 'formative acquisition'
+short_label: "Formative acquisition"
 statement: >-
   An acquisition counted by its consequence of transforming the
   organization through which a learner's questions arise and become

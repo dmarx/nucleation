@@ -25,6 +25,7 @@ promote_when: >-
   that they never decay. Whether fine-tuned oscillons are permanent is not
   asked.
 title: 'Oscillons radiate except the sine-Gordon breather'
+short_label: "Oscillons radiate"
 statement: >-
   For a real scalar field with an analytic potential, every localized
   oscillating state except the 1+1 dimensional sine-Gordon breather

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5sao6
 title: 'Garbling never improves attainable risk'
+short_label: "Garbling never helps"
 statement: >-
   Blackwell's comparison of experiments, its easy direction: an experiment
   is a family of distributions indexed by a common parameter, and if one

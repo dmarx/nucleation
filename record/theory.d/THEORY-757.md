@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkusod
 title: 'IB refinable when Y=f(X) or both binary'
+short_label: "Refinable IB cases"
 statement: >-
   The information bottleneck is successively refinable between every pair of
   budgets when Y is a function of X, by nested erasures of Y, and when X and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpukudp
 title: 'Lasting exit needs resources and early linkage'
+short_label: "Aid exit needs resources"
 statement: >-
   Coates, Kegode, Galante and Blau report that in three Food for Peace
   projects in Kenya, followed 2–3 years after exit, impact at exit did not

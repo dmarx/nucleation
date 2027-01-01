@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp9ispo
 title: 'AI-Newton rediscovers laws without priors'
+short_label: "AI-Newton's rediscovery"
 statement: >-
   Fang et al. (2025) report that AI-Newton, a system that defines physical
   concepts explicitly in a domain-specific language and extends a general

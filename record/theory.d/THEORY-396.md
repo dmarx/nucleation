@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpi8kfq
 title: 'Banach extensions cost O(log n/log log n)'
+short_label: "Banach extension cost"
 statement: >-
   Every Lipschitz map from an n-point metric space into any Banach space
   extends to any containing space with Lipschitz constant at most C log

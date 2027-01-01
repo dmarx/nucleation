@@ -20,6 +20,7 @@ promote_when: >-
   such as the lac operon, which were known before and are not
   perturbations of regulation alone.
 title: 'Transcriptional regulation alone can store memory'
+short_label: "Gene networks remember"
 statement: >-
   Transcriptional regulation alone can give a bacterium's gene expression a
   memory: in E. coli, a transient knockdown or overexpression of one

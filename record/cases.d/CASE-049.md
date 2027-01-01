@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpjvzb6
 title: 'A tree falls with no one to hear it'
+short_label: "Unheard falling tree"
 statement: >-
   A tree falls in the woods with no one to hear it
 version: 2

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp3wlrh
 title: 'Read Carpenter and Moss, Thompson, and Legg for whether safeguards against capture breed new channels of it, and what a remedy must act on'
+short_label: "Read on capture remedies"
 version: 1
 stage: specified
 delegation: human

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp3lp58
 title: 'DARVO may be a common abuser response'
+short_label: "DARVO as abuser response"
 statement: >-
   Freyd proposes, as a speculative hypothesis from observation, that a
   frequent response of an abuser who is held accountable is DARVO, to deny,

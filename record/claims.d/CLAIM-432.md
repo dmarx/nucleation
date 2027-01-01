@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpi98gg
 title: 'A corporation can lack remorse functionally'
+short_label: "Firms can lack remorse"
 statement: >-
   A corporation can be an agent fit to be held responsible and the bearer of
   functional affect in Frijda's sense, so psychopathy's affective features

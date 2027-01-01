@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - TERM-tmpb27jo
 title: 'fidelity (pragmatic signatures)'
+short_label: "Fidelity (signatures)"
 statement: >-
   fidelity, as matching pragmatic signatures
 version: 1

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp92fmx
 title: 'Does a representation of which process should govern have causal access to the mechanisms that allocate governance, or does it chiefly reach report?'
+short_label: "Does endorsement govern?"
 version: 1
 tags:
 - representation-learning

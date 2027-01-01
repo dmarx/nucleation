@@ -12,6 +12,7 @@ promote_when: >-
   seeds, or reverses with scale, would count against it; further single
   runs at the same scales would not settle it.
 title: 'Dropping MTP''s target term from the trunk helps'
+short_label: "MTP target term hurts"
 statement: >-
   In multi-token-prediction pre-training at 167M to 1.2B parameters, the
   part of the MTP gradient that pulls toward the sampled target carries

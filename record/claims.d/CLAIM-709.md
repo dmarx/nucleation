@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp8na7
 title: 'Equal wrongdoing is not equal power'
+short_label: "Equal fault, not power"
 statement: >-
   Equality of wrongdoing and equality of power are separate questions: two
   parties can each act wrongly, even as often, while only one holds control

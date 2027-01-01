@@ -11,6 +11,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpfyxes
 title: 'Judged worth licenses cultivation, not coercion'
+short_label: "Worth licenses no force"
 statement: >-
   That some ways of living are more worthwhile than others, and that this
   can be judged fallibly, licenses institutions to cultivate the conditions

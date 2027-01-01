@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpdzrll
 title: 'In a system described at more than one level, does "who drives?" have an answer at a given level, and what kinds of answer are there?'
+short_label: "Which level drives?"
 version: 2
 history:
 - version: 2

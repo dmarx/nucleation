@@ -25,6 +25,7 @@ promote_when: >-
   removes the persistent density and rent effects or the city-wide rent
   rise.
 title: 'Urban renewal targeted black neighbourhoods'
+short_label: "Slum clearance by race"
 statement: >-
   LaVoice finds that, among similarly blighted census tracts in 28 large US
   cities, black neighbourhoods were two to three times as likely to be

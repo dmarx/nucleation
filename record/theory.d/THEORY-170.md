@@ -20,6 +20,7 @@ promote_when: >-
   less when context is richer. Restatements of Jakobson or Boas, and
   examples chosen to illustrate the thesis, do not count.
 title: 'Languages differ in what they oblige, not allow'
+short_label: "What languages oblige"
 statement: >-
   Languages differ in what their grammar obliges a speaker to convey rather
   than in what they can convey, so interlingual translation must add some

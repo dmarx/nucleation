@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkx7ct
 title: 'Impedance, constraint and opportunity vary apart'
+short_label: "Delay isn't constraint"
 statement: >-
   Execution impedance, independent constraint and intervention opportunity
   vary independently: an institution can cut the time and cost of execution

@@ -12,6 +12,7 @@ promote_when: >-
   motion path and strand-driven closing with displacement-driven reopening
   on a minute timescale, with a large majority of mechanisms switched.
 title: 'DNA origami joints give one designed DOF'
+short_label: "One-freedom DNA joints"
 statement: >-
   Marras, Zhou, Su and Castro show that DNA origami joints made of stiff
   double-stranded bundles connected only by single-stranded scaffold

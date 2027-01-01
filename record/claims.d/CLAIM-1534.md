@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkkn1e
 title: 'Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together'
+short_label: "Volume slips past review"
 version: 1
 role: thesis
 warrant: demonstrated

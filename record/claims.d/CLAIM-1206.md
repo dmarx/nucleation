@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpzrzml
 title: 'Washington''s club is one tradition since 1901'
+short_label: "One Washington ball club"
 statement: >-
   Washington's major-league club, as the Nationals' club and supporters
   count it, is one tradition from 1901 through two departures and a club

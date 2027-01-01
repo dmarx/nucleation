@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcv1pg
 title: 'Heaviest users set the content mainstream'
+short_label: "Heavy users set the norm"
 statement: >-
   Where a content industry reads demand from activity or revenue, the
   minority of heaviest users comes to set the distribution of content

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpkdsex
 title: 'Affect is a felt shift in capacity to act'
+short_label: "Massumi on affect"
 statement: >-
   Affect, in Massumi's sense, is the felt transition of a body's power to
   affect and be affected toward a diminished or augmented capacitation,

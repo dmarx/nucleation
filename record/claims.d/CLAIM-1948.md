@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmppea1f
 title: 'Protecting a reporter''s identity can make an organization''s operation more transparent'
+short_label: "Anonymity aids candour"
 statement: >-
   Where reporting a failure exposes the reporter to sanction or loss of
   standing, keeping the reporter's identity from those who could sanction

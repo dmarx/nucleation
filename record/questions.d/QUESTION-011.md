@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - QUESTION-tmpbvc9e
 title: 'What makes a will-organization the agent''s own, rather than merely effective within it?'
+short_label: "What makes a will yours?"
 version: 2
 history:
 - version: 2

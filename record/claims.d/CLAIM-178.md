@@ -17,12 +17,13 @@ status_note: >-
 formerly:
 - CLAIM-tmp5o4dd
 title: 'A manuscript is a view over the argument'
+short_label: "Manuscript as a view"
 statement: >-
   A manuscript should be a view over the argument and not its only copy: a
   draft written straight from an exchange drops commitments and changes its
   thesis without saying so, and both become visible only against a record
   where claims carry status and inclusion separately
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-10-29'
@@ -51,6 +52,11 @@ history:
 - version: 9
   date: '2026-11-25'
   note: metadata
+- version: 10
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -81,12 +87,11 @@ rests_on:
 uses:
 - TERM-052
 summary: >-
-  Luria's distinction between sources and generated views, carried over
-  from files to argument. The evidence is the two "crystallized
-  arguments" of the What Survives Translation? exchange and the
-  manuscripts drafted from them (workbench 2026/10/09/025539,
-  2026/10/10/040457). Proposed: the record is kept beside the manuscript,
-  and nothing generates a manuscript from it.
+  Luria's distinction between sources and generated views, carried over from
+  files to argument. The evidence is the two "crystallized arguments" of the
+  What Survives Translation? exchange and the manuscripts drafted from them
+  (workbench 2026/10/09/025539, 2026/10/10/040457). The record is kept
+  beside the manuscript, and nothing generates a manuscript from it.
 bears_on:
 - QUESTION-258
 ---

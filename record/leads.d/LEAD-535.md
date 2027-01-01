@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow009
 title: Decide whether the developmental-justice claim rests on the claim that
   joint infeasibility does not defeat a demand's warrant
+short_label: "Add a justice premise?"
 stage: specified
 delegation: human
 method:

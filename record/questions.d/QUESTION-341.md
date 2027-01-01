@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpe8p5t
 title: 'On two-scale Lorenz 96 at ε = 0.5, K = 18, J = 20, F = 10, h_x = −1, h_y = 1, does a NARMAX discrepancy closure whose structure is chosen by a rule fixed before scoring still match the full system''s x₁ statistics (Kolmogorov–Smirnov distance) and beat a polynomial-plus-AR(1) closure on lead time at anomaly correlation 0.6, at δ = 0.05?'
+short_label: "Fixed-rule NARMAX holds?"
 version: 1
 tags:
 - probabilistic-modeling

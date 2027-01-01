@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpgdeej
 title: 'Variable-rate bounds give PAC-Bayes'
+short_label: "Variable-rate PAC-Bayes"
 statement: >-
   A coding rate that varies with the realised sample and output makes
   rate-distortion generalisation bounds data-dependent, and with the rate

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1jvkh
 title: 'An intention legitimate within a jurisdiction does not warrant expanding it, and a purpose can become sovereign over the person or institution pursuing it, so the sovereignty of a purpose is not the sovereignty of its bearer'
+short_label: "A purpose can rule you"
 statement: >-
   The legitimacy of an intention or adopted purpose within its
   jurisdiction does not warrant its expansion to whatever would further

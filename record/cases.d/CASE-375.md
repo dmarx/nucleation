@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpoeu1o
 title: 'Informative-across-buffer variable vs block'
+short_label: "Buffer variable vs block"
 statement: >-
   Informative-across-buffer variable versus the gap-isolated block in a
   non-lattice coupled-agent system

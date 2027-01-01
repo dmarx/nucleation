@@ -1,23 +1,26 @@
 <div align="center">
 <p>
-  <img src="static/ice-crystal-nucleation.jpeg" width="480" height="360" alt="Link to the published site for this inquiry" href="https://dmarx.github.io/nucleation/">
+  <a href="https://dmarx.github.io/nucleation/"><img src="static/nucleus.webp" width="720" alt="Hollow hexagonal ice cups grown one from another, rising at both ends: the published site for this inquiry"></a>
 </p>
 
 <h1>Nucleation</h1> 
 
 <p>
-A space for ideas to crystalize amidst an ongoing philosophical inquiry.   
+A space for ideas to crystallize amidst an ongoing philosophical inquiry.   
 </p>
 
 
 ---
 
 
-<!-- luria:site -->
-📖 **[dmarx.github.io/nucleation](https://dmarx.github.io/nucleation/)** — this record, published by `luria site`.
-<!-- /luria:site -->
+📖 **[dmarx.github.io/nucleation](https://dmarx.github.io/nucleation/)** — this record, published by mantle.
 
 </div>
+
+## Querying the record
+
+[QUERYING.md](QUERYING.md) covers searching the record and walking its links
+from an agent or a script, including without access to the site.
 
 ## Citing this work
 

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpwvg2o
 title: 'Declining a technology may need coordination'
+short_label: "Refusing tech takes many"
 statement: >-
   A collective's capacity to decline a feasible technology, which is part of
   its self-direction over that technology, can depend more on the

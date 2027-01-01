@@ -16,6 +16,7 @@ promote_when: >-
   annotated circuit diagrams cannot settle it: that is the evidence it
   rests on.
 title: 'One-mechanism behaviours run on several pathways'
+short_label: "LM behaviours multi-path"
 statement: >-
   In a language model, a behaviour that looks like one mechanism, whether
   picked out by one contrast or by one cluster of next-token predictions, is

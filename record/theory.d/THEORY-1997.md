@@ -11,6 +11,7 @@ promote_when: >-
   who control it. Whether the survey Dekker and Nyce relay shows this is
   not asked.
 title: 'Just-culture sorting can carry blame along power'
+short_label: "Blame follows power"
 statement: >-
   Dekker and Nyce argue that a just-culture scheme that sorts errors into
   honest mistakes, at-risk behaviour and recklessness treats culpability as

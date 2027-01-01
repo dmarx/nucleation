@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpj0k4q
 title: 'Effective dimension grows with the data'
+short_label: "Data resolves dimensions"
 statement: >-
   A model has no single practical dimension: the number of parameter
   directions a data set resolves grows with the data, as a power of the

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp442x9
 title: 'Three independent obstructions to demands'
+short_label: "Three ways demands fail"
 statement: >-
   Feasibility, aggregation and epistemic coordination are independent
   obstructions to an organization's realizing its demands: each can occur

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmplps4n
 title: 'Run a staged smart-scroll study: instrument default scrolling, adapt one friction parameter from correction statistics, then optimize a First Contact score over gesture windows, and ask whether the friction that minimizes corrections is the friction that maximizes the score'
+short_label: "Run smart-scroll study"
 version: 2
 history:
 - version: 2

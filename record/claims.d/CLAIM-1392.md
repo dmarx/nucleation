@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcrves
 title: 'A ranking legible enough to be fair is legible enough to game'
+short_label: "Fair ranking is gameable"
 statement: >-
   The engine's choice of how much of its ranking to disclose is the
   legibility trade of CLAIM-1296: disclosure lowers every publisher's cost

@@ -21,6 +21,7 @@ promote_when: >-
   regulative control. More surveys cannot settle it: the record holds two,
   and only one states the asymmetry.
 title: 'Praise fits determinism; blame needs alternatives'
+short_label: "Praise-blame asymmetry"
 statement: >-
   Praiseworthiness is compatible with being psychologically determined by
   good reasons, but blameworthiness requires that the agent could have done

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpowpq1
 title: 'Paulinella chromatophora'
+short_label: "Paulinella chromatophora"
 statement: >-
   Paulinella chromatophora: a photosynthetic organelle in the making, from
   an endosymbiosis independent of the plastids', its genome reduced to about

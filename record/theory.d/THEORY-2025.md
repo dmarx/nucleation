@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfhidr
 title: 'MAML works by feature reuse, not adaptation'
+short_label: "MAML reuses, not adapts"
 statement: >-
   Raghu and colleagues show that on standard few-shot image-classification
   and RL benchmarks, MAML's fast adaptation comes almost entirely from

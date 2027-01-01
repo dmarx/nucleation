@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpt6bmi
 title: 'Need, entitlement to take and obligation to provide are three separate relations'
+short_label: "Need vs right vs duty"
 between:
 - CLAIM-1984
 - CLAIM-1698

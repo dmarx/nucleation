@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmpd19rg
 title: 'Physical separation, functional independence and emotional differentiation are three ways of leaving a relationship, and the first two can be had without the third'
+short_label: "Three ways to leave ties"
 between:
 - TERM-270
 - CLAIM-420

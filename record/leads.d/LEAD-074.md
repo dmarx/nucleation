@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpcofc6
 title: 'Read the works on manipulation and outside governance'
+short_label: "Read on manipulation"
 version: 1
 stage: idea
 delegation: agent

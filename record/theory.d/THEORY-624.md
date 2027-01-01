@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpragh3
 title: 'Agent-or-device is observer-relative'
+short_label: "Agent-or-device by prior"
 statement: >-
   Orseau, McGill and Legg cast whether an identified system is an agent or a
   device as Bayesian model comparison between descriptions of the function

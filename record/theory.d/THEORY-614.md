@@ -21,6 +21,7 @@ promote_when: >-
   trained networks cannot settle it, since the title disclaims that
   clause. That question is QUESTION-161.
 title: 'ICL can be Bayesian inference over concepts'
+short_label: "ICL as concept inference"
 statement: >-
   If pretraining text is a mixture of hidden Markov models indexed by a
   latent concept and a model fits that distribution exactly, then a prompt

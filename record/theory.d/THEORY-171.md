@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpquo32
 title: 'Causal structure is a source of contextuality'
+short_label: "Causal contextuality"
 statement: >-
   When the causal constraints on events depend on context, deterministic
   assignments that are causal in each context can fail to glue into one

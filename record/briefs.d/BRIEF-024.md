@@ -2,20 +2,16 @@
 number: 24
 status: Active
 title: Repoint prose at removed dated notes
+short_label: "Fix links to cut notes"
 slug: dead-note-pointers
 summary: repointing prose that points at a dated note the upkeep sweep removed,
   at what now carries its content ([ADR-200](../decisions.d/ADR-200.md))
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: Repoint prose that points at a dated note the upkeep sweep removed, so
   that it names what now carries the content, or says what is true now.
-used:
-- date: '2026-12-21'
-  pr: https://github.com/dmarx/nucleation/pull/1139
-  outcome: 'v1, three passes: a line scan (182 candidates, 9 repointed, 1 dead clause
-    dropped) and a section scan (38, 20 repointed, 4 parallels found carried nowhere).'
 ---
 
 # BRIEF-024: Repoint prose at removed dated notes

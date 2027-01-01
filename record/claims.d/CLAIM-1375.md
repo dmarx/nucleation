@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp826ap
 title: 'A governing metric can fail in four distinct ways'
+short_label: "Metrics fail four ways"
 statement: >-
   A metric that governs can fail in four ways that need different
   remedies: it can mismeasure what it purports to measure, it can cease to

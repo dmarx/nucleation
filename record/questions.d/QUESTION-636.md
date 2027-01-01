@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpqbh6f
 title: "Which of the achievements a conflict can have (nucleation, individuation, autonomy, self-maintenance, self-repair, colonization, pathology, dissolution) can it have without the others?"
+short_label: "Are conflict traits one?"
 version: 1
 tags:
 - social-ontology

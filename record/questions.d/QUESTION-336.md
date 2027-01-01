@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4xx0a
 title: 'Do the founding texts of non-eliminative ontic structural realism (Ladyman 1998, French and Ladyman 2003, Every Thing Must Go) keep relata while denying them every intrinsic identity-fixing feature, and so fall within Chakravartty''s dilemma?'
+short_label: "Ladyman keeps relata?"
 version: 1
 tags:
 - metaphysics

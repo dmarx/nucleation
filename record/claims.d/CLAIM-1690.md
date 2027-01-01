@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpekjpm
 title: 'Automation can transfer execution without transferring judgment'
+short_label: "Judgment isn't automated"
 statement: >-
   An agent who automates a task can transfer its execution without
   transferring the judgment needed to intervene when the automation meets

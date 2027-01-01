@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp06fbt
 title: 'Partitions of a four-unit beam-like model'
+short_label: "Four-unit beam model"
 statement: >-
   In a four-unit linear model with a beam-like apparatus, a fixed partition,
   the partition recovered from the dynamics in force and the apparatus's own

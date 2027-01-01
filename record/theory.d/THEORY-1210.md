@@ -15,6 +15,7 @@ promote_when: >-
   A further comparison of HOT against other methods on consistent
   benchmarks does not settle it.
 title: 'Joint multi-network coupling itself drives gains'
+short_label: "Why joint alignment wins"
 statement: >-
   When several networks are aligned, fitting one joint multi-marginal
   coupling finds held-out correspondences better than fitting them in pairs,

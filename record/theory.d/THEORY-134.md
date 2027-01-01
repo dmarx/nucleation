@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp4t87t
 title: 'Viability kernel is the part that can persist'
+short_label: "Viability kernel"
 statement: >-
   Whether a system can persist is a question about a constraint set fixed
   independently of its dynamics: a set is viable when from each of its

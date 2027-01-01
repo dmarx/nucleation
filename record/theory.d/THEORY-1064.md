@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpaw7dg
 title: 'Spurious counterexamples locate missing splits'
+short_label: "Spurious counterexamples"
 statement: >-
   In counterexample-guided abstraction refinement, a spurious counterexample
   locates the distinction its abstraction lacked: walking it forward through

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpglh7a
 title: 'Intelligence includes the capacity to acquire, anticipate the consequences of and govern the development of the representational organizations it works through'
+short_label: "Governing one's concepts"
 statement: >-
   Intelligence consists partly in the capacity to acquire, to anticipate the
   consequences of acquiring, and to govern the development of the

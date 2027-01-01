@@ -9,6 +9,7 @@ promote_when: >-
   impulse gains strength, are often more effective and less effortful than
   response inhibition. Whether the account is right is not asserted.
 title: 'Self-control strategies that act early, by selecting or modifying situations, can work better than willpower exercised against an impulse already under way'
+short_label: "Early self-control wins"
 statement: >-
   Duckworth, Gendler and Gross set out a process model of self-control in
   which an impulse unfolds from situation to attention, appraisal and

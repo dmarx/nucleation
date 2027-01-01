@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpo1cju
 title: 'IBP is the finite feature model''s limit'
+short_label: "IBP as infinite limit"
 statement: >-
   The finite feature model in which each of K features has prevalence
   Beta(α/K, 1) has, as K grows, a limit on equivalence classes of binary

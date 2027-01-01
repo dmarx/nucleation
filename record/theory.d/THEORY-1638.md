@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpw3g5u
 title: 'Metamorphic testing eases, not solves, oracles'
+short_label: "Oracle problem eased"
 statement: >-
   Chen, Kuo, Liu, Poon, Towey, Tse and Zhou hold that metamorphic testing
   alleviates but cannot solve the test-oracle problem: a program is checked

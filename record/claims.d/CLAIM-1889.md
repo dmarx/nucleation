@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpbr579
 title: "Ad placement can wrong a creator by involuntary conferral, material frustration or governance displacement, not only by misattributed endorsement"
+short_label: "Ads can wrong creators"
 statement: >-
   The harm to a creator from advertisements placed on their work is not
   exhausted by audiences mistaking the ad for the creator's endorsement:

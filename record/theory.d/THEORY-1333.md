@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpnkdiy
 title: 'Large-scale contexts constrain without new powers'
+short_label: "Contexts add no powers"
 statement: >-
   Bishop's contextual emergence, as stated in his 2024 SEP revision, is an
   ontological account: stability conditions not given at smaller and faster

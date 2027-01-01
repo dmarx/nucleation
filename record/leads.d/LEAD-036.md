@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp3u86k
 title: 'Model or trace the loop by which activity-based funding erodes rarely used capability, against a control that decouples maintenance funding from observed activity'
+short_label: "Model use-based funding"
 version: 3
 history:
 - version: 2

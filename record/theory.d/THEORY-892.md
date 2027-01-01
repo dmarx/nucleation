@@ -11,6 +11,7 @@ promote_when: >-
   on criminal history. A review by the instrument's author, however
   thorough, cannot settle it.
 title: 'Psychopathy is one dimension, not a type'
+short_label: "Psychopathy isn't a type"
 statement: >-
   Psychopathy as the PCL-R measures it is one dimensional construct rather
   than a type: its items form four correlated factors, interpersonal,

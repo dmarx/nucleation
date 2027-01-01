@@ -9,6 +9,7 @@ promote_when: >-
   second published statement of the same bounds. Not met by an
   experiment, which could only exhibit a matrix and not the bound.
 title: 'Incoherent matrices give a linear point-query readout'
+short_label: "Readout by incoherence"
 statement: >-
   If the columns of A ∈ R^(m×n) have unit norm and pairwise inner products
   at most ε in absolute value, then the linear readout x′ = AᵀAx gets

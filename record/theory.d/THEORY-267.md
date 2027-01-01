@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpicw5l
 title: 'Price shocks persist in play-money markets'
+short_label: "Play-money shocks last"
 statement: >-
   In Rasooly and Rozzi's pre-registered randomised experiment on 817
   Manifold play-money markets, about 59% of a ±5-point price shock that no

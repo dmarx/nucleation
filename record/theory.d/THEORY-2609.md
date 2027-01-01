@@ -11,6 +11,7 @@ promote_when: >-
   for, so that the involuntary and the voluntary fall under one notion and
   uptake is not required.
 title: 'Communication is information transfer designed to influence, by intention or by selection'
+short_label: "Communication by design"
 statement: >-
   Scarantino adopts, from animal communication theory, a notion of
   communication on which a signal communicates when it carries natural

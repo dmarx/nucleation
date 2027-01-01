@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpr96be
 title: 'Language-data contextuality is not secured'
+short_label: "Contextual text unproven"
 statement: >-
   In the two tests of contextuality in language data that the record has
   read, the contextuality is put there by the experimenter or not secured:

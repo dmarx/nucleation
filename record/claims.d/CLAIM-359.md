@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpp9ox0
 title: 'Capture robustness lies in authority processes'
+short_label: "Processes resist capture"
 statement: >-
   A self-governing organization's robustness to compromised constituents is
   a property of the processes that allocate, audit and revise authority, not

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpjvq8n
 title: 'Compare an RL-trained model with no verifier against its base under best-of-N with the training verifier, at matched total compute and across k, after searching for work that already does so'
+short_label: "Test RL vs best-of-N"
 version: 2
 history:
 - version: 2

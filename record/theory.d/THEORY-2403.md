@@ -11,6 +11,7 @@ promote_when: >-
   systems able to draw on that structure. Whether the account is right is
   not asserted.
 title: 'AI misalignment is incomplete contracting, which humans complete with external normative structure'
+short_label: "Norms complete AI goals"
 statement: >-
   Hadfield-Menell and Hadfield argue that the misspecification of an AI
   system's reward or objective is an instance of the incomplete contracting
@@ -19,7 +20,13 @@ statement: >-
   structure, courts, law and social norms that the parties can read and are
   bound by, aligning AI will need systems able to model and draw on that
   structure, not only better-specified rewards
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-29'
+  note: >-
+    The summary and the account say the work has been read (NOTE-2467), and
+    no longer call the entry Proposed (ADR-188). The statement is unchanged.
 tags:
 - economics
 - law
@@ -33,14 +40,12 @@ bears_on:
 - QUESTION-568
 summary: >-
   Hadfield-Menell and Hadfield, Incomplete Contracting and AI Alignment
-  (2019). The account the record expects to draw from the work, attributed
+  (2019). The account the record expected to draw from the work, attributed
   at the owner's direction of 2026-12-02 ("and yes, go ahead and write
-  expected readings where they're still needed"). It is stated from the
-  assistant's prior knowledge of the work. The work is unread, so the
-  statement is unverified until read, and the record may build on it
-  meanwhile: a claim resting on it carries its Proposed standing, and is a
-  reason to read the work sooner (the owner, 2026-12-02). The wording is the
-  assistant's (Claude, in this session); adopting it is the owner's call.
+  expected readings where they're still needed"). It was first stated from
+  the assistant's prior knowledge, before the work was read; the reading of
+  2026-12-08 ([NOTE-2467](../notes.d/NOTE-2467.md)) confirms it. The wording is the assistant's
+  (Claude, in this session).
 ---
 <!-- pattern-ok-file: retired-citations CLAIM-728 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
@@ -64,8 +69,8 @@ AI and humans is therefore a familiar problem, and they argue that the
 analogue of that external structure, systems that can read and respond to
 the normative order around them, is what alignment needs.
 
-This is the account the record expects to find. It is not quoted from the
-work, which is unread.
+This is the account as the record expected it before the work was read.
+It is not quoted from the work; the reading is [NOTE-2467](../notes.d/NOTE-2467.md).
 
 ## Bearing on the record
 
@@ -73,8 +78,8 @@ It corroborates the first clause of [CLAIM-1664](../claims.d/CLAIM-1664.md) (so-
 an organizational problem that precedes AI): the account independently
 places AI misalignment within a problem human institutions already pose and
 already partly solve. This is the relation the outline's F68 note on [CLAIM-1664](../claims.d/CLAIM-1664.md) named as a candidate once the work is read; the owner's direction
-of 2026-12-02 and [ADR-167](../decisions.d/ADR-167.md) let it be written now, at the account's
-Proposed standing. It does not reach the thesis's second clause, that a
+of 2026-12-02 and [ADR-167](../decisions.d/ADR-167.md) let it be written before the
+work was read. It does not reach the thesis's second clause, that a
 discourse locating alignment in a model's fidelity has misframed the
 problem: the account keeps the model as the agent to be completed.
 

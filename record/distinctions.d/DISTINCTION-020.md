@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - DISTINCTION-tmp0rmwg
 title: 'Supplied, self-maintaining and organizationally closed structures differ by the architecture of constraint production'
+short_label: "Supplied vs closed"
 between:
 - CLAIM-597
 - CLAIM-604

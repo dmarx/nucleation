@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpdjsgt
 title: 'NARMAX closure doubles Lorenz 96 forecast lead'
+short_label: "NARMAX extends forecasts"
 statement: >-
   In two-scale Lorenz 96 without time-scale separation (ε = 0.5, K = 18, J =
   20, F = 10), a discrete-time closure for each resolved variable that fits

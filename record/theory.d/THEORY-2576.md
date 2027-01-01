@@ -12,6 +12,7 @@ promote_when: >-
   employ or unnecessary to adopt. Whether her argument is sound is not
   asserted.
 title: 'Browne argues that the assurance making team reasoning rational makes it unnecessary'
+short_label: "Team reasoning unneeded"
 statement: >-
   Browne argues that becoming a team member is individually rational only
   given assurance that the others will reason as a team; that with such

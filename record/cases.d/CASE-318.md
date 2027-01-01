@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpssuha
 title: 'Curation-completeness pilot'
+short_label: "Curation replay pilot"
 statement: >-
   A pilot of the curation-completeness study on four replayed single-work
   readings: a replay from the source and the record as it stood recovers

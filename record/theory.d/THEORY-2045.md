@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpsiaty
 title: 'Active learning usually but not reliably helps'
+short_label: "Active learning's limits"
 statement: >-
   Settles's survey reports that letting a learner choose which instances to
   have labelled usually reduces the labels needed for a given accuracy, but

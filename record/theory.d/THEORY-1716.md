@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpyje36
 title: 'Ophiocordyceps steers ants without neural damage'
+short_label: "Zombie ant nerves intact"
 statement: >-
   van Roosmalen and de Bekker (2024) review evidence that Ophiocordyceps
   changes carpenter-ant behaviour while leaving the ant's nervous tissue

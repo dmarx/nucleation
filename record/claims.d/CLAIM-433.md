@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5lpdu
 title: 'The potential account is goal-conduciveness'
+short_label: "Valence as goal progress"
 statement: >-
   The potential account of valence is an account of goal-conduciveness
   valence, not of intrinsic pleasantness: on the component process model's

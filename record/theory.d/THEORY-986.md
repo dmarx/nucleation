@@ -15,6 +15,7 @@ promote_when: >-
   family in another architecture cannot settle it: that is the anecdote it
   rests on now.
 title: 'Similar features recur across networks'
+short_label: "Universality of features"
 statement: >-
   Analogous features and circuits form across neural networks trained on
   different architectures, data and tasks, so that a feature or circuit

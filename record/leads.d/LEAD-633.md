@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow115
 title: Decide whether the self-control-without-will account is promoted under
   its bundling-by-self-prediction condition
+short_label: "Adopt will-free control?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmplcp4l
 title: 'Build the three-perspective agenda model with a latent Condorcet cycle, in which a chair or a legibility regime controls which pairwise contests enter the record'
+short_label: "Model agenda control"
 version: 2
 history:
 - version: 2

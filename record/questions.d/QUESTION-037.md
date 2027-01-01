@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpdj25c
 title: 'When an argument is developed across sessions with collaborators who keep no memory, what makes it settle into a stable structure, and what can a project memory contribute?'
+short_label: "What settles arguments?"
 version: 2
 history:
 - version: 2

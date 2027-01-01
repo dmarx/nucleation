@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpxml4k
 title: 'predictive information'
+short_label: "Predictive information"
 statement: >-
   predictive information, or excess entropy, of a process: the mutual
   information between a block of its past and the adjoining block of its

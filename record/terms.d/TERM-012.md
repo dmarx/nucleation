@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - TERM-tmpaqil3
 title: 'cross-scale concordance'
+short_label: "Cross-scale concordance"
 version: 1
 tags:
 - self-governance

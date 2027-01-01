@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpb2kmp
 title: "Inside Kadanoff's kernel families, where each hidden spin couples to a block through a kernel of fixed form, does the exact trace condition force the coarse Hamiltonian to keep the relevant operators, or does some further stated condition still have to choose them?"
+short_label: "Kadanoff trace fixes RG?"
 version: 1
 tags:
 - natural-sciences

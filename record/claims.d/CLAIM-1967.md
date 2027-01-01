@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmplgoyz
 title: 'The alignment literature A85 maps takes an agent, a principal or a society as the object of alignment, not the organization a model acts in'
+short_label: "Organizations overlooked"
 version: 1
 role: thesis
 warrant: interpretive

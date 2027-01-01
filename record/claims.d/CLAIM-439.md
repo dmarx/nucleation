@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptd5us
 title: 'Valence is felt when the system models it'
+short_label: "Felt valence is modeled"
 statement: >-
   A regime of valence is felt, in the sense of attended and available to the
   system's other processes, when the system that is in it also models it:

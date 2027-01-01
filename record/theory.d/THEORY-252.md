@@ -15,6 +15,7 @@ promote_when: >-
   networks cannot settle it, since the simulation only shows what any
   ideal clamp does.
 title: 'On functionalism, idle clamps alter experience'
+short_label: "Functionalist idle clamp"
 statement: >-
   On computational functionalism, an intervention that changes no neural
   activity and no actual causal interaction can change consciousness,

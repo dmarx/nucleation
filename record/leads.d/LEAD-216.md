@@ -7,6 +7,7 @@ title: Extend the oversight queueing model with an affected party who petitions
   to revise a precommitted limit and a revision process of its own speed, and measure
   the harm done to that party before the limit can be revised against the speed
   of application
+short_label: "Model revisable limits"
 version: 2
 history:
 - version: 2

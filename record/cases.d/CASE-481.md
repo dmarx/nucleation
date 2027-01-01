@@ -7,6 +7,7 @@ status_note: >-
   A's report of Campbell (2003, [LIT-3967](../literature.d/LIT-3967.md)), registered and not read;
   unverified until read.
 title: 'Social Security building the participation of the seniors who sustain it'
+short_label: "Social Security seniors"
 statement: >-
   Social Security in the United States, as A reports Campbell (2003): the
   program helped develop the political participation of senior citizens,
@@ -63,12 +64,12 @@ the durability of an institution establishes capture."
 ## What it can show
 
 Documented, so a specimen of a positive feedback that is not capture. It
-illustrates **[CLAIM-1943](../claims.d/CLAIM-1943.md)**: recursive conferral can yield a regime in
-which authority helps reproduce the conditions of its own warranted
-evaluation, and durability alone does not tell it from capture. A's
+illustrates **[CLAIM-1943](../claims.d/CLAIM-1943.md)**: a cycle can reinforce itself and last without that
+alone showing that its authority has been captured. A's
 criterion here, what happens to "the **governing capabilities of its
-constituents**", sits beside [CLAIM-1943](../claims.d/CLAIM-1943.md)'s answerability; the note of
-2026-12-08 on [CLAIM-1943](../claims.d/CLAIM-1943.md) sets the two side by side. The capabilities at
+constituents**", is part of [CLAIM-1943](../claims.d/CLAIM-1943.md)'s answerability as that claim now reads it: whether
+challenges can become consequential depends on there being someone able to
+bring them (its notes of 2026-12-08 and 2027-01-01). The capabilities at
 stake are constitutional in [TERM-180](../terms.d/TERM-180.md)'s sense: taking part in determining
 and contesting a program's arrangements.
 

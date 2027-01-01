@@ -12,6 +12,7 @@ promote_when: >-
   changes corporate conduct in the way a regulative practice should. A
   philosophical consensus for or against would not settle either.
 title: 'Corporations can be responsible agents'
+short_label: "Responsible corporations"
 statement: >-
   A corporation that forms its judgments through authorised avowal and
   corrects the inconsistency any mechanical aggregation of its members'
@@ -19,7 +20,7 @@ statement: >-
   the conditions for being fit to be held responsible: a significant choice,
   the capacity to judge its options normatively, and control over acting on
   that judgment
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-05'
@@ -46,6 +47,11 @@ history:
 - version: 5
   date: '2026-12-07'
   note: status
+- version: 6
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - social-ontology
 - agency
@@ -56,13 +62,13 @@ source:
 presupposes:
 - THEORY-127
 summary: >-
-  Pettit (2017), [LIT-718](../literature.d/LIT-718.md), restating Responsibility Incorporated
-  (2007). Corporations are conversable agents: spokespersons avow and
-  commit in their name, and because majority aggregation can be
-  inconsistent they must form their own minds. Conversable agents are fit
-  to be held responsible under three conditions, which corporations meet.
-  Proposed: it is an argument, and its empirical premise about corporate
-  procedure is asserted rather than shown.
+  Pettit (2017), [LIT-718](../literature.d/LIT-718.md), restating
+  Responsibility Incorporated (2007). Corporations are conversable agents:
+  spokespersons avow and commit in their name, and because majority
+  aggregation can be inconsistent they must form their own minds.
+  Conversable agents are fit to be held responsible under three conditions,
+  which corporations meet. It is an argument, and its empirical premise
+  about corporate procedure is asserted rather than shown.
 bears_on:
 - QUESTION-049
 - QUESTION-070

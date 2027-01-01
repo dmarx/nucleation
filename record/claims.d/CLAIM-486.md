@@ -19,6 +19,7 @@ status_note: >-
 formerly:
 - CLAIM-tmp6rohb
 title: 'Communicative act survives a changed proposition'
+short_label: "Act outlives proposition"
 statement: >-
   A rendering can keep the communicative act while changing the proposition,
   so preserving the proposition is not necessary for preserving the

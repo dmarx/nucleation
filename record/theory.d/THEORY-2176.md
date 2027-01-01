@@ -12,6 +12,7 @@ promote_when: >-
   behaviour depends on f. Not met by a check of which densities give power
   laws, which the title does not assert.
 title: 'Gamma superstatistics gives Tsallis statistics'
+short_label: "Tsallis from gamma mix"
 statement: >-
   Beck and Cohen define superstatistics as the Laplace transform of a slowly
   fluctuating inverse temperature's density, show that a gamma density gives

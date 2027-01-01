@@ -12,6 +12,7 @@ promote_when: >-
   imitation protocol of the kind studied that re-explores lost options
   without mutation, spontaneous commitment or heterogeneity.
 title: 'Finite imitation populations lock on a suboptimum'
+short_label: "Small swarms lock in"
 statement: >-
   In simulations of the two imitation protocols, populations small enough to
   be finite often settle on a suboptimal option because pure imitation can

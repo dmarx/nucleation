@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpocsw4
 title: 'Peak budgets favour provisional dispatch'
+short_label: "Dispatch guards budget"
 statement: >-
   Under a budget set each period to the last period's peak spending, a
   capability stays funded exactly as long as every period occupies capacity

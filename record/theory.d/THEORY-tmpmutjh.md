@@ -1,6 +1,7 @@
 ---
 status: Proposed
 title: 'Slavery predicted antebellum votes on slavery and race'
+short_label: "Prewar slavery-vote link"
 statement: >-
   Bateman and Schickler report that before the Civil War votes in the South
   on slavery and on the rights of free Black people already followed the

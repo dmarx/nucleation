@@ -14,6 +14,7 @@ promote_when: >-
   diagnostics never disagree. Another run that passes both checks, as the
   chapter's worked example does, cannot settle it.
 title: 'REST2 replica mixing doesn''t show sampling'
+short_label: "Replicas mix, not sample"
 statement: >-
   In REST2 replica-exchange simulations of intrinsically disordered
   proteins, high swap acceptance and short round trips show that replicas

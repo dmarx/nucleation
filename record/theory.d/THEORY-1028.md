@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpmazgg
 title: 'mixed3b curve units are orientation-tuned'
+short_label: "Oriented curve units"
 statement: >-
   In InceptionV1 trained on ImageNet, the ten curve units of layer mixed3b
   each respond most to curves of one orientation, with responses invariant

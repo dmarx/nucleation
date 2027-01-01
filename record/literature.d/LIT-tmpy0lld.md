@@ -6,6 +6,7 @@ status_note: >-
   and for its re-estimates of the disputed models. No published version was
   found
 title: 'Slavery, Politics, and Causality'
+short_label: "Reply to Deeper Roots"
 version: 1
 history:
 - version: 1

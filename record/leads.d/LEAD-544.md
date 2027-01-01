@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow018
 title: Decide whether to revise the definition of constitutional capability
   so that recognizing inadequacy is a part of its own
+short_label: "Widen capability term?"
 stage: specified
 delegation: human
 method:

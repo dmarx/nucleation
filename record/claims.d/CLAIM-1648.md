@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprbusu
 title: 'An adequately specified objective could include every requirement the organization must meet'
+short_label: "Full objectives suffice"
 statement: >-
   The requirements the organizational account names, independent
   authorization, protected contestation, appropriate amendment and

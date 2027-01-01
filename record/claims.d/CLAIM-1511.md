@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpod76p
 title: 'Collective affect can be constituted by complementary local affects, so alignment and integration come apart'
+short_label: "Affect without alignment"
 statement: >-
   Communities that receive the same enthusiastic recommendation can be
   potentiated toward different activities, researchers to extend a result,

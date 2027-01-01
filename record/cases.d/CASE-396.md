@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmp8mk6w
 title: 'Inquiry under five governance regimes'
+short_label: "Inquiry under 5 regimes"
 statement: >-
   A simulated institution with visible and hidden requirements, run under
   five governance regimes: penalized for every recognized violation and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnxn4o
 title: 'Corrective capacity''s value is conditional'
+short_label: "When correction pays"
 statement: >-
   The value of keeping a corrective capacity is conditional on objectives,
   uncertainty and cost: a free, optional audit cannot lower a single

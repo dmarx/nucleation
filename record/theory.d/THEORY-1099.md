@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5wptr
 title: 'Host complexity predates the mitochondrion'
+short_label: "Host complexity dated"
 statement: >-
   On Kay and colleagues' relaxed-clock dating of pre-LECA gene duplications,
   most duplications in eukaryotic gene families of archaeal origin,

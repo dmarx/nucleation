@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmptwfjg
 title: 'Two competing components with overlap ρ'
+short_label: "Two rivals, overlap ρ"
 statement: >-
   Two competing components with interaction matrix A = [[1, ρ], [ρ, 1]]:
   with equal growth rates their invasion growth is 1 − ρ, the smallest

@@ -15,6 +15,7 @@ promote_when: >-
   fits; nor can a demonstration that people are not optimal, which the
   framework does not claim.
 title: 'Resource-rational analysis rederives heuristics'
+short_label: "Costs yield heuristics"
 statement: >-
   Cognitive mechanisms can be derived as the one, among those a brain can
   execute, that best trades the expected utility of its result against the

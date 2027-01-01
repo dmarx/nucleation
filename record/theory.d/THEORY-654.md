@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpwb4fb
 title: 'LQR has ≥60° margin, lost with observers'
+short_label: "LQR's 60° phase margin"
 statement: >-
   For full-state linear-quadratic regulation of a single-input plant, the
   return-difference identity keeps the sensitivity at or below 1 at every

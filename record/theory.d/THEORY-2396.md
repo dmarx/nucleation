@@ -11,6 +11,7 @@ promote_when: >-
   a training signal for tasks no human could evaluate directly. Whether the
   account is right is not asserted.
 title: 'Amplifying a human with copies of the model builds a training signal for tasks the human cannot evaluate'
+short_label: "Amplified human overseer"
 statement: >-
   Christiano, Shlegeris and Amodei propose iterated amplification: a human
   who answers a hard question by decomposing it and delegating the

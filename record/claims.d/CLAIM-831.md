@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnf9by
 title: 'Null scoring is certification by effect model'
+short_label: "Null as effect model"
 statement: >-
   Scoring against a null is a case of certifying categories by a model of
   the effect of using them, the model being the null's account of what the

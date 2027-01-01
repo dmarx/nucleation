@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpsj7yu
 title: 'The momentum of an inquiry is not an optimizer''s momentum, because the inquiry can develop new directions of movement rather than retaining a direction in a fixed space'
+short_label: "Inquiry momentum differs"
 statement: >-
   The momentum of an inquiry differs from an optimizer's momentum: an
   optimizer's retains earlier update directions in a fixed parameter space

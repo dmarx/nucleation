@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpzaee6
 title: 'Generators as stochastic constraint transports'
+short_label: "Generators as transport"
 statement: >-
   Conditional generative systems realize stochastic transports between
   constrained distributions, and their compositional fidelity depends on

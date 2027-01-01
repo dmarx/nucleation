@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpt6ba3
 title: 'Effective forkability'
+short_label: "Effective forkability"
 version: 1
 tags:
 - software-engineering

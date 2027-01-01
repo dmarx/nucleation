@@ -45,6 +45,7 @@ complements:
 - CLAIM-1286
 - CLAIM-1249
 title: 'Standing constrains what an agent may optimize'
+short_label: "Standing limits goals"
 statement: >-
   To have standing toward an agent is to have claims that can constrain what
   it is entitled to optimize, not only to enter its objective, so an

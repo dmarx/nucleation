@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpjg1ji
 title: 'productive constraint, broadly'
+short_label: "Productive limit (broad)"
 statement: >-
   productive constraint, broadly: a constraint whose restriction yields
   more than it costs the activity it restricts, either by storing work

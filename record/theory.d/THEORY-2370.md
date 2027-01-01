@@ -10,6 +10,7 @@ promote_when: >-
   of innovation, knowledge, power and care. Whether the account is right is
   not asserted.
 title: 'Broken world thinking puts breakdown and repair, not innovation, at the centre of technology studies'
+short_label: "Broken world thinking"
 statement: >-
   Jackson proposes broken world thinking: that the study of media and
   technology should start from erosion, breakdown and decay rather than from

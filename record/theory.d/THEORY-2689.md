@@ -11,6 +11,7 @@ promote_when: >-
   founded on something external, typically an event (p. 239). Whether
   social relations such as feuds are relators is not asked.
 title: 'A material relation is mediated by a relator, an individual that depends on the things it relates and is founded on an event'
+short_label: "Relations via relators"
 statement: >-
   Guizzardi holds that relations divide into formal ones, holding directly
   between their relata, and material ones, such as enrollments, marriages

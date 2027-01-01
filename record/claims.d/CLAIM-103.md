@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - CLAIM-tmptzrxc
 title: 'Symmetries are the invertible core of transport'
+short_label: "Symmetry as yardstick"
 statement: >-
   Symmetry is not opposed to transport: exact symmetries are the invertible
   core of a nested family of transports, and their main use is to supply the

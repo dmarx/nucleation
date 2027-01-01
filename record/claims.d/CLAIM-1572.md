@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpb476o
 title: A record keeps the provenance of selection
+short_label: "Records explain curation"
 statement: >-
   A record of a curated collection keeps the durable provenance of the
   decisions and events that shaped what the collection shows, not only

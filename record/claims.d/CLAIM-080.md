@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpmguco
 title: 'The agent is independently warranted'
+short_label: "Agent taken as given"
 statement: >-
   The agent is independently warranted: the account asks how a given agent's
   practical efficacy is organized, not what makes something an agent

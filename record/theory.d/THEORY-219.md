@@ -29,6 +29,7 @@ promote_when: >-
   are independent; how "agent" is used in engineering; or cases chosen
   because they already fail.
 title: 'Agency needs a standpoint that revises standards'
+short_label: "Agency needs standpoint"
 statement: >-
   Agency in the sense that bears on responsibility needs a standpoint that
   settles and carries forward revised evaluative standards when its

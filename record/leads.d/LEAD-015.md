@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmp0ccpq
 title: 'Derive the two-institution version of the symmetry-breaking condition, building the coupled meaning-influence model for two regulators'
+short_label: "Model two regulators"
 version: 3
 history:
 - version: 2

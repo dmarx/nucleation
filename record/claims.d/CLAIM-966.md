@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2eemo
 title: 'Fine-tuned forgetting is mostly readdressing'
+short_label: "Forgotten facts linger"
 statement: >-
   In a small transformer that has memorized arbitrary facts, fine-tuning
   some of them away by unlearning, overwriting or training on an unrelated

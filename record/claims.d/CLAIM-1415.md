@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpic0m1
 title: 'Valence emerges from the will-organization'
+short_label: "Valence from authority"
 statement: >-
   If an organization's valence is a disposition of its negotiation, it
   emerges from the organization's will-organization, the maintained

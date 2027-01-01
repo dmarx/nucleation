@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpwlebp
 title: 'Run institutional-alignment experiments on governed records kept by AI collectives, varying one governing arrangement at a time'
+short_label: "Vary record governance"
 version: 3
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe0spv
 title: 'Natural-gradient efficiency needs full-rank Fisher'
+short_label: "Full-rank Fisher needed"
 statement: >-
   Steepest descent is defined only relative to a metric, and Amari's proof
   that natural-gradient learning is Fisher efficient needs the Fisher

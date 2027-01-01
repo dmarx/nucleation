@@ -4,6 +4,7 @@ status: Draft
 formerly:
 - RETRO-tmp9jbms
 title: 'The session of 2026-12-05: luria checks built and released, a reading filed, a batch merged into staging, and a promotion that never came back'
+short_label: "Session of 5 Dec"
 tags:
 - record
 - mechanism

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmplh56l
 title: 'coverage'
+short_label: "Emergency coverage"
 statement: >-
   coverage, and which sense: deterministic coverage that treats a covering
   unit as always available, expected coverage that discounts it by its

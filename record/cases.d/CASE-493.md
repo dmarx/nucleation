@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpsh0fs
 title: 'A conscious obligate parasite with no non-parasitic alternative'
+short_label: "Conscious parasite"
 version: 1
 standing: fictional
 kind: thought-experiment

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpsdfol
 title: 'Applying "anti-vax", a matched study'
+short_label: "\"Anti-vax\" matched study"
 statement: >-
   A proposed study of the label "anti-vax": matched descriptions of
   vaccination-related positions, crossed with the label's presence, the

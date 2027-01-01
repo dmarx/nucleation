@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqp1h6
 title: 'Success-rewarded authority mimics habit'
+short_label: "Authority mimics habit"
 statement: >-
   In the simulated self-protecting sentry, authority rewarded by the
   apparent success of protection follows the same law as a habit of

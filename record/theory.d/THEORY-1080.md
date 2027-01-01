@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpleurt
 title: 'No observer''s view is deducible from another''s'
+short_label: "RQM views not deducible"
 statement: >-
   In relational quantum mechanics as Rovelli first stated it, the relation
   between two observers' descriptions is itself a quantum fact relative to a

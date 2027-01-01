@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpg5qs0
 title: 'Dancing to the same or different music'
+short_label: "Shared-music dance study"
 statement: >-
   Dancing to the same or different music, seen or unseen: in dyads facing
   each other, shared music and visual contact were removed independently,

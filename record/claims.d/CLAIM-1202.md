@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpz8q70
 title: 'Weak return channels prevent evaluator capture'
+short_label: "Weak loops block capture"
 statement: >-
   In the two-institution meaning–influence model, the loop between an
   evaluator and the party it evaluates can capture the evaluator's reading

@@ -15,6 +15,7 @@ promote_when: >-
   Results about real societies neither promote nor refute it; it is a
   finding about these simulations.
 title: 'Capacity shifts deep Q-learners'' cooperation'
+short_label: "Capacity alters teamwork"
 statement: >-
   In two two-player Markov games whose learned cooperative and defecting
   policies, played against each other, both give Prisoner's Dilemma payoffs,

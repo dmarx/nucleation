@@ -4,6 +4,7 @@ status: Superseded
 formerly:
 - CLAIM-tmpartp6
 title: 'Translation transports systems of distinctions'
+short_label: "Distinction transport"
 statement: >-
   Communicative meaning is constituted through systems of distinctions and
   relations, and translation transports these systems, selectively

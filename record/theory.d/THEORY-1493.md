@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpv02zm
 title: 'Ultra-poor gains grew for a decade'
+short_label: "Ultra-poor gains grow"
 statement: >-
   Banerjee, Duflo and Sharma find, in a randomized trial in West Bengal,
   that the treatment effects of a one-time Targeting the Ultra Poor package

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6kbdt
 title: 'A judgment should not be made needlessly harder to revise'
+short_label: "Keep judgments revisable"
 statement: >-
   An agent should not, without sufficient justification, make the
   products of their judgment less open to informed evaluation and

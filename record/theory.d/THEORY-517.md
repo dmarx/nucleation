@@ -16,6 +16,7 @@ promote_when: >-
   produces are positive. Sensitivity studies that assume MEP, and the
   schematic feedback figure, cannot settle it.
 title: 'Life raises Earth''s entropy production'
+short_label: "Life raises dissipation"
 statement: >-
   Life raises the Earth's entropy production, chiefly by increasing the
   absorption of sunlight, and if the planet is held at maximum entropy

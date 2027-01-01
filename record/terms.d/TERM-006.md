@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - TERM-tmp5izuc
 title: 'organizational authenticity'
+short_label: "Authenticity (of a will)"
 version: 1
 tags:
 - self-governance

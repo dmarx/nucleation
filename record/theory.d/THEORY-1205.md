@@ -18,6 +18,7 @@ promote_when: >-
   placements dissolve with better sampling, or if the exchanged-metabolite
   machinery points to a different kind of partnership.
 title: 'Eukaryotes began as a fermenter–respirer syntrophy'
+short_label: "Eukaryotes as syntrophy"
 statement: >-
   Eukaryotes began in a syntrophic partnership: an archaeal host fermented
   sugars and passed reducing equivalents to an alphaproteobacterial

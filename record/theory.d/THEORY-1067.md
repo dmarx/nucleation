@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpco2va
 title: 'Below threshold no estimator recovers the angles'
+short_label: "Angle recovery threshold"
 statement: >-
   In angular synchronization from m pairwise offsets, each exact with
   probability p and otherwise uniform over L values, no estimator of any

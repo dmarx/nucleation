@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpjumr2
 title: 'Preconditioning is selective: a configuration that makes some intellectual operations cheaper inclines the organization to perform them, so adding structure is not by itself developmental progress'
+short_label: "Structure isn't progress"
 statement: >-
   Every new distinction, constraint or workflow changes the distribution
   of costs and possibilities in a governed record, and making some

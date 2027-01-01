@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpoc6mo
 title: 'Delegation goes to own side''s most extreme'
+short_label: "Grants favour extremes"
 statement: >-
   Operators rewarded for realized policy under a weighted-mean decision
   delegate, within their own side, to its most extreme members and not its

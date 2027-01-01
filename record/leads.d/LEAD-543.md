@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow017
 title: Decide whether to add an authority component to the definition of a
   resource-bounded constraint system
+short_label: "Add authority component?"
 stage: specified
 delegation: human
 method:

@@ -11,6 +11,7 @@ promote_when: >-
   cutting regret about sixfold relative to the graph alone. Whether the
   account holds beyond the benchmark is not asserted.
 title: 'A record of why each failure happened, applied by an explicit rule, calibrates long-horizon trust in agents better than outcome history'
+short_label: "Failure causes set trust"
 statement: >-
   Jayshree, Sharma, Agrawal and Jiang report that a supervisor which
   remembers only whether a subagent failed miscalibrates its trust,

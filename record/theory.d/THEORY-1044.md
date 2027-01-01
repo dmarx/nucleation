@@ -15,6 +15,7 @@ promote_when: >-
   co-segmentation matrices, cannot settle it: that is the evidence it
   rests on now.
 title: 'Beam sampler beats Gibbs for the iHMM'
+short_label: "Beam sampler beats Gibbs"
 statement: >-
   For the infinite hidden Markov model the beam sampler reaches the
   posterior in fewer iterations than the single-site Gibbs sampler, and is

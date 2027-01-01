@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpumy4f
 title: 'Pragmatic fidelity is graded, not equivalence'
+short_label: "Fidelity is graded"
 statement: >-
   Pragmatic fidelity is a graded, potentially asymmetric property of
   transport, not an equivalence relation; equivalence is its zero-distortion

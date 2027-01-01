@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5bgh5
 title: 'Probe equivalence coarser than isomorphism'
+short_label: "Probe-alike isn't same"
 statement: >-
   Two objects can agree on every probe in a restricted family without being
   isomorphic, so equivalence under a probe family is coarser than identity

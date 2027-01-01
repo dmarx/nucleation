@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp5rqo7
 title: 'Compare equal-budget interventions at different locations in an organization''s constraint structure'
+short_label: "Compare budget locations"
 version: 2
 history:
 - version: 2

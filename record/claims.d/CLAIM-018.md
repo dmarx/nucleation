@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp5ljag
 title: 'Canguilhem norm-change as transformation capacity'
+short_label: "Canguilhem's norm-change"
 statement: >-
   Canguilhem's distinction between functioning under a norm and capacity for
   norm-changing adaptation corresponds to transformation capacity

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp7i837
 title: 'Composite affect is not the aggregate of constituent affect'
+short_label: "Group affect isn't a sum"
 statement: >-
   A composite organization's affect need not be the aggregate, average or
   prevailing state of its constituents' affect, being conditioned by the

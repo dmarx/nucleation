@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuftum
 title: 'How can the set of demands an organization''s compatibility is judged against be established defensibly, when who counts as a claimant, what each demand is inferred to require and what it is taken to mean are themselves shaped by the organization''s own governance?'
+short_label: "Whose demands count?"
 version: 3
 history:
 - version: 3

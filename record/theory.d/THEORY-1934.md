@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpje6vo
 title: 'Lefebvre''s model yields two ethical systems'
+short_label: "Two means-ends ethics"
 statement: >-
   Umpleby reports that Lefebvre's algebraic model of ethical cognition
   generates two ethical systems, in the first of which a bad means may not

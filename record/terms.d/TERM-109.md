@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmp5t7y8
 title: 'provisional commitment'
+short_label: "Provisional commitment"
 statement: >-
   provisional commitment: the costly allocation of a capability to a
   possible future need before that need is established, under a policy that

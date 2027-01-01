@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxn42j
 title: 'A remedy for an institutional pathology must target the mechanism by which it persists, not its symptoms'
+short_label: "Fix what feeds capture"
 version: 1
 role: thesis
 warrant: interpretive

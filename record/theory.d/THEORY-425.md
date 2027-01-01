@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp369dq
 title: 'Clean-data mode paths shed backdoors'
+short_label: "Paths shed backdoors"
 statement: >-
   A connecting path trained only on clean data keeps only the behaviour the
   clean data ask for: between two backdoored or error-injected image

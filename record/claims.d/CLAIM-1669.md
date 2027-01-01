@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp39xfz
 title: 'Technical and justificatory significance are not correlated'
+short_label: "Small change, big why"
 statement: >-
   How much explanation a change needs for later agents to reason about it is
   not correlated with the change's technical size or significance: it

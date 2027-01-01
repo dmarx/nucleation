@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpsr160
 title: 'Henley in an academic sociologist''s voice'
+short_label: "Villon by a sociologist"
 statement: >-
   Henley translated perfectly in the voice of an academic sociologist
 version: 1

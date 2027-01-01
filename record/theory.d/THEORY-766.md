@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfufvf
 title: 'Rubber hand reports may reflect expectation'
+short_label: "Rubber hand: cause open"
 statement: >-
   Brushing a seen rubber hand in synchrony with the hidden real hand,
   against asynchronous brushing, raises reports that touch is felt at the

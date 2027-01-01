@@ -14,6 +14,7 @@ promote_when: >-
   settle it, since its resets are noise by construction; neither does
   evidence that neural entropy rises with task engagement.
 title: 'Irruption model can''t tell motivation from noise'
+short_label: "Irruption akin to noise"
 statement: >-
   Froese proposes that irruptions combined with attunement, modelled on
   Watson et al.'s self-optimization of a Hopfield network by occasional

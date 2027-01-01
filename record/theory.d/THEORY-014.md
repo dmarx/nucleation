@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprs2he
 title: 'Only unavoidable negativity is nonclassical'
+short_label: "Unavoidable negativity"
 statement: >-
   In both formalisms of contextuality, classicality is the existence of a
   nonnegative version of a linear representation that always exists over the

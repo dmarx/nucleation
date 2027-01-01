@@ -22,6 +22,7 @@ status_note: >-
 formerly:
 - CLAIM-tmptmxjl
 title: 'An unread text has no fixed meaning'
+short_label: "Reading makes meaning"
 statement: >-
   A stored text means only what its readings make of it: the writer's
   projected receiver is one more reading, so an unread text has possible

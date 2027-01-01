@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpdfe07
 title: 'Influence persists in three separable ways'
+short_label: "Influence lasts 3 ways"
 statement: >-
   A historical figure's influence can persist in three separable ways, as a
   story about them, as a perspective transmitted from them, and as later

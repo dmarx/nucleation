@@ -5,6 +5,7 @@ status_note: >-
   statement of the challenge to Deep Roots, without the article's tables or
   models; it stands in for the article, [LIT-tmpmbqt4](LIT-tmpmbqt4.md), which could not be read
 title: 'Deeper Roots'
+short_label: "Deeper Roots blog post"
 version: 1
 history:
 - version: 1

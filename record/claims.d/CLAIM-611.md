@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp6xhn3
 title: 'The organization persists, not its repertoire'
+short_label: "Organization persists"
 statement: >-
   When an organized individual persists through changes of state and mode,
   in the dynamical and historical senses of persistence, what persists is

@@ -10,6 +10,7 @@ promote_when: >-
   reported here. Whether self-control matters too is not at issue: the
   title does not deny it.
 title: 'Marshmallow waits track the reward''s reliability'
+short_label: "Marshmallow and trust"
 statement: >-
   Preschool children's wait-times on the marshmallow task depend on their
   evidence about whether the promised larger reward will come: children who

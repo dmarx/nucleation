@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpf7e58
 title: 'Compare the drive profiles that interests, the expected value of control and will-organization predict for an agent resisting temptation, and estimate one for a real system'
+short_label: "Compare will accounts"
 version: 3
 stage: idea
 delegation: human

@@ -9,6 +9,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpitq0u
 title: 'Fanbase stance weighted toward the committed'
+short_label: "Fan stance skews loyal"
 statement: >-
   A fanbase is a mixture of spectators who relate to the club in different
   ways, as supporters, followers, fans and flâneurs, so the public stance

@@ -4,6 +4,7 @@ status: Done
 formerly:
 - LEAD-tmpqgjya
 title: 'Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families'
+short_label: "Derive the PMI spectrum"
 stage: idea
 delegation: agent
 urgency: high

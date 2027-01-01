@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqvtgm
 title: 'Shared descent is constant on symmetry orbits'
+short_label: "Symmetry keeps descent"
 statement: >-
   Whether several objectives share a strict first-order descent direction is
   constant on the orbits of any function-preserving symmetry that acts on

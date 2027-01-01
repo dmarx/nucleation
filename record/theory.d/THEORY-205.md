@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpne099
 title: 'IB encoder first destabilizes at (λ0/λ1)^(2L_B)'
+short_label: "IB encoder instability"
 statement: >-
   For a short-range lattice model on a cylinder with a symmetric transfer
   matrix whose leading excited eigenvalue is non-degenerate, with block and

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpyjtlo
 title: 'Team reasoning represents trust and exchange'
+short_label: "Trust as team reasoning"
 statement: >-
   Sugden argues that theories of social preference either fit any choice
   trivially or cannot represent trust, and that cooperative team reasoning,

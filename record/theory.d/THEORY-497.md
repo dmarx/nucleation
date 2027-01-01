@@ -16,6 +16,7 @@ promote_when: >-
   refute it as an account of those systems. More applications under one
   unnamed redundancy function cannot settle it.
 title: 'Synergy lets macro features predict the future'
+short_label: "Emergence from synergy"
 statement: >-
   A macro feature can supervene on a system's present state and still carry
   information about its future that no small set of parts carries, because

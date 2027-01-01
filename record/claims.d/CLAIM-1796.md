@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpqzxl5
 title: 'An organization''s learning can be epistemic, procedural, volitional or reflexive, and all four can occur while a participating model stays unchanged'
+short_label: "Four kinds of learning"
 statement: >-
   An organization's learning can change what it knows or can distinguish,
   how it realizes activities, which demands acquire practical

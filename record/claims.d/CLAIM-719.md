@@ -4,6 +4,7 @@ formerly:
 - CLAIM-tmp69o4u
 status: Active
 title: 'First-order responsiveness is not second-order'
+short_label: "Responsive within limits"
 statement: >-
   An institution can be reliably responsive to reasons within its governing
   mechanism and unresponsive to justified reasons for revising that

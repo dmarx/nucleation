@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmplbzq5
 title: 'Feature existence tracks concept frequency'
+short_label: "Common concepts in SAEs"
 statement: >-
   In sparse autoencoders of about 1M, 4M and 34M features on Claude 3
   Sonnet's middle-layer residual stream, whether a concept among chemical

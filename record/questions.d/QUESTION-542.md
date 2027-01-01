@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpz0154
 title: 'What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged?'
+short_label: "Reward knowledge upkeep?"
 version: 2
 history:
 - version: 2

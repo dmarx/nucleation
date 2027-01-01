@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprgul5
 title: 'Instruction, reason, reconsideration condition'
+short_label: "Three handover notes"
 statement: >-
   Three handovers of one restriction: "Do not enable retries" gives a
   practical instruction; "Retries can produce duplicate transactions"

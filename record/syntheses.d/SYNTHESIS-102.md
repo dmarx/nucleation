@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpoodbq
 title: 'Rights, demands and commitments are distinct'
+short_label: "Rights and demands"
 statement: >-
   Rights, demands and commitments: the three are distinct and none
   establishes another, a demand's satisfaction condition carries no warrant

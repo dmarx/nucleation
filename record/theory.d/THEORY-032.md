@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9666i
 title: 'Yoneda presupposes the relata'
+short_label: "Yoneda needs relata"
 statement: >-
   The Yoneda lemma determines an object only up to isomorphism, from its
   whole hom-functor, among objects the category already has; as a formal

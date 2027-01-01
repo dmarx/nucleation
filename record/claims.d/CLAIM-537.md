@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpkogzd
 title: 'Robust compatibility as a cycle inequality'
+short_label: "Robust compatibility"
 statement: >-
   In tolerance-bounded compatibility on a graph with disturbed offsets, |Dx
   − a₀ − w| ≤ δ for |w_e| ≤ η_e, a compatible configuration exists for every

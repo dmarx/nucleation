@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpolvde
 title: 'standing'
+short_label: "Standing"
 statement: >-
   standing, of a claim, participant or relationship in an organization:
   its capacity to have its claims become consequential and the

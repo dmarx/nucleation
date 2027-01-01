@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpa6s9d
 title: 'Four-state annealing toy with a misfold trap'
+short_label: "Annealing toy with trap"
 statement: >-
   A four-state annealing toy, unfolded, nucleus, folded and a misfold trap,
   with free energies and transition states linear in temperature: the

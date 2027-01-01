@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp64mn6
 title: 'Colour naming lies near the bottleneck bound'
+short_label: "Colour names near bound"
 statement: >-
   In Zaslavsky, Kemp, Regier and Tishby's analysis, the colour-naming
   systems of the World Color Survey languages and English lie near the

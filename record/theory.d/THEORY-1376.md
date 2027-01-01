@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5ebls
 title: 'Metric spaces are categories enriched in [0,∞]'
+short_label: "Metrics as categories"
 statement: >-
   Lawvere shows that a generalized metric space is exactly a category
   enriched in the extended non-negative reals under addition, with the

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuveq0
 title: "What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'?"
+short_label: "Harm hidden: what wrong?"
 version: 4
 history:
 - version: 3

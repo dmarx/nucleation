@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmphklt0
 title: 'Build a receiver-restricted informativeness order with its own results, or argue that judged access tracks ideal informativeness'
+short_label: "Build receiver order"
 version: 5
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfbdiq
 title: 'Diffusion models fail most on relative position'
+short_label: "Diffusion fails position"
 statement: >-
   Open text-to-image diffusion models of 2022–2023 render a single named
   object almost always but fail most on relative position and next on

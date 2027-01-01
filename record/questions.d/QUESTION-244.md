@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmp5fsie
 title: 'Must the optimal representations of an information-bottleneck objective at two budgets be nested, so that the coarser optimum is a (possibly noisy) function of the finer?'
+short_label: "Must IB optima nest?"
 version: 1
 tags:
 - information-theory

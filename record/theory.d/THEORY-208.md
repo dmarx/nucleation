@@ -20,6 +20,7 @@ promote_when: >-
   surveys of who holds the non-standard view, or the bare assertion that
   AI does or does not understand.
 title: 'Agency needs no cognition; AI is a new kind'
+short_label: "Agency without cognition"
 statement: >-
   Agency is multiply realisable without cognition or mental states, and AI
   is a new kind of it

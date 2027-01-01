@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpvccfp
 title: 'quality assurance (filtering what is made available)'
+short_label: "Quality assurance"
 version: 2
 history:
 - version: 2

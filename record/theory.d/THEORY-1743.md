@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmp7gq1l
 title: 'Self-editing coding agent doubles SWE-bench score'
+short_label: "Self-editing coder gains"
 statement: >-
   Zhang, Hu, Lu, Lange and Clune (2025) report that a coding agent that
   edits its own code, validates each change on coding benchmarks and keeps

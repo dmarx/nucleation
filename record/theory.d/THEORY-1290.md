@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpakm3a
 title: 'Fit alone can''t choose among dynamical models'
+short_label: "Fit can't choose models"
 statement: >-
   A dynamical model whose variables are properties of parts and operations
   already identified by experiment explores the dynamics of that mechanism,

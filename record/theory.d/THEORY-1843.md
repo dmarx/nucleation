@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpclnon
 title: 'Neoliberal power seduces rather than represses'
+short_label: "Neoliberal power seduces"
 statement: >-
   Han argues that the power maintaining the neoliberal system is seductive
   rather than repressive, exploiting freedom instead of suppressing it,

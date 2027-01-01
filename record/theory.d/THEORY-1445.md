@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpa4har
 title: 'Free-energy staple breaks raise origami yield'
+short_label: "Staple breaks lift yield"
 statement: >-
   Aksel, Navarro, Fong and Douglas report that choosing DNA origami staple
   breakpoints by a shortest-path search over a weighted graph, scored by an

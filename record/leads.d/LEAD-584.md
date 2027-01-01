@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow058
 title: Decide whether to widen the term relations of a communicative act to
   any entity, a new version with "of a communicative act" dropped
+short_label: "Relations of any entity?"
 stage: specified
 delegation: human
 method:

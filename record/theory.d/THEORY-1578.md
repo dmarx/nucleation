@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp72vte
 title: 'Parental care gives no evidence for altruism'
+short_label: "Care no altruism proof"
 statement: >-
   Stich argues that Sober and Wilson's evolutionary arguments from parental
   care give no evidence for psychological altruism, the strongest of them

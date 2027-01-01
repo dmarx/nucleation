@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp9ras2
 title: 'Chains reorganize constraints, not just err'
+short_label: "Retelling reorganizes"
 statement: >-
   A reconstruction chain reorganizes observational constraints rather than
   only accumulating metric error: a text can change greatly while keeping a

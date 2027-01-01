@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmple6cc
 title: 'Generative abundance turns evaluation into assurance, and production follows'
+short_label: "Abundance breeds checks"
 statement: >-
   Quality assurance establishes that a realization is acceptable, not
   which acceptable realizations merit favour; when production outgrows a

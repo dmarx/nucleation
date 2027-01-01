@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbxhk1
 title: 'Build signalling estimators with bias correction and a stated sampling error, or a signalling test with a stated null, and apply them to the published systems with their occurrence counts'
+short_label: "Build signalling tests"
 version: 3
 history:
 - version: 3

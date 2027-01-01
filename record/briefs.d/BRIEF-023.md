@@ -2,24 +2,19 @@
 number: 23
 status: Active
 title: Review the notes the upkeep sweep removed
+short_label: "Review removed notes"
 slug: upkeep-notes-review
 summary: reviewing each dated note the upkeep sweep took off an entry, so that its
   content is accounted for, folded into the entry's prose, or rightly dropped ([ADR-200](../decisions.d/ADR-200.md))
 revision: 1
 date: '2026-12-24'
 preface:
-- SEC-tmp0wmoa
+- SEC-002
 purpose: 'Review each dated note the upkeep sweep took off an entry, and make sure
   its content is either accounted for or rightly dropped. Being a note made it a
   candidate for removal, not a verdict: content that belongs in the entry''s prose
   is folded in, a reading''s judgement that lost something in its bullet is amended,
   and a note that should not have come off goes back.'
-used:
-- date: '2026-12-21'
-  pr: https://github.com/dmarx/nucleation/pull/1139
-  outcome: 'v1, six shards over the 515 notes the first sweep removed: 467 kept,
-    12 irrelevant, 26 bullets, 8 folds, 2 restores. Its "kept" was wrong at least
-    four times, found by the pointer pass.'
 ---
 
 # BRIEF-023: Review the notes the upkeep sweep removed

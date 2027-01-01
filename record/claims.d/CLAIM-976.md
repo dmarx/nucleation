@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpc54vj
 title: 'Directedness adds no obstruction for input tasks'
+short_label: "Input tasks undirected"
 statement: >-
   For decisions that are functions of the input, the directed signature is
   the eigenspace of the self-adjoint two-step operator T T*, which is

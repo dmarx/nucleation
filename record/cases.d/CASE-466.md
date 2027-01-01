@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmpe4l5w
 title: 'A volunteer-maintained library becomes critical infrastructure'
+short_label: "Volunteer code library"
 version: 1
 standing: stipulated
 kind: thought-experiment

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmptzmky
 title: 'Sheaf contextual implies CbD contextual'
+short_label: "Sheaf implies CbD"
 statement: >-
   On binary three-cycle models with the support of the PR prism, the
   signalling-corrected sheaf test reduces to a threshold on the signalling

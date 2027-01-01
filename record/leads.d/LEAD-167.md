@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptxwpx
 title: 'Compute Bourrat''s individuality measures on a model of an evolutionary transition'
+short_label: "Compute Bourrat measures"
 version: 4
 history:
 - version: 3

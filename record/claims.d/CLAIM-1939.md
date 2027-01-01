@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6axvs
 title: 'An endorsed pursuit and what one is predisposed to consume differ in the authority granted them, not in the kind of salience, and model-based against cached control is a second axis that crosses that difference'
+short_label: "Endorsement as grant"
 statement: >-
   The owner's contrast at U11 between an endorsed pursuit and what one is
   predisposed to consume is a difference in the authority the

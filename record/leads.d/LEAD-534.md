@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow008
 title: Decide whether the inverse reading of intelligence is kept beside the
   owner's sharper reading, or dropped
+short_label: "Two intelligence senses?"
 stage: specified
 delegation: human
 method:

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpcbkrb
 title: 'When does control exercised across an organizational boundary become incorporation of the controlled capacities into the controlling organization?'
+short_label: "Control or absorption?"
 version: 1
 tags:
 - agency

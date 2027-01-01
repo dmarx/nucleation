@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpe0idn
 title: 'Fractional SGD model is tempered only regionally'
+short_label: "Fractional SGD tempering"
 statement: >-
   The steady state of Hennick and De Baerdemacker's fractional Fokker–Planck
   model of SGD is a tempered posterior only within a region of constant

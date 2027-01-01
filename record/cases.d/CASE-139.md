@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpvnchr
 title: 'Chinese martial arts and the Cultural Revolution'
+short_label: "Martial arts under Mao"
 statement: >-
   Chinese martial traditions through the Cultural Revolution: practices
   restricted, teachers persecuted and teaching driven underground, then

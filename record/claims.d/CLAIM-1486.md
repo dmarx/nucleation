@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpn31zc
 title: 'Hedonic feedback and curation both reweight later selection by what was consumed'
+short_label: "Curation as feedback"
 statement: >-
   Hedonic feedback and curation share one structure, more specific than
   reciprocal coupling: a consumption process forms an evaluative ordering

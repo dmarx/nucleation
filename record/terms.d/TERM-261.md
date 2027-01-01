@@ -4,13 +4,15 @@ status: Proposed
 formerly:
 - TERM-tmpkm87d
 title: 'recursive misalignment'
+short_label: "Recursive misalignment"
 statement: >-
   recursive misalignment, of an organized agent holding authority
   delegated for a purpose justified independently of it (a contribution
   to make or a threat to avert): the developmental process in which the
   exercise of that authority yields capabilities convertible into
   authority over the conditions of its own continuation, the need its
-  warrant answers, the evidence by which it is judged, the authority of
+  warrant answers, the standards and evidence by which it is judged, the
+  authority of
   those who judge it, the capacities of those it affects and its further
   authorization, while its effective
   answerability (TERM-126) to those whose purposes warrant it fails to
@@ -18,7 +20,7 @@ statement: >-
   sovereignty (TERM-248) over its own renewal; a trajectory, not a
   discrepancy at one time, and needing no malice, private ownership or
   poor present performance
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-09'
@@ -41,6 +43,12 @@ history:
     out CLAIM-445's fourth object, the threat environment, though the
     term now covers protective regimes. A4's demand amplification is that
     object.
+- version: 3
+  date: '2027-01-01'
+  note: >-
+    "The standards and evidence by which it is judged", as TERM-262 now has
+    it; "Its place in the endorsement cycle" follows CLAIM-1943's revised
+    statement.
 refines:
 - TERM-262
 - TERM-260
@@ -133,14 +141,12 @@ from justice.
 
 An endorsement cycle ([TERM-260](TERM-260.md)) is the loop in which conferral shapes whose
 later evaluations count. [CLAIM-1943](../claims.d/CLAIM-1943.md) holds that recursive conferral can
-produce two regimes. In one, authority "helps reproduce the conditions of
-its own warranted evaluation". In the other, it "acquires control over
-them". What tells them apart is "whether accumulated authority stays
-answerable to the evaluations it derives from, so that it can become
-durable without becoming sovereign over the conditions of its own renewal".
-Recursive misalignment is the second regime, as it runs in authority
-delegated for a purpose. Its lag is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s criterion, and its
-endpoint is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "sovereign over the conditions of its own
+produce two regimes. In one, accumulated authority stays effectively
+answerable, as it grows, to those with standing in the evaluative processes
+it derives from. In the other, that answerability is lost or eroded.
+Recursive misalignment is the second regime's counterpart in authority
+delegated for a purpose. Its lag is a related failure, which can differ in the party and
+in the measure (the note of 2027-01-01), and its endpoint is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "sovereign over the conditions of its own
 renewal". Hence `refines` [TERM-260](TERM-260.md).
 
 The exchange draws the relation in three places:
@@ -199,3 +205,26 @@ institution's responses make participation worthwhile.
 
 The choices behind version 2, each with its alternatives, are in
 `record/workbench.d/2026/12/09/020421.md`.
+
+## Note of 2027-01-01: answerable to whom, and lost against what
+
+This term's lag and [CLAIM-1943](../claims.d/CLAIM-1943.md)'s criterion are both effective answerability ([TERM-126](TERM-126.md)), and they differ twice.
+
+**The party.** Here it is answerability to "those whose purposes
+warrant" the authority; in [CLAIM-1943](../claims.d/CLAIM-1943.md) it is to those with justified standing in the evaluations the authority derives from.
+
+The two can be different people. A certifier whose standing rests on the firms that endorse it may stay
+answerable to those firms while the consumers it was set up to protect lose any way to make it answer: healthy as
+[CLAIM-1943](../claims.d/CLAIM-1943.md)'s cycle, and lagging here. The certifier is a constructed
+example.
+
+**The measure.** [CLAIM-1943](../claims.d/CLAIM-1943.md) asks whether answerability is kept as authority grows, or is lost or eroded: how much
+there is, compared with before. This term asks whether it grows as much as the authority converted: how much there
+is, compared with what it has to govern. So answerability can improve and still lag, as when a regulator gains
+new means to question an agency whose powers over its own renewal have grown faster. That is a lag with no erosion.
+The reverse is possible too: answerability can erode with nothing converted, which is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s unhealthy regime
+and not this term.
+
+The definition is unchanged on both points.
+
+The wording is the assistant's (Claude, in this session).

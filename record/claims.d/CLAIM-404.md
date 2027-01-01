@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjo2zr
 title: 'Governing an organization through its evidence'
+short_label: "Rule through evidence"
 statement: >-
   An organization can be governed from outside without any of its decisions
   being made for it, through the evidence its own procedures receive or

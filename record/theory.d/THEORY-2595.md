@@ -11,6 +11,7 @@ promote_when: >-
   conveyed leaves the expresser's next action open to the receiver's
   reaction.
 title: 'Emotional expressions commit the expresser because the emotion''s action tendency has control precedence'
+short_label: "Emotion displays commit"
 statement: >-
   Scarantino argues that an emotional expression commits the expresser to
   a course of action because it makes public an action tendency that has

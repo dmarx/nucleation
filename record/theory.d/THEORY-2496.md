@@ -10,6 +10,7 @@ promote_when: >-
   that integrates cells into a multicellular individual. Whether the
   account is right is not asserted.
 title: 'The intercellular space is a functional organization that integrates a multicellular individual'
+short_label: "Space that unites cells"
 statement: >-
   Bich, Pradeu and Moreau argue that what makes a multicellular organism
   an integrated individual is not the cells alone but the functional

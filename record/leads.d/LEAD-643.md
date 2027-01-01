@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpow129
 title: Choose how the admission test treats grain when a fixed level and target
   admit nested factorizations into agents
+short_label: "Which grain of agent?"
 stage: specified
 delegation: human
 method:

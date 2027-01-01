@@ -14,6 +14,7 @@ promote_when: >-
   sequence it predicts. Further contrasts with chimpanzees cannot settle it,
   since they do not separate commitment from collaboration.
 title: 'Obligation is internalized joint-agent pressure'
+short_label: "Obligation from a 'we'"
 statement: >-
   The human sense of obligation is internalized pressure from a joint agent
   'we' to do what 'we' expect of me; it appears around age three inside

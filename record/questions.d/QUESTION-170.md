@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpvx6hf
 title: "When no single setting of a regulator is stable in every environment it may meet, must any system that comes to keep its essential variables within limits carry a channel from those variables to the parameters of its regulation, whether or not it adapts by trial and error?"
+short_label: "Regulators need 2 loops?"
 version: 1
 tags:
 - complex-systems

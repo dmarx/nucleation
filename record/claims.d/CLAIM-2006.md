@@ -8,6 +8,7 @@ status_note: >-
   response to judgements to a group's whole orientation is the assistant's
   derivation, not A's.
 title: 'A group that organizes its conduct around opposing another takes its ends from the other'
+short_label: "Foes set a group's ends"
 statement: >-
   A group that comes to evaluate its options by whether they harm or
   benefit an opposing group has made the other's situation the standard of

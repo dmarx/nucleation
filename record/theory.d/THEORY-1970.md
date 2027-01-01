@@ -8,6 +8,7 @@ promote_when: >-
   official text, confirms the quotations. The title asserts what the
   Declaration of Rights says, not that it is true.
 title: 'Majority may reform or abolish failed government'
+short_label: "Majority right to reform"
 statement: >-
   The Virginia Declaration of Rights declares that men have inherent rights
   of which they cannot by compact divest their posterity, that magistrates

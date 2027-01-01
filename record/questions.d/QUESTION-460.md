@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp9bbpk
 title: 'Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them?'
+short_label: "What wholes owe parts?"
 version: 5
 history:
 - version: 2

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpro73c
 title: 'Who resolves ambiguity matters more than how much'
+short_label: "Who resolves ambiguity"
 statement: >-
   Where an implicit relationship is ambiguous, who resolves the ambiguity,
   when, and at whose cost can matter more than how ambiguous it is: a party

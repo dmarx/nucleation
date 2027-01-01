@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmpjv1xh
 title: 'receiver-restricted informativeness order'
+short_label: "Receiver-limited order"
 statement: >-
   Receiver-restricted informativeness order
 version: 1

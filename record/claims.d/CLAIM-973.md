@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpkgzd8
 title: 'Embeddings concentrate on faithful irreducibles'
+short_label: "Faithful irreps dominate"
 statement: >-
   The embedding of a network that has learned a non-abelian group carries
   the group's irreducibles as a group-Fourier power spectrum concentrated on

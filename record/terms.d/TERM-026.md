@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmppital
 title: 'frame (operation on a state)'
+short_label: "Frame (operation)"
 statement: >-
   frame, as an operation on an interpretive state
 version: 1

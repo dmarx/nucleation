@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmprjdj1
 title: 'Incarceration can weaken the capacity to contest incarceration'
+short_label: "Prison weakens protest"
 statement: >-
   The exercise of coercive authority can diminish the political, economic
   and organizational capacities of those subject to it and of their
@@ -26,8 +27,8 @@ defeated_if: >-
 status_note: >-
   Proposed: it rests on one literature, Weaver and Lerman's, that A
   reports and the record has registered and not read; and A does not tie
-  the capacity to contest to the three powers of answerability, which
-  concern control rather than capacity.
+  the capacity to contest to the three controls it reads answerability
+  through, which concern control rather than capacity.
 tags:
 - society-and-governance
 - law
@@ -103,7 +104,9 @@ would be the evidence it lacks.
   A3 §5 attributes to [CLAIM-1943](CLAIM-1943.md) (who controls the criteria, the admission
   of rival evaluators and the adjudication of challenges). Those powers are
   [CLAIM-1933](CLAIM-1933.md)'s, and they concern control; this claim concerns capacity, and
-  the exchange states no link between the two.
+  the exchange states no link between the two. The record does: losing the
+  capacity to contest and losing control of the process are two ways
+  effective answerability ([TERM-126](../terms.d/TERM-126.md)) is lost ([CLAIM-1943](CLAIM-1943.md)).
 - That the loop is specific to private prisons, or that its operators
   intend it.
 - That lowered participation is the whole of the reduced capacity. A names

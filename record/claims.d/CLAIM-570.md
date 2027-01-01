@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpatpn9
 title: 'Budgets where indistinct is reachable: an up-set'
+short_label: "Indistinct yet reachable"
 statement: >-
   With observational indistinguishability refining as the observing budget
   grows and peak-cost mutual reachability coarsening as the acting budget

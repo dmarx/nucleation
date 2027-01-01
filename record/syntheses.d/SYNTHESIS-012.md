@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmp4csi2
 title: 'The record''s grammar is an amendable apparatus'
+short_label: "Amendable record grammar"
 statement: >-
   The record's grammar is an apparatus in the operational sense: fixed at
   any moment, amended by decision when a misfit is noticed, and made of

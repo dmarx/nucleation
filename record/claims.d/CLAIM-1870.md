@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp2xzxw
 title: 'Quality assurance governs an optimizer only as an admissibility threshold, not as a compensable cost in its objective'
+short_label: "Quality gates, not costs"
 statement: >-
   Automated allocation and local quality assurance are compatible when the
   local criterion fixes which candidates are admissible and the optimizer

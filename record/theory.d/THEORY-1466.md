@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp5zz46
 title: 'Cash transfers barely change adult work'
+short_label: "Cash barely changes work"
 statement: >-
   Baird, McKenzie and Özler's structured review of cash transfers in low-
   and middle-income countries finds that transfers made without an

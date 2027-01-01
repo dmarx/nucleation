@@ -15,6 +15,7 @@ promote_when: >-
   not bear on valence (counting, kin recognition, stress sounds), and
   surveys of who accepts plant consciousness, cannot settle it.
 title: 'Plants may have very low moral status'
+short_label: "Plants: low moral status"
 statement: >-
   If sentience comes in degrees, plants may be faintly sentient, and moral
   status is graded by degree of sentience, then plants have a partial moral

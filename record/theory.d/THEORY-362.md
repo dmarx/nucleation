@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp2ber8
 title: 'Derivation counts maintain views incrementally'
+short_label: "Counts maintain views"
 statement: >-
   For nonrecursive Datalog or SQL views with safe stratified negation and
   stratified aggregation, under set or duplicate semantics, storing with

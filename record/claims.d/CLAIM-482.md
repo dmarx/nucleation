@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpnp8w6
 title: 'Revealed preference is fitted to authority'
+short_label: "Choice reveals authority"
 statement: >-
   An organization's aggregate revealed preference exists exactly when its
   record of winning moves never cycles, and where it exists it is fitted to

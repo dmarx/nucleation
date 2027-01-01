@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpg5p8v
 title: 'History complex is the reachable configurations'
+short_label: "History complex as reach"
 statement: >-
   For demands on the configuration held at the horizon, the history complex
   over horizon H at a capacity budget B is the configuration complex

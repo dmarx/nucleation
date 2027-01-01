@@ -28,6 +28,7 @@ promote_when: >-
   post-perceptual cognition in place. An fMRI null alone cannot settle it
   either.
 title: 'Consciousness is sensory recurrence, not PFC'
+short_label: "Conscious without PFC"
 statement: >-
   The neural basis of perceptual consciousness does not include the
   prefrontal machinery of cognitive access: it is recurrent activity in

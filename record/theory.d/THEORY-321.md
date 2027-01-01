@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmprmrt9
 title: 'DeGroot crowds are wise iff no one dominates'
+short_label: "Wise DeGroot crowds"
 statement: >-
   Under repeated DeGroot averaging in a strongly connected society, the
   consensus converges to the truth as the society grows if and only if the

@@ -14,6 +14,7 @@ promote_when: >-
   in. More examples of emergent phenomena that have several marks at once
   cannot settle it.
 title: 'Emergence marks are independent of novelty'
+short_label: "Emergence marks separate"
 statement: >-
   If an emergent property is one that the parts lack, then the other marks
   commonly given for emergence are separate questions about each system and

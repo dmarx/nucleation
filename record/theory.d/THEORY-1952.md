@@ -11,6 +11,7 @@ promote_when: >-
   refusals based solely on it. Whether the ruling survives appeal is not
   asserted.
 title: 'Nationality visa ban vacated as unlawful'
+short_label: "Visa ban held unlawful"
 statement: >-
   In CLINIC v. Rubio the Southern District of New York held that the State
   Department's 2026 policy ordering consular officers to refuse immigrant

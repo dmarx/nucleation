@@ -12,6 +12,7 @@ promote_when: >-
   dynamics while arising from them, shown by intervention rather than by
   bidirectional statistical dependence alone.
 title: 'Interaction self-organizes across layers'
+short_label: "Multilayer interaction"
 statement: >-
   Müller proposes that social interaction is self-organization in multilayer
   networks of neural, physiological and behavioral signals, in which

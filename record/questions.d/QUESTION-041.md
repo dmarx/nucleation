@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp11ze3
 title: 'When an organized whole''s operative course moves apart from what its members intend, what channels from the members keep that course correctable, and is losing them the loss of the whole''s capacity to transform its own organization?'
+short_label: "Keeping wholes in check?"
 version: 3
 history:
 - version: 3

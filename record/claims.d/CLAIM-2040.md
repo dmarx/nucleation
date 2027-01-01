@@ -8,6 +8,7 @@ status_note: >-
   ([CASE-508](../cases.d/CASE-508.md)). It argues for revising [DP-3](../../docs/design-principles.md#dp-3), which is the owner's to
   change; nothing here revises it.
 title: 'The ladder of compilation runs both ways, and friction says which way'
+short_label: "Norms climb and descend"
 statement: >-
   A norm can sit too high on the ladder of prose, convention, mechanism and
   guarantee as well as too low; repeated correction of the same lapse is

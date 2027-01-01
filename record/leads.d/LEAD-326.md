@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpun0es
 title: 'Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network'
+short_label: "Test shared-view rivals"
 version: 3
 stage: idea
 delegation: human

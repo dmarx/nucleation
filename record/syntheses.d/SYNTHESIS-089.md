@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpy0g7w
 title: 'A potential tests whether an ordering prevails'
+short_label: "Potentials and orderings"
 statement: >-
   A potential is how the record tests whether some ordering prevails: on a
   finite set it exists exactly when winning moves never cycle and is fixed

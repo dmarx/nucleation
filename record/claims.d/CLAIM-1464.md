@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3ytl6
 title: 'An affective regime can be held in place between levels'
+short_label: "Inter-level affect loops"
 statement: >-
   An affective regime can be maintained by recurrent communication between
   organizational levels without being maintained by either level alone:

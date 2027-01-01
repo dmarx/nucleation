@@ -10,6 +10,7 @@ promote_when: >-
   origin of life before genetic evolution. Whether the account is right
   is not asserted.
 title: 'Behaviour may have preceded and shaped the origin of organisms'
+short_label: "Behaviour before life"
 statement: >-
   Egbert and colleagues propose that behaviour, a system's modifying of
   its surroundings or its relation to them in ways that improve its own

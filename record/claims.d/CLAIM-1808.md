@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpt3g3j
 title: 'An intelligent process can contribute to danger by serving the purposes it was recruited for exceptionally well'
+short_label: "Danger in serving well"
 statement: >-
   An intelligent process can contribute to catastrophic organizational
   development while faithfully performing its assigned functions, since

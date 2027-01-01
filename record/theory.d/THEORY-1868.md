@@ -11,6 +11,7 @@ promote_when: >-
   the stated conditions: the local induction approximation, a negligible
   normal-fluid velocity and small friction.
 title: 'Vortex filaments carry NLS solitons'
+short_label: "Vortex filament solitons"
 statement: >-
   Under the local induction approximation a thin vortex filament carries a
   soliton of its own shape: its curvature and torsion combine into a field

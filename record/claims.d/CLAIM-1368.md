@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6tc1j
 title: 'Retention by observed use confirms itself'
+short_label: "Use counts self-confirm"
 statement: >-
   In a record that its own readers search, how often an entry is retrieved
   is partly produced by how available the record makes it, so a retention

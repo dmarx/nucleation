@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzje42
 title: 'Can an empirical model that genuinely fails to glue, under a specified cover and correspondence between its contexts, take part in one phenomenally unified process, given that a unified experience can contain conflicting interpretations or demands and that such conflicts are not by themselves gluing obstructions?'
+short_label: "Unity without gluing?"
 version: 7
 history:
 - version: 3

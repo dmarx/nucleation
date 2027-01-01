@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp68okc
 title: 'Outside maintainer counts only if irreplaceable'
+short_label: "Irreplaceable maintainer"
 statement: >-
   In the transmission criterion of identity over time, an outside
   maintainer's organization is part of what is transmitted just insofar as

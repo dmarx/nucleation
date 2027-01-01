@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmplyf2a
 title: 'One melody, 1951 gospel to 2005 protest'
+short_label: "Gospel melody to protest"
 statement: >-
   One melody from a 1951 gospel record to a 2005 Katrina protest song: "I've
   Got a Savior", "I Got a Woman", "Gold Digger" and "George Bush Doesn't

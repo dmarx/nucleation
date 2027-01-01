@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpf2lhq
 title: "Code the owner's corrections in the exchange Hyper article interpretation under a codebook fixed in advance, with a second coder, to test whether the corrections that changed what the argument could infer were distinctions that stabilized a class"
+short_label: "Code owner's corrections"
 version: 1
 stage: specified
 delegation: agent

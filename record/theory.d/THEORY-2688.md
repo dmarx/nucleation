@@ -11,6 +11,7 @@ promote_when: >-
   remaining cells incoherent. Whether the 8 kinds are the useful ones, or
   how often each occurs in real taxonomies, is not asked.
 title: 'Combining rigidity, identity, own identity and dependence gives 24 combinations, cut to 14 by two entailments, that fall into 8 kinds of property'
+short_label: "Eight kinds of property"
 version: 1
 warrant: demonstrated
 defeated_if: >-

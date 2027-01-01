@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjw8ev
 title: 'Grounding is a relation, not a property'
+short_label: "Grounding is relational"
 statement: >-
   Grounding is not a property of an experience but a relation among an
   interpretation, what it purports to be about, and a process that

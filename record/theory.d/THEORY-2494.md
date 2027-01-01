@@ -11,6 +11,7 @@ promote_when: >-
   interactions and of cognition in Maturana and Varela's sense. Whether
   the account is right is not asserted.
 title: 'Game of Life gliders admit an autopoietic analysis of their domain of interactions'
+short_label: "A glider's interactions"
 statement: >-
   Beer proposes that a glider in Conway's Game of Life can be treated as
   an autopoietic unity, a pattern kept in being by its own network of

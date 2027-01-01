@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp6qwmt
 title: 'Scarcity attention effect failed to replicate'
+short_label: "Scarcity-attention null"
 statement: >-
   In the Social Sciences Replication Project's pre-registered replication of
   Study 1 of Shah, Mullainathan and Shafir (2012), 619 online players given

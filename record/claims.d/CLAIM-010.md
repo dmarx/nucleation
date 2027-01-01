@@ -4,6 +4,7 @@ status: Rejected
 formerly:
 - CLAIM-tmp25zdy
 title: 'Every control system has a will'
+short_label: "Too many wills objection"
 statement: >-
   On this account every control system has a will
 version: 1

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpue67e
 title: 'Frustration residual has a simplex dual'
+short_label: "Frustration has a dual"
 statement: >-
   On a norm-ball update set the local frustration residual Φ_r = min over
   ‖d‖ ≤ r of max_i(ε_i + g_iᵀd) equals the maximum over the simplex of

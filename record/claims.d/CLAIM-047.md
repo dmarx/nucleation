@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpd9rrq
 title: 'Possessing a regime is not its being effective'
+short_label: "Regimes can lie idle"
 statement: >-
   Possessing an action-generating regime is not the same as its being
   practically effective

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CASE-tmp17zl1
 title: 'Satellite clock comparison checked by fibre'
+short_label: "Satellite clock check"
 statement: >-
   Remote clock frequency differences estimated over satellite links and
   checked against a simultaneous optical-fibre comparison and a second,

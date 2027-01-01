@@ -33,6 +33,7 @@ promote_when: >-
   and which shows reach, not that the bimanual transition is what the
   model says.
 title: 'Bimanual switching is an HKB phase transition'
+short_label: "Bimanual HKB transition"
 statement: >-
   Rhythmic bimanual coordination switches from anti-phase to in-phase
   through a nonequilibrium phase transition in relative phase, captured by

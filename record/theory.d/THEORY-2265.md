@@ -13,6 +13,7 @@ promote_when: >-
   replication by the same group without these controls cannot settle it,
   since the fixed order is the authors' own stated weakness.
 title: 'tDCS mind-wandering effect bypasses meta-awareness'
+short_label: "tDCS bypasses awareness"
 statement: >-
   Frontal anodal transcranial direct current stimulation raises reported
   mind-wandering without changing rated meta-awareness of where attention is

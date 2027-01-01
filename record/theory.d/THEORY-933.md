@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpayfgm
 title: 'IGM is strictly weaker than monotonic factoring'
+short_label: "Individual-Global-Max"
 statement: >-
   Individual-Global-Max, that the agents' individually greedy actions form a
   greedy joint action, is strictly weaker than additive or monotonic

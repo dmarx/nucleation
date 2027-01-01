@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpsuj5n
 title: 'Reversion test separates only in redesigned arm'
+short_label: "Limits of reversion test"
 statement: >-
   The prediction that a corporation changed only by sanction reverts when
   the sanction lifts, while one whose concerns were redesigned does not,

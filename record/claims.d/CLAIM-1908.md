@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpmmumn
 title: 'Allocation by realized consumption makes the frustration of endorsed pursuits self-reinforcing without any change in what is endorsed'
+short_label: "Frustration feeds itself"
 statement: >-
   An organization of heterogeneous pursuit and consummatory processes
   undergoes governance-induced frustration when its encounter environment

@@ -14,6 +14,7 @@ promote_when: >-
   fixed. Phase-amplitude coupling, ephaptic coupling or 1/f scaling do not
   settle it, since weakly emergent models produce them.
 title: 'Contextual emergence needs a functional boundary'
+short_label: "Emergence needs boundary"
 statement: >-
   Contextual emergence, on which an emergent phenomenon's parts are
   necessary but not sufficient, needs a functional boundary between the

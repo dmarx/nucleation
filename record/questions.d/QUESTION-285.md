@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpubsi9
 title: 'What organization turns an interaction into a measurement, a measurement into a record that something uses, and observation into inquiry, without a conscious investigator; and what keeps an apparatus that revises its own discriminations answerable to what it did not produce?'
+short_label: "Inquiry without a mind?"
 version: 2
 history:
 - version: 2

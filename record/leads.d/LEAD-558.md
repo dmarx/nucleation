@@ -6,6 +6,7 @@ formerly:
 title: Choose which combined-form claim, the necessary or the not-sufficient
   one, if either, the life-constructions claim rests on in place of the superseded
   gap-isolated-block claim
+short_label: "Base for Life patterns?"
 stage: specified
 delegation: human
 method:

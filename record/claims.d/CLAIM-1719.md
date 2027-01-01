@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4ixal
 title: 'Binding oneself to an arrangement that governs one''s future susceptibility reaches further than binding oneself to an activity, and authorizing a transformative relationship does not authorize it to extinguish one''s authority to reconsider it'
+short_label: "Self-binding has limits"
 statement: >-
   Binding oneself to an arrangement that governs one's future
   susceptibility, such as membership of a community whose standards will

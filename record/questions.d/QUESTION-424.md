@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpja1b8
 title: 'Does a replication of Knack''s cross-country estimates, with better-justified instruments and reported first stages, or with country panels and fixed effects, again find that higher aid goes with smaller gains in governance, more so for technical assistance, not depending on initial governance and less so where aid is variable?'
+short_label: "Aid worsens governance?"
 version: 3
 history:
 - version: 3

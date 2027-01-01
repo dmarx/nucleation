@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp6rhuv
 title: 'Selection-rule energy forecasts generalization'
+short_label: "Triads forecast grokking"
 statement: >-
   In small networks trained on addition modulo a prime, the share of the
   network's input-output Fourier energy on the couplings the group's

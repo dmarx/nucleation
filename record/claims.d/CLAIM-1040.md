@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp76xaw
 title: 'What counts as noise must be governed'
+short_label: "Governing what is noise"
 statement: >-
   What an organization's filtering treats as noise is itself governed: if
   objections to its established categories are classed as high-frequency

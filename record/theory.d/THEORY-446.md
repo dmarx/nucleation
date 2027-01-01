@@ -14,6 +14,7 @@ promote_when: >-
   the merged description lacks. More worked illustrations cannot settle it,
   since every case so far was chosen to fit the diagram.
 title: 'Reciprocal causation unrolls into acyclic graphs'
+short_label: "Reciprocal causes unroll"
 statement: >-
   Organism–environment reciprocal causation, taken diachronically, unrolls
   into an acyclic sequence of organism, environment and

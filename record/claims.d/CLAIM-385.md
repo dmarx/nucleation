@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpjqb3e
 title: 'Symmetry forces eigenvalue multiplicities'
+short_label: "Symmetry degeneracy"
 statement: >-
   If a symmetric operator on ℝⁿ commutes with an orthogonal representation
   of a compact group, each eigenspace is a sum of real irreducibles and each

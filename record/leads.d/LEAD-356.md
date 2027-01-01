@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp808pl
 title: 'Test whether reasoning models can anticipate the value of an intermediate step across later problems, beyond its value for the problem at hand'
+short_label: "Test LLM step foresight"
 version: 2
 history:
 - version: 2

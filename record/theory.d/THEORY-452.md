@@ -15,6 +15,7 @@ promote_when: >-
   settle it, and neither can the record's spectral-gap analogy, which is the
   record's addition and not Lewis's.
 title: 'Supervaluation and near-identity count one cat'
+short_label: "Many cats count as one"
 statement: >-
   A thing with many equally good candidate boundaries can be counted as one
   in two ways that cover each other's failures: supervaluation makes 'there

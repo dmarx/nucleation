@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpgiy6r
 title: 'operational standing'
+short_label: "Operational standing"
 statement: >-
   operational standing, of a process under an organizational arrangement:
   its maintained eligibility to have specified claims upon another process's

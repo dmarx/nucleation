@@ -13,6 +13,7 @@ promote_when: >-
   met by evidence that citations or resources are concentrated, which
   does not hold the contribution fixed.
 title: 'Credit accrues to already eminent scientists'
+short_label: "Credit accrues to fame"
 statement: >-
   Merton names the Matthew effect, the accrual of disproportionate
   recognition for a given scientific contribution to scientists already

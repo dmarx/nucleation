@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpy2ft4
 title: 'Can one mechanism serve as interpretation in one organization of perspective and as action in another?'
+short_label: "One process, two roles?"
 version: 1
 tags:
 - cognition

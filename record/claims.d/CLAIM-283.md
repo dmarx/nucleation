@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqkpuo
 title: 'Claimed precedence is not granted authority'
+short_label: "Urgency isn't authority"
 statement: >-
   The precedence a motive claims over action and the authority the rest of
   the organization grants it are different quantities: a motive can claim

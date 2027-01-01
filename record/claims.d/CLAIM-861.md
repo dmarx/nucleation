@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp3ima1
 title: 'Coarse descriptions are relative to observables'
+short_label: "Observables fix levels"
 statement: >-
   A coarse-grained description, the sloppiness of a model and the emergence
   of one level from another are each defined only relative to a chosen set

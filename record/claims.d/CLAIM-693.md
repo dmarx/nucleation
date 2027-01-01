@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpicwgd
 title: 'Detecting outside maintenance scales with mimicry'
+short_label: "Mimicry hides upkeep"
 statement: >-
   The interventions needed to find that a structure's maintenance comes from
   outside grow with how much of the internal production law the outside

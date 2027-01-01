@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpc0mv0
 title: 'Legibility lean as a third model state'
+short_label: "Legibility, third state"
 statement: >-
   A maintained legibility lean as a third state of the linearized
   meaning–authority model: authority moves the lean r of the categories

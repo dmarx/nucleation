@@ -16,6 +16,7 @@ promote_when: >-
   about a majority with other values cannot settle it, and neither can the
   attractions of the pluralist alternative.
 title: 'Justice alone can''t define disease'
+short_label: "Disease beyond justice"
 statement: >-
   A definition of health and disease by social justice alone cannot fix what
   counts as disease: with justice left undefined, a majority with other

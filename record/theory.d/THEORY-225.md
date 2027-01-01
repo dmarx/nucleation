@@ -16,6 +16,7 @@ promote_when: >-
   What cannot settle it: a disjunctive or cluster account, which concedes
   the claim, or intuitions about new cases unrelated to these.
 title: 'No single mechanism defines manipulation'
+short_label: "Manipulation has no core"
 statement: >-
   No single-mechanism analysis of ordinary manipulation fits the clear
   cases: covert influence, covert intent, non-rational influence, trickery

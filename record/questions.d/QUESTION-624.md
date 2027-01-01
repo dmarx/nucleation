@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpuiadc
 title: "Can parties who each suffer a negligible harm from one agent jointly hold a right of defence against it that none of them holds alone?"
+short_label: "Defence vs tiny harms?"
 version: 1
 tags:
 - ethics

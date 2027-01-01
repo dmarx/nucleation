@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmtvei
 title: 'Under what funding and incentive rules does allocating resources according to observed activity cause an organization to lose capabilities whose value is concentrated in rarely encountered circumstances?'
+short_label: "What budgets lose skill?"
 version: 1
 tags:
 - society-and-governance

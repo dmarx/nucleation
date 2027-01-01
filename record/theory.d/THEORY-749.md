@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp99aof
 title: 'Euler solutions above 1/3 conserve energy'
+short_label: "Euler conserves over 1/3"
 statement: >-
   A weak solution of the incompressible Euler equations on the periodic box
   that lies in L³(0,T; B^α_{3,∞}) ∩ C([0,T]; L²) with α > 1/3 conserves

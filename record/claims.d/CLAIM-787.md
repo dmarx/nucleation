@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpspx4i
 title: 'First Contact''s failure is a choice of level'
+short_label: "First Contact horizon"
 statement: >-
   First Contact's one failure is a choice of level: a shared-autonomy
   assistant, from a prior study, that stabilizes the lander overrides the

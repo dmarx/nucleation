@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpeklli
 title: 'One cost model prices bugs, arguments and bins'
+short_label: "One model of stored work"
 statement: >-
   One cost model prices a crew's speed bugs, a filed argument and a LEGO bin
   with the same terms, once work is priced by the moment it is done and

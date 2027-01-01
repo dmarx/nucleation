@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpl2s2z
 title: 'Read the social-choice accounts of domain decisiveness and of top cycles against the record''s indecision'
+short_label: "Read on top cycles"
 stage: idea
 delegation: agent
 urgency: medium

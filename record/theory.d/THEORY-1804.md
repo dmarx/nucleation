@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpwnx3h
 title: 'LLMs find inspirations, rank by position bias'
+short_label: "LLMs rank ideas poorly"
 statement: >-
   Liu, Yang et al. (2025) report that, on a benchmark decomposing hypothesis
   discovery into inspiration retrieval, hypothesis composition and

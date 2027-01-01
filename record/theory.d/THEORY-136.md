@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp9v9w1
 title: 'Abrupt change doesn''t show alternative states'
+short_label: "Jumps aren't bistability"
 statement: >-
   A persistent or abrupt change is not evidence that a system has
   alternative stable states: field patterns such as jumps, multimodality and

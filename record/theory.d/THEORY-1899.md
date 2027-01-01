@@ -10,6 +10,7 @@ promote_when: >-
   about 10% of tokens moving accuracy most of the way from one model's
   level to the other's in both directions.
 title: 'RLVR acts through a few high-divergence tokens'
+short_label: "RLVR moves few tokens"
 statement: >-
   Meng and colleagues find that RLVR fine-tuning of Qwen2.5-32B leaves most
   next-token distributions nearly unchanged, over 83% of positions at

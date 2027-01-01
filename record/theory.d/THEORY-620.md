@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpqxzxm
 title: 'Walsh functions behave like Fourier series'
+short_label: "Walsh as Fourier series"
 statement: >-
   Walsh's 1923 functions are a closed orthonormal set on (0, 1) of ±1-valued
   step functions, each a parity of finitely many binary digits, whose

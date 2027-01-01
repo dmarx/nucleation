@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp3wkwk
 title: 'Memory decay makes softmax learning dissipative'
+short_label: "Memory decay dissipates"
 statement: >-
   Two softmax learners that update every action's reward memory each step
   with its average reward against the other's current play, the memories

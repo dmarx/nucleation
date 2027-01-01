@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpiocs1
 title: 'Evidence integration on HiddenBench'
+short_label: "HiddenBench with records"
 statement: >-
   A proposed study of distributed evidence integration through a record: the
   hidden-profile tasks of HiddenBench run with conversation, the benchmark's

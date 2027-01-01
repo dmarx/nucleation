@@ -24,6 +24,7 @@ promote_when: >-
   re-derivations of Lemma 2.1 of LIT-526, which both critiques grant; or
   the observation that blankets nest.
 title: 'No Markov blanket formulation individuates'
+short_label: "No blanket individuates"
 statement: >-
   A Markov blanket, in any formulation including sparse coupling at
   nonequilibrium steady state and time-varying blanket states, does not

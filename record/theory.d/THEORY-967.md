@@ -17,6 +17,7 @@ promote_when: >-
   the earlier role was incidental. Further two-checkpoint token-in-context
   comparisons cannot settle it.
 title: 'Attention heads are repurposed during training'
+short_label: "Attention heads switch"
 statement: >-
   In a two-layer attention-only transformer, attention heads change function
   during training: heads in the first layer that predict simple n-grams

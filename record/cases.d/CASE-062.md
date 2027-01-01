@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpabax8
 title: 'Simplified texts for restricted and full readers'
+short_label: "Text simplification test"
 statement: >-
   Simplified texts for restricted and for full readers: a gain and a loss
   documented on different texts, documented nulls and a reversal, and a

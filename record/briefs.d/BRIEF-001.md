@@ -2,24 +2,16 @@
 number: 1
 status: Active
 title: Re-check a summary's black-sheep section
+short_label: "Re-check black sheep"
 slug: black-sheep-recheck
 summary: re-checking a summary's black-sheep section under the corrected test
 revision: 5
 date: '2026-12-24'
 preface:
-- SEC-tmp5zowh
+- SEC-008
 purpose: Re-check an existing summary's black-sheep section under the corrected
   test (ADR-162 v3), rewriting the section in place without touching the summary's
   other sections.
-used:
-- date: '2026-12-02'
-  pr: https://github.com/dmarx/nucleation/pull/913
-  outcome: 'v1, all twenty lines, nine workers. Most first-pass moves were reversed
-    into keeps or added lines; no member was left without a line. Flaws found, fixed
-    in v2: workers could not update "Gaps for the record", which kept describing
-    the old moves; two summaries had no "Members gone through" or "For the owner"
-    part; a worker proposed a line-wide sweep the owner had already ruled and applied;
-    one worker applied a test of its own narrower than the blurb.'
 ---
 
 # BRIEF-001: Re-check a summary's black-sheep section

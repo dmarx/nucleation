@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpbsmcq
 title: 'Code init helps reasoning until cooldown'
+short_label: "Code-first gain fades"
 statement: >-
   Aryabumi and colleagues find that at a fixed total of 400B tokens, a
   470M-parameter language model initialized by pretraining on 200B tokens of

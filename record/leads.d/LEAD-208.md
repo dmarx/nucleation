@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpl5wxz
 title: 'Compute the effective dimensions of the two-dimensional Ising model at and away from its critical point on one set of finite lattices, the stiff Fisher count at several sample sizes, the growth of predictive information, the relevant directions and the cluster dimension, to see which agree'
+short_label: "Compute Ising dimensions"
 version: 2
 history:
 - version: 2

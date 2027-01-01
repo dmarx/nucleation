@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp1pc70
 title: 'In a recorded brain, where anatomy fixes the candidate units independently, do the blocks that clear an Occam-priced test fall at the anatomical boundaries, at which scale, and how long do short-range and long-range blocks last?'
+short_label: "Brain blocks by anatomy?"
 version: 1
 tags:
 - neuroscience

@@ -35,6 +35,7 @@ promote_when: >-
   restating the regress cannot settle it: the record already holds three
   and they disagree on who first stated it.
 title: 'Higher-order attitudes can''t confer ownership'
+short_label: "Motive ownership regress"
 statement: >-
   A higher-order attitude cannot make a motive the agent's own by its order
   alone: any attitude specified without presupposing the agent's

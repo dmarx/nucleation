@@ -21,6 +21,7 @@ illustrates:
 - CLAIM-350
 - CLAIM-670
 title: 'Retention under switching costs'
+short_label: "Switching-cost retention"
 statement: >-
   Retention under switching costs, stipulated: with retention a logistic
   function of a service's quality less an alternative's value plus the cost

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmprt0hl
 title: 'Effort-cost model of control'
+short_label: "Effort-discounting fit"
 statement: >-
   Fitting the expected-value-of-control effort-cost model to 122
   participants' cognitive-effort-discounting choices: a softmax over net

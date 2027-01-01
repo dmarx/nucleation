@@ -10,6 +10,7 @@ status_note: >-
 formerly:
 - CLAIM-tmpa4al1
 title: 'Translation loss is not one-dimensional'
+short_label: "Translation also gains"
 statement: >-
   In published translations, renderings that lose distinctions along one
   dimension commonly gain specificity along another, so loss is not

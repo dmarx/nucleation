@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpq6a70
 title: 'Written as a reaction network, the production-cycle condition is the self-replicable siphon and the RAF condition, and neither persistence theorem applies'
+short_label: "Production cycle as RAF"
 statement: >-
   Write the production model of the production-cycle result as a reaction
   network, each production edge a catalytic reaction and each capacity

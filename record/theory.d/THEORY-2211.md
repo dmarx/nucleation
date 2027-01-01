@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmppzw1a
 title: 'Lab motor skills decay faster than real ones'
+short_label: "Lab skills decay faster"
 statement: >-
   Tatel finds that, with infrequent use, accuracy on laboratory motor tasks
   declines about three times faster than on real-world tasks, and little

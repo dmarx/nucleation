@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpz7og0
 title: 'Approximate transports compose only conditionally'
+short_label: "When transports compose"
 statement: >-
   Approximate transports compose into a category only if the distortion
   obeys a triangle inequality and later kernels are nonexpansive, so the

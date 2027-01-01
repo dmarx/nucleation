@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpnqzvj
 title: 'Editorial tags as authored, versioned records'
+short_label: "Signed editorial tags"
 statement: >-
   An editorial tag should be an independently authored record linking an
   editor to a particular version of a claim, result or work with a stated

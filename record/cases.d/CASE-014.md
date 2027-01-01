@@ -4,6 +4,7 @@ status: Deferred
 formerly:
 - CASE-tmpctjy8
 title: 'Microsoft, as the philosophical target'
+short_label: "Microsoft"
 version: 2
 history:
 - version: 2

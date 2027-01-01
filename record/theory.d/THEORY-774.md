@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpcvqfo
 title: 'Hopping-model Fisher eigenvalues split by factor t'
+short_label: "Hopping-model spectrum"
 statement: >-
   In a one-dimensional lattice hopping model with 2N+1 free hopping
   probabilities, all particles starting at the origin and the density after

@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmp1lndf
 title: 'Contentless meditation states retain content'
+short_label: "Meditation-text content"
 statement: >-
   Expert texts of Shamatha, Transcendental and Stillness Meditation describe
   their so-called contentless goal-states as lacking thoughts, perceptions,

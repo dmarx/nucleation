@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CASE-tmpd5eqf
 title: 'The newsroom that defunds investigations'
+short_label: "Defunded investigations"
 statement: >-
   The newsroom that reads low traffic on the investigations it no longer
   funds: allocating reporting by measured demand, it cuts investigations,

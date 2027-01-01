@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpcdbc7
 title: 'Meta-learned sparse features curb forgetting'
+short_label: "Meta-learned sparsity"
 statement: >-
   Javed and White show that a representation meta-trained by differentiating
   through online SGD updates on correlated streams (OML), then frozen

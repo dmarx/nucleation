@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpie11s
 title: 'With copies, overlapping partitions coexist'
+short_label: "Copies let bins overlap"
 statement: >-
   A fixed number of bins realizes one partition only when each item is
   stored once: with copies, overlapping partitions coexist, as hashing-based

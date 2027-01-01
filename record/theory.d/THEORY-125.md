@@ -23,17 +23,23 @@ promote_when: >-
   on whether people accept sentences ascribing emotions to groups cannot
   settle it, and neither can further thought experiments.
 title: 'Group emotion is possible, though none is shown'
+short_label: "Group emotion possible"
 statement: >-
   A group can itself be in an emotional state that is not its members'
   states in aggregation, when its distributed routines integrate the
   capacities an emotion requires into one action-oriented representation;
   because emotions are functional kinds such a state need not be felt, and
   no actual case has yet been shown
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
   note: status
+- version: 3
+  date: '2026-12-29'
+  note: >-
+    The summary no longer says the entry is Proposed (ADR-188); it is
+    Active. What it holds is unchanged.
 tags:
 - emotion-and-affect
 - social-ontology
@@ -44,20 +50,19 @@ date: '2026-10-04'
 source:
 - LIT-702
 summary: >-
-  Huebner (2010), [LIT-702](../literature.d/LIT-702.md): a genuinely collective emotion is a state
-  of a group that "could not be exhaustively characterized in terms of
-  intentional states of individuals in aggregation". Fear requires danger
-  detection, redeployment of attention, system-wide preparatory change and
-  their coordination into one state with indicative content and
-  imperative force; a distributed system can integrate routines that way.
-  Some individual emotions are non-conscious, so a group's need not be
-  felt, and emotion kinds are functional ("like vodka"), so lacking
-  homologous mechanisms does not exclude groups. The paper establishes a
-  possibility, not an instance: its worked case, the USS Palau crew, turns
-  out to be "collective detection of danger in the absence of a fear
-  response", and the replacement, the 2008 McCain–Palin campaign, is
-  offered as "intuitively plausible" pending anthropological data.
-  Proposed.
+  Huebner (2010), [LIT-702](../literature.d/LIT-702.md): a genuinely
+  collective emotion is a state of a group that "could not be exhaustively
+  characterized in terms of intentional states of individuals in
+  aggregation". Fear requires danger detection, redeployment of attention,
+  system-wide preparatory change and their coordination into one state with
+  indicative content and imperative force; a distributed system can
+  integrate routines that way. Some individual emotions are non-conscious,
+  so a group's need not be felt, and emotion kinds are functional ("like
+  vodka"), so lacking homologous mechanisms does not exclude groups. The
+  paper establishes a possibility, not an instance: its worked case, the USS
+  Palau crew, turns out to be "collective detection of danger in the absence
+  of a fear response", and the replacement, the 2008 McCain–Palin campaign,
+  is offered as "intuitively plausible" pending anthropological data.
 bears_on:
 - QUESTION-053
 corroborates:

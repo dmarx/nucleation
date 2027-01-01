@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3tgdc
 title: 'Is need frustration, as self-determination theory measures it, a process distinct from low need satisfaction, or does the evidence for the distinction rest on item keying and correlations that a single dimension would also produce?'
+short_label: "Thwarted or unmet needs?"
 version: 2
 history:
 - version: 2

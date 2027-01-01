@@ -10,6 +10,7 @@ promote_when: >-
   automation, and warns that automation can fail at scale. Whether the
   account is right is not asserted.
 title: 'Automation is valued for consistency, a platform and faster repair, and tends toward systems that need none'
+short_label: "Automate for consistency"
 statement: >-
   Murphy and colleagues argue that Google's site reliability engineers
   value automation less for the time it saves than for its consistency,

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpioexk
 title: 'Mandated boards do not show lasting concern'
+short_label: "Boards can't prove care"
 statement: >-
   That firms whose deferred or non-prosecution agreements mandated board
   changes keep fewer penalised violations after the agreement ends is no

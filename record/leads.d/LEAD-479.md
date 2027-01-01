@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp7acqa
 title: 'Read Floyd and Warmuth, Moran and Yehudayoff, Hanneke and Kontorovich, and Attias, Hanneke and Ramaswami on sample compression, for which kinds of compression survive the removal of what they did not keep'
+short_label: "Read sample compression"
 stage: specified
 delegation: agent
 method:

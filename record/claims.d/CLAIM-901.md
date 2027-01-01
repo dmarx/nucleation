@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpqaqtx
 title: 'Second correction turns on self-diagnosis'
+short_label: "Repair by self-diagnosis"
 statement: >-
   In a simulation of an organization that corrects once and is then damaged,
   the second correction after an undisclosed lesion of evidence generation,

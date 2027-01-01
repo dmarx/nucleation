@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpficzj
 title: 'Parameter and behavioural complexity come apart'
+short_label: "Two model complexities"
 statement: >-
   A model's parameter complexity and its behavioural complexity come apart:
   when its predictions depend on a few stiff combinations of parameters and

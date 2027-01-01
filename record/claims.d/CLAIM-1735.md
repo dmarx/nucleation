@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp9svfk
 title: 'A learner can foresee structural properties of an acquisition''s consequences without representing the questions it will open'
+short_label: "Foresight of structure"
 statement: >-
   Developmental prediction comes in two kinds: content-level foresight,
   which anticipates the specific acquisitions and questions an acquisition

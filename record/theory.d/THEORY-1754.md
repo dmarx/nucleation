@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpdjm1o
 title: 'AIDE² rewrites raised grade; loop gain unproven'
+short_label: "AIDE² rewrites help"
 statement: >-
   Srikanth et al. (2026) report that AIDE², an outer-loop agent that
   rewrites a tree-search research agent's code and keeps a rewrite only when

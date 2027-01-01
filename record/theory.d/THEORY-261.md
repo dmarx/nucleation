@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpfdzw6
 title: 'SDM capacity scales with hard locations'
+short_label: "Sparse memory capacity"
 statement: >-
   In sparse distributed memory, recall of uniform random data from exact
   cues is a signal-to-noise problem whose optimum activates about (2MT)^-1/3

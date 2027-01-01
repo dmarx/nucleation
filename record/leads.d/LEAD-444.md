@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmplnh63
 title: 'Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks'
+short_label: "Check ReLU spectrum gaps"
 version: 1
 stage: specified
 delegation: agent

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - THEORY-tmpklef6
 title: 'Concept directions avoid top unembedding modes'
+short_label: "Concepts avoid top modes"
 statement: >-
   Acharya, Rimal and Dhakal find that in 17 decoder-only language models,
   word-level concept directions taken from final-layer activations put less

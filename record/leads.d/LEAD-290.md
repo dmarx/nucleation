@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp9j2yh
 title: 'Compare the information in J-space and J-orthogonal components against which consumers follow a swap'
+short_label: "Compare J-space contents"
 version: 2
 history:
 - version: 2

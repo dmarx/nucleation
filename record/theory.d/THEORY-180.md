@@ -18,6 +18,7 @@ promote_when: >-
   More qualitative resemblance between these spectra and those of trained
   transformers cannot settle it: that tests an analogy, not the law.
 title: 'Weight decay is nuclear-norm on query–key map'
+short_label: "Attention weight decay"
 statement: >-
   In a tied single-head attention layer trained by ridge-penalized empirical
   risk minimization on high-dimensional Gaussian sequences, weight decay is

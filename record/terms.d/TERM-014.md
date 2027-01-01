@@ -4,6 +4,7 @@ status: Active
 formerly:
 - TERM-tmpbgadr
 title: 'communicative object (equivalence class)'
+short_label: "Act as equivalence class"
 statement: >-
   communicative object, as an observational equivalence class
 version: 1

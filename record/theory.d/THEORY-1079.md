@@ -4,6 +4,7 @@ status: Active
 formerly:
 - THEORY-tmpksbqt
 title: 'Fast drift tips a stable attractor'
+short_label: "Fast drift tips systems"
 statement: >-
   An open system can tip away from an attractor that exists, keeps its
   stability and keeps its basin at every frozen value of its parameter, when

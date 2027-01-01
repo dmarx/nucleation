@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6d8jq
 title: 'Does pragmatic drift under repeated reconstruction systematically increase or reduce measured contextual dependence?'
+short_label: "Drift and contextuality?"
 version: 1
 tags:
 - contextuality

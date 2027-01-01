@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmpbeh2e
 title: 'A discrepancy occasions self-formation'
+short_label: "Discrepancy forms selves"
 statement: >-
   An unresolved discrepancy is an occasion for self-formation, the
   transformation dimension of a will-organization, and not a guarantee of

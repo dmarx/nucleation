@@ -4,6 +4,7 @@ status: Answered
 formerly:
 - QUESTION-tmpihv9y
 title: 'Does acting as one require that an agent''s interests synchronize?'
+short_label: "Unity needs synchrony?"
 version: 1
 tags:
 - behavioral-integration

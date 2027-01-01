@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8ikja
 title: 'Affect spans claim and grant'
+short_label: "Affect is claim or grant"
 statement: >-
   In an organization, affect is any persistent concern-relative ordering
   with control precedence, whether claimed by a perspective or granted by

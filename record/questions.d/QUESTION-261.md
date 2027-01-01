@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp3113l
 title: 'When most members of a group privately reject a norm that a vocal minority and widespread silence make look overwhelmingly supported, does correcting information about the actual distribution of opinion dissolve the apparent consensus, or has the public norm by then acquired an institutional force that no longer depends on anyone believing it is supported?'
+short_label: "Do false norms persist?"
 version: 1
 tags:
 - social-science

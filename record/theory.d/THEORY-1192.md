@@ -13,6 +13,7 @@ status_note: >-
 formerly:
 - THEORY-tmpxi9bt
 title: 'If-then plans help, but bias shrinks d to .15'
+short_label: "If-then plans help a bit"
 statement: >-
   Across 642 experimental tests to September 2019, forming implementation
   intentions reliably improved behaviour, cognitive performance, affect

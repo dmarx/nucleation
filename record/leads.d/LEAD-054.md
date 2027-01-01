@@ -4,6 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp96orc
 title: 'Settle where flow''s affect lies: in-episode reports of flow, and a measure that separates intrinsic pleasantness from goal-conduciveness valence'
+short_label: "Locate flow's affect"
 version: 1
 stage: idea
 delegation: agent

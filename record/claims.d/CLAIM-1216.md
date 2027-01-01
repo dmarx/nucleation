@@ -4,6 +4,7 @@ status: Active
 formerly:
 - CLAIM-tmp18v1o
 title: 'Expectations can be structural, not represented'
+short_label: "Structural expectations"
 statement: >-
   An expectation can be structural rather than represented: a process can be
   organized so that its working presupposes another's behaviour, and the

@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - SYNTHESIS-tmpt1te9
 title: 'Learning-and-inquiry: eight parts, no sequence'
+short_label: "Learning–inquiry parts"
 statement: >-
   The learning-and-inquiry line is eight part accounts and the claims,
   terms and questions integrated directly, three from its founding and

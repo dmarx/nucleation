@@ -4,6 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp773u9
 title: 'Existing theories give Northstar''s difference'
+short_label: "Theories cover Northstar"
 statement: >-
   Set beside the Northstar model, control theory's regulation and executive
   control give the control-only models, which miss the difference, so

@@ -4,6 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp5hb2f
 title: 'How can evaluative institutions be financed without capturing their judgments?'
+short_label: "How to fund evaluators?"
 version: 1
 tags:
 - society-and-governance
