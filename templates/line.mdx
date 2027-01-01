@@ -1,0 +1,120 @@
+import { Doc, Markdown, Passage, Table, useRows, useTerm } from "mantle"
+import { Codes, Entry, List, Relations } from "./entries.jsx"
+
+{/* The map of a line: one page per line. The prose is the record's (each
+    Passage), the rows are views.yaml's queries, and this says how they look. */}
+
+<Passage code="SEC-012" level={1} />
+
+<Passage code="SEC-006" level={2} />
+
+<Table rows={useRows("members")} columns={[
+  { header: "scheme", value: "scheme" },
+  { header: "in force", value: "in_force" },
+  { header: "Proposed", value: "proposed" },
+  { header: "retired", value: "retired" },
+  { header: "other", value: "other" },
+  { header: "total", value: "total" },
+]} />
+
+<Passage code="SEC-031" level={2} />
+
+<List rows={useRows("open-questions")}>
+  {(q) => <>
+    <Entry {...q} />{": "}
+    {q.answers.length > 0 && <>answers offered: <Codes codes={q.answers} /></>}
+    {q.answers.length > 0 && q.bearing.length > 0 && "; "}
+    {q.bearing.length > 0 && <>bearing on it: <Codes codes={q.bearing} /></>}
+    {q.answers.length + q.bearing.length === 0 && "no answer offered, no claim bearing on it"}
+  </>}
+</List>
+
+<Passage code="SEC-009" level={2} />
+
+<List rows={useRows("load-bearing")}>
+  {(m) => <><Entry {...m} />: {m.n} rest on it{m.warrant && `, ${m.warrant}`}</>}
+</List>
+
+Promotion candidates (Proposed, 5 or more rest on it): <Candidates rows={useRows("load-bearing")} />.
+
+<Passage code="SEC-026" level={2} />
+
+<List rows={useRows("derived")}>
+  {(m) => <><Entry {...m} />: {m.n} rest on it</>}
+</List>
+
+<Passage code="SEC-013" level={2} />
+
+<List rows={useRows("line-readings")}>
+  {(r) => <><Entry {...r} /> ← <Codes codes={r.by} /></>}
+</List>
+
+<Passage code="SEC-024" level={2} />
+
+<Implied owed={useRows("owed-entries")} missing={useRows("missing-lines")} />
+
+<Passage code="SEC-021" level={2} />
+
+<BlackSheep rows={useRows("black-sheep")} />
+
+<Passage code="SEC-005" level={2} />
+
+<Members rows={useRows("all-members")} />
+
+<Passage code="SEC-001" level={2} />
+
+<List rows={useRows("line-accounts")}>
+  {(a) => <>
+    <Entry {...a} />: {a.integrated ? "integrated by an account on the line" : a.own ? "the line's own" : `filed under ${a.line}`}, last revised {a.revised}
+  </>}
+</List>
+
+export const Candidates = ({ rows }) => {
+  const codes = rows.filter((m) => m.n >= 5 && m.status === "Proposed").map((m) => m.code)
+  return codes.length ? <Codes codes={codes} /> : "none"
+}
+
+export const Implied = ({ owed, missing }) => (
+  <ul>
+    <li>Entries the rule puts on this line that do not carry it: {owed.length}{owed.length ? <>: <Codes codes={owed.map((e) => e.code)} /></> : "."}</li>
+    <li>Members missing a line the rule implies: {missing.length}{missing.length ? ":" : "."}
+      {missing.length > 0 && <ul>{missing.map((m) => <li key={m.code}><Doc code={m.code} /> lacks {m.gap.join(", ")}</li>)}</ul>}
+    </li>
+  </ul>
+)
+
+export const BlackSheep = ({ rows }) => {
+  const alone = rows.filter((m) => m.inside === 0 && m.outside === 0)
+  const sheep = rows.filter((m) => m.outside > 0)
+  if (!rows.length) return <ul><li>None.</li></ul>
+  return (
+    <ul>
+      {sheep.map((m) => (
+        <li key={m.code}>
+          <Doc code={m.code} />: {m.inside} relation(s) inside, {m.outside} outside
+          {m.also.length > 0 && `; also on ${m.also.join(", ")}`}: <Markdown inline>{m.title}</Markdown>
+        </li>
+      ))}
+      {alone.length > 0 && <li>No relation at all: <Codes codes={alone.map((m) => m.code)} /></li>}
+    </ul>
+  )
+}
+
+export const Members = ({ rows }) => [...new Set(rows.map((m) => m.scheme))].map((scheme) => (
+  <section key={scheme}>
+    <h3>{scheme}</h3>
+    <ul>
+      {rows.filter((m) => m.scheme === scheme).map((m) => {
+        const kind = [m.warrant, m.role, m.implied && "ADR-085"].filter(Boolean)
+        return (
+          <li key={m.code}>
+            <Doc code={m.code} />, {m.status}
+            {kind.length > 0 && <> (<Markdown inline>{kind.join(", ")}</Markdown>)</>}, {m.n} rest on it: <Markdown inline>{m.title}</Markdown>
+            {m.links.length > 0 && <> [<Relations links={m.links} />]</>}
+            {m.also.length > 0 && ` (also: ${m.also.join(", ")})`}
+          </li>
+        )
+      })}
+    </ul>
+  </section>
+))

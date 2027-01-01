@@ -1,0 +1,20 @@
+import { Doc, Markdown, Passage, Table, useRows } from "mantle"
+import { Ice } from "./ice/Ice.jsx"
+
+<Ice still="../static/nucleus.webp" alt="Hollow hexagonal ice cups growing one from another, rising at both ends" />
+
+<Passage code="SEC-040" />
+
+<MostLinked rows={useRows("top-entries")} />
+
+export const MostLinked = ({ rows }) => [...new Set(rows.map((r) => r.kind))].map((kind) => (
+  <section key={kind}>
+    <h3>{kind}</h3>
+    <Table rows={rows.filter((r) => r.kind === kind)} columns={[
+      { header: "rank", value: "place" },
+      { header: "entry", value: (r) => <><Doc code={r.code} />: <Markdown inline>{r.title}</Markdown></> },
+      { header: "status", value: "status" },
+      { header: "linked from", value: "linked" },
+    ]} />
+  </section>
+))
