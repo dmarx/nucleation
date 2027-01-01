@@ -200,3 +200,18 @@ institution's responses make participation worthwhile.
 
 The choices behind version 2, each with its alternatives, are in
 `record/workbench.d/2026/12/09/020421.md`.
+
+## Note of 2027-01-01: answerable to whom
+
+"Its place in the endorsement cycle" says this term's lag is CLAIM-1943's criterion. Both are effective
+answerability (TERM-126), but they name different parties. Here it is answerability to "those whose purposes
+warrant" the authority; in CLAIM-1943 it is to the evaluators whose evaluations the authority derives from.
+
+The two can be different people. A certifier whose standing rests on the firms that endorse it may stay
+answerable to those firms while the consumers it was set up to protect lose any way to make it answer: healthy as
+CLAIM-1943's cycle, and lagging here. So "is CLAIM-1943's criterion" holds where the evaluators and those whose
+purposes warrant the authority coincide, and otherwise the criterion is the same in kind and applied to another
+party. The certifier is a constructed example. The definition is unchanged; whether the sentence should be
+narrowed, or the two claims should name one party, is open.
+
+The wording is the assistant's (Claude, in this session).

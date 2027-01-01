@@ -20,9 +20,12 @@ history:
 - version: 2
   date: '2027-01-01'
   note: >-
-    Its "answerable" is now cited as structural answerability, a term of
-    its own, in the sense "Gap filled" already gave it. The statement is
-    unchanged.
+    On the owner's question whether its "answerable" needed a term of its
+    own: it is TERM-126's, in the effective and maintained dimensions.
+    The term was missed when the claim was filed. "Gap filled"
+    had read the word as the absence of three controls; they are now ways
+    answerability is lost, not what it is. The statement and the defeaters
+    are unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,8 +53,8 @@ complements:
 - CLAIM-1933
 - CLAIM-1903
 uses:
+- TERM-126
 - TERM-260
-- TERM-tmpdxg5h
 summary: >-
   A49 and A55 §2 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, turns added 2026-12-07). A49 ends: "Healthy endorsement cycles
@@ -65,6 +68,7 @@ summary: >-
   it; the owner may demote it.
 ---
 <!-- pattern-ok-file: retired-citations SYNTHESIS-050, CLAIM-1933, CLAIM-1903 — Proposed; the model and the delegation claims -->
+<!-- pattern-ok-file: retired-citations TERM-066, TERM-124, CASE-488 — Proposed; the accounts the three controls point to, and the case of dependence -->
 <!-- pattern-ok-file: retired-citations TERM-248 — Proposed; the term whose body names the divergence the note of 2026-12-08 cites -->
 
 # CLAIM-1943: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show
@@ -101,13 +105,32 @@ permeability and correctability. They are listed, with a question each, not desi
 
 ## Gap filled
 
-"Answerable" is not specified in A49 or A55. The record's own operationalization is [CLAIM-1933](CLAIM-1933.md)'s
-three powers: authority stays answerable while it does not control the rules by which it is scored, the entry
-of rival evaluators, or the adjudication of challenges against it. A55 §8 names the same three ("the curators
-must not acquire authority over the conditions of their own evaluation, the admission of competitors or the
-legitimacy of challenges against them"). The claim is read with that specification; the filer's, not A's.
-That sense is now a term of its own, structural answerability ([TERM-tmpdxg5h](../terms.d/TERM-tmpdxg5h.md)), and "answerable" in this claim
-means it throughout, not the answer owed to a party that [TERM-126](../terms.d/TERM-126.md) defines.
+"Answerable" is not specified in A49 or A55. It is read here as answerability in TERM-126's *effective* and
+*maintained* dimensions: whether challenges to the authority can become consequential, and whether that stays so
+as the authority accumulates. The actor is the accumulated authority. The party is the evaluators whose
+evaluations it derives from, which is why a cycle can be healthy among its members and unjust to outsiders
+(CLAIM-1942). Whether the authority also *owes* those evaluators an answer, the term's normative dimension, the
+claim does not say. The reading is the filer's, not A's.
+
+**How it is lost.** The record's design rule for delegated influence names three controls a curator should not
+gain (CLAIM-1933), and A55 §8 names nearly the same three: "the curators must not acquire authority over the
+conditions of their own evaluation, the admission of competitors or the legitimacy of challenges against them".
+Each is a way an authority can empty its answerability, and each has a fuller account elsewhere:
+
+- **the rules by which it is scored**: interpretive capture (TERM-066), an evaluation driven by the party
+  evaluated;
+- **the entry of rival evaluators**: how independent of the authority its evaluators must be is open
+  (QUESTION-482);
+- **the adjudication of challenges against it**: authority over a decision does not carry authority over its
+  challenge (CLAIM-727), and protected contestability (TERM-130) is what is lost.
+
+**The controls are not what answerability is.** An authority can hold one and stay answerable: CLAIM-727 says such
+control "needs its own justification" and may be legitimately delegated, as when an institution administers its
+own ordinary complaints procedure under review. Held without answering for it, the same control is domination
+(TERM-124). And an authority can hold none of the three while challenges to it come to nothing, because those
+entitled to challenge can no longer do so (the notes below), or depend on it too much to act on what they find
+(the route CASE-488 shows, as A reports it, with no evaluation biased). So the controls are signs to look for, and the question they bear on is whether a challenge can still change
+anything.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4
 
@@ -162,3 +185,18 @@ it: voice is the constituents' capability, teeth the authority's
 answerability, and the feedback runs only when both are present. It is a
 healthy positive feedback as A4 §IV's Social Security is, and the
 evidence is Fox's as A reports it, unverified until read.
+
+## Note of 2027-01-01: the capability criterion, once "answerable" is TERM-126's
+
+The note of 2026-12-08 set the constituents' capacity to contest beside answerability as a second criterion,
+because "Gap filled" then read answerability as the absence of the three controls. Read as effective
+answerability, it already takes in that capacity: a challenge comes to nothing if the authority controls the
+process, and equally if no one can mount it. CLAIM-732's stages of an effective objection show both, since
+formulating an objection and sustaining it are the objector's, and an authorized channel the institution's. So
+the two are better read as two ways one thing is lost than as two criteria.
+
+That changes what the choice left to the owner is about. The statement need not add a criterion to cover
+capacity; it could still name it, so that a reader looks for both. LEAD-488's test is unaffected: whether
+capacity and the three controls come apart in practice is the same question on either reading.
+
+The wording is the assistant's (Claude, in this session), on the owner's question whether TERM-126 had been missed.
