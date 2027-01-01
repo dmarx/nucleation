@@ -15,7 +15,14 @@ statement: >-
   its own renewal, and not the shape of the network, since reciprocal
   endorsement, concentrated expertise and durable authority may each be
   justified
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2027-01-01'
+  note: >-
+    Its "answerable" is now cited as structural answerability, a term of
+    its own, in the sense "Gap filled" already gave it. The statement is
+    unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -44,6 +51,7 @@ complements:
 - CLAIM-1903
 uses:
 - TERM-260
+- TERM-tmpdxg5h
 summary: >-
   A49 and A55 §2 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, turns added 2026-12-07). A49 ends: "Healthy endorsement cycles
@@ -98,6 +106,8 @@ three powers: authority stays answerable while it does not control the rules by 
 of rival evaluators, or the adjudication of challenges against it. A55 §8 names the same three ("the curators
 must not acquire authority over the conditions of their own evaluation, the admission of competitors or the
 legitimacy of challenges against them"). The claim is read with that specification; the filer's, not A's.
+That sense is now a term of its own, structural answerability (TERM-tmpdxg5h), and "answerable" in this claim
+means it throughout, not the answer owed to a party that TERM-126 defines.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4
 
