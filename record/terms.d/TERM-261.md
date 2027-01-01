@@ -145,8 +145,8 @@ produce two regimes. In one, accumulated authority stays effectively
 answerable, as it grows, to those with standing in the evaluative processes
 it derives from. In the other, that answerability is lost or eroded.
 Recursive misalignment is the second regime's counterpart in authority
-delegated for a purpose. Its lag is the same failure toward a party that may
-differ (the note of 2027-01-01), and its endpoint is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "sovereign over the conditions of its own
+delegated for a purpose. Its lag is a related failure, which can differ in the party and
+in the measure (the note of 2027-01-01), and its endpoint is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "sovereign over the conditions of its own
 renewal". Hence `refines` [TERM-260](TERM-260.md).
 
 The exchange draws the relation in three places:
@@ -206,17 +206,25 @@ institution's responses make participation worthwhile.
 The choices behind version 2, each with its alternatives, are in
 `record/workbench.d/2026/12/09/020421.md`.
 
-## Note of 2027-01-01: answerable to whom
+## Note of 2027-01-01: answerable to whom, and lost against what
 
-"Its place in the endorsement cycle" says this term's lag is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s criterion. Both are effective
-answerability ([TERM-126](TERM-126.md)), but they name different parties. Here it is answerability to "those whose purposes
-warrant" the authority; in [CLAIM-1943](../claims.d/CLAIM-1943.md) it is to the evaluators whose evaluations the authority derives from.
+This term's lag and CLAIM-1943's criterion are both effective answerability (TERM-126), and they differ twice.
+
+**The party.** Here it is answerability to "those whose purposes
+warrant" the authority; in [CLAIM-1943](../claims.d/CLAIM-1943.md) it is to those with justified standing in the evaluations the authority derives from.
 
 The two can be different people. A certifier whose standing rests on the firms that endorse it may stay
 answerable to those firms while the consumers it was set up to protect lose any way to make it answer: healthy as
-[CLAIM-1943](../claims.d/CLAIM-1943.md)'s cycle, and lagging here. So "is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s criterion" holds where the evaluators and those whose
-purposes warrant the authority coincide, and otherwise the criterion is the same in kind and applied to another
-party. The certifier is a constructed example. The definition is unchanged; whether the sentence should be
-narrowed, or the two claims should name one party, is open.
+[CLAIM-1943](../claims.d/CLAIM-1943.md)'s cycle, and lagging here. The certifier is a constructed
+example.
+
+**The measure.** CLAIM-1943 asks whether answerability is kept as authority grows, or is lost or eroded: how much
+there is, compared with before. This term asks whether it grows as much as the authority converted: how much there
+is, compared with what it has to govern. So answerability can improve and still lag, as when a regulator gains
+new means to question an agency whose powers over its own renewal have grown faster. That is a lag with no erosion.
+The reverse is possible too: answerability can erode with nothing converted, which is CLAIM-1943's unhealthy regime
+and not this term.
+
+The definition is unchanged on both points.
 
 The wording is the assistant's (Claude, in this session).

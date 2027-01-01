@@ -5,7 +5,13 @@ formerly:
 - CLAIM-tmpfhvm8
 title: 'The mechanisms of recursive misalignment are told apart by which test of continued delegation they act on'
 short_label: "Misalignment's six tests"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2027-01-01'
+  note: >-
+    The first defeater names the standards of performance beside its evidence
+    and judges, as TERM-262 now does. The six tests are unchanged.
 role: thesis
 warrant: interpretive
 statement: >-
@@ -19,7 +25,7 @@ statement: >-
 defeated_if: >-
   A mechanism of recursive misalignment, documented in a case, that acts on
   no test of continued delegation (it changes neither the need, nor the
-  evidence or judges of performance, nor replaceability, nor the affected's
+  standards, evidence or judges of performance, nor replaceability, nor the affected's
   capacity to contest, nor the delegator's own stake, and still converts
   authority into authority over the agent's continuation); or cases in which
   a safeguard blocking one route shifts the agent's conversion to a
@@ -99,7 +105,8 @@ these tests. The six tests sort A4's nine mechanisms:
 
 The criterion explains the workbench's two unresolved pairs. Metric capture,
 epistemic capture and need representation "differ only in what is
-captured" because they act on one test, through different evidence.
+captured" because they act on one test, through its
+standards or through different evidence.
 Dependency accumulation and regulatory embedding "both make the
 institution hard to replace" because they act on another, through
 capability and through rule. Within a test the mechanisms are routes;

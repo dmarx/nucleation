@@ -76,8 +76,14 @@ summary: >-
   inferred from network topology alone". It takes the question [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)
   leaves open, what standard tells capture from merited trust, and answers
   with answerability rather than with a property of the grant graph. The
-  wording is A's (ChatGPT, at A49 and A55 of the exchange "Contemporary
-  Advertising Ecosystem"). Filed Active under [ADR-179](../decisions.d/ADR-179.md): the filer holds
+  original proposition is A's (ChatGPT, at A49 and A55 of the exchange
+  "Contemporary Advertising Ecosystem"): the two regimes, answerability as
+  what tells them apart, topology as what cannot, and the closing sentence.
+  The statement's present wording, of 2027-01-01, is the assistant's (Claude),
+  worked out with a reviewer (ChatGPT) whose comments the owner shared:
+  *effective* answerability kept as authority grows, the party as those with
+  standing in the evaluations, and control over evaluation as not enough by
+  itself. Filed Active under [ADR-179](../decisions.d/ADR-179.md): the filer holds
   it; the owner may demote it.
 ---
 <!-- pattern-ok-file: retired-citations SYNTHESIS-050, CLAIM-1933, CLAIM-1903 — Proposed; the model and the delegation claims -->
@@ -121,7 +127,7 @@ permeability and correctability. They are listed, with a question each, not desi
 "Answerable" is not specified in A49 or A55. It is read here as answerability in [TERM-126](../terms.d/TERM-126.md)'s *effective* and
 *maintained* dimensions: whether challenges to the authority can become consequential, and whether that stays so
 as the authority accumulates. The actor is the accumulated authority. The party is those with standing in the
-evaluative processes it derives from, which is why a cycle can be healthy among its members and unjust to outsiders
+evaluative processes it derives from, which is why a cycle can be healthy and still unjust to people outside it
 ([CLAIM-1942](CLAIM-1942.md)): being affected by an authority is not by itself standing in its evaluation. Whether the authority also *owes* them an answer, the term's normative dimension, the
 claim does not say. The reading is the filer's, not A's.
 

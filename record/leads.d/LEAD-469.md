@@ -63,15 +63,17 @@ authority from oligarchy and Diefenbach ([LIT-4051](../literature.d/LIT-4051.md)
 against inevitability. For each case, say:
 
 1. three things, scored apart:
-   - whether authority stayed effectively answerable ([TERM-126](../terms.d/TERM-126.md)) to those with
-     standing in the evaluations it derived from, expelled critics included, [CLAIM-1943](../claims.d/CLAIM-1943.md)'s sense, judged by
-     whether warranted challenges could get a consequential assessment
-     ([TERM-130](../terms.d/TERM-130.md)). Challenges that succeeded are evidence of this, not its
-     measure;
-   - whether it stayed so to those whose purposes warrant it, the party
-     [TERM-261](../terms.d/TERM-261.md) and [QUESTION-614](../questions.d/QUESTION-614.md) name. In a union or party the members may be
-     both; say so where they are, and score the two apart where they are not;
-   - how far it came to control how it was judged ([TERM-262](../terms.d/TERM-262.md)), by
+   - effective answerability (TERM-126), for each of two parties: those with
+     justified standing in the evaluations the authority derived from,
+     expelled critics included (CLAIM-1943), and those whose purposes warrant
+     it (TERM-261, QUESTION-614). In a union or party the members may be
+     both; say so where they are. Judge it by whether warranted challenges
+     could get a consequential assessment (TERM-130); challenges that
+     succeeded are evidence of this, not its measure;
+   - for each party, two comparisons: with its own earlier level, whether it
+     was kept or eroded (CLAIM-1943), and with the authority converted,
+     whether it kept pace or lagged (TERM-261). It can rise and still lag;
+   - how far the authority came to control how it was judged ([TERM-262](../terms.d/TERM-262.md)), by
      [CLAIM-1933](../claims.d/CLAIM-1933.md)'s three controls (the scoring rule, the entry of
      rivals, the adjudication of challenges);
 2. which of the factors the work names acts on a mechanism of
@@ -87,9 +89,12 @@ concentrated authority that stayed answerable would illustrate [CLAIM-1943](../c
 ## Outcomes
 
 - Cases alike in effective answerability that differ in entrenchment by
-  their network shape alone would be [CLAIM-1943](../claims.d/CLAIM-1943.md)'s defeater. Cases alike
-  in shape that differ in entrenchment as they differ in answerability
-  would support it.
+  their network shape alone, or by the authority's control over its own
+  evaluation alone, would be CLAIM-1943's first defeater. Cases alike in
+  shape and in control that differ in entrenchment as they differ in
+  answerability would support it. This outcome uses the first party, and
+  whether answerability was kept or eroded.
 - Cases in which authority gained the controls and stayed answerable, or
-  did not, bear on whether conversion brings the loss ([QUESTION-614](../questions.d/QUESTION-614.md)), by
-  the score for those whose purposes warrant it, not the evaluators'.
+  did not, bear on whether conversion brings the lag (QUESTION-614). This
+  outcome uses the second party, and whether answerability kept pace with
+  the authority converted.
