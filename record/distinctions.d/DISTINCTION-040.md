@@ -27,10 +27,9 @@ criterion: >-
   and whose standing must be recognized (A6's institutional health, which
   includes relational adequacy).
 tells_apart: >-
-  A cycle whose authority stays answerable among its members, by
-  CLAIM-1943's three powers (it does not control its scoring rule, the
-  entry of rival evaluators or the adjudication of challenges against it),
-  while it excludes or burdens outsiders whose standing it does not
+  A cycle whose authority stays effectively answerable to its members
+  (TERM-126), so that their challenges to it have effect, while it
+  excludes or burdens outsiders whose standing it does not
   recognize: CLAIM-1942's cartel, with transparent internal relationships,
   reliable evaluations and productive cooperation. It is healthy in the
   first sense and not in the second. The record has the cartel as A55 §4's
@@ -42,7 +41,15 @@ defeated_if: >-
   the second; or an argument that answerability, rightly specified,
   already includes answerability to those affected, so that the two
   senses coincide.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2027-01-01'
+  note: >-
+    CLAIM-1943's "answerable" is now read as TERM-126's effective
+    answerability, so the observation that tells the sides apart is whether
+    members' challenges have effect, no longer the absence of three controls.
+    The sides and the criterion are unchanged.
 tags:
 - ethics
 - society-and-governance
@@ -75,8 +82,9 @@ summary: >-
 - **Cycle health** ([CLAIM-1943](../claims.d/CLAIM-1943.md)): an endorsement cycle is healthy when its
   accumulated authority "remains appropriately answerable to the
   processes from which it derives" (A55 §2 of the exchange "Contemporary
-  Advertising Ecosystem"), read through the three powers [CLAIM-1943](../claims.d/CLAIM-1943.md)'s "Gap
-  filled" section names. Those processes are the evaluations of the
+  Advertising Ecosystem"), read as [CLAIM-1943](../claims.d/CLAIM-1943.md)'s
+  "Gap filled" section reads it, as effective and maintained answerability
+  (TERM-126) to the evaluators. Those processes are the evaluations of the
   cycle's members.
 - **Institutional health including justice** (A6 §5 of the exchange
   "Academic Research on Prisons"): "substantive adequacy", "relational

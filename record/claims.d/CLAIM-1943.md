@@ -23,17 +23,18 @@ history:
     On the owner's question whether its "answerable" needed a term of its
     own: it is TERM-126's, in the effective and maintained dimensions.
     The term was missed when the claim was filed. "Gap filled"
-    had read the word as the absence of three controls; they are now ways
-    answerability is lost, not what it is. The statement and the defeaters
-    are unchanged.
+    had read the word as the absence of three controls; they are now signs
+    of warrant conversion and ways answerability can be lost, not what it is. The defeaters, which tested the three controls,
+    now test effective answerability. The statement is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
-  A body of cases in which cycles alike in the three powers (who controls
-  the scoring rule, the entry of rival evaluators and the adjudication of
-  challenges) differ systematically in entrenchment or capture by their
-  network shape alone; or a cycle whose authority controls all three and
-  yet keeps tracking independently assessed merit over a long run.
+  A body of cases in which cycles alike in how effectively their authority
+  answers to the evaluators it derives from, judged by whether challenges
+  to it have effect, differ systematically in entrenchment or capture by
+  their network shape alone; or a cycle whose authority has lost that
+  answerability and yet keeps tracking independently assessed merit over a
+  long run.
 tags:
 - society-and-governance
 - network-science
@@ -68,7 +69,7 @@ summary: >-
   it; the owner may demote it.
 ---
 <!-- pattern-ok-file: retired-citations SYNTHESIS-050, CLAIM-1933, CLAIM-1903 — Proposed; the model and the delegation claims -->
-<!-- pattern-ok-file: retired-citations TERM-066, TERM-124, CASE-488 — Proposed; the accounts the three controls point to, and the case of dependence -->
+<!-- pattern-ok-file: retired-citations TERM-066, TERM-124, TERM-261, TERM-262, CASE-488 — Proposed; the accounts the three controls point to, and the case of dependence -->
 <!-- pattern-ok-file: retired-citations TERM-248 — Proposed; the term whose body names the divergence the note of 2026-12-08 cites -->
 
 # CLAIM-1943: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show
@@ -129,8 +130,14 @@ control "needs its own justification" and may be legitimately delegated, as when
 own ordinary complaints procedure under review. Held without answering for it, the same control is domination
 ([TERM-124](../terms.d/TERM-124.md)). And an authority can hold none of the three while challenges to it come to nothing, because those
 entitled to challenge can no longer do so (the notes below), or depend on it too much to act on what they find
-(the route [CASE-488](../cases.d/CASE-488.md) shows, as A reports it, with no evaluation biased). So the controls are signs to look for, and the question they bear on is whether a challenge can still change
-anything.
+(the route [CASE-488](../cases.d/CASE-488.md) shows, as A reports it, with no evaluation biased).
+So whether the authority is answerable is judged by whether a challenge can still change anything.
+
+**What the controls show.** Together they mark an authority that has come to bear on how it is itself judged.
+That is warrant conversion (TERM-262), or in CLAIM-1982's terms the gaining of constitutional authority, and it
+is a separate question from answerability. Recursive misalignment (TERM-261) is conversion with answerability
+failing to keep up, and whether conversion brings that failure is open (QUESTION-614). Reading "answerable" as
+the absence of the controls would settle that question by definition.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4
 

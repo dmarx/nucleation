@@ -79,3 +79,15 @@ route to warrant conversion, not the same thing.
 
 None filed. The one that matters, from recursive misalignment, is a
 refinement (the lag added), held by `refines` on that term.
+
+## Note of 2027-01-01: the three controls, and whether the standard is on the list
+
+CLAIM-1933's three controls, over the rules by which an authority is scored, the entry of rival evaluators and
+the adjudication of challenges against it, are signs of this conversion. CLAIM-1943 had used them to say what
+"answerable" means, and now uses TERM-126. Entry and adjudication fall under the definition's "authority of
+those who judge it". The scoring rule fits less well: an authority that sets the standard it is judged by need
+not touch the evidence or the judges. CLAIM-1334 treats it as an authority of its own, the authority to define
+success. Whether the definition should name the standard as a sixth object, or read "the evidence
+by which it is judged" as covering it, is open. The definition is unchanged.
+
+The wording is the assistant's (Claude, in this session).
