@@ -134,9 +134,9 @@ entitled to challenge can no longer do so (the notes below), or depend on it too
 So whether the authority is answerable is judged by whether a challenge can still change anything.
 
 **What the controls show.** Together they mark an authority that has come to bear on how it is itself judged.
-That is warrant conversion (TERM-262), or in CLAIM-1982's terms the gaining of constitutional authority, and it
-is a separate question from answerability. Recursive misalignment (TERM-261) is conversion with answerability
-failing to keep up, and whether conversion brings that failure is open (QUESTION-614). Reading "answerable" as
+That is warrant conversion ([TERM-262](../terms.d/TERM-262.md)), or in [CLAIM-1982](CLAIM-1982.md)'s terms the gaining of constitutional authority, and it
+is a separate question from answerability. Recursive misalignment ([TERM-261](../terms.d/TERM-261.md)) is conversion with answerability
+failing to keep up, and whether conversion brings that failure is open ([QUESTION-614](../questions.d/QUESTION-614.md)). Reading "answerable" as
 the absence of the controls would settle that question by definition.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4

@@ -63,10 +63,10 @@ authority from oligarchy and Diefenbach ([LIT-4051](../literature.d/LIT-4051.md)
 against inevitability. For each case, say:
 
 1. two things, scored apart:
-   - whether authority stayed effectively answerable (TERM-126) to those
+   - whether authority stayed effectively answerable ([TERM-126](../terms.d/TERM-126.md)) to those
      whose evaluations it derived from, [CLAIM-1943](../claims.d/CLAIM-1943.md)'s sense, judged by
      whether members' challenges had effect;
-   - how far it came to control how it was judged (TERM-262), by
+   - how far it came to control how it was judged ([TERM-262](../terms.d/TERM-262.md)), by
      [CLAIM-1933](../claims.d/CLAIM-1933.md)'s three controls (the scoring rule, the entry of
      rivals, the adjudication of challenges);
 2. which of the factors the work names acts on a mechanism of
@@ -86,4 +86,4 @@ concentrated authority that stayed answerable would illustrate [CLAIM-1943](../c
   in shape that differ in entrenchment as they differ in answerability
   would support it.
 - Cases in which authority gained the controls and stayed answerable, or
-  did not, bear on whether conversion brings the loss (QUESTION-614).
+  did not, bear on whether conversion brings the loss ([QUESTION-614](../questions.d/QUESTION-614.md)).

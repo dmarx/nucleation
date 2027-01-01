@@ -84,7 +84,7 @@ summary: >-
   processes from which it derives" (A55 §2 of the exchange "Contemporary
   Advertising Ecosystem"), read as [CLAIM-1943](../claims.d/CLAIM-1943.md)'s
   "Gap filled" section reads it, as effective and maintained answerability
-  (TERM-126) to the evaluators. Those processes are the evaluations of the
+  ([TERM-126](../terms.d/TERM-126.md)) to the evaluators. Those processes are the evaluations of the
   cycle's members.
 - **Institutional health including justice** (A6 §5 of the exchange
   "Academic Research on Prisons"): "substantive adequacy", "relational
