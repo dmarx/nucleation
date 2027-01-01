@@ -1,5 +1,8 @@
 ---
+number: 2707
 status: Proposed
+formerly:
+- THEORY-tmpbvrr1
 status_note: >-
   The principle the argument needs, that classifying acts on the world only
   through ordinary causes, is accepted "tentatively" in the paper and defended
@@ -23,22 +26,22 @@ promote_when: >-
   a worked social kind whose looping was modelled and whose generalizations
   held.
 source:
-- LIT-tmpf8hse
+- LIT-4367
 tags:
 - social-ontology
 - philosophy-of-science
 date: '2026-12-31'
 summary: >-
-  Boyd (1991), read in [NOTE-tmpqg5m6](../notes.d/NOTE-tmpqg5m6.md). It separates two questions that looping runs
+  Boyd (1991), read in [NOTE-2608](../notes.d/NOTE-2608.md). It separates two questions that looping runs
   together: whether the kind is real, which looping leaves open, and whether
   we can know it, where Boyd mostly shifts the burden of proof.
 ---
 
-# THEORY-tmpbvrr1: A classification that changes the people classified can still name a real kind
+# THEORY-2707: A classification that changes the people classified can still name a real kind
 
 ## Source
 
-Boyd (1991), [LIT-tmpf8hse](../literature.d/LIT-tmpf8hse.md), pp. 143–147, read in [NOTE-tmpqg5m6](../notes.d/NOTE-tmpqg5m6.md).
+Boyd (1991), [LIT-4367](../literature.d/LIT-4367.md), pp. 143–147, read in [NOTE-2608](../notes.d/NOTE-2608.md).
 
 ## What was actually shown
 

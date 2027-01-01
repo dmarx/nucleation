@@ -86,7 +86,7 @@ wouldn't collapse them into one principle yet":
   only where the consenting party possesses the relevant authority to
   confer, and where the conditions of consent preserve its legitimating
   significance.**" [CASE-128](../cases.d/CASE-128.md) is A's example.
-- **B. Justifiability ([TERM-tmp2tz2w](../terms.d/TERM-tmp2tz2w.md)) to those affected**, after Scanlon's contractualism:
+- **B. Justifiability ([TERM-273](../terms.d/TERM-273.md)) to those affected**, after Scanlon's contractualism:
   principles that those subject to them could not reasonably reject.
   Applied to the litigation case ([CLAIM-748](../claims.d/CLAIM-748.md)), a rule permitting
   litigants to impose unnecessary costs when profitable is rejectable; a

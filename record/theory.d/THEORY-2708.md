@@ -1,8 +1,11 @@
 ---
+number: 2708
 status: Proposed
+formerly:
+- THEORY-tmpg7ch5
 status_note: >-
   A framework argued by analogy, with an illustration and no test. Its third
-  premise departs from the account of kinds it is built on ([NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md)).
+  premise departs from the account of kinds it is built on ([NOTE-2607](../notes.d/NOTE-2607.md)).
 title: 'Diagnoses are laid over fuzzy clusters of mental health properties, not discovered in them'
 short_label: "Diagnoses superimposed"
 statement: >-
@@ -22,25 +25,25 @@ promote_when: >-
   continuum or separate groups, and in which schemes drawn for different
   purposes each do better at their own.
 source:
-- LIT-tmpeb2cm
+- LIT-4366
 tags:
 - psychopathology-and-treatment
 - philosophy-of-science
 - psychometrics
 date: '2026-12-31'
 summary: >-
-  Fried (2026), read in [NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md). It explains heterogeneity, comorbidity and
+  Fried (2026), read in [NOTE-2607](../notes.d/NOTE-2607.md). It explains heterogeneity, comorbidity and
   modest reliability as what fuzzy clusters would produce, though rival
   accounts expect them too. The sharp edge is "not discovered": Boyd, whose
   idea it uses, held that what defines such a cluster is found out.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmp50nkp — Proposed and Deferred; the account of kinds it departs from, and an unread neighbour -->
+<!-- pattern-ok-file: retired-citations THEORY-2706 — Proposed and Deferred; the account of kinds it departs from, and an unread neighbour -->
 
-# THEORY-tmpg7ch5: Diagnoses are laid over fuzzy clusters of mental health properties, not discovered in them
+# THEORY-2708: Diagnoses are laid over fuzzy clusters of mental health properties, not discovered in them
 
 ## Source
 
-Fried (2026), [LIT-tmpeb2cm](../literature.d/LIT-tmpeb2cm.md), read in [NOTE-tmpivi2z](../notes.d/NOTE-tmpivi2z.md).
+Fried (2026), [LIT-4366](../literature.d/LIT-4366.md), read in [NOTE-2607](../notes.d/NOTE-2607.md).
 
 ## What was actually shown
 
@@ -62,7 +65,7 @@ Fried (2026), [LIT-tmpeb2cm](../literature.d/LIT-tmpeb2cm.md), read in [NOTE-tmp
 
 ## Connections
 
-- **[THEORY-tmp50nkp](THEORY-tmp50nkp.md)**, Boyd's account of kinds, would accept several classifications and
+- **[THEORY-2706](THEORY-2706.md)**, Boyd's account of kinds, would accept several classifications and
   add a constraint: each is real only so far as it tracks causes.
-- **[LIT-tmpfiah4](../literature.d/LIT-tmpfiah4.md)** made the same application earlier. By its abstract it called
+- **[LIT-4368](../literature.d/LIT-4368.md)** made the same application earlier. By its abstract it called
   disorders "objectively grounded features" of causal structure. It is unread.

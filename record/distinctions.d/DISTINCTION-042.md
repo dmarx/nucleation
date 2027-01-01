@@ -1,9 +1,12 @@
 ---
+number: 42
 status: Active
+formerly:
+- DISTINCTION-tmpvn7ow
 title: 'An act''s justifiability is not its agent''s answerability for it'
 short_label: "Justifiable vs answerable"
 between:
-- TERM-tmp2tz2w
+- TERM-273
 - TERM-126
 rests_on:
 - CLAIM-739
@@ -45,11 +48,11 @@ summary: >-
   The wording is the assistant's (Claude, in this session).
 ---
 
-# DISTINCTION-tmpvn7ow: An act's justifiability is not its agent's answerability for it
+# DISTINCTION-042: An act's justifiability is not its agent's answerability for it
 
 ## The sides
 
-- **Justifiability** ([TERM-tmp2tz2w](../terms.d/TERM-tmp2tz2w.md)): adequate reasons support the act, under
+- **Justifiability** ([TERM-273](../terms.d/TERM-273.md)): adequate reasons support the act, under
   a declared standard.
 - **Answerability** ([TERM-126](../terms.d/TERM-126.md)): the agent owes a party an account, reasons,
   responsiveness, an opportunity to contest, or judgment and redress.

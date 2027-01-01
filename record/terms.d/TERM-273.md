@@ -1,5 +1,8 @@
 ---
+number: 273
 status: Active
+formerly:
+- TERM-tmp2tz2w
 title: 'justifiability'
 short_label: "Justifiability"
 statement: >-
@@ -26,7 +29,7 @@ summary: >-
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1974 — Proposed; Shoemaker's account, cited for a neighbouring sense -->
 
-# TERM-tmp2tz2w: justifiability
+# TERM-273: justifiability
 
 ## Definition
 
@@ -82,4 +85,4 @@ belongs to what was done or proposed, not to who did it.
 ## Distinctions
 
 - From answerability ([TERM-126](TERM-126.md)), the relation of owing an answer:
-  [DISTINCTION-tmpvn7ow](../distinctions.d/DISTINCTION-tmpvn7ow.md).
+  [DISTINCTION-042](../distinctions.d/DISTINCTION-042.md).

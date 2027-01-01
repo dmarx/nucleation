@@ -1,5 +1,8 @@
 ---
+number: 2706
 status: Proposed
+formerly:
+- THEORY-tmp50nkp
 status_note: >-
   Read in Boyd's own words only. The objections the record knows, reported in
   [LIT-244](../literature.d/LIT-244.md), have not been read first-hand.
@@ -21,15 +24,15 @@ promote_when: >-
   classifications also succeed by deferring to the world (Lemeire 2018 is the
   one the record knows of), finding that the condition on causes answers it.
 source:
-- LIT-tmphfq4x
-- LIT-tmpf8hse
+- LIT-4369
+- LIT-4367
 tags:
 - philosophy-of-science
 - metaphysics
 - philosophy-of-biology
 date: '2026-12-31'
 summary: >-
-  Boyd's accommodation thesis, read in [NOTE-tmpwfl5l](../notes.d/NOTE-tmpwfl5l.md) and [NOTE-tmpqg5m6](../notes.d/NOTE-tmpqg5m6.md), and the reason
+  Boyd's accommodation thesis, read in [NOTE-2609](../notes.d/NOTE-2609.md) and [NOTE-2608](../notes.d/NOTE-2608.md), and the reason
   homeostatic property clusters count as natural kinds. It lets several classifications of
   the same things all be real. It does not let every classification be real: a
   choice between two is arbitrary only when neither tracks the causes better.
@@ -38,12 +41,12 @@ bears_on:
 ---
 <!-- pattern-ok-file: retired-citations THEORY-273 — Proposed; the neighbouring account it presses on -->
 
-# THEORY-tmp50nkp: A kind is real by how far using it fits our inferences to causes
+# THEORY-2706: A kind is real by how far using it fits our inferences to causes
 
 ## Source
 
-Boyd (1999), [LIT-tmphfq4x](../literature.d/LIT-tmphfq4x.md), read in [NOTE-tmpwfl5l](../notes.d/NOTE-tmpwfl5l.md), with the shorter argument of Boyd (1991),
-[LIT-tmpf8hse](../literature.d/LIT-tmpf8hse.md), read in [NOTE-tmpqg5m6](../notes.d/NOTE-tmpqg5m6.md).
+Boyd (1999), [LIT-4369](../literature.d/LIT-4369.md), read in [NOTE-2609](../notes.d/NOTE-2609.md), with the shorter argument of Boyd (1991),
+[LIT-4367](../literature.d/LIT-4367.md), read in [NOTE-2608](../notes.d/NOTE-2608.md).
 
 ## What was actually shown
 
@@ -70,4 +73,4 @@ Boyd (1999), [LIT-tmphfq4x](../literature.d/LIT-tmphfq4x.md), read in [NOTE-tmpw
 
 - **[THEORY-273](THEORY-273.md)** holds that inductive and explanatory usefulness does not
   suffice for a natural kind. Boyd's condition on causes may be the further
-  clause that account asks for, or may be a denial of it. [NOTE-tmpwfl5l](../notes.d/NOTE-tmpwfl5l.md) sets out both.
+  clause that account asks for, or may be a denial of it. [NOTE-2609](../notes.d/NOTE-2609.md) sets out both.
