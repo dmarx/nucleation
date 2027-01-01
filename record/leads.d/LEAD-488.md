@@ -7,6 +7,11 @@ title: 'Read Weaver and Lerman, Campbell, Fox and Berk for whether coercion lowe
 short_label: "Read prison and politics"
 version: 3
 history:
+- version: 2
+  date: '2026-12-22'
+  note: >-
+    metadata; `blocked_on` names the owner's ruling this lead's notes
+    leave open (the owner-waits study)
 - version: 3
   date: '2027-01-01'
   note: >-
@@ -14,11 +19,6 @@ history:
     in the constituents' capacity to contest. The blocker and the last two
     outcomes follow: capacity and control are two ways answerability is
     lost, not two criteria.
-- version: 2
-  date: '2026-12-22'
-  note: >-
-    metadata; `blocked_on` names the owner's ruling this lead's notes
-    leave open (the owner-waits study)
 stage: specified
 delegation: human
 blocked_on:
