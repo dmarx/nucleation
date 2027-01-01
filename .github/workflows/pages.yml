@@ -28,6 +28,9 @@
 # published site says which mantle built it (`build.mantle` in its
 # data/manifest.json), and the gate compares that with mantle's main, so a
 # change there is published by the next run too.
+# A manual run can build with mantle's `dev` instead, to try on the live site
+# what has not reached its `main`. It lasts until the next scheduled run that
+# finds it two hours old, which builds the default branch with `main` again.
 # The action exports the record with the luria named in its `luria` input,
 # the same pin the Docs workflow runs, rather than mantle's own. The site's
 # title is views.yaml `title`, which `luria upgrade publication` moved
@@ -44,6 +47,12 @@ on:
   schedule:
     - cron: '23 */2 * * *'
   workflow_dispatch:
+    inputs:
+      mantle:
+        description: The branch of dmarx/mantle to build with
+        type: choice
+        options: [main, dev]
+        default: main
 
 permissions:
   contents: read
@@ -119,8 +128,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      # An action's version can't be an expression, so there is a step for each.
       - id: mantle
+        if: inputs.mantle != 'dev'
         uses: dmarx/mantle@main
+        with:
+          luria: luria
+      - id: mantle-dev
+        if: inputs.mantle == 'dev'
+        uses: dmarx/mantle@dev
         with:
           luria: luria
       # Kept for agents that can't reach the site (QUERYING.md). `prune`
@@ -129,7 +145,7 @@ jobs:
       - id: upload
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ steps.mantle.outputs.path }}
+          path: ${{ steps.mantle.outputs.path || steps.mantle-dev.outputs.path }}
           retention-days: 30
 
   # Separate from the build because it is the only job that needs to write.
