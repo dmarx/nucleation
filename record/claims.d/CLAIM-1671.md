@@ -67,7 +67,7 @@ The owner, U2 of the exchange "Philosophical Discourse on Care Transfer"
 > maintained.
 
 Three things are the owner's here: the object of inquiry, a duty toward
-justifiability (TERM-tmp2tz2w); the case ([CASE-446](../cases.d/CASE-446.md)), chosen low-risk so that the
+justifiability ([TERM-tmp2tz2w](../terms.d/TERM-tmp2tz2w.md)); the case ([CASE-446](../cases.d/CASE-446.md)), chosen low-risk so that the
 usual grounds of risk and consent do not carry the duty; and its two
 directions, to the successor and to the beneficiary. The owner's "risk of
 inadvertently discontinuing a justified intervention" names the failure that A4 §1 and

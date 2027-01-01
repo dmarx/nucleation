@@ -48,9 +48,9 @@ summary: >-
 
 ## The sides
 
-- **Justifiability** (TERM-tmp2tz2w): adequate reasons support the act, under
+- **Justifiability** ([TERM-tmp2tz2w](../terms.d/TERM-tmp2tz2w.md)): adequate reasons support the act, under
   a declared standard.
-- **Answerability** (TERM-126): the agent owes a party an account, reasons,
+- **Answerability** ([TERM-126](../terms.d/TERM-126.md)): the agent owes a party an account, reasons,
   responsiveness, an opportunity to contest, or judgment and redress.
 
 ## Telling them apart
@@ -60,7 +60,7 @@ may ask for them. An agent can answer fully for an act and show, in doing so,
 that it was not justifiable. That is part of what an answer is for, so running
 the two together would make every answer a defence.
 
-A7's engineer, whom TERM-217 quotes, shows the two holding together: "Their
+A7's engineer, whom [TERM-217](../terms.d/TERM-217.md) quotes, shows the two holding together: "Their
 decision was justifiable. They were answerable for it." What the engineer
 lacked was a third thing, keeping the reasons available.
 
