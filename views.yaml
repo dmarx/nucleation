@@ -71,6 +71,12 @@ home: {page: home}
 # is the kind of document.
 search:
   filters: [scheme, status, tags, line, warrant]
+  # A reader can talk to the record, at #/talk (mantle's ADR-037): a small
+  # language model in their own browser searches it and answers with
+  # citations. These fields hold an entry's short account, and are read as its
+  # first passages. The model's weights (1.4 or 1.6 GB) come from
+  # huggingface.co, and only once a reader sends a message.
+  talk: {fields: [statement, summary]}
 # The text a link to a document shows when the pointer rests on it,
 # wherever prose links a code (mantle's ADR-027): a format over the
 # document's fields. A scheme may give its own under `schemes`.
