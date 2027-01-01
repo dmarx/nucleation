@@ -37,6 +37,12 @@ belongs to what was done or proposed, not to who did it.
 - **The standard is declared**, because what counts as adequate depends on it.
   It says which reasons count, how strong they must be, and whether they are
   judged by the facts or by what the agent could have known.
+- **The standard itself can be a bad one.** That reasons are adequate by a
+  standard is one question, and whether the standard is the right one is
+  another. An authority that sets the standard its acts are judged by can make
+  them justifiable by it and settle nothing about whether they should be.
+  Keeping the authority to define success apart from the authority to pursue it
+  is CLAIM-1334's safeguard.
 - **The reasons need not have been given.** An act can be justifiable when no
   one has stated its justification, and when no one still can.
 
@@ -52,12 +58,16 @@ belongs to what was done or proposed, not to who did it.
 - **Justifiability to those affected**, after Scanlon ([QUESTION-485](../questions.d/QUESTION-485.md),
   [QUESTION-484](../questions.d/QUESTION-484.md)). This is the term under one standard: principles that those
   subject to them could not reasonably reject. Its bearer is a principle, and
-  it is relative to the people it must be justified to.
+  it is relative to the people it must be justified to. Whether the record's
+  account only adds to that one, or answers it with an account of how
+  justifiability is organized, is QUESTION-483.
 
 ## What it is not
 
-- **Not a justification.** That is the giving of the reasons, A7's "actual
-  justification".
+- **Not the act of justifying.** That is giving the reasons, A7's "actual
+  justification". The record also uses "justification" for the reasons
+  themselves, which can be kept, passed on or lost (CLAIM-1671). An act is
+  justifiable when there is an adequate justification for it in that sense.
 - **Not legitimacy or jurisdiction.** That an act is justifiable does not show
   that its author was entitled to decide it ([CLAIM-737](../claims.d/CLAIM-737.md), [CLAIM-746](../claims.d/CLAIM-746.md)).
 - **Not the lack of objection.** People can be silent for want of a channel or
