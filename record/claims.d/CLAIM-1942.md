@@ -7,16 +7,17 @@ title: 'A healthy endorsement cycle can sustain injustice toward those outside i
 short_label: "Endorsed yet unjust"
 statement: >-
   An endorsement cycle's health and the justice of what it sustains vary
-  independently: a cycle can be healthy among its members while unjust
-  toward outsiders, as a cartel can keep transparent internal
-  relationships, reliable evaluations and productive cooperation while
-  excluding or burdening others, and someone can hold justified claims
+  independently: a cycle can be healthy while unjust toward
+  people outside it, as a cartel can keep transparent internal
+  relationships, reliable evaluations and productive cooperation, and stay
+  answerable to everyone with justified standing in its evaluations, while
+  burdening others to whom it owes something on other grounds, and someone can hold justified claims
   against an organization without receiving any endorsement from it; so
   crossing self-correcting with self-entrenching conferral and adequate
   with inadequate relationships gives four regimes, justice-reproducing
   cooperation, transformable injustice, fragile justice and self-
   reproducing injustice
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-07'
@@ -24,13 +25,21 @@ history:
     Its premise CLAIM-1604 was promoted by the owner on 2026-12-07, so
     under ADR-179, now adopted, the filer files it Active. Status
     Proposed → Active.
+- version: 3
+  date: '2027-01-01'
+  note: >-
+    The cartel was "healthy among its members". CLAIM-1943 now asks for
+    answerability to those with justified standing in the evaluations, which
+    members alone do not settle, so the example and the second defeater say
+    that, and the burden falls on people owed something on other grounds.
 role: thesis
 warrant: interpretive
 defeated_if: >-
   An argument that the health of an endorsement cycle, as answerability of
   its authority, entails the adequacy of the cycle's relationships to
-  outsiders; or a showing that no cycle answerable among its members can
-  systematically burden outsiders.
+  outsiders; or a showing that no cycle answerable to all
+  those with justified standing in its evaluations can systematically
+  burden people who have none.
 tags:
 - ethics
 - society-and-governance
@@ -133,3 +142,22 @@ Two things in it bear on this claim. Both are the assistant's reading
 
 No change to this claim's statement, status or relations is proposed. The
 note records that A6 uses the word differently.
+
+## Note of 2027-01-01: the cartel's members are not the test
+
+[CLAIM-1943](CLAIM-1943.md) now makes health answerability to those with justified standing in
+the evaluations an authority derives from, excluded or not. So being
+answerable to its members does not show a cartel healthy. If it shuts out a
+rival whose evaluation had a justified claim to count, its health is already
+in doubt.
+
+The example this claim needs is narrower: a cartel answerable to everyone with
+that standing, and unjust to people whose claim on it comes from elsewhere. Say
+it fixes prices. Those who pay them are wronged by the burden, whether or not
+they have any part in its members' evaluations of each other. The example does
+not assume that everyone affected lacks evaluative standing, or has it. Where
+an affected party does have it, failing them is a failure of health as well as
+of justice.
+
+The prices are a constructed example. The wording is the assistant's (Claude,
+in this session), on the owner's review.

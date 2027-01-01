@@ -6,24 +6,47 @@ formerly:
 title: 'An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show'
 short_label: "Authority must answer"
 statement: >-
-  Recursive conferral can produce two regimes, one in which authority
-  helps reproduce the conditions of its own warranted evaluation and one
-  in which it acquires control over them, and both can yield capable,
-  cohesive organizations; what tells them apart is whether accumulated
-  authority stays answerable to the evaluations it derives from, so that
-  it can become durable without becoming sovereign over the conditions of
-  its own renewal, and not the shape of the network, since reciprocal
-  endorsement, concentrated expertise and durable authority may each be
-  justified
-version: 1
+  Recursive conferral can produce two regimes, one in which accumulated
+  authority stays effectively answerable, as it grows, to those with
+  standing in the evaluative processes it derives from, and one in which
+  that answerability is lost or eroded, and both can yield capable,
+  cohesive organizations; neither the shape of the network nor the
+  authority's gaining control over aspects of its own evaluation is enough
+  by itself to tell them apart, since reciprocal endorsement, concentrated
+  expertise, durable authority and some such control may each be
+  justified; a healthy cycle lets authority become durable without becoming
+  sovereign over the conditions of its own renewal
+version: 2
+history:
+- version: 2
+  date: '2027-01-01'
+  note: >-
+    On the owner's question whether its "answerable" needed a term of its
+    own: it is TERM-126's, in the effective and maintained dimensions.
+    The term was missed when the claim was filed. "Gap filled"
+    had read the word as the absence of three controls; they are now signs
+    of warrant conversion and ways answerability can be lost, not what it
+    is. The defeaters, which tested the three controls and sustained
+    performance, now test effective answerability and correction.
+    The statement follows, in wording worked out with an outside reviewer
+    (ChatGPT) whose review the owner shared. It had described the regimes as
+    "one in which authority helps reproduce the conditions of its own
+    warranted evaluation and one in which it acquires control over them",
+    told apart by "whether accumulated authority stays answerable to the
+    evaluations it derives from"; an authority can gain some such control
+    and stay answerable.
 role: thesis
 warrant: interpretive
 defeated_if: >-
-  A body of cases in which cycles alike in the three powers (who controls
-  the scoring rule, the entry of rival evaluators and the adjudication of
-  challenges) differ systematically in entrenchment or capture by their
-  network shape alone; or a cycle whose authority controls all three and
-  yet keeps tracking independently assessed merit over a long run.
+  A body of cases in which cycles alike in how effectively their authority
+  answers to those with standing in the evaluations it derives from, judged by whether warranted
+  challenges to it can get a consequential assessment, differ
+  systematically in entrenchment or capture by their network shape alone,
+  or by the authority's control over its own evaluation alone;
+  or cycles whose authority has lost that answerability and is yet
+  corrected, when changed conditions call its warrant into question, as
+  readily as in cycles that kept it. Good performance while nothing
+  calls the warrant into question does not count.
 tags:
 - society-and-governance
 - network-science
@@ -43,6 +66,7 @@ complements:
 - CLAIM-1933
 - CLAIM-1903
 uses:
+- TERM-126
 - TERM-260
 summary: >-
   A49 and A55 §2 of the exchange "Contemporary Advertising Ecosystem"
@@ -52,11 +76,18 @@ summary: >-
   inferred from network topology alone". It takes the question [SYNTHESIS-050](../syntheses.d/SYNTHESIS-050.md)
   leaves open, what standard tells capture from merited trust, and answers
   with answerability rather than with a property of the grant graph. The
-  wording is A's (ChatGPT, at A49 and A55 of the exchange "Contemporary
-  Advertising Ecosystem"). Filed Active under [ADR-179](../decisions.d/ADR-179.md): the filer holds
+  original proposition is A's (ChatGPT, at A49 and A55 of the exchange
+  "Contemporary Advertising Ecosystem"): the two regimes, answerability as
+  what tells them apart, topology as what cannot, and the closing sentence.
+  The statement's present wording, of 2027-01-01, is the assistant's (Claude),
+  worked out with a reviewer (ChatGPT) whose comments the owner shared:
+  *effective* answerability kept as authority grows, the party as those with
+  standing in the evaluations, and control over evaluation as not enough by
+  itself. Filed Active under [ADR-179](../decisions.d/ADR-179.md): the filer holds
   it; the owner may demote it.
 ---
 <!-- pattern-ok-file: retired-citations SYNTHESIS-050, CLAIM-1933, CLAIM-1903 — Proposed; the model and the delegation claims -->
+<!-- pattern-ok-file: retired-citations TERM-066, TERM-124, TERM-261, TERM-262, CASE-488 — Proposed; the accounts the three controls point to, and the case of dependence -->
 <!-- pattern-ok-file: retired-citations TERM-248 — Proposed; the term whose body names the divergence the note of 2026-12-08 cites -->
 
 # CLAIM-1943: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show
@@ -93,11 +124,46 @@ permeability and correctability. They are listed, with a question each, not desi
 
 ## Gap filled
 
-"Answerable" is not specified in A49 or A55. The record's own operationalization is [CLAIM-1933](CLAIM-1933.md)'s
-three powers: authority stays answerable while it does not control the rules by which it is scored, the entry
-of rival evaluators, or the adjudication of challenges against it. A55 §8 names the same three ("the curators
-must not acquire authority over the conditions of their own evaluation, the admission of competitors or the
-legitimacy of challenges against them"). The claim is read with that specification; the filer's, not A's.
+"Answerable" is not specified in A49 or A55. It is read here as answerability in [TERM-126](../terms.d/TERM-126.md)'s *effective* and
+*maintained* dimensions: whether challenges to the authority can become consequential, and whether that stays so
+as the authority accumulates. The actor is the accumulated authority. The party is those with standing in the
+evaluative processes it derives from, which is why a cycle can be healthy and still unjust to people outside it
+([CLAIM-1942](CLAIM-1942.md)): being affected by an authority is not by itself standing in its evaluation. Whether the authority also *owes* them an answer, the term's normative dimension, the
+claim does not say. The reading is the filer's, not A's.
+
+**Standing, not present membership.** If the party were whoever the authority still lets evaluate it, expelling its
+critics would make it look more answerable. So "standing" here is not operational standing ([TERM-174](../terms.d/TERM-174.md)), the
+eligibility an arrangement grants and can withdraw, but the justified claim to take part ([TERM-210](../terms.d/TERM-210.md)), which
+exclusion does not end. Who has it in a given process, and on what ground, the claim leaves open.
+
+**How it is lost.** The record's design rule for delegated influence names three controls a curator should not
+gain ([CLAIM-1933](CLAIM-1933.md)), and A55 §8 names nearly the same three: "the curators must not acquire authority over the
+conditions of their own evaluation, the admission of competitors or the legitimacy of challenges against them".
+Each is a way an authority can empty its answerability, and each has a fuller account elsewhere:
+
+- **the rules by which it is scored**: interpretive capture ([TERM-066](../terms.d/TERM-066.md)), an evaluation driven by the party
+  evaluated;
+- **the entry of rival evaluators**: how independent of the authority its evaluators must be is open
+  ([QUESTION-482](../questions.d/QUESTION-482.md));
+- **the adjudication of challenges against it**: authority over a decision does not carry authority over its
+  challenge ([CLAIM-727](CLAIM-727.md)), and protected contestability ([TERM-130](../terms.d/TERM-130.md)) is what is lost.
+
+**The controls are not what answerability is.** An authority can hold one and stay answerable: [CLAIM-727](CLAIM-727.md) says such
+control "needs its own justification" and may be legitimately delegated, as when an institution administers its
+own ordinary complaints procedure under review. Held without answering for it, the same control is domination
+([TERM-124](../terms.d/TERM-124.md)). And an authority can hold none of the three while challenges to it come to nothing, because those
+entitled to challenge can no longer do so (the notes below), or depend on it too much to act on what they find
+(the route [CASE-488](../cases.d/CASE-488.md) shows, as A reports it, with no evaluation biased).
+So whether the authority is answerable is judged by whether a warranted challenge can still get a consequential
+assessment, in [TERM-130](../terms.d/TERM-130.md)'s sense, which is not a guarantee of success. Challenges that succeed are evidence of that
+capability, not its measure: an answerable authority rightly rejects an unwarranted challenge, and an
+unanswerable one may concede a point to quiet opposition.
+
+**What the controls show.** Together they mark an authority that has come to bear on how it is itself judged.
+That is warrant conversion ([TERM-262](../terms.d/TERM-262.md)), or in [CLAIM-1982](CLAIM-1982.md)'s terms the gaining of constitutional authority, and it
+is a separate question from answerability. Recursive misalignment ([TERM-261](../terms.d/TERM-261.md)) is conversion with answerability
+failing to keep up, and whether conversion brings that failure is open ([QUESTION-614](../questions.d/QUESTION-614.md)). Reading "answerable" as
+the absence of the controls would settle that question by definition.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4
 
@@ -152,3 +218,19 @@ it: voice is the constituents' capability, teeth the authority's
 answerability, and the feedback runs only when both are present. It is a
 healthy positive feedback as A4 §IV's Social Security is, and the
 evidence is Fox's as A reports it, unverified until read.
+
+## Note of 2027-01-01: the capability criterion, once "answerable" is [TERM-126](../terms.d/TERM-126.md)'s
+
+The note of 2026-12-08 set the constituents' capacity to contest beside answerability as a second criterion,
+because "Gap filled" then read answerability as the absence of the three controls. Read as effective
+answerability, it already takes in that capacity: a challenge comes to nothing if the authority controls the
+process, and equally if no one can mount it. [CLAIM-732](CLAIM-732.md)'s stages of an effective objection show both, since
+formulating an objection and sustaining it are the objector's, and an authorized channel the institution's. So
+the two are better read as two ways one thing is lost than as two criteria.
+
+That settles the choice the earlier note left to the owner: the statement as revised the same day asks for
+effective answerability, which covers capacity without a second criterion. [LEAD-488](../leads.d/LEAD-488.md) still asks whether capacity
+and the three controls come apart in practice. What that would show changes: answerability lost by one route and
+not the other, no longer two criteria of health diverging.
+
+The wording is the assistant's (Claude, in this session), on the owner's question whether [TERM-126](../terms.d/TERM-126.md) had been missed.

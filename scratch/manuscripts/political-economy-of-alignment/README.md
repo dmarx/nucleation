@@ -284,3 +284,24 @@ Looks wrong on the record, found by this check:
 - **CLAIM-1910** (the viewer's standing as a claim) and **CLAIM-1915** (the
   publisher's loss under delegation), both from this exchange, are not
   members of this work although §§18.5 and 23.2 now lean on them.
+
+## Open item, 2027-01-01: CLAIM-1943 no longer defines "answerable" by the three controls
+
+CLAIM-1943 now reads "answerable" as effective answerability (TERM-126): whether
+a warranted challenge can still get a consequential assessment. The three
+controls it used (the scoring rule, rivals' entry, adjudication of challenges)
+are signs of warrant conversion (TERM-262), and its statement and defeaters have
+changed, so quotations of the old ones no longer match the record.
+
+Part 7 carries the old reading whole: §22.2 defines answerability by the three
+powers and applies them to curators, later passages quote DISTINCTION-040's old
+test and CLAIM-1987's contrast of control with capacity, and the old defeaters
+may be quoted. Part 8's joins J15 and J18 repeat it. This needs the argument
+revised, not a citation swapped.
+
+Part 7 (§23.1) and join J18 also quote CLAIM-1942 and DISTINCTION-040 as they
+stood, with a cartel or curator pool "healthy among its members". Both now ask
+for answerability to everyone with justified standing in the evaluations, which
+a pool that shuts out rival curators may fail.
+
+The arguments affected await revision; do not read them as reconciled.

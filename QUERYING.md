@@ -34,6 +34,12 @@ npx -y -p github:dmarx/mantle mantle-mcp --source https://dmarx.github.io/nuclea
 in that entry's own file. A registered server can still fail to reach its
 source, so a listed tool proves nothing.
 
+**A session opened above this checkout doesn't get the registration.** A
+cloud session with several repositories starts in their parent folder, which
+has no `.mcp.json`, so the server's tools are absent and nothing says so.
+`CLAUDE.md` and the skills load all the same. If no `nucleation` tools are
+listed, use the shell command below from the start, before any grep.
+
 **No registration, but a shell?** The server takes one request per line:
 
 ```sh
@@ -43,6 +49,8 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"links","ar
 
 The tools are `search`, `show`, `links`, `list`, `terms` and `graph`;
 `{"jsonrpc":"2.0","id":1,"method":"tools/list"}` gives their arguments.
+`search` names its engines `blink8m` (by meaning) and `bm25` (by keyword); run
+both.
 
 ## 2. If the site can't be reached: download the build
 

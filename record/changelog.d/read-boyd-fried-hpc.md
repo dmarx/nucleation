@@ -1,0 +1,5 @@
+### Added
+
+- Richard Boyd in his own words. Two papers on homeostatic property clusters, [LIT-tmpf8hse](record/literature.d/LIT-tmpf8hse.md) and [LIT-tmphfq4x](record/literature.d/LIT-tmphfq4x.md), are read ([NOTE-tmpqg5m6](record/notes.d/NOTE-tmpqg5m6.md), [NOTE-tmpwfl5l](record/notes.d/NOTE-tmpwfl5l.md)), with two accounts drawn from them: what makes a kind real ([THEORY-tmp50nkp](record/theory.d/THEORY-tmp50nkp.md)), and why a classification that changes people can still name a real kind ([THEORY-tmpbvrr1](record/theory.d/THEORY-tmpbvrr1.md)).
+- A reading of Fried's 2026 review of mental disorders as homeostatic property clusters, [LIT-tmpeb2cm](record/literature.d/LIT-tmpeb2cm.md): [NOTE-tmpivi2z](record/notes.d/NOTE-tmpivi2z.md), and its account [THEORY-tmpg7ch5](record/theory.d/THEORY-tmpg7ch5.md). The note says where the review departs from Boyd.
+- [LIT-tmpfiah4](record/literature.d/LIT-tmpfiah4.md), Kendler, Zachar and Craver's earlier use of the same idea in psychiatry, registered and unread.
