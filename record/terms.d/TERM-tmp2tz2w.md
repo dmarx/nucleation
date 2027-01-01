@@ -42,7 +42,7 @@ belongs to what was done or proposed, not to who did it.
   another. An authority that sets the standard its acts are judged by can make
   them justifiable by it and settle nothing about whether they should be.
   Keeping the authority to define success apart from the authority to pursue it
-  is CLAIM-1334's safeguard.
+  is [CLAIM-1334](../claims.d/CLAIM-1334.md)'s safeguard.
 - **The reasons need not have been given.** An act can be justifiable when no
   one has stated its justification, and when no one still can.
 
@@ -60,13 +60,13 @@ belongs to what was done or proposed, not to who did it.
   subject to them could not reasonably reject. Its bearer is a principle, and
   it is relative to the people it must be justified to. Whether the record's
   account only adds to that one, or answers it with an account of how
-  justifiability is organized, is QUESTION-483.
+  justifiability is organized, is [QUESTION-483](../questions.d/QUESTION-483.md).
 
 ## What it is not
 
 - **Not the act of justifying.** That is giving the reasons, A7's "actual
   justification". The record also uses "justification" for the reasons
-  themselves, which can be kept, passed on or lost (CLAIM-1671). An act is
+  themselves, which can be kept, passed on or lost ([CLAIM-1671](../claims.d/CLAIM-1671.md)). An act is
   justifiable when there is an adequate justification for it in that sense.
 - **Not legitimacy or jurisdiction.** That an act is justifiable does not show
   that its author was entitled to decide it ([CLAIM-737](../claims.d/CLAIM-737.md), [CLAIM-746](../claims.d/CLAIM-746.md)).
