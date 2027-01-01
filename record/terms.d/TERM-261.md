@@ -208,7 +208,7 @@ The choices behind version 2, each with its alternatives, are in
 
 ## Note of 2027-01-01: answerable to whom, and lost against what
 
-This term's lag and CLAIM-1943's criterion are both effective answerability (TERM-126), and they differ twice.
+This term's lag and [CLAIM-1943](../claims.d/CLAIM-1943.md)'s criterion are both effective answerability ([TERM-126](TERM-126.md)), and they differ twice.
 
 **The party.** Here it is answerability to "those whose purposes
 warrant" the authority; in [CLAIM-1943](../claims.d/CLAIM-1943.md) it is to those with justified standing in the evaluations the authority derives from.
@@ -218,11 +218,11 @@ answerable to those firms while the consumers it was set up to protect lose any 
 [CLAIM-1943](../claims.d/CLAIM-1943.md)'s cycle, and lagging here. The certifier is a constructed
 example.
 
-**The measure.** CLAIM-1943 asks whether answerability is kept as authority grows, or is lost or eroded: how much
+**The measure.** [CLAIM-1943](../claims.d/CLAIM-1943.md) asks whether answerability is kept as authority grows, or is lost or eroded: how much
 there is, compared with before. This term asks whether it grows as much as the authority converted: how much there
 is, compared with what it has to govern. So answerability can improve and still lag, as when a regulator gains
 new means to question an agency whose powers over its own renewal have grown faster. That is a lag with no erosion.
-The reverse is possible too: answerability can erode with nothing converted, which is CLAIM-1943's unhealthy regime
+The reverse is possible too: answerability can erode with nothing converted, which is [CLAIM-1943](../claims.d/CLAIM-1943.md)'s unhealthy regime
 and not this term.
 
 The definition is unchanged on both points.

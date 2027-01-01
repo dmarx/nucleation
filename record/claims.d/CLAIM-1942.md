@@ -145,7 +145,7 @@ note records that A6 uses the word differently.
 
 ## Note of 2027-01-01: the cartel's members are not the test
 
-CLAIM-1943 now makes health answerability to those with justified standing in
+[CLAIM-1943](CLAIM-1943.md) now makes health answerability to those with justified standing in
 the evaluations an authority derives from, excluded or not. So being
 answerable to its members does not show a cartel healthy. If it shuts out a
 rival whose evaluation had a justified claim to count, its health is already
