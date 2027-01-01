@@ -106,8 +106,8 @@ three powers: authority stays answerable while it does not control the rules by 
 of rival evaluators, or the adjudication of challenges against it. A55 §8 names the same three ("the curators
 must not acquire authority over the conditions of their own evaluation, the admission of competitors or the
 legitimacy of challenges against them"). The claim is read with that specification; the filer's, not A's.
-That sense is now a term of its own, structural answerability (TERM-tmpdxg5h), and "answerable" in this claim
-means it throughout, not the answer owed to a party that TERM-126 defines.
+That sense is now a term of its own, structural answerability ([TERM-tmpdxg5h](../terms.d/TERM-tmpdxg5h.md)), and "answerable" in this claim
+means it throughout, not the answer owed to a party that [TERM-126](../terms.d/TERM-126.md) defines.
 
 ## Note of 2026-12-08: the exchange "Academic Research on Prisons", A4 §IV, A5 §4.4
 

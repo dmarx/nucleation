@@ -36,8 +36,8 @@ date: '2027-01-01'
 line:
 - rightful-power
 summary: >-
-  CLAIM-1943 uses "answerable" for a position, and the record's term
-  answerability (TERM-126) is a debt. This holds the two apart, so that
+  [CLAIM-1943](../claims.d/CLAIM-1943.md) uses "answerable" for a position, and the record's term
+  answerability ([TERM-126](../terms.d/TERM-126.md)) is a debt. This holds the two apart, so that
   neither is read for the other. The wording is the assistant's (Claude, in
   this session).
 ---
@@ -46,10 +46,10 @@ summary: >-
 
 ## The sides
 
-- **Structural answerability** (TERM-tmpdxg5h): the authority does not
+- **Structural answerability** ([TERM-tmpdxg5h](../terms.d/TERM-tmpdxg5h.md)): the authority does not
   control the rules by which it is scored, the entry of rival evaluators, or
-  the adjudication of challenges against it. CLAIM-1943 is stated in it.
-- **Answerability** (TERM-126): an actor owes a party an account, reasons,
+  the adjudication of challenges against it. [CLAIM-1943](../claims.d/CLAIM-1943.md) is stated in it.
+- **Answerability** ([TERM-126](../terms.d/TERM-126.md)): an actor owes a party an account, reasons,
   responsiveness, an effective opportunity to contest, or judgment and
   redress, under a declared standard.
 
@@ -59,16 +59,16 @@ To find the first, ask who sets the scoring rule, who admits evaluators and
 who decides challenges. To find the second, ask what is owed, to whom, and
 under which standard; no fact about control settles it.
 
-The captured authority is TERM-126's own point about mechanisms, applied
+The captured authority is [TERM-126](../terms.d/TERM-126.md)'s own point about mechanisms, applied
 here: otherwise "an actor could escape answerability merely by preventing
 the creation of an institution capable of holding it accountable." The
-critic applies CLAIM-749, that influence does not by itself ground a duty to
+critic applies [CLAIM-749](../claims.d/CLAIM-749.md), that influence does not by itself ground a duty to
 answer.
 
 ## What it does not say
 
 That the two are unrelated. An authority may owe it to a party to leave the
-three controls alone, and TERM-126's effective and maintained dimensions,
+three controls alone, and [TERM-126](../terms.d/TERM-126.md)'s effective and maintained dimensions,
 whether an owed answer can become consequential and stay so, will usually be
 served by structural answerability. They still concern an answer that is
 owed, which structural answerability does not presuppose.
