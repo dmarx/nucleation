@@ -330,4 +330,9 @@ lists "the three powers that specify answerability" among its joins. Part 5's
 join J6 compares delegation with the "unhealthy regime" of control and needs
 checking against the new one.
 
+Part 3 also quotes CLAIM-1942 and DISTINCTION-040 as they stood, with a cartel
+"healthy among its members" and answerability "among its members". Both now ask
+for answerability to everyone with justified standing in the evaluations, and
+Part 6 repeats the old form.
+
 The arguments affected await revision; do not read them as reconciled.

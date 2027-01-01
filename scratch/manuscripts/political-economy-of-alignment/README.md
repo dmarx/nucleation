@@ -299,4 +299,9 @@ test and CLAIM-1987's contrast of control with capacity, and the old defeaters
 may be quoted. Part 8's joins J15 and J18 repeat it. This needs the argument
 revised, not a citation swapped.
 
+Part 7 (§23.1) and join J18 also quote CLAIM-1942 and DISTINCTION-040 as they
+stood, with a cartel or curator pool "healthy among its members". Both now ask
+for answerability to everyone with justified standing in the evaluations, which
+a pool that shuts out rival curators may fail.
+
 The arguments affected await revision; do not read them as reconciled.
