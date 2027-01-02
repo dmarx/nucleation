@@ -1,4 +1,4 @@
-import { Doc, Markdown, Passage, Table, useRows } from "mantle"
+import { EntryLink, Markdown, Passage, Table, useRows } from "mantle"
 import { Ice } from "./ice/Ice.jsx"
 
 <Ice still="../static/nucleus.webp" alt="Hollow hexagonal ice cups growing one from another, rising at both ends" />
@@ -12,7 +12,7 @@ export const MostLinked = ({ rows }) => [...new Set(rows.map((r) => r.kind))].ma
     <h3>{kind}</h3>
     <Table rows={rows.filter((r) => r.kind === kind)} columns={[
       { header: "rank", value: "place" },
-      { header: "entry", value: (r) => <><Doc code={r.code} />: <Markdown inline>{r.title}</Markdown></> },
+      { header: "entry", value: (r) => <><EntryLink code={r.code} />: <Markdown inline>{r.title}</Markdown></> },
       { header: "status", value: "status" },
       { header: "linked from", value: "linked" },
     ]} />
