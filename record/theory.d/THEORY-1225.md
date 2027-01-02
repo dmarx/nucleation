@@ -21,8 +21,8 @@ history:
   date: '2026-12-24'
   note: >-
     A dated note added: the step from timing to an origin in emancipation is
-    disputed by Bateman and Schickler (THEORY-tmpmutjh, which `rivals` this entry) and
-    defended by the authors (THEORY-tmpkniyg). Status, statement and promote_when
+    disputed by Bateman and Schickler (THEORY-2710, which `rivals` this entry) and
+    defended by the authors (THEORY-2709). Status, statement and promote_when
     unchanged.
 tags:
 - society-and-governance
@@ -54,7 +54,7 @@ summary: >-
   repress black labor and votes and was transmitted locally. The causal reading rests on an untestable exclusion restriction,
   residence stands in for descent, and the transmission evidence is not tied to county slavery.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-tmpmutjh, THEORY-tmpkniyg — Proposed; the two sides of the dispute over this account's timing -->
+<!-- pattern-ok-file: retired-citations THEORY-2710, THEORY-2709 — Proposed; the two sides of the dispute over this account's timing -->
 
 # THEORY-1225: Slavery's legacy shapes white Southern attitudes
 
@@ -80,14 +80,14 @@ This entry depends on the disputed claim. Its statement says that the
 difference appeared after Reconstruction rather than before the war, "which
 supports its origin in the incentives that emancipation gave planters".
 
-- **The challenge.** Bateman and Schickler ([THEORY-tmpmutjh](THEORY-tmpmutjh.md), from [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md); their article,
-  [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), is unread) report that votes on slavery and free Black rights already
+- **The challenge.** Bateman and Schickler ([THEORY-2710](THEORY-2710.md), from [LIT-4370](../literature.d/LIT-4370.md); their article,
+  [LIT-4371](../literature.d/LIT-4371.md), is unread) report that votes on slavery and free Black rights already
   followed slavery's prevalence before the war, and conclude that abolition's
   effect cannot be told from slavery's earlier effects.
-- **The reply.** The authors ([THEORY-tmpkniyg](THEORY-tmpkniyg.md), from [LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md)) grant the correlations, and
+- **The reply.** The authors ([THEORY-2709](THEORY-2709.md), from [LIT-4372](../literature.d/LIT-4372.md)) grant the correlations, and
   report that most lose significance under controls and that their main
   results hold with earlier slavery controlled. Some prewar relations remain,
-  and several of the null results are imprecise ([NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md)).
+  and several of the null results are imprecise ([NOTE-2610](../notes.d/NOTE-2610.md)).
 - **What survives if the challenge is right.** That slavery's prevalence
   shapes present white attitudes, that present black share does not account
   for it, and that local transmission carried it. What falls is the support

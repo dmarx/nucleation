@@ -1,9 +1,9 @@
 ### Added
 
 - Bateman and Schickler's challenge to the prewar evidence in Acharya,
-  Blackwell and Sen on slavery's political legacy: the article ([LIT-tmpmbqt4](record/literature.d/LIT-tmpmbqt4.md),
-  Unavailable), the authors' open summary ([LIT-tmpis0ws](record/literature.d/LIT-tmpis0ws.md), [NOTE-tmpuk0ht](record/notes.d/NOTE-tmpuk0ht.md), [THEORY-tmpmutjh](record/theory.d/THEORY-tmpmutjh.md)), and the
-  reply ([LIT-tmpy0lld](record/literature.d/LIT-tmpy0lld.md), [NOTE-tmpcn648](record/notes.d/NOTE-tmpcn648.md), [THEORY-tmpkniyg](record/theory.d/THEORY-tmpkniyg.md)).
+  Blackwell and Sen on slavery's political legacy: the article ([LIT-4371](record/literature.d/LIT-4371.md),
+  Unavailable), the authors' open summary ([LIT-4370](record/literature.d/LIT-4370.md), [NOTE-2611](record/notes.d/NOTE-2611.md), [THEORY-2710](record/theory.d/THEORY-2710.md)), and the
+  reply ([LIT-4372](record/literature.d/LIT-4372.md), [NOTE-2610](record/notes.d/NOTE-2610.md), [THEORY-2709](record/theory.d/THEORY-2709.md)).
 
 ### Changed
 

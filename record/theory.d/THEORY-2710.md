@@ -1,5 +1,8 @@
 ---
+number: 2710
 status: Proposed
+formerly:
+- THEORY-tmpmutjh
 title: 'Slavery predicted antebellum votes on slavery and race'
 short_label: "Prewar slavery-vote link"
 statement: >-
@@ -17,30 +20,30 @@ tags:
 - causality
 date: '2026-12-24'
 source:
-- LIT-tmpis0ws
+- LIT-4370
 rivals:
 - THEORY-1225
 promote_when: >-
-  The article (LIT-tmpmbqt4) is read and its estimates are found to carry the
+  The article (LIT-4371) is read and its estimates are found to carry the
   finding, and an analysis by others than either set of authors shows the
   prewar relation holding among counties or districts alike in geography and
   economy, on votes that measure racial attitudes. It is refuted if such an
   analysis, precise enough to exclude a relation of the size reported, finds
   none.
 summary: >-
-  Bateman and Schickler (2023), from their own summary, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md), read in [NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md);
-  their article, [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), is unread. It is a dispute over when and how the
+  Bateman and Schickler (2023), from their own summary, [LIT-4370](../literature.d/LIT-4370.md), read in [NOTE-2611](../notes.d/NOTE-2611.md);
+  their article, [LIT-4371](../literature.d/LIT-4371.md), is unread. It is a dispute over when and how the
   difference arose, not over whether slavery left one. Acharya, Blackwell and
-  Sen answer that most of the relations do not survive controls ([THEORY-tmpkniyg](THEORY-tmpkniyg.md)).
+  Sen answer that most of the relations do not survive controls ([THEORY-2709](THEORY-2709.md)).
 ---
-<!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-tmpkniyg — Proposed; the account this one disputes and the reply to it -->
+<!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-2709 — Proposed; the account this one disputes and the reply to it -->
 
-# THEORY-tmpmutjh: Slavery predicted antebellum votes on slavery and race
+# THEORY-2710: Slavery predicted antebellum votes on slavery and race
 
 ## Source
 
-Bateman and Schickler's post, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md), read in full in [NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md). It summarizes
-their article, [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), which could not be read.
+Bateman and Schickler's post, [LIT-4370](../literature.d/LIT-4370.md), read in full in [NOTE-2611](../notes.d/NOTE-2611.md). It summarizes
+their article, [LIT-4371](../literature.d/LIT-4371.md), which could not be read.
 
 ## What was actually shown
 
@@ -54,7 +57,7 @@ What the post reports; it prints no estimates in its text.
   high-slavery districts took the more radical side.
 
 The reply reprints models it attributes to the article, and grants that these
-outcomes varied with slavery ([NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md)).
+outcomes varied with slavery ([NOTE-2610](../notes.d/NOTE-2610.md)).
 
 ## What this does not say
 
@@ -71,4 +74,4 @@ outcomes varied with slavery ([NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md)).
   emancipation. The two cannot both be right about that step.
 - **[THEORY-889](THEORY-889.md).** Its association is untouched. What its timing clause is
   worth as evidence is disputed.
-- **[THEORY-tmpkniyg](THEORY-tmpkniyg.md).** The reply.
+- **[THEORY-2709](THEORY-2709.md).** The reply.
