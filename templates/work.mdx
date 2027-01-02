@@ -1,0 +1,51 @@
+import { Entries, Entry, EntryLink, Markdown, Passage, useRows, useTerm } from "mantle"
+import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Readings } from "./map.jsx"
+
+{/* The map of a work: one page per work. The prose is the record's (each
+    Passage), the rows are views.yaml's queries, and this says how they look. */}
+
+<Passage code="SEC-015" level={1} />
+
+<Passage code="SEC-027" level={2} />
+
+<Summaries rows={useRows("work-summaries")} work={useTerm().value} />
+
+<Passage code="SEC-006" level={2} />
+
+<Counts />
+
+<Passage code="SEC-020" level={2} />
+
+<OpenQuestions />
+
+<Passage code="SEC-009" level={2} />
+
+<LoadBearing />
+
+<Passage code="SEC-026" level={2} />
+
+<Derived />
+
+<Passage code="SEC-039" level={2} />
+
+<Readings />
+
+<Passage code="SEC-014" level={2} />
+
+<BlackSheep />
+
+<Passage code="SEC-005" level={2} />
+
+<AllMembers />
+
+<Passage code="SEC-032" level={2} />
+
+<Retired rows={useRows("retired-bearing")} />
+
+export const Summaries = ({ rows, work }) => rows.length
+  ? rows.map((s) => <section key={s.code}><p><Entry of={s} /></p><Passage code={s.code} /></section>)
+  : <p>None yet. A work's summary is an EXEC that carries <code>works: [{work}]</code>.</p>
+
+export const Retired = ({ rows }) => rows.length
+  ? <Entries of={rows}>{(r) => <><EntryLink code={r.code} />, {r.status}, {r.relation} <EntryLink code={r.member} />: <Markdown inline>{r.title}</Markdown></>}</Entries>
+  : <p>None.</p>

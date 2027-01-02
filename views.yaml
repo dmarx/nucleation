@@ -176,13 +176,13 @@ files:
     scheme: LINE
   line:
     output: docs/lines/{term}.md
-    layout: composition
-    root: SEC-012
+    layout: template
+    template: templates/line.mdx
     each: lines
   work:
     output: docs/works/{term}.md
-    layout: composition
-    root: SEC-015
+    layout: template
+    template: templates/work.mdx
     each: works
 
 # `queries`: what a passage's `query:` names. A `sql` query runs against
@@ -301,17 +301,6 @@ queries:
       WHERE coalesce(n.status, '') NOT IN ('Superseded', 'Rejected')
       QUALIFY row_number() OVER (PARTITION BY k.scheme ORDER BY r.rank DESC, r.code) <= 5
       ORDER BY k.position, r.rank DESC, r.code
-    layout: sections
-    by: kind
-    heading: "{kind}"
-    level: 3
-    then:
-      layout: table
-      columns:
-      - {header: rank, value: "{place}"}
-      - {header: entry, value: "{code}: {title}"}
-      - {header: status, value: "{status}"}
-      - {header: linked from, value: "{linked}"}
   # The style guide's rules: each decision tagged `style`, its Decision
   # section under its title and code. `path` makes the section's links
   # resolve from the decision it is read from.
@@ -556,198 +545,120 @@ queries:
     layout: lines
     item: "{text}"
     empty: None.
-  map-summary:
+  # The rows the maps of a line and of a work lay out (templates/map.jsx,
+  # line.mdx and work.mdx): a query with no `layout` is data, and the template
+  # says how it looks.
+  members:
     select: sql
-    sql: >-
-      SELECT text, path FROM (
-        SELECT s.step || chr(10) || chr(10) || trim(regexp_replace(d.body, '^\s*# [^\n]*\n', '')) AS text, n.path, d.number AS k
-        FROM edges e JOIN terms t ON t.vocabulary = 'works' AND t.code = e.target AND t.value = :term
-        JOIN docs d ON d.code = e.source AND d.scheme = 'EXEC' JOIN map_steps s ON s.code = d.code JOIN nodes n ON n.code = d.code
-        WHERE e.relation = 'works'
-        UNION ALL SELECT 'None yet. A work''s summary is an EXEC that carries `works: [' || :term || ']`.', NULL, 0
-        WHERE NOT EXISTS (SELECT 1 FROM edges e JOIN terms t ON t.vocabulary = 'works' AND t.code = e.target AND t.value = :term
-          JOIN nodes n ON n.code = e.source AND n.scheme = 'EXEC' WHERE e.relation = 'works'))
-      ORDER BY k
-    layout: lines
-    item: "{text}\n"
-  map-members:
+    sql: |
+      SELECT scheme, count(*) FILTER (WHERE status = in_force) AS in_force,
+        count(*) FILTER (WHERE status = 'Proposed' AND status IS DISTINCT FROM in_force) AS proposed,
+        count(*) FILTER (WHERE status IN ('Superseded', 'Rejected') AND status IS DISTINCT FROM in_force) AS retired,
+        count(*) FILTER (WHERE status IS DISTINCT FROM in_force AND status NOT IN ('Proposed', 'Superseded', 'Rejected')) AS other,
+        count(*) AS total
+      FROM map_members WHERE vocabulary = :vocabulary AND term = :term GROUP BY scheme ORDER BY min(ord)
+  # A line's open questions are its members. A work has none of its own, so its
+  # are the ones its members answer or bear on.
+  open-questions:
     select: sql
-    sql: >-
-      SELECT text FROM (
-        SELECT 0 AS k, '| scheme | in force | Proposed |' || CASE WHEN :vocabulary = 'lines' THEN ' retired |' ELSE '' END
-          || ' other | total |' || chr(10) || '|---|---|---|' || CASE WHEN :vocabulary = 'lines' THEN '---|' ELSE '' END || '---|---|' AS text
-        UNION ALL
-        SELECT 1 + min(ord), '| ' || scheme || ' | ' || count(*) FILTER (WHERE status = in_force) || ' | '
-          || count(*) FILTER (WHERE status = 'Proposed' AND status IS DISTINCT FROM in_force) || ' |'
-          || CASE WHEN :vocabulary = 'lines' THEN ' ' || count(*) FILTER (WHERE status IN ('Superseded', 'Rejected')
-               AND status IS DISTINCT FROM in_force) || ' |' ELSE '' END
-          || ' ' || count(*) FILTER (WHERE status IS DISTINCT FROM in_force AND status <> 'Proposed'
-               AND status NOT IN ('Superseded', 'Rejected')) || ' | ' || count(*) || ' |'
-        FROM map_members WHERE vocabulary = :vocabulary AND term = :term GROUP BY scheme)
-      ORDER BY k
-    layout: lines
-    item: "{text}"
-  map-questions:
-    select: sql
-    sql: >-
+    sql: |
       WITH m AS (SELECT * FROM map_members WHERE vocabulary = :vocabulary AND term = :term),
-      q AS (
-        SELECT code, [ord, 0] AS found FROM m WHERE scheme = 'QUESTION'
+      found AS (
+        SELECT code, [ord, 0] AS at FROM m WHERE scheme = 'QUESTION'
         UNION ALL
-        SELECT l.other, [m.ord, 1] FROM m JOIN map_links l ON l.code = m.code JOIN nodes t ON t.code = l.other
-        WHERE :vocabulary = 'works' AND l.f IN ('answers', 'bears_on') AND t.scheme = 'QUESTION'),
-      firstq AS (SELECT code, min(found) AS found FROM q GROUP BY code),
-      open AS (
-        SELECT fq.code, fq.found, s.step, fq.code IN (SELECT code FROM m) AS member,
-          (SELECT list(h.code ORDER BY h.code) FROM held h WHERE h.other = fq.code AND h.f = 'answers') AS a,
-          (SELECT list(h.code ORDER BY h.code) FROM held h JOIN nodes c ON c.code = h.code
-            WHERE h.other = fq.code AND h.f = 'bears_on' AND c.scheme = 'CLAIM'
-            AND h.code NOT IN (SELECT h2.code FROM held h2 WHERE h2.other = fq.code AND h2.f = 'answers')) AS b
-        FROM firstq fq JOIN nodes n ON n.code = fq.code AND n.status = 'Open' JOIN map_steps s ON s.code = fq.code)
-      SELECT '- ' || step || CASE WHEN member THEN '' ELSE ' (not a member)' END || ': '
-        || CASE WHEN a IS NULL AND b IS NULL THEN 'no answer offered, no claim bearing on it'
-           ELSE concat_ws('; ', 'answers offered: ' || array_to_string(a, ', '), 'bearing on it: ' || array_to_string(b, ', ')) END
-        AS text
-      FROM open o LEFT JOIN dependents d USING (code)
-      ORDER BY coalesce(d.n, 0) + coalesce(len(a), 0) DESC, found
-    layout: lines
-    item: "{text}\n"
-    empty: "- None."
-  map-load-bearing:
+        SELECT l.other, [m.ord, 1] FROM m JOIN map_links l ON l.code = m.code
+        WHERE :vocabulary = 'works' AND l.f IN ('answers', 'bears_on')),
+      asked AS (SELECT code, min(at) AS at FROM found GROUP BY code)
+      SELECT * EXCLUDE (n, at) FROM (SELECT q.code, q.title, q.status, q.code IN (SELECT code FROM m) AS member, a.at, coalesce(d.n, 0) AS n,
+        coalesce((SELECT list(h.code ORDER BY h.code) FROM held h WHERE h.other = q.code AND h.f = 'answers'), []) AS answers,
+        coalesce((SELECT list(h.code ORDER BY h.code) FROM held h JOIN nodes c ON c.code = h.code
+          WHERE h.other = q.code AND h.f = 'bears_on' AND c.scheme = 'CLAIM'
+          AND h.code NOT IN (SELECT b.code FROM held b WHERE b.other = q.code AND b.f = 'answers')), []) AS bearing
+      FROM asked a JOIN nodes q ON q.code = a.code AND q.scheme = 'QUESTION' AND q.status = 'Open' LEFT JOIN dependents d ON d.code = q.code)
+      ORDER BY n + len(answers) DESC, at, code
+  load-bearing:
     select: sql
-    sql: >-
-      WITH h AS (SELECT m.*, s.step FROM map_members m JOIN map_steps s USING (code)
-        WHERE m.vocabulary = :vocabulary AND m.term = :term AND m.n >= 3)
-      SELECT text FROM (
-        SELECT 0 AS part, -n AS k, ord, '- ' || step || ': ' || n || ' rest on it' || coalesce(', ' || nullif(warrant, ''), '') AS text FROM h
-        UNION ALL SELECT 0, 0, 0, '- None.' WHERE NOT EXISTS (SELECT 1 FROM h)
-        UNION ALL SELECT 1, 0, 0, chr(10) || 'Promotion candidates (Proposed, 5 or more rest on it): '
-          || coalesce((SELECT array_to_string(list(code ORDER BY -n, ord), ', ') FROM h WHERE n >= 5 AND status = 'Proposed'), 'none') || '.')
-      ORDER BY part, k, ord
-    layout: lines
-    item: "{text}"
-  map-derived:
+    sql: |
+      SELECT code, title, status, warrant, n FROM map_members
+      WHERE vocabulary = :vocabulary AND term = :term AND n >= 3 ORDER BY n DESC, ord
+  derived:
     select: sql
-    sql: >-
-      SELECT '- ' || s.step || ': ' || m.n || ' rest on it' AS text FROM map_members m JOIN map_steps s USING (code)
-      WHERE m.vocabulary = :vocabulary AND m.term = :term AND m.status = 'Proposed' AND m.warrant = 'demonstrated'
-      ORDER BY m.n DESC, m.ord
-    layout: lines
-    item: "{text}"
-    empty: "- None."
+    sql: |
+      SELECT code, title, status, n FROM map_members
+      WHERE vocabulary = :vocabulary AND term = :term AND status = 'Proposed' AND warrant = 'demonstrated' ORDER BY n DESC, ord
   map-readings:
     select: sql
-    sql: >-
-      SELECT '- ' || s.step || ' ← ' || array_to_string(r.by, ', ') AS text
-      FROM map_reads r JOIN map_steps s USING (code) JOIN docs d USING (code) LEFT JOIN map_schemes ms ON ms.scheme = d.scheme
+    sql: |
+      SELECT d.code, d.title, d.status, r.by FROM map_reads r JOIN docs d USING (code) LEFT JOIN map_schemes s ON s.scheme = d.scheme
       WHERE r.vocabulary = :vocabulary AND r.term = :term
-      ORDER BY -len(r.by), coalesce(ms.position, 99), d.scheme, coalesce(d.number, 1000000000), r.code
-    layout: lines
-    item: "{text}"
-    empty: "- None."
-  map-implied:
+      ORDER BY len(r.by) DESC, coalesce(s.position, 99), d.scheme, coalesce(d.number, 1000000000), d.code
+  owed-entries:
     select: sql
-    sql: >-
-      WITH m AS (SELECT * FROM map_members WHERE vocabulary = 'lines' AND term = :term),
-      owed AS (
-        SELECT l.code, min([m.ord::VARCHAR, l.code]) AS k FROM m JOIN map_links l ON l.other = m.code JOIN nodes s ON s.code = l.code
-        JOIN doc_lines dl ON dl.code = l.code
-        WHERE m.lines[1] = :term AND (l.f IN ('answers', 'objects_to', 'bears_on')
-            OR (l.f = 'refines' AND m.scheme = 'QUESTION' AND s.scheme = 'QUESTION'))
-          AND l.code NOT IN (SELECT code FROM m) AND s.scheme NOT IN ('SYNTHESIS', 'EXEC') AND l.code <> 'CLAIM-534'
-          AND len(dl.lines) > 0
-        GROUP BY l.code),
-      missing AS (
-        SELECT m.code, m.ord, (SELECT list(x) FROM unnest(i.implied) AS t(x) WHERE NOT list_contains(m.lines, x)) AS gap
-        FROM m JOIN map_implied i ON i.term = m.term AND i.code = m.code)
-      SELECT text FROM (
-        SELECT 0 AS k, 0 AS o, '- Entries the rule puts on this line that do not carry it: ' || count(*)
-          || coalesce(': ' || array_to_string(list(code ORDER BY k) FILTER (WHERE code IS NOT NULL), ', '), '.') AS text FROM owed
-        UNION ALL
-        SELECT 1, 0, '- Members missing a line the rule implies: ' || count(*) || CASE WHEN count(*) > 0 THEN ':' ELSE '.' END
-        FROM missing WHERE len(gap) > 0
-        UNION ALL
-        SELECT 2, ord, '  - ' || code || ' lacks ' || array_to_string(gap, ', ') FROM missing WHERE len(gap) > 0)
-      ORDER BY k, o
-    layout: lines
-    item: "{text}"
-  map-black-sheep:
+    sql: |
+      WITH m AS (SELECT * FROM map_members WHERE vocabulary = 'lines' AND term = :term)
+      SELECT l.code FROM m JOIN map_links l ON l.other = m.code JOIN nodes s ON s.code = l.code JOIN doc_lines dl ON dl.code = l.code
+      WHERE m.lines[1] = :term
+        AND (l.f IN ('answers', 'objects_to', 'bears_on') OR (l.f = 'refines' AND m.scheme = 'QUESTION' AND s.scheme = 'QUESTION'))
+        AND l.code NOT IN (SELECT code FROM m) AND s.scheme NOT IN ('SYNTHESIS', 'EXEC') AND l.code <> 'CLAIM-534' AND len(dl.lines) > 0
+      GROUP BY l.code ORDER BY min([m.ord::VARCHAR, l.code])
+  missing-lines:
     select: sql
-    sql: >-
-      WITH m AS (
-        SELECT m.*, coalesce(a.i, 0) AS i, coalesce(a.o, 0) AS o FROM map_members m
-        LEFT JOIN map_attachment a ON a.vocabulary = m.vocabulary AND a.term = m.term AND a.code = m.code
-        LEFT JOIN map_implied im ON m.vocabulary = 'lines' AND im.term = m.term AND im.code = m.code
-        WHERE m.vocabulary = :vocabulary AND m.term = :term AND NOT list_contains(coalesce(im.implied, []), :term)),
-      rows AS (SELECT * FROM m WHERE i <= 1 AND o > i)
-      SELECT text FROM (
-        SELECT 0 AS k, -o AS o, ord, '- ' || code || ': ' || i || ' relation(s) inside, ' || o || ' outside'
-          || coalesce('; also on ' || array_to_string(nullif((SELECT list(x) FROM unnest(lines) AS t(x) WHERE x <> :term AND x <> ''), []), ', '), '')
-          || ': ' || title AS text FROM rows
-        UNION ALL
-        SELECT 1, 0, 0, '- No relation at all: ' || array_to_string(list(code ORDER BY ord), ', ') FROM m WHERE i = 0 AND o = 0
-        HAVING count(*) > 0
-        UNION ALL
-        SELECT 2, 0, 0, '- None.' WHERE NOT EXISTS (SELECT 1 FROM rows) AND NOT EXISTS (SELECT 1 FROM m WHERE i = 0 AND o = 0))
-      ORDER BY k, o, ord
-    layout: lines
-    item: "{text}"
-  map-all-members:
+    sql: |
+      SELECT code, gap FROM (SELECT m.code, m.ord, (SELECT list(x) FROM unnest(i.implied) AS t(x) WHERE NOT list_contains(m.lines, x)) AS gap
+      FROM map_members m JOIN map_implied i ON i.term = m.term AND i.code = m.code
+      WHERE m.vocabulary = 'lines' AND m.term = :term) WHERE len(gap) > 0 ORDER BY ord
+  black-sheep:
     select: sql
-    sql: >-
+    sql: |
+      SELECT m.code, m.title, coalesce(a.i, 0) AS inside, coalesce(a.o, 0) AS outside,
+        coalesce((SELECT list(x) FROM unnest(m.lines) AS t(x) WHERE x NOT IN (:term, '')), []) AS also
+      FROM map_members m
+      LEFT JOIN map_attachment a ON a.vocabulary = m.vocabulary AND a.term = m.term AND a.code = m.code
+      LEFT JOIN map_implied im ON m.vocabulary = 'lines' AND im.term = m.term AND im.code = m.code
+      WHERE m.vocabulary = :vocabulary AND m.term = :term AND NOT list_contains(coalesce(im.implied, []), :term)
+        AND ((inside <= 1 AND outside > inside) OR (inside = 0 AND outside = 0))
+      ORDER BY outside DESC, m.ord
+  all-members:
+    select: sql
+    sql: |
       WITH m AS (SELECT * FROM map_members WHERE vocabulary = :vocabulary AND term = :term),
       inside AS (SELECT code FROM m UNION SELECT code FROM map_reads WHERE vocabulary = :vocabulary AND term = :term),
       links AS (
-        SELECT l.code, r.position, l.f || ' ' || array_to_string(list(l.other ORDER BY l.other), ', ') AS text
+        SELECT l.code, r.position, {'relation': l.f, 'codes': list(l.other ORDER BY l.other)} AS link
         FROM m JOIN map_links l ON l.code = m.code JOIN map_relations r ON r.f = l.f
         WHERE l.other IN (SELECT code FROM inside) GROUP BY l.code, l.f, r.position),
-      shown AS (
-        SELECT m.*, concat_ws(', ', nullif(m.warrant, ''), nullif(m.role, ''),
-            CASE WHEN :vocabulary = 'lines' AND list_contains(coalesce(im.implied, []), :term) THEN 'ADR-085' END) AS kind,
-          (SELECT array_to_string(list(text ORDER BY position), '; ') FROM links WHERE links.code = m.code) AS rel,
-          CASE WHEN :vocabulary = 'lines' THEN (SELECT list(x) FROM unnest(m.lines) AS t(x) WHERE x <> :term AND x <> '') END AS other
-        FROM m LEFT JOIN map_implied im ON im.term = m.term AND im.code = m.code AND :vocabulary = 'lines')
-      SELECT text FROM (
-        SELECT scheme, min(ord) AS k, 0 AS part, 0 AS f, 0 AS n, 0 AS o, chr(10) || '### ' || scheme || chr(10) AS text FROM shown GROUP BY scheme
-        UNION ALL
-        SELECT scheme, (SELECT min(ord) FROM m m2 WHERE m2.scheme = shown.scheme), 1,
-          CASE WHEN status = in_force THEN 0 ELSE 1 END, -n, ord,
-          '- ' || code || ', ' || status || coalesce(' (' || nullif(kind, '') || ')', '') || ', ' || n || ' rest on it: ' || title
-          || coalesce(' [' || rel || ']', '') || coalesce(' (also: ' || array_to_string(nullif(other, []), ', ') || ')', '')
-        FROM shown)
-      ORDER BY k, part, f, n, o
-    layout: lines
-    item: "{text}"
-  map-retired:
+      linked AS (SELECT code, list(link ORDER BY position) AS links FROM links GROUP BY code)
+      SELECT m.scheme, m.code, m.title, m.status, m.warrant, m.role, m.n, coalesce(linked.links, []) AS links,
+        list_contains(coalesce(im.implied, []), :term) AS implied,
+        coalesce((SELECT list(x) FROM unnest(m.lines) AS t(x) WHERE x NOT IN (:term, '')), []) AS also
+      FROM m LEFT JOIN linked USING (code) LEFT JOIN map_implied im ON im.term = m.term AND im.code = m.code
+      ORDER BY min(m.ord) OVER (PARTITION BY m.scheme), CASE WHEN m.status = m.in_force THEN 0 ELSE 1 END, m.n DESC, m.ord
+  line-accounts:
     select: sql
-    sql: >-
+    sql: |
+      WITH RECURSIVE accounts AS (
+        SELECT d.code, d.title, d.status, d.number, d.date, d.frontmatter, dl.lines FROM docs d JOIN doc_lines dl USING (code)
+        WHERE d.scheme = 'SYNTHESIS' AND list_contains(dl.lines, :term) AND d.status NOT IN ('Superseded', 'Rejected')),
+      parts(code) AS (
+        SELECT e.target FROM accounts a JOIN edges e ON e.source = a.code AND e.relation = 'integrates'
+        UNION SELECT e.target FROM parts p JOIN edges e ON e.source = p.code AND e.relation = 'integrates')
+      SELECT code, title, status, lines[1] AS line, code IN (SELECT code FROM parts) AS integrated, lines[1] = :term AS own,
+        greatest(date::VARCHAR, coalesce((SELECT max(h) FROM unnest(from_json(json_extract(frontmatter, '$.history[*].date'), '["VARCHAR"]')) AS t(h)), '')) AS revised
+      FROM accounts ORDER BY coalesce(number, 1000000000), code
+  work-summaries:
+    select: sql
+    sql: |
+      SELECT d.code, d.title, d.status FROM edges e JOIN terms t ON t.vocabulary = 'works' AND t.code = e.target AND t.value = :term
+      JOIN docs d ON d.code = e.source AND d.scheme = 'EXEC' WHERE e.relation = 'works' ORDER BY d.number
+  retired-bearing:
+    select: sql
+    sql: |
       WITH m AS (SELECT * FROM map_members WHERE vocabulary = :vocabulary AND term = :term)
-      SELECT DISTINCT '- ' || x.code || ', ' || x.status || ', ' || l.f || ' ' || m.code || ': ' || x.title AS text,
-        x.scheme, coalesce(x.number, 1000000000) AS num, x.code, l.f, m.code AS target
+      SELECT DISTINCT x.code, x.title, x.status, l.f AS relation, m.code AS member, x.scheme, coalesce(x.number, 1000000000) AS num
       FROM m JOIN map_links l ON l.other = m.code JOIN docs x ON x.code = l.code
       WHERE l.f IN ('concludes', 'objects_to', 'undercuts', 'counterexample_to') AND x.status IN ('Superseded', 'Rejected')
         AND x.code NOT IN (SELECT code FROM m)
-      ORDER BY x.scheme, num, x.code, l.f, target
-    layout: lines
-    item: "{text}"
-    empty: None.
-  map-accounts:
-    select: sql
-    sql: >-
-      WITH RECURSIVE accs AS (
-        SELECT d.code, d.number, d.date, d.frontmatter, dl.lines FROM docs d JOIN doc_lines dl USING (code)
-        WHERE d.scheme = 'SYNTHESIS' AND list_contains(dl.lines, :term) AND d.status NOT IN ('Superseded', 'Rejected')),
-      inner_(code) AS (
-        SELECT e.target FROM accs a JOIN edges e ON e.source = a.code AND e.relation = 'integrates'
-        UNION SELECT e.target FROM inner_ i JOIN edges e ON e.source = i.code AND e.relation = 'integrates')
-      SELECT '- ' || s.step || ': ' || CASE WHEN a.code NOT IN (SELECT code FROM inner_) AND a.lines[1] = :term THEN 'the line''s own'
-          WHEN a.code IN (SELECT code FROM inner_) THEN 'integrated by an account on the line'
-          ELSE 'filed under ' || a.lines[1] END
-        || ', last revised ' || greatest(a.date::VARCHAR, coalesce((SELECT max(h::VARCHAR) FROM unnest(from_json(json_extract(a.frontmatter, '$.history[*].date'), '["VARCHAR"]')) AS t(h)), '')) AS text
-      FROM accs a JOIN map_steps s USING (code) ORDER BY coalesce(a.number, 1000000000), a.code
-    layout: lines
-    item: "{text}"
-    empty: "- None."
+      ORDER BY x.scheme, num, x.code, relation, member
 
 tables:
   # Each Open lead with the fields the backlog sorts and shows. `priority`
@@ -957,7 +868,7 @@ tables:
 
 pages:
   home:
-    root: SEC-040
+    template: templates/home.mdx
     title: Home
   backlog:
     root: SEC-018
@@ -980,10 +891,10 @@ pages:
     root: SEC-023
     title: Objections and replies
   line:
-    root: SEC-012
+    template: templates/line.mdx
     each: lines
     title: Line
   work:
-    root: SEC-015
+    template: templates/work.mdx
     each: works
     title: Work

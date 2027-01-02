@@ -1,0 +1,56 @@
+import { Entries, Entry, EntryLink, EntryLinks, Passage, useRows } from "mantle"
+import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Readings } from "./map.jsx"
+
+{/* The map of a line: one page per line. The prose is the record's (each
+    Passage), the rows are views.yaml's queries, and this says how they look. */}
+
+<Passage code="SEC-012" level={1} />
+
+<Passage code="SEC-006" level={2} />
+
+<Counts />
+
+<Passage code="SEC-031" level={2} />
+
+<OpenQuestions />
+
+<Passage code="SEC-009" level={2} />
+
+<LoadBearing />
+
+<Passage code="SEC-026" level={2} />
+
+<Derived />
+
+<Passage code="SEC-013" level={2} />
+
+<Readings />
+
+<Passage code="SEC-024" level={2} />
+
+<Implied owed={useRows("owed-entries")} missing={useRows("missing-lines")} />
+
+<Passage code="SEC-021" level={2} />
+
+<BlackSheep />
+
+<Passage code="SEC-005" level={2} />
+
+<AllMembers />
+
+<Passage code="SEC-001" level={2} />
+
+<Entries of={useRows("line-accounts")}>
+  {(a) => <>
+    <Entry />: {a.integrated ? "integrated by an account on the line" : a.own ? "the line's own" : `filed under ${a.line}`}, last revised {a.revised}
+  </>}
+</Entries>
+
+export const Implied = ({ owed, missing }) => (
+  <ul>
+    <li>Entries the rule puts on this line that do not carry it: {owed.length}{owed.length ? <>: <EntryLinks of={owed.map((e) => e.code)} /></> : "."}</li>
+    <li>Members missing a line the rule implies: {missing.length}{missing.length ? ":" : "."}
+      {missing.length > 0 && <ul>{missing.map((m) => <li key={m.code}><EntryLink code={m.code} /> lacks {m.gap.join(", ")}</li>)}</ul>}
+    </li>
+  </ul>
+)
