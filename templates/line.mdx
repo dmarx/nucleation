@@ -1,45 +1,78 @@
-import { Doc, Passage, useRows } from "mantle"
+import { Doc, Markdown, useRows } from "mantle"
 import { Codes, Entry, List } from "./entries.jsx"
 import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Readings } from "./map.jsx"
 
-{/* The map of a line: one page per line. The prose is the record's (each
-    Passage), the rows are views.yaml's queries, and this says how they look. */}
+# {props.term.label}
 
-<Passage code="SEC-012" level={1} />
+*The map of the line <code>{props.term.value}</code>: what can be derived from the entries
+that carry it in `line:`, so that a summary can be written from it. Built
+by mantle from the record. It decides nothing.
+Voice, and why an entry is held back, are in the entries' prose and are not
+shown here.*
 
-<Passage code="SEC-006" level={2} />
+<Markdown>{props.term.blurb}</Markdown>
 
-<Counts />
+## Members
 
-<Passage code="SEC-031" level={2} />
+<Counts line />
+
+## Open questions
+
+Most relied on first; the roots are usually at the top.
 
 <OpenQuestions />
 
-<Passage code="SEC-009" level={2} />
+## Load-bearing members
+
+Members on which three or more entries rest, counted through the chain
+along `rests_on`, `grounds`, `uses` and `presupposes`, as ADR-057 counts reliance.
+Promotion candidates are the Proposed among them on which five or more rest.
 
 <LoadBearing />
 
-<Passage code="SEC-026" level={2} />
+## Derived but not yet adopted
+
+Proposed members whose warrant is demonstrated.
 
 <Derived />
 
-<Passage code="SEC-013" level={2} />
+## Readings the line argues from
+
+THEORY, LIT and NOTE entries a member names, or that name a member, with
+the members they touch. A member linked only through a reading is attached
+through it.
 
 <Readings />
 
-<Passage code="SEC-024" level={2} />
+## Lines the reply rule implies
+
+ADR-085, the reply rule: an entry carries the first line of each entry it answers, objects
+to or bears on, and of each question it refines. A line so implied is never
+a black-sheep drop.
 
 <Implied owed={useRows("owed-entries")} missing={useRows("missing-lines")} />
 
-<Passage code="SEC-021" level={2} />
+## Possible black sheep
+
+Signals for reading, not verdicts. Relations are counted both ways; links
+to the readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 <BlackSheep />
 
-<Passage code="SEC-005" level={2} />
+## All members
 
-<AllMembers />
+By scheme; in force first, most relied on first. Each gives the standing,
+the warrant and role where the scheme has them, how many entries rest on
+it, its stored relations to other members and readings, and its other
+lines.
 
-<Passage code="SEC-001" level={2} />
+<AllMembers line />
+
+## Existing accounts
+
+SYNTHESIS entries touching the line. Under ADR-162 a line needs none; these
+are kept as they are. The line's chains of support are on the site's
+[argument view](#/graph/argument).
 
 <List rows={useRows("line-accounts")}>
   {(a) => <>

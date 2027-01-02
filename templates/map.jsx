@@ -1,14 +1,11 @@
 // templates/map.jsx
 // The sections the map of a line and the map of a work share: each shows the rows of one of
 // views.yaml's queries, for the line or the work the page is about.
-import { Doc, Markdown, Table, useRows, useTerm } from "mantle";
+import { Doc, Markdown, Table, useRows } from "mantle";
 import { Codes, Entry, List, Relations } from "./entries.jsx";
 
-// A work's members leave out retired entries, so only a line counts them.
-const useIsLine = () => useTerm().vocabulary === "lines";
-
-export function Counts() {
-  const line = useIsLine();
+// `line`: a work's members leave out retired entries, so only a line counts them.
+export function Counts({ line }) {
   return (
     <Table rows={useRows("members")} columns={[
       { header: "scheme", value: "scheme" },
@@ -72,9 +69,8 @@ export function BlackSheep() {
   );
 }
 
-export function AllMembers() {
+export function AllMembers({ line }) {
   const rows = useRows("all-members");
-  const line = useIsLine();
   return [...new Set(rows.map((m) => m.scheme))].map((scheme) => (
     <section key={scheme}>
       <h3>{scheme}</h3>
