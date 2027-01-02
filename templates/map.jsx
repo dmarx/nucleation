@@ -1,8 +1,7 @@
 // templates/map.jsx
 // The sections the map of a line and the map of a work share: each shows the rows of one of
 // views.yaml's queries, for the line or the work the page is about.
-import { Doc, Markdown, Table, useRows, useTerm } from "mantle";
-import { Codes, Entry, List, Relations } from "./entries.jsx";
+import { Codes, Doc, Entries, Entry, Markdown, Table, useRows, useTerm } from "mantle";
 
 // A work's members leave out retired entries, so only a line counts them.
 const useIsLine = () => useTerm().vocabulary === "lines";
@@ -22,15 +21,15 @@ export function Counts() {
 }
 
 export const OpenQuestions = () => (
-  <List rows={useRows("open-questions")}>
+  <Entries of={useRows("open-questions")}>
     {(q) => <>
-      <Entry {...q} />{!q.member && " (not a member)"}{": "}
-      {q.answers.length > 0 && <>answers offered: <Codes codes={q.answers} /></>}
+      <Entry />{!q.member && " (not a member)"}{": "}
+      {q.answers.length > 0 && <>answers offered: <Codes of={q.answers} /></>}
       {q.answers.length > 0 && q.bearing.length > 0 && "; "}
-      {q.bearing.length > 0 && <>bearing on it: <Codes codes={q.bearing} /></>}
+      {q.bearing.length > 0 && <>bearing on it: <Codes of={q.bearing} /></>}
       {q.answers.length + q.bearing.length === 0 && "no answer offered, no claim bearing on it"}
     </>}
-  </List>
+  </Entries>
 );
 
 export function LoadBearing() {
@@ -38,27 +37,27 @@ export function LoadBearing() {
   const candidates = rows.filter((m) => m.n >= 5 && m.status === "Proposed").map((m) => m.code);
   return (
     <>
-      <List rows={rows}>
-        {(m) => <><Entry {...m} />: {m.n} rest on it{m.warrant && `, ${m.warrant}`}</>}
-      </List>
-      <p>Promotion candidates (Proposed, 5 or more rest on it): {candidates.length ? <Codes codes={candidates} /> : "none"}.</p>
+      <Entries of={rows}>
+        {(m) => <><Entry />: {m.n} rest on it{m.warrant && `, ${m.warrant}`}</>}
+      </Entries>
+      <p>Promotion candidates (Proposed, 5 or more rest on it): {candidates.length ? <Codes of={candidates} /> : "none"}.</p>
     </>
   );
 }
 
 export const Derived = () => (
-  <List rows={useRows("derived")}>{(m) => <><Entry {...m} />: {m.n} rest on it</>}</List>
+  <Entries of={useRows("derived")}>{(m) => <><Entry />: {m.n} rest on it</>}</Entries>
 );
 
 export const Readings = () => (
-  <List rows={useRows("map-readings")}>{(r) => <><Entry {...r} /> ← <Codes codes={r.by} /></>}</List>
+  <Entries of={useRows("map-readings")}>{(r) => <><Entry /> ← <Codes of={r.by} /></>}</Entries>
 );
 
 export function BlackSheep() {
   const rows = useRows("black-sheep");
   const sheep = rows.filter((m) => m.outside > 0);
   const alone = rows.filter((m) => m.outside === 0);
-  if (!rows.length) return <List rows={rows} />;
+  if (!rows.length) return <Entries of={rows} />;
   return (
     <ul>
       {sheep.map((m) => (
@@ -67,10 +66,15 @@ export function BlackSheep() {
           {m.also.length > 0 && `; also on ${m.also.join(", ")}`}: <Markdown inline>{m.title}</Markdown>
         </li>
       ))}
-      {alone.length > 0 && <li>No relation at all: <Codes codes={alone.map((m) => m.code)} /></li>}
+      {alone.length > 0 && <li>No relation at all: <Codes of={alone.map((m) => m.code)} /></li>}
     </ul>
   );
 }
+
+// What an entry is linked to, by relation: `rests_on CLAIM-1, CLAIM-2; answers QUESTION-3`.
+const Links = ({ links }) => links.map(({ relation, codes }, i) => (
+  <span key={relation}>{i > 0 && "; "}{relation} <Codes of={codes} /></span>
+));
 
 export function AllMembers() {
   const rows = useRows("all-members");
@@ -85,7 +89,7 @@ export function AllMembers() {
             <li key={m.code}>
               <Doc code={m.code} />, {m.status}
               {kind.length > 0 && <> (<Markdown inline>{kind.join(", ")}</Markdown>)</>}, {m.n} rest on it: <Markdown inline>{m.title}</Markdown>
-              {m.links.length > 0 && <> [<Relations links={m.links} />]</>}
+              {m.links.length > 0 && <> [<Links links={m.links} />]</>}
               {line && m.also.length > 0 && ` (also: ${m.also.join(", ")})`}
             </li>
           );

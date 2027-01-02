@@ -1,5 +1,4 @@
-import { Doc, Passage, useRows } from "mantle"
-import { Codes, Entry, List } from "./entries.jsx"
+import { Codes, Doc, Entries, Entry, Passage, useRows } from "mantle"
 import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Readings } from "./map.jsx"
 
 {/* The map of a line: one page per line. The prose is the record's (each
@@ -41,15 +40,15 @@ import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Re
 
 <Passage code="SEC-001" level={2} />
 
-<List rows={useRows("line-accounts")}>
+<Entries of={useRows("line-accounts")}>
   {(a) => <>
-    <Entry {...a} />: {a.integrated ? "integrated by an account on the line" : a.own ? "the line's own" : `filed under ${a.line}`}, last revised {a.revised}
+    <Entry />: {a.integrated ? "integrated by an account on the line" : a.own ? "the line's own" : `filed under ${a.line}`}, last revised {a.revised}
   </>}
-</List>
+</Entries>
 
 export const Implied = ({ owed, missing }) => (
   <ul>
-    <li>Entries the rule puts on this line that do not carry it: {owed.length}{owed.length ? <>: <Codes codes={owed.map((e) => e.code)} /></> : "."}</li>
+    <li>Entries the rule puts on this line that do not carry it: {owed.length}{owed.length ? <>: <Codes of={owed.map((e) => e.code)} /></> : "."}</li>
     <li>Members missing a line the rule implies: {missing.length}{missing.length ? ":" : "."}
       {missing.length > 0 && <ul>{missing.map((m) => <li key={m.code}><Doc code={m.code} /> lacks {m.gap.join(", ")}</li>)}</ul>}
     </li>
