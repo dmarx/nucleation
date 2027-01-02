@@ -1,77 +1,45 @@
-import { Doc, Markdown, Passage, useRows } from "mantle"
+import { Doc, Markdown, Passage, useRows, useTerm } from "mantle"
 import { Entry, List } from "./entries.jsx"
 import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Readings } from "./map.jsx"
 
-# {props.term.label}
+{/* The map of a work: one page per work. The prose is the record's (each
+    Passage), the rows are views.yaml's queries, and this says how they look. */}
 
-*The map of the work <code>{props.term.value}</code>: what can be derived from the entries
-that carry it in `works:`, so that a summary can be written from it. Built
-by mantle from the record. It decides nothing.
-Voice, and why an entry is held back, are in the entries' prose and are not
-shown here.*
+<Passage code="SEC-015" level={1} />
 
-<Markdown>{props.term.blurb}</Markdown>
+<Passage code="SEC-027" level={2} />
 
-## Executive summary
+<Summaries rows={useRows("work-summaries")} work={useTerm().value} />
 
-<Summaries rows={useRows("work-summaries")} work={props.term.value} />
-
-## Members
+<Passage code="SEC-006" level={2} />
 
 <Counts />
 
-## Open questions
-
-Most relied on first; the roots are usually at the top. A work has no questions
-of its own: these are the open questions its members answer or bear on.
+<Passage code="SEC-020" level={2} />
 
 <OpenQuestions />
 
-## Load-bearing members
-
-Members on which three or more entries rest, counted through the chain
-along `rests_on`, `grounds`, `uses` and `presupposes`, as ADR-057 counts reliance.
-Promotion candidates are the Proposed among them on which five or more rest.
+<Passage code="SEC-009" level={2} />
 
 <LoadBearing />
 
-## Derived but not yet adopted
-
-Proposed members whose warrant is demonstrated.
+<Passage code="SEC-026" level={2} />
 
 <Derived />
 
-## Readings the work argues from
-
-THEORY, LIT and NOTE entries a member names, or that name a member, with
-the members they touch. A member linked only through a reading is attached
-through it.
+<Passage code="SEC-039" level={2} />
 
 <Readings />
 
-## Possible black sheep
-
-Signals for reading, not verdicts. Relations are counted both ways; links
-to the readings count as inside.
+<Passage code="SEC-014" level={2} />
 
 <BlackSheep />
 
-## All members
-
-By scheme; in force first, most relied on first. Each gives the standing,
-the warrant and role where the scheme has them, how many entries rest on
-it, its stored relations to other members and readings, and its other
-lines.
+<Passage code="SEC-005" level={2} />
 
 <AllMembers />
 
-## Retired, bearing on members
-
-A work's members leave out retired entries. These are the retired entries
-that still argue about a member, by a relation that tolerates retirement
-(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
-argument for a member, a Superseded objection to one. They are listed
-whether or not they carry the work.
+<Passage code="SEC-032" level={2} />
 
 <Retired rows={useRows("retired-bearing")} />
 
