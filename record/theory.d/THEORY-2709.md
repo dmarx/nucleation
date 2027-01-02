@@ -1,5 +1,8 @@
 ---
+number: 2709
 status: Proposed
+formerly:
+- THEORY-tmpkniyg
 title: 'Controls remove most antebellum slavery–politics correlations'
 short_label: "Slavery-vote confounders"
 statement: >-
@@ -17,9 +20,9 @@ tags:
 - causality
 date: '2026-12-24'
 source:
-- LIT-tmpy0lld
+- LIT-4372
 rivals:
-- THEORY-tmpmutjh
+- THEORY-2710
 promote_when: >-
   A re-analysis by others than either set of authors reproduces the loss of
   the prewar relations under these controls, with estimates precise enough to
@@ -27,19 +30,19 @@ promote_when: >-
   the main results with earlier slavery controlled. It is refuted if the
   relations hold under controls that are not themselves effects of slavery.
 summary: >-
-  The reply of Acharya, Blackwell and Sen (2023), a working draft, [LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md), read
-  in full in [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md). The loss of significance is in the tables; that no prewar
+  The reply of Acharya, Blackwell and Sen (2023), a working draft, [LIT-4372](../literature.d/LIT-4372.md), read
+  in full in [NOTE-2610](../notes.d/NOTE-2610.md). The loss of significance is in the tables; that no prewar
   relation existed does not follow, since several estimates are imprecise and
   a few relations remain.
 ---
-<!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-tmpmutjh — Proposed; the account this one defends and the one it answers -->
+<!-- pattern-ok-file: retired-citations THEORY-1225, THEORY-2710 — Proposed; the account this one defends and the one it answers -->
 
-# THEORY-tmpkniyg: Controls remove most antebellum slavery–politics correlations
+# THEORY-2709: Controls remove most antebellum slavery–politics correlations
 
 ## Source
 
-Acharya, Blackwell and Sen, [LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md), a working draft of 24 August 2023, read in
-full in [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md). It answers [LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), which the record has not read.
+Acharya, Blackwell and Sen, [LIT-4372](../literature.d/LIT-4372.md), a working draft of 24 August 2023, read in
+full in [NOTE-2610](../notes.d/NOTE-2610.md). It answers [LIT-4371](../literature.d/LIT-4371.md), which the record has not read.
 
 ## What was actually shown
 
@@ -61,7 +64,7 @@ controls, as some did.
 
 - **Not that slavery and prewar politics were unrelated.** The draft grants
   that they varied together. Several estimates under controls are too
-  imprecise to exclude a sizable relation ([NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md), Limitations).
+  imprecise to exclude a sizable relation ([NOTE-2610](../notes.d/NOTE-2610.md), Limitations).
 - **Not that abolition's effect is separated from slavery's.** The draft
   controls for earlier slave shares; it does not measure attitudes before and
   after.
@@ -69,6 +72,6 @@ controls, as some did.
 
 ## Connections
 
-- **[THEORY-tmpmutjh](THEORY-tmpmutjh.md).** The challenge it answers. Both can be right about the raw
+- **[THEORY-2710](THEORY-2710.md).** The challenge it answers. Both can be right about the raw
   correlations; they cannot both be right about what these do to the design.
 - **[THEORY-1225](THEORY-1225.md).** The account it defends.

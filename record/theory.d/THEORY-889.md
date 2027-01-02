@@ -70,9 +70,9 @@ history:
 - version: 4
   date: '2026-12-24'
   note: >-
-    A dated note added: Bateman and Schickler (LIT-tmpis0ws, for LIT-tmpmbqt4) dispute
+    A dated note added: Bateman and Schickler (LIT-4370, for LIT-4371) dispute
     the 1851 evidence and what the prewar vote shows; the authors reply
-    (LIT-tmpy0lld). The statement and status are unchanged, since the timing
+    (LIT-4372). The statement and status are unchanged, since the timing
     clause reports the county presidential vote as measured.
 tags:
 - society-and-governance
@@ -93,7 +93,7 @@ corroborates:
 - CLAIM-420
 ---
 <!-- pattern-ok-file: retired-citations THEORY-1225 — Proposed; the wide form kept beside this narrowed reading -->
-<!-- pattern-ok-file: retired-citations THEORY-tmpmutjh, THEORY-tmpkniyg — Proposed; the two sides of the dispute over its prewar evidence -->
+<!-- pattern-ok-file: retired-citations THEORY-2710, THEORY-2709 — Proposed; the two sides of the dispute over its prewar evidence -->
 
 # THEORY-889: Slavery's legacy shapes white Southern politics
 
@@ -168,9 +168,9 @@ checks, was not read.
 
 ## Note of 2026-12-24: what the prewar votes show is disputed
 
-Bateman and Schickler ([LIT-tmpmbqt4](../literature.d/LIT-tmpmbqt4.md), unread, known through their summary, [LIT-tmpis0ws](../literature.d/LIT-tmpis0ws.md);
-[NOTE-tmpuk0ht](../notes.d/NOTE-tmpuk0ht.md), [THEORY-tmpmutjh](THEORY-tmpmutjh.md)) dispute the prewar evidence. Acharya, Blackwell and Sen reply
-([LIT-tmpy0lld](../literature.d/LIT-tmpy0lld.md); [NOTE-tmpcn648](../notes.d/NOTE-tmpcn648.md), [THEORY-tmpkniyg](THEORY-tmpkniyg.md)).
+Bateman and Schickler ([LIT-4371](../literature.d/LIT-4371.md), unread, known through their summary, [LIT-4370](../literature.d/LIT-4370.md);
+[NOTE-2611](../notes.d/NOTE-2611.md), [THEORY-2710](THEORY-2710.md)) dispute the prewar evidence. Acharya, Blackwell and Sen reply
+([LIT-4372](../literature.d/LIT-4372.md); [NOTE-2610](../notes.d/NOTE-2610.md), [THEORY-2709](THEORY-2709.md)).
 
 - **The 1851 elections.** The line above that counties voted alike "in the
   1851 Georgia and Mississippi elections" is disputed directly. The critics
