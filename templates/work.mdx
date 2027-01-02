@@ -1,5 +1,4 @@
-import { Doc, Markdown, Passage, useRows, useTerm } from "mantle"
-import { Entry, List } from "./entries.jsx"
+import { Doc, Entries, Entry, Markdown, Passage, useRows, useTerm } from "mantle"
 import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Readings } from "./map.jsx"
 
 {/* The map of a work: one page per work. The prose is the record's (each
@@ -44,9 +43,9 @@ import { AllMembers, BlackSheep, Counts, Derived, LoadBearing, OpenQuestions, Re
 <Retired rows={useRows("retired-bearing")} />
 
 export const Summaries = ({ rows, work }) => rows.length
-  ? rows.map((s) => <section key={s.code}><p><Entry {...s} /></p><Passage code={s.code} /></section>)
+  ? rows.map((s) => <section key={s.code}><p><Entry of={s} /></p><Passage code={s.code} /></section>)
   : <p>None yet. A work's summary is an EXEC that carries <code>works: [{work}]</code>.</p>
 
 export const Retired = ({ rows }) => rows.length
-  ? <List rows={rows}>{(r) => <><Doc code={r.code} />, {r.status}, {r.relation} <Doc code={r.member} />: <Markdown inline>{r.title}</Markdown></>}</List>
+  ? <Entries of={rows}>{(r) => <><Doc code={r.code} />, {r.status}, {r.relation} <Doc code={r.member} />: <Markdown inline>{r.title}</Markdown></>}</Entries>
   : <p>None.</p>
